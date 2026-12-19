@@ -76,6 +76,13 @@ check("Mega Charizard X: nombre y Ataque 144", "Mega Charizard X" in tx and "144
 check("Mega Charizard Y: nombre y Ataque 104 (distinto de X)", "Mega Charizard Y" in ty and "104" in ty and "144" not in ty)
 check("la forma sin sprite propio no usa el de otra forma (dice 'sin imagen')", "sin imagen" in tx)
 
+# Ursaluna Luna Carmesí: el índice de forma debe elegir su sprite propio
+u = P.ROUTES["/api/ranker/pdf/pokemon"][1]({"set": {
+    "species": "Ursaluna", "form": "Luna Carmesí", "level": 100, "moves": []
+}})
+tu = texto_pdf(pdf_de(u))[1]
+check("Ursaluna Luna Carmesí conserva su sprite propio", "Ursaluna Luna Carmesí" in tu and "sin imagen" not in tu)
+
 # --- con set por contrato Porydroid (no solo texto)
 rc = P.ROUTES["/api/ranker/pdf/pokemon"][1]({"set": {"species": "Garchomp", "evs": {"atk": 252, "spe": 252, "hp": 4}, "moves": ["Terremoto"], "nature": "Firme", "ability": "Piel Tosca", "item": "Cinta Elegida"}})
 tc = texto_pdf(pdf_de(rc))[1]

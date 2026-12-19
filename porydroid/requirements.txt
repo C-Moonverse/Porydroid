@@ -1,4 +1,8 @@
 # Escritorio / desarrollo (el APK usa buildozer.spec)
-# Ninguna dependencia obligatoria: CLI y webapp usan stdlib.
+# CLI y webapp usan stdlib; reportlab es necesario para exportar PDF.
+reportlab>=3.6.0
+# Extracción de texto para validar los PDF en las pruebas.
+pypdf>=5.0.0
+
 # Opcional para pruebas de UI de escritorio:
 # kivy>=2.3.0

@@ -119,6 +119,7 @@ def validate(c: dict) -> dict:
         "species": card["species"] if card else species,
         "species_id": card["species_id"] if card else None,
         "form": card["form_name"] if card and form else "",
+        "form_index": card["form_index"] if card and form else None,
         "level": level,
         "item": item,
         "item_id": item_id,

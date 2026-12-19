@@ -78,6 +78,14 @@ def _fold(s: Any) -> str:
     return re.sub(r"[^a-z0-9]+", "", "".join(c for c in s if not unicodedata.combining(c)))
 
 
+def _sprite_key(s: Any) -> str:
+    s = str(s or "").replace("♀", "__female__").replace("♂", "__male__").lower()
+    s = unicodedata.normalize("NFD", s)
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    s = s.replace("__female__", "♀").replace("__male__", "♂")
+    return re.sub(r"[^a-z0-9♀♂]+", "", s)
+
+
 def _tipo_en(t: Any) -> Optional[str]:
     from core.type_chart import normalize_type
     return normalize_type(t)
@@ -95,6 +103,7 @@ def _ficha(species: str, form: str = "") -> Optional[Dict[str, Any]]:
         c = S.form_card(nombre)
         if c:
             return {"nombre": c.get("form_name") or c.get("species") or species, "especie": c.get("species"),
+                    "form_index": c.get("form_index"),
                     "tipos": [t for t in (_tipo_en(x) for x in (c.get("types") or [])) if t],
                     "base": c.get("base_stats") or {}, "habilidades": c.get("abilities") or [], "fuente_stats": c.get("stats_source")}
     return None
@@ -112,16 +121,21 @@ def _sprite_pack():
     return _SPRITES
 
 
-def _sprite_png(species: str, form: str = "") -> Optional[bytes]:
+def _sprite_png(species: str, form: str = "", form_index: Optional[int] = None) -> Optional[bytes]:
     """Render frontal 64x64 de la especie/forma exacta (ampliado x4 sin suavizar). None si el pack no la tiene."""
     pack = _sprite_pack()
-    formas = (pack.get("f") or {}).get(_fold(species)) or []
+    formas = (pack.get("f") or {}).get(_sprite_key(species)) or []
     if not formas:
         return None
-    objetivo = {_fold(species)} if not form else {_fold(f"{form} {species}"), _fold(f"{species} {form}")}
-    hit = next((f for f in formas if _fold(f.get("name")) in objetivo), None)
-    if hit is None and not form:
-        hit = next((f for f in formas if f.get("base")), None)
+    if form_index is not None:
+        hit = next((f for f in formas if f.get("i") == form_index), None)
+    else:
+        objetivo = {_fold(species)} if not form else {
+            _fold(form), _fold(f"{form} {species}"), _fold(f"{species} {form}")
+        }
+        hit = next((f for f in formas if _fold(f.get("name")) in objetivo), None)
+        if hit is None and not form:
+            hit = next((f for f in formas if f.get("base")), None)
     if hit is None:
         return None                                  # forma sin sprite propio: no se sustituye por otra forma
     ruta = _ROOT / "web" / "assets" / "renders_front" / f"{hit.get('sprite')}.png"
@@ -467,7 +481,8 @@ def construir_pokemon(set_: Dict[str, Any], evaluacion: Dict[str, Any], explicac
     top = d.y
     alto = 150
     d.caja(M, top - alto, CW, alto, "#FAFAFA", GRIS_CLARO, 6)
-    d.imagen(_sprite_png(set_.get("species", ""), set_.get("form", "") if ficha and ficha["nombre"] != ficha.get("especie") else ""),
+    d.imagen(_sprite_png(set_.get("species", ""), set_.get("form", "") if ficha and ficha["nombre"] != ficha.get("especie") else "",
+                         set_.get("form_index")),
              M + 8, top - alto + 8, 128, 128)
     xt = M + 150
     d.texto(xt, top - 34, nombre, "DV-B", 22, OSCURO)
@@ -610,7 +625,7 @@ def construir_equipo(sets: Sequence[Dict[str, Any]], evaluacion: Dict[str, Any],
         d.caja(cx, cy, cwm, chm, BLANCO, GRIS_CLARO, 5)
         d.c.setFillColor(ROL_COLOR_NIVEL.get(nivel, GRIS)); d.c.roundRect(cx, cy, 6, chm, 3, stroke=0, fill=1)
         forma = s.get("form", "") if f and f["nombre"] != f.get("especie") else ""
-        d.imagen(_sprite_png(s.get("species", ""), forma), cx + 10, cy + 12, 68, 68)
+        d.imagen(_sprite_png(s.get("species", ""), forma, f.get("form_index")), cx + 10, cy + 12, 68, 68)
         d.texto(cx + 84, cy + chm - 16, _nombre_set(s, f), "DV-B", 11, OSCURO)
         if f and f["tipos"]:
             d.chips_tipos(cx + 84, cy + chm - 32, f["tipos"], tam=6.5)

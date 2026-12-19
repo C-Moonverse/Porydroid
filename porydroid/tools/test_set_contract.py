@@ -29,6 +29,14 @@ results = [
     case("especie inexistente", {"species": "Xyzmon"}, False, "no existe"),
 ]
 
+u = C.validate({"species": "Ursaluna", "form": "Luna Carmesí", "level": 100,
+                "item": "", "ability": "Ojo Mental", "nature": "Firme", "moves": [],
+                "evs": {}, "ivs": {}})
+ok = (u["ok"] and u["normalized"]["form_index"] == 1
+      and u["normalized"]["form"] == "Ursaluna Luna Carmesí")
+print(("PASA " if ok else "FALLA"), "forma alternativa conserva form_index")
+results.append(ok)
+
 # Ida y vuelta Showdown: el set debe sobrevivir sin perder nivel, EVs ni movimientos
 c = {**BASE, "ivs": {"spa": 0}}
 sd = C.to_showdown(c)

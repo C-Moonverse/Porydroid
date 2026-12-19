@@ -23,6 +23,7 @@ def _a_ranker(c):
     evs = {k: int(v or 0) for k, v in (c.get("evs") or {}).items() if k in _STATS_EV}
     return {
         "species": c.get("species") or "", "form": c.get("form") or "",
+        "form_index": c.get("form_index"),
         "level": c.get("level") or 100, "item": c.get("item") or "",
         "ability": c.get("ability") or "", "nature": c.get("nature") or "",
         "moves": list(c.get("moves") or []), "evs": evs,
