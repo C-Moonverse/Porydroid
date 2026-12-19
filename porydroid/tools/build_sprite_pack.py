@@ -210,7 +210,7 @@ def main():
                       encoding="utf-8")
     index = _build_index(species_data, output)
     INDEX_OUTPUT.write_text(
-        json.dumps(index, ensure_ascii=False, separators=(",", ":")) + "\n",
+        json.dumps(index, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
     )
 
