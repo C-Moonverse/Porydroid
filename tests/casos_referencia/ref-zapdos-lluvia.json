@@ -1,0 +1,47 @@
+{
+  "id": "ref-zapdos-lluvia",
+  "tipo": "set",
+  "estado": "aprobado",
+  "particion": "ajuste",
+  "aprobado_por": "dueño",
+  "fecha": "2026-12-17",
+  "plan_esperado": "Pivot de lluvia: entra, monta o aprovecha lluvia (Roca Lluvia + Llovizna), hostiga con Onda Trueno / Viento Afín y rota con Ida y Vuelta; presión aérea con Aerochorro.",
+  "veredicto_esperado": "ok",
+  "razones": [
+    "Objeto Roca Lluvia y habilidad Llovizna alineados con control de clima lluvia",
+    "Ida y Vuelta permite pivotar; Viento Afín y Onda Trueno dan soporte al equipo",
+    "EVs 252 HP / 252 Spe y naturaleza Miedosa priorizan supervivencia y speed de apoyo, no barrido puro",
+    "Nivel 150 coherente con sets TRE Online de la lista potencial"
+  ],
+  "entrada": {
+    "species": "Zapdos",
+    "item": "Roca Lluvia",
+    "ability": "Llovizna",
+    "level": 150,
+    "evs": {
+      "hp": 252,
+      "atk": 0,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 252
+    },
+    "nature": "Miedosa",
+    "ivs": {
+      "hp": 31,
+      "atk": 31,
+      "def": 31,
+      "spa": 31,
+      "spd": 31,
+      "spe": 31
+    },
+    "moves": [
+      "Ida y Vuelta",
+      "Viento Afín",
+      "Onda Trueno",
+      "Aerochorro"
+    ]
+  },
+  "fuente_lista": "lista_pokemon_potencial_TRE-4.md",
+  "notas": "Caso semilla ORDEN 2026-12-17. Borrador: falta aprobado_por/fecha del dueño. Aprobado por el dueño en chat (2026-12-17, móvil); instancia registra firma."
+}

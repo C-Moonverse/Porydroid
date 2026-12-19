@@ -1,0 +1,249 @@
+{
+ "pokemon": [
+  {
+   "nombre": "Darmanitan",
+   "forma": "Galar",
+   "numero": 555,
+   "categoria": "Pokémon Daruma",
+   "tipos": [
+    "Hielo",
+    "Lucha"
+   ],
+   "altura": "1.7 m",
+   "peso": "120.0 kg",
+   "descripcion": "Transporta su alimento en la bola de nieve de la cabeza. Los días de ventisca desciende hasta las zonas habitadas por los humanos.",
+   "estadisticas_base": {
+    "ps": 105,
+    "ataque": 140,
+    "defensa": 65,
+    "ataque_especial": 30,
+    "defensa_especial": 65,
+    "velocidad": 95
+   },
+   "habilidades": [
+    {
+     "nombre": "Monotema",
+     "efecto": "+50% Ataque. Se bloquea en un ataque."
+    },
+    {
+     "nombre": "Modo Daruma",
+     "efecto": "Transforma a mitad de PS."
+    }
+   ],
+   "movimiento_destacado": {
+    "nombre": "Sonámbulo",
+    "tipo": "Normal",
+    "efecto": "Mientras duerme, usa un ataque elegido al azar."
+   },
+   "otros_datos": {
+    "tasa_captura": "Muy difícil",
+    "crecimiento": "Parabólico",
+    "ratio_experiencia": 198,
+    "amistad_base": 50
+   },
+   "tre_form_index": 1,
+   "fuente": "usuario (pokemon_data.json) — prioridad máxima"
+  },
+  {
+   "nombre": "Darmanitan",
+   "forma": "Galar Zen",
+   "numero": 555,
+   "categoria": "Pokémon Daruma",
+   "tipos": [
+    "Hielo",
+    "Fuego"
+   ],
+   "altura": "1.7 m",
+   "peso": "120.0 kg",
+   "descripcion": "Adopta esta forma cuando monta en cólera y, hasta que esta remite, suelta llamaradas por doquier aun a riesgo de derretirse a sí mismo.",
+   "estadisticas_base": {
+    "ps": 105,
+    "ataque": 160,
+    "defensa": 65,
+    "ataque_especial": 30,
+    "defensa_especial": 65,
+    "velocidad": 135
+   },
+   "habilidades": [
+    {
+     "nombre": "Filtro",
+     "efecto": "Mitiga 1/4 de los movimientos super efectivos."
+    },
+    {
+     "nombre": "Muro Mágico",
+     "efecto": "Solo es afectado por daño directo."
+    }
+   ],
+   "movimiento_destacado": {
+    "nombre": "Chuzos",
+    "tipo": "Hielo",
+    "potencia": 85,
+    "precision": 90,
+    "efecto": "Lanza carámbanos al enemigo y puede (30%) hacerle retroceder."
+   },
+   "otros_datos": {
+    "tasa_captura": "Muy difícil",
+    "crecimiento": "Parabólico",
+    "ratio_experiencia": 218,
+    "amistad_base": 50
+   },
+   "tre_form_index": 3,
+   "fuente": "usuario (pokemon_data.json) — prioridad máxima"
+  },
+  {
+   "nombre": "Magearna",
+   "forma": "Original",
+   "numero": 801,
+   "categoria": "Pokémon Artificial",
+   "tipos": [
+    "Acero",
+    "Hada"
+   ],
+   "altura": "1.0 m",
+   "peso": "80.5 kg",
+   "descripcion": "Pokémon artificial creado hace más de 500 años. Es capaz de entender el lenguaje humano pero carece de la facultad del habla.",
+   "estadisticas_base": {
+    "ps": 95,
+    "ataque": 65,
+    "defensa": 115,
+    "ataque_especial": 130,
+    "defensa_especial": 115,
+    "velocidad": 80
+   },
+   "habilidades": [
+    {
+     "nombre": "Coránima",
+     "efecto": "Los KOs suben el Ataque Especial."
+    },
+    {
+     "nombre": "Cuerpo Puro",
+     "efecto": "Evita bajadas de estadísticas."
+    },
+    {
+     "nombre": "Alma Acerada",
+     "efecto": "Potencia un 50% los movimientos de tipo Acero."
+    }
+   ],
+   "movimiento_destacado": {
+    "nombre": "Giro Bola",
+    "tipo": "Acero",
+    "precision": 100,
+    "efecto": "Un giro rápido que hace más daño a rivales más rápidos."
+   },
+   "otros_datos": {
+    "tasa_captura": "Legendario",
+    "crecimiento": "Lento",
+    "ratio_experiencia": 270,
+    "amistad_base": 0
+   },
+   "tre_form_index": 0,
+   "fuente": "usuario (pokemon_data.json) — prioridad máxima"
+  },
+  {
+   "nombre": "Magearna",
+   "forma": "Vetusto",
+   "numero": 801,
+   "categoria": "Pokémon Artificial",
+   "tipos": [
+    "Acero",
+    "Hada"
+   ],
+   "altura": "1.0 m",
+   "peso": "80.5 kg",
+   "descripcion": "Forma que tenía Magearna en el momento de su creación. Sus magníficos ornamentos hicieron muy feliz a la hija de un rey.",
+   "estadisticas_base": {
+    "ps": 115,
+    "ataque": 95,
+    "defensa": 115,
+    "ataque_especial": 145,
+    "defensa_especial": 115,
+    "velocidad": 65
+   },
+   "habilidades": [
+    {
+     "nombre": "Coránima",
+     "efecto": "Los KOs suben el Ataque Especial."
+    },
+    {
+     "nombre": "Cuerpo Puro",
+     "efecto": "Evita bajadas de estadísticas."
+    },
+    {
+     "nombre": "Ignífugo",
+     "efecto": "Resiste 1/2 el calor y las quemaduras."
+    }
+   ],
+   "movimiento_destacado": {
+    "nombre": "Giro Bola",
+    "tipo": "Acero",
+    "precision": 100,
+    "efecto": "Un giro rápido que hace más daño a rivales más rápidos."
+   },
+   "otros_datos": {
+    "tasa_captura": "Legendario",
+    "crecimiento": "Lento",
+    "ratio_experiencia": 270,
+    "amistad_base": 0
+   },
+   "tre_form_index": 1,
+   "fuente": "usuario (pokemon_data.json) — prioridad máxima"
+  },
+  {
+   "nombre": "Magearna",
+   "forma": "Mega Vetusto",
+   "numero": 801,
+   "categoria": "Pokémon Artificial",
+   "tipos": [
+    "Acero",
+    "Hada"
+   ],
+   "altura": "1.3 m",
+   "peso": "248.1 kg",
+   "descripcion": "Pokémon artificial creado hace más de 500 años. Puede entender el lenguaje humano, pero no puede hablar. Su verdadero yo es su Corazón-Alma, un alma artificial.",
+   "estadisticas_base": {
+    "ps": 80,
+    "ataque": 95,
+    "defensa": 115,
+    "ataque_especial": 170,
+    "defensa_especial": 115,
+    "velocidad": 110
+   },
+   "habilidades": [
+    {
+     "nombre": "Coránima",
+     "efecto": "Los KOs suben el Ataque Especial."
+    }
+   ],
+   "movimiento_destacado": {
+    "nombre": "Giro Bola",
+    "tipo": "Acero",
+    "precision": 100,
+    "efecto": "Un giro rápido que hace más daño a rivales más rápidos."
+   },
+   "otros_datos": {
+    "tasa_captura": "Legendario",
+    "crecimiento": "Lento",
+    "ratio_experiencia": 270,
+    "amistad_base": 0
+   },
+   "tre_form_index": 2,
+   "fuente": "usuario (pokemon_data.json) — prioridad máxima",
+   "descripcion_original_en": "This artificial Pokémon, constructed more than 500 years ago, can understand human speech but cannot itself speak. Its true self is its Soul-Heart, an artificial soul.",
+   "descripcion_fuente": "traducción propia del texto en inglés del JSON del usuario"
+  }
+ ],
+ "excluidas": [
+  {
+   "especie": "Magearna",
+   "tre_form_index": 3,
+   "nombre_tre": "Mega Magearna (forma original)",
+   "motivo": "No existe (confirmado por el usuario)"
+  }
+ ],
+ "pendientes": [
+  "Habilidad \"Coránima\" (JSON) vs \"Coránima\" (TREGuia y capturas): confirmar ortografía."
+ ],
+ "correcciones": [
+  "Ortografía de la habilidad: \"Coránina\" → \"Coránima\" (confirmado por TREGuia, capturas y JSON original de Vetusto)."
+ ]
+}

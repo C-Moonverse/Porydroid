@@ -1,0 +1,71 @@
+{
+  "source": {
+    "name": "Guía Team Rocket Edition",
+    "short_name": "Guía TRE",
+    "url_base": "https://treguiahard.tregh.workers.dev",
+    "lang": "es",
+    "description": "Combates, misiones secundarias, objetos, evoluciones, Pokédex, calculadora de daño y armador de equipos."
+  },
+  "avisos": [
+    {
+      "id": "r-mwv4kemw69o",
+      "para": "V3SMF",
+      "fecha": "2026-11-24",
+      "hasta": "2027-01-23",
+      "texto": "Estamos actualizando la dex, lo veras actualizado para las 17:30 Hora argentina"
+    },
+    {
+      "id": "a-mwsk5fplra2",
+      "fecha": "2026-11-22",
+      "hasta": "2026-11-29",
+      "texto": "Hola a todos acá el creador, últimamente recibí muchas sugerencias sobre cosas que la guía ya tiene, como descripciones de naturaleza o habilidades, o armado de equipos, y que este mismo se puedan armar varios, todo eso ya esta implementado, como pueden ver las habilidades tienen un (?) para ver su descripción si ponen el mouse por encima o lo aprietan con el dedo en móvil, y las naturalezas ya se muestran con rojo las que suben y azul las que bajan, para armar varios equipos tienen un apartado en el menú, gracias por disfrutar la guia y seguiremos mejorando todo."
+    },
+    {
+      "id": "r-mwsjzgpe6zc",
+      "para": "7RMZQ",
+      "fecha": "2026-11-22",
+      "hasta": "2027-01-21",
+      "texto": "Eso no se hace"
+    }
+  ],
+  "regions_seen": [
+    "archi7",
+    "archi7-sec",
+    "dlc",
+    "dlc-sec",
+    "hoenn",
+    "hoenn-sec",
+    "johto",
+    "johto-sec",
+    "kanto",
+    "kanto-sec"
+  ],
+  "difficulty_keys_seen": [
+    "f",
+    "n"
+  ],
+  "modules_covered": [
+    "A",
+    "B_partial",
+    "D_partial",
+    "E_oleada1",
+    "G"
+  ],
+  "modules_deferred": [
+    "C_assets",
+    "F_corpus",
+    "B_movepools_boss_usage"
+  ],
+  "notes": [
+    "Datos de endpoints públicos de la Guía TRE (fan).",
+    "No se clona la PWA ni su UI.",
+    "Ítems sin sprites: ver ITEMS_DISPLAY.md (fallback obligatorio).",
+    "Type chart 21x21: primeros 18 tipos probablemente estándar ES; extras del hack no etiquetados con certeza.",
+    "changed_in_hack en species usa presencia de campo tg como señal débil; refinar con calc.chg si se necesita.",
+    "modos.t usa claves f/n como dificultades — se conservan sin renombrar.",
+    "Slots no-dict en equipos de trainers omitidos: 46"
+  ],
+  "calc_version": 1,
+  "modos_version": 1,
+  "chg_count": 146
+}

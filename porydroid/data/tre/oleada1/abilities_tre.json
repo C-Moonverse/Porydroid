@@ -1,0 +1,1597 @@
+[
+  {
+    "id": 1,
+    "name": "Hedor",
+    "name_en": "Stench"
+  },
+  {
+    "id": 2,
+    "name": "Llovizna",
+    "name_en": "Drizzle"
+  },
+  {
+    "id": 3,
+    "name": "Impulso",
+    "name_en": "Speed Boost"
+  },
+  {
+    "id": 4,
+    "name": "Armadura Batalla",
+    "name_en": "Battle Armor"
+  },
+  {
+    "id": 5,
+    "name": "Robustez",
+    "name_en": "Sturdy"
+  },
+  {
+    "id": 6,
+    "name": "Humedad",
+    "name_en": "Damp"
+  },
+  {
+    "id": 7,
+    "name": "Flexibilidad",
+    "name_en": "Limber"
+  },
+  {
+    "id": 8,
+    "name": "Velo Arena",
+    "name_en": "Sand Veil"
+  },
+  {
+    "id": 9,
+    "name": "Elec. Estática",
+    "name_en": "Static"
+  },
+  {
+    "id": 10,
+    "name": "Absorbe Elec",
+    "name_en": "Volt Absorb"
+  },
+  {
+    "id": 11,
+    "name": "Absorbe Agua",
+    "name_en": "Water Absorb"
+  },
+  {
+    "id": 12,
+    "name": "Despiste",
+    "name_en": "Oblivious"
+  },
+  {
+    "id": 13,
+    "name": "Aclimatación",
+    "name_en": "Cloud Nine"
+  },
+  {
+    "id": 14,
+    "name": "Ojocompuesto",
+    "name_en": "Compound Eyes"
+  },
+  {
+    "id": 15,
+    "name": "Insomnio",
+    "name_en": "Insomnia"
+  },
+  {
+    "id": 16,
+    "name": "Cambio Color",
+    "name_en": "Color Change"
+  },
+  {
+    "id": 17,
+    "name": "Inmunidad",
+    "name_en": "Immunity"
+  },
+  {
+    "id": 18,
+    "name": "Absorbefuego",
+    "name_en": "Flash Fire"
+  },
+  {
+    "id": 19,
+    "name": "Polvo Escudo",
+    "name_en": "Shield Dust"
+  },
+  {
+    "id": 20,
+    "name": "Ritmo Propio",
+    "name_en": "Own Tempo"
+  },
+  {
+    "id": 21,
+    "name": "Ventosas",
+    "name_en": "Suction Cups"
+  },
+  {
+    "id": 22,
+    "name": "Intimidación",
+    "name_en": "Intimidate"
+  },
+  {
+    "id": 23,
+    "name": "Sombratrampa",
+    "name_en": "Shadow Tag"
+  },
+  {
+    "id": 24,
+    "name": "Piel Tosca",
+    "name_en": "Rough Skin"
+  },
+  {
+    "id": 25,
+    "name": "Superguarda",
+    "name_en": "Wonder Guard"
+  },
+  {
+    "id": 26,
+    "name": "Levitación",
+    "name_en": "Levitate"
+  },
+  {
+    "id": 27,
+    "name": "Efectoespora",
+    "name_en": "Effect Spore"
+  },
+  {
+    "id": 28,
+    "name": "Sincronía",
+    "name_en": "Synchronize"
+  },
+  {
+    "id": 29,
+    "name": "Cuerpo Puro",
+    "name_en": "Clear Body"
+  },
+  {
+    "id": 30,
+    "name": "Cura Natural",
+    "name_en": "Natural Cure"
+  },
+  {
+    "id": 31,
+    "name": "Pararrayos",
+    "name_en": "Lightning Rod"
+  },
+  {
+    "id": 32,
+    "name": "Dicha",
+    "name_en": "Serene Grace"
+  },
+  {
+    "id": 33,
+    "name": "Nado Rápido",
+    "name_en": "Swift Swim"
+  },
+  {
+    "id": 34,
+    "name": "Clorofila",
+    "name_en": "Chlorophyll"
+  },
+  {
+    "id": 35,
+    "name": "Iluminación",
+    "name_en": "Illuminate"
+  },
+  {
+    "id": 36,
+    "name": "Rastro",
+    "name_en": "Trace"
+  },
+  {
+    "id": 37,
+    "name": "Potencia",
+    "name_en": "Huge Power"
+  },
+  {
+    "id": 38,
+    "name": "Punto Tóxico",
+    "name_en": "Poison Point"
+  },
+  {
+    "id": 39,
+    "name": "Foco Interno",
+    "name_en": "Inner Focus"
+  },
+  {
+    "id": 40,
+    "name": "Escudo Magma",
+    "name_en": "Magma Armor"
+  },
+  {
+    "id": 41,
+    "name": "Velo Agua",
+    "name_en": "Water Veil"
+  },
+  {
+    "id": 42,
+    "name": "Imán",
+    "name_en": "Magnet Pull"
+  },
+  {
+    "id": 43,
+    "name": "Insonorizar",
+    "name_en": "Soundproof"
+  },
+  {
+    "id": 44,
+    "name": "Cura Lluvia",
+    "name_en": "Rain Dish"
+  },
+  {
+    "id": 45,
+    "name": "Chorro Arena",
+    "name_en": "Sand Stream"
+  },
+  {
+    "id": 46,
+    "name": "Presión",
+    "name_en": "Pressure"
+  },
+  {
+    "id": 47,
+    "name": "Sebo",
+    "name_en": "Thick Fat"
+  },
+  {
+    "id": 48,
+    "name": "Madrugar",
+    "name_en": "Early Bird"
+  },
+  {
+    "id": 49,
+    "name": "Cuerpo Llama",
+    "name_en": "Flame Body"
+  },
+  {
+    "id": 50,
+    "name": "Fuga",
+    "name_en": "Run Away"
+  },
+  {
+    "id": 51,
+    "name": "Vista Lince",
+    "name_en": "Keen Eye"
+  },
+  {
+    "id": 52,
+    "name": "Corte Fuerte",
+    "name_en": "Hyper Cutter"
+  },
+  {
+    "id": 53,
+    "name": "Recogida",
+    "name_en": "Pickup"
+  },
+  {
+    "id": 54,
+    "name": "Ausente",
+    "name_en": "Truant"
+  },
+  {
+    "id": 55,
+    "name": "Entusiasmo",
+    "name_en": "Hustle"
+  },
+  {
+    "id": 56,
+    "name": "Gran Encanto",
+    "name_en": "Cute Charm"
+  },
+  {
+    "id": 57,
+    "name": "Más",
+    "name_en": "Plus"
+  },
+  {
+    "id": 58,
+    "name": "Menos",
+    "name_en": "Minus"
+  },
+  {
+    "id": 59,
+    "name": "Predicción",
+    "name_en": "Forecast"
+  },
+  {
+    "id": 60,
+    "name": "Viscosidad",
+    "name_en": "Sticky Hold"
+  },
+  {
+    "id": 61,
+    "name": "Mudar",
+    "name_en": "Shed Skin"
+  },
+  {
+    "id": 62,
+    "name": "Agallas",
+    "name_en": "Guts"
+  },
+  {
+    "id": 63,
+    "name": "Esc. Espec",
+    "name_en": "Marvel Scale"
+  },
+  {
+    "id": 64,
+    "name": "Lodo Líquido",
+    "name_en": "Liquid Ooze"
+  },
+  {
+    "id": 65,
+    "name": "Espesura",
+    "name_en": "Overgrow"
+  },
+  {
+    "id": 66,
+    "name": "Mar Llamas",
+    "name_en": "Blaze"
+  },
+  {
+    "id": 67,
+    "name": "Torrente",
+    "name_en": "Torrent"
+  },
+  {
+    "id": 68,
+    "name": "Enjambre",
+    "name_en": "Swarm"
+  },
+  {
+    "id": 69,
+    "name": "Cabeza Roca",
+    "name_en": "Rock Head"
+  },
+  {
+    "id": 70,
+    "name": "Sequía",
+    "name_en": "Drought"
+  },
+  {
+    "id": 71,
+    "name": "Trampa Arena",
+    "name_en": "Arena Trap"
+  },
+  {
+    "id": 72,
+    "name": "Espíritu Vital",
+    "name_en": "Vital Spirit"
+  },
+  {
+    "id": 73,
+    "name": "Humo Blanco",
+    "name_en": "White Smoke"
+  },
+  {
+    "id": 74,
+    "name": "Energía Pura",
+    "name_en": "Pure Power"
+  },
+  {
+    "id": 75,
+    "name": "Caparazón",
+    "name_en": "Shell Armor"
+  },
+  {
+    "id": 76,
+    "name": "Bucle Aire",
+    "name_en": "Air Lock"
+  },
+  {
+    "id": 77,
+    "name": "Tumbos",
+    "name_en": "Tangled Feet"
+  },
+  {
+    "id": 78,
+    "name": "Electromotor",
+    "name_en": "Motor Drive"
+  },
+  {
+    "id": 79,
+    "name": "Rivalidad",
+    "name_en": "Rivalry"
+  },
+  {
+    "id": 80,
+    "name": "Impasible",
+    "name_en": "Steadfast"
+  },
+  {
+    "id": 81,
+    "name": "Manto Níveo",
+    "name_en": "Snow Cloak"
+  },
+  {
+    "id": 82,
+    "name": "Gula",
+    "name_en": "Gluttony"
+  },
+  {
+    "id": 83,
+    "name": "Irascible",
+    "name_en": "Anger Point"
+  },
+  {
+    "id": 84,
+    "name": "Liviano",
+    "name_en": "Unburden"
+  },
+  {
+    "id": 85,
+    "name": "Ignífugo",
+    "name_en": "Heatproof"
+  },
+  {
+    "id": 86,
+    "name": "Simple",
+    "name_en": "Simple"
+  },
+  {
+    "id": 87,
+    "name": "Piel Seca",
+    "name_en": "Dry Skin"
+  },
+  {
+    "id": 88,
+    "name": "Descarga",
+    "name_en": "Download"
+  },
+  {
+    "id": 89,
+    "name": "Puño Férreo",
+    "name_en": "Iron Fist"
+  },
+  {
+    "id": 90,
+    "name": "Antídoto",
+    "name_en": "Poison Heal"
+  },
+  {
+    "id": 91,
+    "name": "Adaptable",
+    "name_en": "Adaptability"
+  },
+  {
+    "id": 92,
+    "name": "Encadenado",
+    "name_en": "Skill Link"
+  },
+  {
+    "id": 93,
+    "name": "Hidratación",
+    "name_en": "Hydration"
+  },
+  {
+    "id": 94,
+    "name": "Poder Solar",
+    "name_en": "Solar Power"
+  },
+  {
+    "id": 95,
+    "name": "Pies Rápidos",
+    "name_en": "Quick Feet"
+  },
+  {
+    "id": 96,
+    "name": "Normalidad",
+    "name_en": "Normalize"
+  },
+  {
+    "id": 97,
+    "name": "Francotiradr",
+    "name_en": "Sniper"
+  },
+  {
+    "id": 98,
+    "name": "Muro Mágico",
+    "name_en": "Magic Guard"
+  },
+  {
+    "id": 99,
+    "name": "Indefenso",
+    "name_en": "No Guard"
+  },
+  {
+    "id": 100,
+    "name": "Rezagado",
+    "name_en": "Stall"
+  },
+  {
+    "id": 101,
+    "name": "Experto",
+    "name_en": "Technician"
+  },
+  {
+    "id": 102,
+    "name": "Defensa Hoja",
+    "name_en": "Leaf Guard"
+  },
+  {
+    "id": 103,
+    "name": "Zoquete",
+    "name_en": "Klutz"
+  },
+  {
+    "id": 104,
+    "name": "Rompemoldes",
+    "name_en": "Mold Breaker"
+  },
+  {
+    "id": 105,
+    "name": "Afortunado",
+    "name_en": "Super Luck"
+  },
+  {
+    "id": 106,
+    "name": "Detonación",
+    "name_en": "Aftermath"
+  },
+  {
+    "id": 107,
+    "name": "Anticipación",
+    "name_en": "Anticipation"
+  },
+  {
+    "id": 108,
+    "name": "Alerta",
+    "name_en": "Forewarn"
+  },
+  {
+    "id": 109,
+    "name": "Ignorante",
+    "name_en": "Unaware"
+  },
+  {
+    "id": 110,
+    "name": "Cromolente",
+    "name_en": "Tinted Lens"
+  },
+  {
+    "id": 111,
+    "name": "Filtro",
+    "name_en": "Filter"
+  },
+  {
+    "id": 112,
+    "name": "Inicio Lento",
+    "name_en": "Slow Start"
+  },
+  {
+    "id": 113,
+    "name": "Intrépido",
+    "name_en": "Scrappy"
+  },
+  {
+    "id": 114,
+    "name": "Colector",
+    "name_en": "Storm Drain"
+  },
+  {
+    "id": 115,
+    "name": "Gélido",
+    "name_en": "Ice Body"
+  },
+  {
+    "id": 116,
+    "name": "Roca Sólida",
+    "name_en": "Solid Rock"
+  },
+  {
+    "id": 117,
+    "name": "Nevada",
+    "name_en": "Snow Warning"
+  },
+  {
+    "id": 118,
+    "name": "Recogemiel",
+    "name_en": "Honey Gather"
+  },
+  {
+    "id": 119,
+    "name": "Cacheo",
+    "name_en": "Frisk"
+  },
+  {
+    "id": 120,
+    "name": "Audaz",
+    "name_en": "Reckless"
+  },
+  {
+    "id": 121,
+    "name": "Multitipo",
+    "name_en": "Multitype"
+  },
+  {
+    "id": 122,
+    "name": "Don Floral",
+    "name_en": "Flower Gift"
+  },
+  {
+    "id": 123,
+    "name": "Mal Sueño",
+    "name_en": "Bad Dreams"
+  },
+  {
+    "id": 124,
+    "name": "Hurto",
+    "name_en": "Pickpocket"
+  },
+  {
+    "id": 125,
+    "name": "Potencia Bruta",
+    "name_en": "Sheer Force"
+  },
+  {
+    "id": 126,
+    "name": "Respondón",
+    "name_en": "Contrary"
+  },
+  {
+    "id": 127,
+    "name": "Nerviosismo",
+    "name_en": "Unnerve"
+  },
+  {
+    "id": 128,
+    "name": "Competitivo",
+    "name_en": "Defiant"
+  },
+  {
+    "id": 129,
+    "name": "Flaqueza",
+    "name_en": "Defeatist"
+  },
+  {
+    "id": 130,
+    "name": "Cuerpo Maldito",
+    "name_en": "Cursed Body"
+  },
+  {
+    "id": 131,
+    "name": "Alma Cura",
+    "name_en": "Healer"
+  },
+  {
+    "id": 132,
+    "name": "Compiescolta",
+    "name_en": "Friend Guard"
+  },
+  {
+    "id": 133,
+    "name": "Armadura Frágil",
+    "name_en": "Weak Armor"
+  },
+  {
+    "id": 134,
+    "name": "Metal Pesado",
+    "name_en": "Heavy Metal"
+  },
+  {
+    "id": 135,
+    "name": "Metal Liviano",
+    "name_en": "Light Metal"
+  },
+  {
+    "id": 136,
+    "name": "Multiescamas",
+    "name_en": "Multiscale"
+  },
+  {
+    "id": 137,
+    "name": "Ímpetu Tóxico",
+    "name_en": "Toxic Boost"
+  },
+  {
+    "id": 138,
+    "name": "Ímpetu Ardiente",
+    "name_en": "Flare Boost"
+  },
+  {
+    "id": 139,
+    "name": "Cosecha",
+    "name_en": "Harvest"
+  },
+  {
+    "id": 140,
+    "name": "Telepatía",
+    "name_en": "Telepathy"
+  },
+  {
+    "id": 141,
+    "name": "Veleta",
+    "name_en": "Moody"
+  },
+  {
+    "id": 142,
+    "name": "Funda",
+    "name_en": "Overcoat"
+  },
+  {
+    "id": 143,
+    "name": "Toque Tóxico",
+    "name_en": "Poison Touch"
+  },
+  {
+    "id": 144,
+    "name": "Regeneración",
+    "name_en": "Regenerator"
+  },
+  {
+    "id": 145,
+    "name": "Sacapecho",
+    "name_en": "Big Pecks"
+  },
+  {
+    "id": 146,
+    "name": "Ímpetu Arena",
+    "name_en": "Sand Rush"
+  },
+  {
+    "id": 147,
+    "name": "Piel Milagro",
+    "name_en": "Wonder Skin"
+  },
+  {
+    "id": 148,
+    "name": "Cálculofinal",
+    "name_en": "Analytic"
+  },
+  {
+    "id": 149,
+    "name": "Ilusión",
+    "name_en": "Illusion"
+  },
+  {
+    "id": 150,
+    "name": "Impostor",
+    "name_en": "Imposter"
+  },
+  {
+    "id": 151,
+    "name": "Allanamiento",
+    "name_en": "Infiltrator"
+  },
+  {
+    "id": 152,
+    "name": "Momia",
+    "name_en": "Mummy"
+  },
+  {
+    "id": 153,
+    "name": "Autoestima",
+    "name_en": "Moxie"
+  },
+  {
+    "id": 154,
+    "name": "Justiciero",
+    "name_en": "Justified"
+  },
+  {
+    "id": 155,
+    "name": "Cobardía",
+    "name_en": "Rattled"
+  },
+  {
+    "id": 156,
+    "name": "Espejomágico",
+    "name_en": "Magic Bounce"
+  },
+  {
+    "id": 157,
+    "name": "Herbívoro",
+    "name_en": "Sap Sipper"
+  },
+  {
+    "id": 158,
+    "name": "Bromista",
+    "name_en": "Prankster"
+  },
+  {
+    "id": 159,
+    "name": "Poder Arena",
+    "name_en": "Sand Force"
+  },
+  {
+    "id": 160,
+    "name": "Punta Acero",
+    "name_en": "Iron Barbs"
+  },
+  {
+    "id": 161,
+    "name": "Modo Daruma",
+    "name_en": "Zen Mode"
+  },
+  {
+    "id": 162,
+    "name": "Tinovictoria",
+    "name_en": "Victory Star"
+  },
+  {
+    "id": 163,
+    "name": "Turbollama",
+    "name_en": "Turboblaze"
+  },
+  {
+    "id": 164,
+    "name": "Terravoltaje",
+    "name_en": "Teravolt"
+  },
+  {
+    "id": 165,
+    "name": "Velo Aroma",
+    "name_en": "Aroma Veil"
+  },
+  {
+    "id": 166,
+    "name": "Velo Flor",
+    "name_en": "Flower Veil"
+  },
+  {
+    "id": 167,
+    "name": "Carrillo",
+    "name_en": "Cheek Pouch"
+  },
+  {
+    "id": 168,
+    "name": "Mutatipo",
+    "name_en": "Protean"
+  },
+  {
+    "id": 169,
+    "name": "Pelaje Recio",
+    "name_en": "Fur Coat"
+  },
+  {
+    "id": 170,
+    "name": "Prestidigita",
+    "name_en": "Magician"
+  },
+  {
+    "id": 171,
+    "name": "Antibalas",
+    "name_en": "Bulletproof"
+  },
+  {
+    "id": 172,
+    "name": "Tenacidad",
+    "name_en": "Competitive"
+  },
+  {
+    "id": 173,
+    "name": "Mandíbula Fuerte",
+    "name_en": "Strong Jaw"
+  },
+  {
+    "id": 174,
+    "name": "Piel Helada",
+    "name_en": "Refrigerate"
+  },
+  {
+    "id": 175,
+    "name": "Velo Dulce",
+    "name_en": "Sweet Veil"
+  },
+  {
+    "id": 176,
+    "name": "Cambio Táctico",
+    "name_en": "Stance Change"
+  },
+  {
+    "id": 177,
+    "name": "Alas Vendaval",
+    "name_en": "Gale Wings"
+  },
+  {
+    "id": 178,
+    "name": "Megadisparador",
+    "name_en": "Mega Launcher"
+  },
+  {
+    "id": 179,
+    "name": "Manto Frondoso",
+    "name_en": "Grass Pelt"
+  },
+  {
+    "id": 180,
+    "name": "Simbiosis",
+    "name_en": "Symbiosis"
+  },
+  {
+    "id": 181,
+    "name": "Garra Dura",
+    "name_en": "Tough Claws"
+  },
+  {
+    "id": 182,
+    "name": "Piel Feérica",
+    "name_en": "Pixilate"
+  },
+  {
+    "id": 183,
+    "name": "Baba",
+    "name_en": "Gooey"
+  },
+  {
+    "id": 184,
+    "name": "Piel Celeste",
+    "name_en": "Aerilate"
+  },
+  {
+    "id": 185,
+    "name": "Amor Filial",
+    "name_en": "Parental Bond"
+  },
+  {
+    "id": 186,
+    "name": "Aura Oscura",
+    "name_en": "Dark Aura"
+  },
+  {
+    "id": 187,
+    "name": "Aura Feérica",
+    "name_en": "Fairy Aura"
+  },
+  {
+    "id": 188,
+    "name": "Rompeaura",
+    "name_en": "Aura Break"
+  },
+  {
+    "id": 189,
+    "name": "Mar Albor",
+    "name_en": "Primordial Sea"
+  },
+  {
+    "id": 190,
+    "name": "Tierra Ocaso",
+    "name_en": "Desolate Land"
+  },
+  {
+    "id": 191,
+    "name": "Ráfaga Delta",
+    "name_en": "Delta Stream"
+  },
+  {
+    "id": 192,
+    "name": "Firmeza",
+    "name_en": "Stamina"
+  },
+  {
+    "id": 193,
+    "name": "Huida",
+    "name_en": "Wimp Out"
+  },
+  {
+    "id": 194,
+    "name": "Retirada",
+    "name_en": "Emergency Exit"
+  },
+  {
+    "id": 195,
+    "name": "Hidrorefuerzo",
+    "name_en": "Water Compaction"
+  },
+  {
+    "id": 196,
+    "name": "Ensañamiento",
+    "name_en": "Merciless"
+  },
+  {
+    "id": 197,
+    "name": "Escudo Limitado",
+    "name_en": "Shields Down"
+  },
+  {
+    "id": 198,
+    "name": "Vigilante",
+    "name_en": "Stakeout"
+  },
+  {
+    "id": 199,
+    "name": "Pompa",
+    "name_en": "Water Bubble"
+  },
+  {
+    "id": 200,
+    "name": "Acero Templado",
+    "name_en": "Steelworker"
+  },
+  {
+    "id": 201,
+    "name": "Cólera",
+    "name_en": "Berserk"
+  },
+  {
+    "id": 202,
+    "name": "Quitanieves",
+    "name_en": "Slush Rush"
+  },
+  {
+    "id": 203,
+    "name": "Remoto",
+    "name_en": "Long Reach"
+  },
+  {
+    "id": 204,
+    "name": "Voz Fluida",
+    "name_en": "Liquid Voice"
+  },
+  {
+    "id": 205,
+    "name": "Primer Auxilio",
+    "name_en": "Triage"
+  },
+  {
+    "id": 206,
+    "name": "Piel Eléctrica",
+    "name_en": "Galvanize"
+  },
+  {
+    "id": 207,
+    "name": "Cola Surf",
+    "name_en": "Surge Surfer"
+  },
+  {
+    "id": 208,
+    "name": "Banco",
+    "name_en": "Schooling"
+  },
+  {
+    "id": 209,
+    "name": "Disfraz",
+    "name_en": "Disguise"
+  },
+  {
+    "id": 210,
+    "name": "Fuerteafecto",
+    "name_en": "Battle Bond"
+  },
+  {
+    "id": 211,
+    "name": "Agrupamiento",
+    "name_en": "Power Construct"
+  },
+  {
+    "id": 212,
+    "name": "Corrosión",
+    "name_en": "Corrosion"
+  },
+  {
+    "id": 213,
+    "name": "Letargo Perenne",
+    "name_en": "Comatose"
+  },
+  {
+    "id": 214,
+    "name": "Regia Presencia",
+    "name_en": "Queenly Majesty"
+  },
+  {
+    "id": 215,
+    "name": "Revés",
+    "name_en": "Innards Out"
+  },
+  {
+    "id": 216,
+    "name": "Pareja Baile",
+    "name_en": "Dancer"
+  },
+  {
+    "id": 217,
+    "name": "Batería",
+    "name_en": "Battery"
+  },
+  {
+    "id": 218,
+    "name": "Peluche",
+    "name_en": "Fluffy"
+  },
+  {
+    "id": 219,
+    "name": "Cuerpo Vívido",
+    "name_en": "Dazzling"
+  },
+  {
+    "id": 220,
+    "name": "Coránima",
+    "name_en": "Soul-Heart"
+  },
+  {
+    "id": 221,
+    "name": "Rizo Rebelde",
+    "name_en": "Tangling Hair"
+  },
+  {
+    "id": 222,
+    "name": "Receptor",
+    "name_en": "Receiver"
+  },
+  {
+    "id": 223,
+    "name": "Reacción Química",
+    "name_en": "Power Of Alchemy"
+  },
+  {
+    "id": 224,
+    "name": "Ultraimpulso",
+    "name_en": "Beast Boost"
+  },
+  {
+    "id": 225,
+    "name": "Sistema Alfa",
+    "name_en": "RKS System"
+  },
+  {
+    "id": 226,
+    "name": "Electrogénesis",
+    "name_en": "Electric Surge"
+  },
+  {
+    "id": 227,
+    "name": "Psicogénesis",
+    "name_en": "Psychic Surge"
+  },
+  {
+    "id": 228,
+    "name": "Nebulogénes",
+    "name_en": "Misty Surge"
+  },
+  {
+    "id": 229,
+    "name": "Herbogénesis",
+    "name_en": "Grassy Surge"
+  },
+  {
+    "id": 230,
+    "name": "Guardiametál",
+    "name_en": "Full Metal Body"
+  },
+  {
+    "id": 231,
+    "name": "Guardia Espectro",
+    "name_en": "Shadow Shield"
+  },
+  {
+    "id": 232,
+    "name": "Armadura Prisma",
+    "name_en": "Prism Armor"
+  },
+  {
+    "id": 233,
+    "name": "Fuerza Cerebral",
+    "name_en": "Neuroforce"
+  },
+  {
+    "id": 234,
+    "name": "Espada Indómita",
+    "name_en": "Intrepid Sword"
+  },
+  {
+    "id": 235,
+    "name": "Escudo Recio",
+    "name_en": "Dauntless Shield"
+  },
+  {
+    "id": 236,
+    "name": "Líbero",
+    "name_en": "Libero"
+  },
+  {
+    "id": 237,
+    "name": "Recogebolas",
+    "name_en": "Ball Fetch"
+  },
+  {
+    "id": 238,
+    "name": "Pelusa",
+    "name_en": "Cotton Down"
+  },
+  {
+    "id": 239,
+    "name": "Hélice Caudal",
+    "name_en": "Propeller Tail"
+  },
+  {
+    "id": 240,
+    "name": "Coraza Reflejo",
+    "name_en": "Mirror Armor"
+  },
+  {
+    "id": 241,
+    "name": "Tragamisil",
+    "name_en": "Gulp Missile"
+  },
+  {
+    "id": 242,
+    "name": "Acérrimo",
+    "name_en": "Stalwart"
+  },
+  {
+    "id": 243,
+    "name": "Combustible",
+    "name_en": "Steam Engine"
+  },
+  {
+    "id": 244,
+    "name": "Punk Rock",
+    "name_en": "Punk Rock"
+  },
+  {
+    "id": 245,
+    "name": "Expulsarena",
+    "name_en": "Sand Spit"
+  },
+  {
+    "id": 246,
+    "name": "Escama Hielo",
+    "name_en": "Ice Scales"
+  },
+  {
+    "id": 247,
+    "name": "Maduración",
+    "name_en": "Ripen"
+  },
+  {
+    "id": 248,
+    "name": "Cara Hielo",
+    "name_en": "Ice Face"
+  },
+  {
+    "id": 249,
+    "name": "Fuente Energía",
+    "name_en": "Power Spot"
+  },
+  {
+    "id": 250,
+    "name": "Mimetismo",
+    "name_en": "Mimicry"
+  },
+  {
+    "id": 251,
+    "name": "Antibarrera",
+    "name_en": "Screen Cleaner"
+  },
+  {
+    "id": 252,
+    "name": "Alma Acerada",
+    "name_en": "Steely Spirit"
+  },
+  {
+    "id": 253,
+    "name": "Cuerpo mortal",
+    "name_en": "Perish Body"
+  },
+  {
+    "id": 254,
+    "name": "Alma Errante",
+    "name_en": "Wandering Spirit"
+  },
+  {
+    "id": 255,
+    "name": "Monotema",
+    "name_en": "Gorilla Tactics"
+  },
+  {
+    "id": 256,
+    "name": "Gas Reactivo",
+    "name_en": "Neutralizing Gas"
+  },
+  {
+    "id": 257,
+    "name": "Velo Pastel",
+    "name_en": "Pastel Veil"
+  },
+  {
+    "id": 258,
+    "name": "Mutapetito",
+    "name_en": "Hunger Switch"
+  },
+  {
+    "id": 259,
+    "name": "Mano Rápida",
+    "name_en": "Quick Draw"
+  },
+  {
+    "id": 260,
+    "name": "Puño Invisible",
+    "name_en": "Unseen Fist"
+  },
+  {
+    "id": 261,
+    "name": "Medicina Extraña",
+    "name_en": "Curious Medicine"
+  },
+  {
+    "id": 262,
+    "name": "Transistor",
+    "name_en": "Transistor"
+  },
+  {
+    "id": 263,
+    "name": "Mandíbula Dragón",
+    "name_en": "Dragon's Maw"
+  },
+  {
+    "id": 264,
+    "name": "Relincho Blanco",
+    "name_en": "Chilling Neigh"
+  },
+  {
+    "id": 265,
+    "name": "Relincho Negro",
+    "name_en": "Grim Neigh"
+  },
+  {
+    "id": 266,
+    "name": "Unid.Ecuestre",
+    "name_en": "As One"
+  },
+  {
+    "id": 267,
+    "name": "Unid.Ecuestre",
+    "name_en": "As One"
+  },
+  {
+    "id": 268,
+    "name": "Olor Persistente",
+    "name_en": "Lingering Aroma"
+  },
+  {
+    "id": 269,
+    "name": "Disemillar",
+    "name_en": "Seed Sower"
+  },
+  {
+    "id": 270,
+    "name": "Termoconversión",
+    "name_en": "Thermal Exchange"
+  },
+  {
+    "id": 271,
+    "name": "Coraza Ira",
+    "name_en": "Anger Shell"
+  },
+  {
+    "id": 272,
+    "name": "Sal Purificadora",
+    "name_en": "Purifying Salt"
+  },
+  {
+    "id": 273,
+    "name": "Cuerpo Horneado",
+    "name_en": "Well-Baked Body"
+  },
+  {
+    "id": 274,
+    "name": "Surcavientos",
+    "name_en": "Wind Rider"
+  },
+  {
+    "id": 275,
+    "name": "Perro Guardián",
+    "name_en": "Guard Dog"
+  },
+  {
+    "id": 276,
+    "name": "Transportarrocas",
+    "name_en": "Rocky Payload"
+  },
+  {
+    "id": 277,
+    "name": "Energía Eólica",
+    "name_en": "Wind Power"
+  },
+  {
+    "id": 278,
+    "name": "Cambio Heroico",
+    "name_en": "Zero to Hero"
+  },
+  {
+    "id": 279,
+    "name": "Comandar",
+    "name_en": "Commander"
+  },
+  {
+    "id": 280,
+    "name": "Dinamo",
+    "name_en": "Electromorphosis"
+  },
+  {
+    "id": 281,
+    "name": "Paleosíntesis",
+    "name_en": "Protosynthesis"
+  },
+  {
+    "id": 282,
+    "name": "Carga cuark",
+    "name_en": "Quark Drive"
+  },
+  {
+    "id": 283,
+    "name": "Cuerpo Áureo",
+    "name_en": "Good as Gold"
+  },
+  {
+    "id": 284,
+    "name": "Caldero Debacle",
+    "name_en": "Vessel of Ruin"
+  },
+  {
+    "id": 285,
+    "name": "Espada Debacle",
+    "name_en": "Sword of Ruin"
+  },
+  {
+    "id": 286,
+    "name": "Tablilla Debacle",
+    "name_en": "Tablets of Ruin"
+  },
+  {
+    "id": 287,
+    "name": "Abalorio Debacle",
+    "name_en": "Beads of Ruin"
+  },
+  {
+    "id": 288,
+    "name": "Latido Oricalco",
+    "name_en": "Orichalcum Pulse"
+  },
+  {
+    "id": 289,
+    "name": "Motor Hadrónico",
+    "name_en": "Hadron Engine"
+  },
+  {
+    "id": 290,
+    "name": "Oportunista",
+    "name_en": "Opportunist"
+  },
+  {
+    "id": 291,
+    "name": "Rumia",
+    "name_en": "Cud Chew"
+  },
+  {
+    "id": 292,
+    "name": "Cortante",
+    "name_en": "Sharpness"
+  },
+  {
+    "id": 293,
+    "name": "General Supremo",
+    "name_en": "Supreme Overlord"
+  },
+  {
+    "id": 294,
+    "name": "Unísono",
+    "name_en": "Costar"
+  },
+  {
+    "id": 295,
+    "name": "Capa Tóxica",
+    "name_en": "Toxic Debris"
+  },
+  {
+    "id": 296,
+    "name": "Cola Armadura",
+    "name_en": "Armor Tail"
+  },
+  {
+    "id": 297,
+    "name": "Geofagia",
+    "name_en": "Earth Eater"
+  },
+  {
+    "id": 298,
+    "name": "Poder Fúngico",
+    "name_en": "Mycelium Might"
+  },
+  {
+    "id": 299,
+    "name": "Hospitalidad",
+    "name_en": "Hospitality"
+  },
+  {
+    "id": 300,
+    "name": "Ojo Mental",
+    "name_en": "Mind's Eye"
+  },
+  {
+    "id": 301,
+    "name": "Evocarrecuerdos",
+    "name_en": "Embody Aspect"
+  },
+  {
+    "id": 302,
+    "name": "Evocarrecuerdos",
+    "name_en": "Embody Aspect"
+  },
+  {
+    "id": 303,
+    "name": "Evocarrecuerdos",
+    "name_en": "Embody Aspect"
+  },
+  {
+    "id": 304,
+    "name": "Evocarrecuerdos",
+    "name_en": "Embody Aspect"
+  },
+  {
+    "id": 305,
+    "name": "Cadena Tóxica",
+    "name_en": "Toxic Chain"
+  },
+  {
+    "id": 306,
+    "name": "Néctar Dulce",
+    "name_en": "Supersweet Syrup"
+  },
+  {
+    "id": 307,
+    "name": "Teracambio",
+    "name_en": "Tera Shift"
+  },
+  {
+    "id": 308,
+    "name": "Teracaparazón",
+    "name_en": "Tera Shell"
+  },
+  {
+    "id": 309,
+    "name": "Teraformación 0",
+    "name_en": "Teraform Zero"
+  },
+  {
+    "id": 310,
+    "name": "Títere Tóxico",
+    "name_en": "Poison Puppeteer"
+  },
+  {
+    "id": 311,
+    "name": "Ultimate Armor",
+    "name_en": null
+  },
+  {
+    "id": 312,
+    "name": "Armadura Z",
+    "name_en": null
+  },
+  {
+    "id": 313,
+    "name": "Aura protectora",
+    "name_en": null
+  },
+  {
+    "id": 314,
+    "name": "Turbotaladro",
+    "name_en": null
+  },
+  {
+    "id": 315,
+    "name": "Piel Dragontina",
+    "name_en": null
+  },
+  {
+    "id": 316,
+    "name": "Impulso Anguila",
+    "name_en": null
+  },
+  {
+    "id": 317,
+    "name": "Megasolar",
+    "name_en": null
+  },
+  {
+    "id": 318,
+    "name": "Crin de Fuego",
+    "name_en": null
+  },
+  {
+    "id": 319,
+    "name": "Salpicante",
+    "name_en": null
+  }
+]

@@ -1,0 +1,4 @@
+# Escritorio / desarrollo (el APK usa buildozer.spec)
+# Ninguna dependencia obligatoria: CLI y webapp usan stdlib.
+# Opcional para pruebas de UI de escritorio:
+# kivy>=2.3.0

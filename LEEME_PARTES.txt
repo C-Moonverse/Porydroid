@@ -1,0 +1,5 @@
+Este kit va en dos partes para no pasar de 30 MiB por zip.
+Parte 1: todo el workspace, excepto porydroid/web/assets/.
+Parte 2: solo porydroid/web/assets/ (imágenes de la interfaz).
+Para reconstruir: descomprime la Parte 1, luego descomprime la Parte 2 en la MISMA carpeta
+(Porydroid_prueba/). Al terminar, porydroid/web/assets/ queda completo.

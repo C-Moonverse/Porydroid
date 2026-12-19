@@ -1,0 +1,1557 @@
+{
+ "source": "TRE in-game INFO screenshots (2026-12-07)",
+ "note": "Solo documentación de stats/habilidades vistas en capturas. No se insertó nada en Porydroid. Actualizado con Hitmonchan + 2 formas Polteageist.",
+ "pokemon": [
+  {
+   "species": "Cryogonal",
+   "national_dex": 615,
+   "form": "Normal",
+   "stats": {
+    "hp": 80,
+    "atk": 50,
+    "def": 50,
+    "spa": 95,
+    "spd": 135,
+    "spe": 105
+   },
+   "catch_rate": "Muy difícil",
+   "growth": "Normal",
+   "movepool_count": 108,
+   "abilities": [
+    {
+     "name": "Levitación",
+     "effect": "No sufre ataques tipo Tierra"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Atadura",
+     "type": "Normal",
+     "power": 15,
+     "accuracy": 85
+    },
+    {
+     "name": "Orbes Espec.",
+     "type": "Fantasma",
+     "power": 120,
+     "accuracy": 100
+    }
+   ]
+  },
+  {
+   "species": "Charizard",
+   "national_dex": 6,
+   "form": "Mega Charizard X",
+   "stats": {
+    "hp": 78,
+    "atk": 144,
+    "def": 111,
+    "spa": 119,
+    "spd": 97,
+    "spe": 100
+   },
+   "gender_ratio": "♀ 1/7.8",
+   "catch_rate": "Muy difícil",
+   "growth": "Parabólico",
+   "abilities": [
+    {
+     "name": "Garra Dura",
+     "effect": "Potencia un 30% los movimientos de contacto"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Tambor",
+     "type": "Normal",
+     "category": "status"
+    }
+   ]
+  },
+  {
+   "species": "Charizard",
+   "national_dex": 6,
+   "form": "Mega Charizard Y",
+   "stats": {
+    "hp": 78,
+    "atk": 104,
+    "def": 83,
+    "spa": 159,
+    "spd": 115,
+    "spe": 110
+   },
+   "gender_ratio": "♀ 1/7.8",
+   "catch_rate": "Muy difícil",
+   "growth": "Parabólico",
+   "abilities": [
+    {
+     "name": "Sequía",
+     "effect": "Convoca el clima soleado"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Tambor",
+     "type": "Normal",
+     "category": "status"
+    }
+   ]
+  },
+  {
+   "species": "Sandslash",
+   "national_dex": 28,
+   "form": "Normal",
+   "stats": {
+    "hp": 75,
+    "atk": 100,
+    "def": 120,
+    "spa": 25,
+    "spd": 75,
+    "spe": 65
+   },
+   "gender_ratio": "♀ 1/1.8",
+   "catch_rate": "Difícil",
+   "growth": "Normal",
+   "egg_group": "Campo",
+   "exp_ratio": 163,
+   "friendship": 50,
+   "abilities": [
+    {
+     "name": "Velo Arena",
+     "effect": "Más evasión en Tormenta Arena"
+    },
+    {
+     "name": "Garra Dura",
+     "effect": "Potencia un 30% los movimientos de contacto"
+    },
+    {
+     "name": "Ímpetu Arena",
+     "effect": "Duplica la velocidad con Tormenta Arena"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Azote",
+     "type": "Normal",
+     "accuracy": 100
+    }
+   ]
+  },
+  {
+   "species": "Sandslash",
+   "national_dex": 28,
+   "form": "Alola",
+   "stats": {
+    "hp": 75,
+    "atk": 100,
+    "def": 130,
+    "spa": 25,
+    "spd": 65,
+    "spe": 70
+   },
+   "gender_ratio": "♀ 1/1.8",
+   "catch_rate": "Difícil",
+   "growth": "Normal",
+   "egg_group": "Campo",
+   "exp_ratio": 158,
+   "friendship": 50,
+   "movepool_count": 105,
+   "abilities": [
+    {
+     "name": "Manto Níveo",
+     "effect": "Sube la Evasión con Granizo"
+    },
+    {
+     "name": "Garra Dura",
+     "effect": "Potencia un 30% los movimientos de contacto"
+    },
+    {
+     "name": "Quitanieves",
+     "effect": "Duplica la velocidad en Granizo"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Azote",
+     "type": "Normal",
+     "accuracy": 100
+    }
+   ]
+  },
+  {
+   "species": "Hitmonlee",
+   "national_dex": 106,
+   "form": "Normal",
+   "stats": {
+    "hp": 60,
+    "atk": 120,
+    "def": 73,
+    "spa": 35,
+    "spd": 110,
+    "spe": 87
+   },
+   "gender": "♂",
+   "catch_rate": "Muy difícil",
+   "growth": "Normal",
+   "egg_group": "Humanoide",
+   "exp_ratio": 139,
+   "friendship": 50,
+   "movepool_count": 106,
+   "abilities": [
+    {
+     "name": "Flexibilidad",
+     "effect": "Evita la parálisis"
+    },
+    {
+     "name": "Audaz",
+     "effect": "+20% poder en movimientos de contacto"
+    },
+    {
+     "name": "Liviano",
+     "effect": "Si usa su objeto, duplica la Velocidad"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Giro Rápido",
+     "type": "Normal",
+     "power": 50,
+     "accuracy": 100
+    }
+   ]
+  },
+  {
+   "species": "Jynx",
+   "national_dex": 124,
+   "form": "Normal",
+   "stats": {
+    "hp": 65,
+    "atk": 50,
+    "def": 45,
+    "spa": 115,
+    "spd": 105,
+    "spe": 95
+   },
+   "gender": "♀",
+   "catch_rate": "Muy difícil",
+   "growth": "Normal",
+   "egg_group": "Humanoide",
+   "exp_ratio": 137,
+   "friendship": 50,
+   "movepool_count": 131,
+   "abilities": [
+    {
+     "name": "Despiste",
+     "effect": "Evita la atracción"
+    },
+    {
+     "name": "Espejomágico",
+     "effect": "Refleja movimientos de estado"
+    },
+    {
+     "name": "Piel Seca",
+     "effect": "Inmune a Agua. +1/8 PS en lluvia"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Meditación",
+     "type": "Psíquico",
+     "category": "status"
+    }
+   ]
+  },
+  {
+   "species": "Weezing",
+   "national_dex": 110,
+   "form": "Weezing-G (Alola/Galar)",
+   "stats": {
+    "hp": 65,
+    "atk": 90,
+    "def": 110,
+    "spa": 95,
+    "spd": 100,
+    "spe": 60
+   },
+   "gender_ratio": "♀ 1/1.8",
+   "catch_rate": "Muy difícil",
+   "growth": "Normal",
+   "egg_group": "Amorfos",
+   "exp_ratio": 172,
+   "friendship": 50,
+   "movepool_count": 86,
+   "abilities": [
+    {
+     "name": "Levitación",
+     "effect": "No sufre ataques tipo Tierra"
+    },
+    {
+     "name": "Gas Reactivo",
+     "effect": "Desactiva todas las habilidades"
+    },
+    {
+     "name": "Nebulogénesis",
+     "effect": "Activa Campo de Niebla"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Chirrido",
+     "type": "Normal",
+     "category": "status",
+     "accuracy": 85
+    }
+   ]
+  },
+  {
+   "species": "Houndoom",
+   "national_dex": 229,
+   "form": "Mega Houndoom",
+   "stats": {
+    "hp": 85,
+    "atk": 80,
+    "def": 90,
+    "spa": 145,
+    "spd": 95,
+    "spe": 115
+   },
+   "gender_ratio": "♀ 1/1.8",
+   "catch_rate": "Muy difícil",
+   "growth": "Lento",
+   "movepool_count": 113,
+   "abilities": [
+    {
+     "name": "Potencia Bruta",
+     "effect": "Cambia efecto secundario por más poder"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Giro Fuego",
+     "type": "Fuego",
+     "power": 65,
+     "accuracy": 85
+    }
+   ]
+  },
+  {
+   "species": "Ariados",
+   "national_dex": 168,
+   "form": "Normal",
+   "stats": {
+    "hp": 70,
+    "atk": 100,
+    "def": 70,
+    "spa": 70,
+    "spd": 70,
+    "spe": 75
+   },
+   "gender_ratio": "♀ 1/1.8",
+   "catch_rate": "Difícil",
+   "growth": "Rápido",
+   "egg_group": "Bicho",
+   "exp_ratio": 134,
+   "friendship": 50,
+   "movepool_count": 112,
+   "abilities": [
+    {
+     "name": "Enjambre",
+     "effect": "+50% movimientos Bicho con ≤1/3 PS"
+    },
+    {
+     "name": "Francotirador",
+     "effect": "×2,25 daño en críticos"
+    },
+    {
+     "name": "Adaptable",
+     "effect": "+50% daño en movimientos del mismo tipo (STAB)"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Psicorrayo",
+     "type": "Psíquico",
+     "power": 75,
+     "accuracy": 100,
+     "notes": "10% confusión"
+    }
+   ]
+  },
+  {
+   "species": "Absol",
+   "national_dex": 359,
+   "form": "Mega Absol",
+   "stats": {
+    "hp": 65,
+    "atk": 150,
+    "def": 90,
+    "spa": 135,
+    "spd": 90,
+    "spe": 115
+   },
+   "gender_ratio": "♀ 1/1.8",
+   "catch_rate": "Muy difícil",
+   "growth": "Parabólico",
+   "movepool_count": 139,
+   "abilities": [
+    {
+     "name": "Espejomágico",
+     "effect": "Refleja movimientos de estado"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Relevo",
+     "type": "Normal",
+     "category": "status"
+    }
+   ]
+  },
+  {
+   "species": "Absol",
+   "national_dex": 359,
+   "form": "Mega Absol (variante TRE / 2ª mega)",
+   "stats": {
+    "hp": 65,
+    "atk": 154,
+    "def": 75,
+    "spa": 125,
+    "spd": 75,
+    "spe": 151
+   },
+   "gender_ratio": "♀ 1/1.8",
+   "catch_rate": "Muy difícil",
+   "growth": "Parabólico",
+   "movepool_count": 139,
+   "abilities": [
+    {
+     "name": "Cortante",
+     "effect": "Aumenta un 50% el daño de movimientos de tipo cortante"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Relevo",
+     "type": "Normal",
+     "category": "status"
+    }
+   ]
+  },
+  {
+   "species": "Lapras",
+   "national_dex": 131,
+   "form": "Normal",
+   "stats": {
+    "hp": 140,
+    "atk": 85,
+    "def": 80,
+    "spa": 95,
+    "spd": 105,
+    "spe": 45
+   },
+   "gender_ratio": "♀ 1/1.8",
+   "catch_rate": "Muy difícil",
+   "growth": "Lento",
+   "egg_group": "Monstruo/Agua",
+   "exp_ratio": 219,
+   "friendship": 50,
+   "movepool_count": 120,
+   "abilities": [
+    {
+     "name": "Absorbe Agua",
+     "effect": "Convierte el agua en PS"
+    },
+    {
+     "name": "Caparazón",
+     "effect": "Bloquea críticos; −10% de daño recibido"
+    },
+    {
+     "name": "Adaptable",
+     "effect": "+50% STAB"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Profecía",
+     "type": "Normal",
+     "category": "status"
+    }
+   ]
+  },
+  {
+   "species": "Azelf",
+   "national_dex": 482,
+   "form": "Normal",
+   "stats": {
+    "hp": 75,
+    "atk": 80,
+    "def": 70,
+    "spa": 125,
+    "spd": 105,
+    "spe": 125
+   },
+   "catch_rate": "Legendario",
+   "growth": "Lento",
+   "exp_ratio": 210,
+   "friendship": null,
+   "movepool_count": 129,
+   "abilities": [
+    {
+     "name": "Levitación",
+     "effect": "No sufre ataques tipo Tierra"
+    },
+    {
+     "name": "Psicogénesis",
+     "effect": "Activa Campo Psíquico"
+    },
+    {
+     "name": "Fuerza Cerebral",
+     "effect": "Potencia un 20% los movimientos especiales"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Autodestruc",
+     "type": "Normal",
+     "power": 200,
+     "accuracy": 100
+    }
+   ]
+  },
+  {
+   "species": "Magearna",
+   "national_dex": 801,
+   "form": "Normal",
+   "stats": {
+    "hp": 95,
+    "atk": 65,
+    "def": 115,
+    "spa": 130,
+    "spd": 115,
+    "spe": 80
+   },
+   "catch_rate": "Legendario",
+   "growth": "Lento",
+   "exp_ratio": 270,
+   "friendship": 0,
+   "movepool_count": 108,
+   "abilities": [
+    {
+     "name": "Coránima",
+     "effect": "Los KO suben At. Esp."
+    },
+    {
+     "name": "Cuerpo Puro",
+     "effect": "Evita bajadas de stats"
+    },
+    {
+     "name": "Alma Acerada",
+     "effect": "Potencia un 50% los movimientos de tipo Acero"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Giro Bola",
+     "type": "Acero",
+     "accuracy": 100
+    }
+   ]
+  },
+  {
+   "species": "Magearna",
+   "national_dex": 801,
+   "form": "Original Color (Vasuto)",
+   "stats": {
+    "hp": 80,
+    "atk": 95,
+    "def": 115,
+    "spa": 170,
+    "spd": 115,
+    "spe": 110
+   },
+   "catch_rate": "Legendario",
+   "growth": "Lento",
+   "movepool_count": 108,
+   "abilities": [
+    {
+     "name": "Coránima",
+     "effect": "Los KO suben At. Esp."
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Giro Bola",
+     "type": "Acero",
+     "accuracy": 100
+    }
+   ]
+  },
+  {
+   "species": "Magearna",
+   "national_dex": 801,
+   "form": "Mega Magearna (solo Original Color / Vasuto)",
+   "stats": {
+    "hp": 115,
+    "atk": 95,
+    "def": 115,
+    "spa": 145,
+    "spd": 115,
+    "spe": 65
+   },
+   "catch_rate": "Legendario",
+   "growth": "Lento",
+   "exp_ratio": 270,
+   "friendship": 0,
+   "movepool_count": 108,
+   "abilities": [
+    {
+     "name": "Coránima",
+     "effect": "Los KO suben At. Esp."
+    },
+    {
+     "name": "Cuerpo Puro",
+     "effect": "Evita bajadas de stats"
+    },
+    {
+     "name": "Ignífugo",
+     "effect": "Resiste 1/2 calor y quemaduras"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Giro Bola",
+     "type": "Acero",
+     "accuracy": 100
+    }
+   ]
+  },
+  {
+   "species": "Braviary",
+   "national_dex": 628,
+   "form": "Normal (Unova)",
+   "stats": {
+    "hp": 100,
+    "atk": 123,
+    "def": 85,
+    "spa": 58,
+    "spd": 85,
+    "spe": 80
+   },
+   "gender": "♂",
+   "catch_rate": "Muy difícil",
+   "growth": "Lento",
+   "egg_group": "Volador",
+   "exp_ratio": 179,
+   "friendship": 50,
+   "movepool_count": 88,
+   "abilities": [
+    {
+     "name": "Cabeza Roca",
+     "effect": "Evita daño de recoil"
+    },
+    {
+     "name": "Potencia Bruta",
+     "effect": "Cambia efecto secundario por más poder"
+    },
+    {
+     "name": "Competitivo",
+     "effect": "+2 en Ataque si le bajan stats"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Ataque Aéreo",
+     "type": "Volador",
+     "power": 140,
+     "accuracy": 90
+    }
+   ]
+  },
+  {
+   "species": "Braviary",
+   "national_dex": 628,
+   "form": "Hisui",
+   "stats": {
+    "hp": 110,
+    "atk": 83,
+    "def": 85,
+    "spa": 113,
+    "spd": 85,
+    "spe": 65
+   },
+   "gender": "♂",
+   "catch_rate": "Muy difícil",
+   "growth": "Lento",
+   "egg_group": "Volador",
+   "exp_ratio": 179,
+   "friendship": 50,
+   "movepool_count": 78,
+   "abilities": [
+    {
+     "name": "Vista Lince",
+     "effect": "Evita que baje la precisión"
+    },
+    {
+     "name": "Potencia Bruta",
+     "effect": "Cambia efecto secundario por más poder"
+    },
+    {
+     "name": "Cronolente",
+     "effect": "Duplica el daño de movimientos retrasados / prioritarios según texto UI"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Ala Aural",
+     "type": "Psíquico",
+     "power": 80,
+     "accuracy": 100,
+     "notes": "+Velocidad e índice de crítico"
+    }
+   ]
+  },
+  {
+   "species": "Deoxys",
+   "national_dex": 386,
+   "form": "Normal",
+   "stats": {
+    "hp": 100,
+    "atk": 50,
+    "def": 75,
+    "spa": 150,
+    "spd": 75,
+    "spe": 150
+   },
+   "catch_rate": "Legendario",
+   "growth": "Lento",
+   "movepool_count": 100,
+   "abilities": [
+    {
+     "name": "Muro Mágico",
+     "effect": "Solo es afectado por daño directo"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Malicioso",
+     "type": "Normal",
+     "category": "status",
+     "accuracy": 100
+    }
+   ]
+  },
+  {
+   "species": "Deoxys",
+   "national_dex": 386,
+   "form": "Ataque",
+   "stats": {
+    "hp": 100,
+    "atk": 70,
+    "def": 50,
+    "spa": 180,
+    "spd": 50,
+    "spe": 150
+   },
+   "catch_rate": "Legendario",
+   "growth": "Lento",
+   "movepool_count": 103,
+   "abilities": [
+    {
+     "name": "Muro Mágico",
+     "effect": "Solo es afectado por daño directo"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Malicioso",
+     "type": "Normal",
+     "category": "status",
+     "accuracy": 100
+    }
+   ]
+  },
+  {
+   "species": "Deoxys",
+   "national_dex": 386,
+   "form": "Velocidad",
+   "stats": {
+    "hp": 100,
+    "atk": 20,
+    "def": 90,
+    "spa": 120,
+    "spd": 90,
+    "spe": 180
+   },
+   "catch_rate": "Legendario",
+   "growth": "Lento",
+   "movepool_count": 104,
+   "abilities": [
+    {
+     "name": "Psicogénesis",
+     "effect": "Activa Campo Psíquico"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Constricción",
+     "type": "Normal",
+     "power": 15,
+     "accuracy": 90
+    }
+   ]
+  },
+  {
+   "species": "Deoxys",
+   "national_dex": 386,
+   "form": "Defensa",
+   "stats": {
+    "hp": 100,
+    "atk": 20,
+    "def": 160,
+    "spa": 70,
+    "spd": 160,
+    "spe": 90
+   },
+   "catch_rate": "Legendario",
+   "growth": "Lento",
+   "movepool_count": 106,
+   "abilities": [
+    {
+     "name": "Espejomágico",
+     "effect": "Refleja movimientos de estado"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Malicioso",
+     "type": "Normal",
+     "category": "status",
+     "accuracy": 100
+    }
+   ]
+  },
+  {
+   "species": "Ursaluna",
+   "national_dex": 901,
+   "form": "Luna Carmesí (Bloodmoon)",
+   "stats": {
+    "hp": 133,
+    "atk": 100,
+    "def": 120,
+    "spa": 135,
+    "spd": 85,
+    "spe": 77
+   },
+   "gender": "♂",
+   "catch_rate": "Legendario",
+   "growth": "Normal",
+   "movepool_count": 118,
+   "abilities": [
+    {
+     "name": "Ojo Mental",
+     "effect": "Intrépido + Vista Lince"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Triturar",
+     "type": "Siniestro",
+     "power": 80,
+     "accuracy": 100,
+     "notes": "20% bajar Defensa"
+    }
+   ]
+  },
+  {
+   "species": "Giratina",
+   "national_dex": 487,
+   "form": "Origen",
+   "stats": {
+    "hp": 150,
+    "atk": 150,
+    "def": 100,
+    "spa": 100,
+    "spd": 100,
+    "spe": 100
+   },
+   "catch_rate": "Legendario",
+   "growth": "Lento",
+   "exp_ratio": 220,
+   "friendship": 0,
+   "movepool_count": 122,
+   "abilities": [
+    {
+     "name": "Levitación",
+     "effect": "No sufre ataques tipo Tierra"
+    },
+    {
+     "name": "Cuerpo Mortal",
+     "effect": "Debilita al rival en 3 turnos"
+    },
+    {
+     "name": "Escudo Recio",
+     "effect": "Sube Defensa al entrar"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Sombra Vil",
+     "type": "Fantasma",
+     "power": 40,
+     "accuracy": 100,
+     "notes": "Prioridad"
+    }
+   ]
+  },
+  {
+   "species": "Honchkrow",
+   "national_dex": 430,
+   "form": "Normal",
+   "stats": {
+    "hp": 103,
+    "atk": 125,
+    "def": 82,
+    "spa": 52,
+    "spd": 82,
+    "spe": 81
+   },
+   "gender_ratio": "♀ 1/1.8",
+   "catch_rate": "Muy difícil",
+   "growth": "Parabólico",
+   "egg_group": "Volador",
+   "exp_ratio": 187,
+   "friendship": 50,
+   "movepool_count": 102,
+   "abilities": [
+    {
+     "name": "Insomnio",
+     "effect": "Evita quedarse dormido"
+    },
+    {
+     "name": "Afortunado",
+     "effect": "Los críticos aciertan más"
+    },
+    {
+     "name": "Autoestima",
+     "effect": "Debilitar a un rival sube el AT"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Remolino",
+     "type": "Normal",
+     "category": "status"
+    }
+   ]
+  },
+  {
+   "species": "Keldeo",
+   "national_dex": 647,
+   "form": "Forma Resolute (Alta)",
+   "stats": {
+    "hp": 91,
+    "atk": 122,
+    "def": 75,
+    "spa": 119,
+    "spd": 75,
+    "spe": 138
+   },
+   "catch_rate": "Legendario",
+   "growth": "Lento",
+   "exp_ratio": 219,
+   "friendship": null,
+   "movepool_count": 97,
+   "abilities": [
+    {
+     "name": "Justiciero",
+     "effect": "+1 Ataque si recibe un movimiento de cierto tipo"
+    },
+    {
+     "name": "Rompenoldes",
+     "effect": "Suprime la habilidad del rival"
+    },
+    {
+     "name": "Audaz",
+     "effect": "+20% poder en movimientos de contacto"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Aqua Jet",
+     "type": "Agua",
+     "power": 40,
+     "accuracy": 100
+    }
+   ]
+  },
+  {
+   "species": "Garchomp",
+   "national_dex": 445,
+   "form": "Mega Garchomp-Z",
+   "stats": {
+    "hp": 108,
+    "atk": 100,
+    "def": 95,
+    "spa": 161,
+    "spd": 85,
+    "spe": 151
+   },
+   "gender_ratio": "♀ 1/1.8",
+   "catch_rate": "Muy difícil",
+   "growth": "Lento",
+   "movepool_count": 109,
+   "abilities": [
+    {
+     "name": "Levitación",
+     "effect": "No sufre ataques tipo Tierra"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Dragoaliento",
+     "type": "Dragón",
+     "power": 60,
+     "accuracy": 100
+    }
+   ]
+  },
+  {
+   "species": "Shaymin",
+   "national_dex": 492,
+   "form": "Cielo (Sky)",
+   "stats": {
+    "hp": 100,
+    "atk": 53,
+    "def": 85,
+    "spa": 120,
+    "spd": 115,
+    "spe": 127
+   },
+   "catch_rate": "Muy difícil",
+   "growth": "Parabólico",
+   "exp_ratio": 64,
+   "friendship": null,
+   "movepool_count": 55,
+   "abilities": [
+    {
+     "name": "Dicha",
+     "effect": "Añade efectos secundarios"
+    },
+    {
+     "name": "Robustez",
+     "effect": "Anula golpes fulminantes"
+    },
+    {
+     "name": "Piel Celeste",
+     "effect": "Los movimientos Normales pasan a ser tipo Volador"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Desarrollo",
+     "type": "Normal",
+     "category": "status",
+     "notes": "Sube At y At. Esp."
+    }
+   ]
+  },
+  {
+   "species": "Darmanitan",
+   "national_dex": 555,
+   "form": "Normal (Daruma / Zen)",
+   "stats": {
+    "hp": 105,
+    "atk": 140,
+    "def": 65,
+    "spa": 30,
+    "spd": 65,
+    "spe": 95
+   },
+   "gender_ratio": "♀ 1/1.8",
+   "catch_rate": "Muy difícil",
+   "growth": "Parabólico",
+   "egg_group": "Campo",
+   "exp_ratio": 198,
+   "friendship": 50,
+   "movepool_count": 90,
+   "abilities": [
+    {
+     "name": "Monotema",
+     "effect": "+50% Ataque; se bloquea en un tipo de movimiento"
+    },
+    {
+     "name": "Modo Daruma",
+     "effect": "Transforma a mitad de PS"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Sonámbulo",
+     "type": "Normal",
+     "category": "status"
+    }
+   ]
+  },
+  {
+   "species": "Darmanitan",
+   "national_dex": 555,
+   "form": "Galar",
+   "stats": {
+    "hp": 105,
+    "atk": 160,
+    "def": 65,
+    "spa": 30,
+    "spd": 65,
+    "spe": 135
+   },
+   "gender_ratio": "♀ 1/1.8",
+   "catch_rate": "Muy difícil",
+   "growth": "Parabólico",
+   "movepool_count": 79,
+   "abilities": [
+    {
+     "name": "Filtro",
+     "effect": "Mitiga 1/4 de los movimientos super efectivos"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Chuzos",
+     "type": "Hielo",
+     "power": 85,
+     "accuracy": 90,
+     "notes": "30% retroceder"
+    }
+   ],
+   "reemplazado_por_usuario": true,
+   "nota": "Etiqueta de captura incorrecta (los stats pertenecen a la otra forma). Reemplazada por pokemon_data.json."
+  },
+  {
+   "species": "Darmanitan",
+   "national_dex": 555,
+   "form": "Galar Zen",
+   "stats": {
+    "hp": 105,
+    "atk": 30,
+    "def": 105,
+    "spa": 160,
+    "spd": 105,
+    "spe": 55
+   },
+   "gender_ratio": "♀ 1/1.8",
+   "catch_rate": "Muy difícil",
+   "growth": "Parabólico",
+   "movepool_count": 123,
+   "abilities": [
+    {
+     "name": "Potencia Bruta",
+     "effect": "Cambia efecto secundario por más poder"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Machada",
+     "type": "Lucha",
+     "power": 100,
+     "accuracy": 90,
+     "notes": "Baja Velocidad del usuario"
+    }
+   ],
+   "reemplazado_por_usuario": true,
+   "nota": "Etiqueta de captura incorrecta (los stats pertenecen a la otra forma). Reemplazada por pokemon_data.json."
+  },
+  {
+   "species": "Xerneas",
+   "national_dex": 716,
+   "form": "Activo",
+   "stats": {
+    "hp": 126,
+    "atk": 101,
+    "def": 100,
+    "spa": 151,
+    "spd": 103,
+    "spe": 99
+   },
+   "catch_rate": "Muy difícil",
+   "growth": "Lento",
+   "movepool_count": 106,
+   "abilities": [
+    {
+     "name": "Aura Feérica",
+     "effect": "+33% poder en movimientos Hada"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Pulso Cura",
+     "type": "Psíquico",
+     "category": "status",
+     "notes": "Restaura 1/2 de los PS máximos del objetivo"
+    }
+   ]
+  },
+  {
+   "species": "Vikavolt",
+   "national_dex": 738,
+   "form": "Normal",
+   "stats": {
+    "hp": 77,
+    "atk": 42,
+    "def": 105,
+    "spa": 145,
+    "spd": 75,
+    "spe": 56
+   },
+   "gender_ratio": "♀ 1/1.8",
+   "catch_rate": "Muy difícil",
+   "growth": "Normal",
+   "movepool_count": 95,
+   "abilities": [
+    {
+     "name": "Levitación",
+     "effect": "No sufre ataques tipo Tierra"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Fortaleza",
+     "type": "Normal",
+     "category": "status"
+    }
+   ]
+  },
+  {
+   "species": "Zarude",
+   "national_dex": 893,
+   "form": "Dada",
+   "stats": {
+    "hp": 105,
+    "atk": 135,
+    "def": 120,
+    "spa": 80,
+    "spd": 105,
+    "spe": 95
+   },
+   "catch_rate": "Legendario",
+   "growth": "Lento",
+   "exp_ratio": 230,
+   "friendship": 0,
+   "movepool_count": 107,
+   "abilities": [
+    {
+     "name": "Defensa Hoja",
+     "effect": "Evita cambios de estado con sol"
+    },
+    {
+     "name": "Amor Filial",
+     "effect": "Golpea 2 veces; 1/4 de daño en el segundo golpe"
+    },
+    {
+     "name": "Garra Dura",
+     "effect": "Potencia un 30% los movimientos de contacto"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Arañazo",
+     "type": "Normal",
+     "power": 40,
+     "accuracy": 100
+    }
+   ]
+  },
+  {
+   "species": "Sinistcha",
+   "national_dex": 1013,
+   "form": "Alterna (Masterpiece / forma no-Phony)",
+   "stats": {
+    "hp": 81,
+    "atk": 50,
+    "def": 126,
+    "spa": 101,
+    "spd": 100,
+    "spe": 90
+   },
+   "catch_rate": "Muy difícil",
+   "growth": "Normal",
+   "movepool_count": 78,
+   "abilities": [
+    {
+     "name": "Hospitalidad",
+     "effect": "+25% de salud al aliado"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Cañón Batidor",
+     "type": "Planta",
+     "power": 80,
+     "accuracy": 90,
+     "notes": "Absorbe 1/2 del daño; 20% quemar"
+    }
+   ]
+  },
+  {
+   "species": "Sharpedo",
+   "national_dex": 319,
+   "form": "Mega Sharpedo",
+   "stats": {
+    "hp": 70,
+    "atk": 150,
+    "def": 90,
+    "spa": 120,
+    "spd": 85,
+    "spe": 125
+   },
+   "gender_ratio": "♀ 1/1.8",
+   "catch_rate": "Muy difícil",
+   "growth": "Lento",
+   "movepool_count": 106,
+   "abilities": [
+    {
+     "name": "Mandíbula Fuerte",
+     "effect": "+50% daño en movimientos de mordisco"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Hidrobomba",
+     "type": "Agua",
+     "power": 110,
+     "accuracy": 80
+    }
+   ]
+  },
+  {
+   "species": "Lunatone",
+   "national_dex": 337,
+   "form": "Normal",
+   "stats": {
+    "hp": 100,
+    "atk": 55,
+    "def": 95,
+    "spa": 105,
+    "spd": 95,
+    "spe": 70
+   },
+   "catch_rate": "Muy difícil",
+   "growth": "Rápido",
+   "movepool_count": 107,
+   "abilities": [
+    {
+     "name": "Levitación",
+     "effect": "No sufre ataques tipo Tierra"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Fuerza Lunar",
+     "type": "Hada",
+     "power": 95,
+     "accuracy": 100,
+     "notes": "30% bajar At. Esp."
+    }
+   ]
+  },
+  {
+   "species": "Solrock",
+   "national_dex": 338,
+   "form": "Normal",
+   "stats": {
+    "hp": 100,
+    "atk": 105,
+    "def": 95,
+    "spa": 55,
+    "spd": 95,
+    "spe": 70
+   },
+   "catch_rate": "Muy difícil",
+   "growth": "Rápido",
+   "movepool_count": 110,
+   "abilities": [
+    {
+     "name": "Levitación",
+     "effect": "No sufre ataques tipo Tierra"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Envite Ígneo",
+     "type": "Fuego",
+     "power": 120,
+     "accuracy": 100,
+     "notes": "10% quemar; 33% recoil"
+    }
+   ]
+  },
+  {
+   "species": "Tropius",
+   "national_dex": 357,
+   "form": "Normal",
+   "stats": {
+    "hp": 109,
+    "atk": 78,
+    "def": 93,
+    "spa": 82,
+    "spd": 97,
+    "spe": 61
+   },
+   "gender_ratio": "♀ 1/1.8",
+   "catch_rate": "Fácil",
+   "growth": "Lento",
+   "egg_group": "Monstruo/Planta",
+   "exp_ratio": 169,
+   "friendship": 50,
+   "movepool_count": 110,
+   "abilities": [
+    {
+     "name": "Respondón",
+     "effect": "Invierte cambios de estadísticas"
+    },
+    {
+     "name": "Poder Solar",
+     "effect": "+50% At. Esp. con sol; −1/8 PS"
+    },
+    {
+     "name": "Adaptable",
+     "effect": "+50% STAB"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Golpe Cabeza",
+     "type": "Normal",
+     "power": 70,
+     "accuracy": 100,
+     "notes": "30% retroceder"
+    }
+   ]
+  },
+  {
+   "species": "Hitmonchan",
+   "national_dex": 107,
+   "form": "Normal",
+   "stats": {
+    "hp": 50,
+    "atk": 105,
+    "def": 99,
+    "spa": 35,
+    "spd": 110,
+    "spe": 76
+   },
+   "gender": "♂",
+   "catch_rate": "Muy difícil",
+   "growth": "Normal",
+   "egg_group": "Humanoide",
+   "exp_ratio": 140,
+   "friendship": 50,
+   "movepool_count": 105,
+   "abilities": [
+    {
+     "name": "Vista Lince",
+     "effect": "Evita que baje la precisión"
+    },
+    {
+     "name": "Puño Férreo",
+     "effect": "Sube un 20% la potencia de sus puños"
+    },
+    {
+     "name": "Foco Interno",
+     "effect": "Evita el retroceso y ser intimidado"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Giro Rápido",
+     "type": "Normal",
+     "power": 50,
+     "accuracy": 100,
+     "notes": "Remueve trampas rivales y sube la velocidad"
+    },
+    {
+     "name": "Pat. S. Alta",
+     "type": "Lucha",
+     "power": 130,
+     "accuracy": 90,
+     "notes": "Si fallas esta patada, puedes autolesionarte"
+    }
+   ],
+   "note_doc": "Documento propuso HP 60; captura in-game muestra HP 50. Se usa captura."
+  },
+  {
+   "species": "Polteageist",
+   "national_dex": 855,
+   "form": "Phony / Normal (stats 60/65/65/134/114/70)",
+   "stats": {
+    "hp": 60,
+    "atk": 65,
+    "def": 65,
+    "spa": 134,
+    "spd": 114,
+    "spe": 70
+   },
+   "catch_rate": "Muy difícil",
+   "growth": "Normal",
+   "egg_group": "Mineral/Amorfo",
+   "exp_ratio": 178,
+   "friendship": 50,
+   "movepool_count": 77,
+   "abilities": [
+    {
+     "name": "Armadura Frágil",
+     "effect": "Si recibe ataque físico, +2 Velocidad"
+    },
+    {
+     "name": "Cuerpo Maldito",
+     "effect": "Desactiva movimientos al contacto"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Hora del Té",
+     "type": "Normal",
+     "category": "status",
+     "notes": "Todos los Pokémon se comen sus Bayas en la hora del té"
+    }
+   ],
+   "note": "Captura con PS 60 / VEL 70. Posible forma Phony o la base del documento."
+  },
+  {
+   "species": "Polteageist",
+   "national_dex": 855,
+   "form": "Genuina / Antique (stats 70/55/85/114/134/90)",
+   "stats": {
+    "hp": 70,
+    "atk": 55,
+    "def": 85,
+    "spa": 114,
+    "spd": 134,
+    "spe": 90
+   },
+   "catch_rate": "Muy difícil",
+   "growth": "Normal",
+   "egg_group": "Mineral/Amorfo",
+   "exp_ratio": 178,
+   "friendship": 50,
+   "movepool_count": 77,
+   "abilities": [
+    {
+     "name": "Armadura Frágil",
+     "effect": "Si recibe ataque físico, +2 Velocidad"
+    },
+    {
+     "name": "Cuerpo Maldito",
+     "effect": "Desactiva movimientos al contacto"
+    }
+   ],
+   "sample_moves": [
+    {
+     "name": "Hora del Té",
+     "type": "Normal",
+     "category": "status",
+     "notes": "Todos los Pokémon se comen sus Bayas en la hora del té"
+    }
+   ],
+   "note": "Captura con PS 70 / VEL 90. Coincide con el spread que ya teníamos; se etiqueta como Genuina por diferencia de bulk."
+  }
+ ]
+}

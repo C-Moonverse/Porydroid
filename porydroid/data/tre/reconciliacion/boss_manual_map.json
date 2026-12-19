@@ -1,0 +1,452 @@
+{
+ "species": {
+  "Rayquaza-M": {
+   "species": "Rayquaza",
+   "form_index": 1,
+   "form_name": "Mega Rayquaza",
+   "nota": "Mega Rayquaza (rival con megaevolución)"
+  },
+  "Floette-E": {
+   "species": "Floette",
+   "form_index": 5,
+   "form_name": "Floette (forma alternativa)",
+   "nota": "Flor Eterna"
+  },
+  "Deoxys-S": {
+   "species": "Deoxys",
+   "form_index": 3,
+   "form_name": "Deoxys (forma alternativa)",
+   "nota": "Velocidad"
+  },
+  "Deoxys-A": {
+   "species": "Deoxys",
+   "form_index": 1,
+   "form_name": "Deoxys (forma alternativa)",
+   "nota": "Ataque"
+  },
+  "Deoxys-D": {
+   "species": "Deoxys",
+   "form_index": 2,
+   "form_name": "Deoxys (forma alternativa)",
+   "nota": "Defensa"
+  },
+  "Mewtwo Armadura": {
+   "species": "Mewtwo",
+   "form_index": 3,
+   "form_name": "Mewtwo Arm.",
+   "nota": "Mewtwo Armor"
+  },
+  "Ultimate Project": {
+   "species": "Mewtwo",
+   "form_index": 4,
+   "form_name": "Ult. Project",
+   "nota": "Ult. Project"
+  },
+  "Kyogre-P": {
+   "species": "Kyogre",
+   "form_index": 1,
+   "form_name": "Kyogre Primigenio",
+   "nota": "Primigenio"
+  },
+  "Groudon-P": {
+   "species": "Groudon",
+   "form_index": 1,
+   "form_name": "Groudon Primigenio",
+   "nota": "Primigenio"
+  },
+  "Kabutops-S": {
+   "species": "Kabutops",
+   "form_index": 1,
+   "form_name": "Kabu-Skel",
+   "nota": "Skeleton"
+  },
+  "Aerodactyl-S": {
+   "species": "Aerodactyl",
+   "form_index": 2,
+   "form_name": "Aero-skel",
+   "nota": "Skeleton"
+  },
+  "Aerodactyl Esqueleto": {
+   "species": "Aerodactyl",
+   "form_index": 2,
+   "form_name": "Aero-skel",
+   "nota": "Skeleton"
+  },
+  "Shaymin Cielo": {
+   "species": "Shaymin",
+   "form_index": 1,
+   "form_name": "Shaymin (Planta/Volador)",
+   "nota": "Cielo"
+  },
+  "Salamance": {
+   "species": "Salamence",
+   "form_index": 0,
+   "form_name": "Salamence",
+   "nota": "errata"
+  },
+  "Thundurus-T": {
+   "species": "Thundurus",
+   "form_index": 1,
+   "form_name": "Thundurus (forma alternativa)",
+   "nota": "Tótem/Therian"
+  },
+  "Tornadus-T": {
+   "species": "Tornadus",
+   "form_index": 1,
+   "form_name": "Tornadus (forma alternativa)",
+   "nota": "Tótem/Therian"
+  },
+  "Landorus-T": {
+   "species": "Landorus",
+   "form_index": 1,
+   "form_name": "Landorus (forma alternativa)",
+   "nota": "Tótem/Therian"
+  },
+  "Landorus Therian": {
+   "species": "Landorus",
+   "form_index": 1,
+   "form_name": "Landorus (forma alternativa)",
+   "nota": "Therian"
+  },
+  "Giratina-O": {
+   "species": "Giratina",
+   "form_index": 1,
+   "form_name": "Giratina (forma alternativa)",
+   "nota": "Origen"
+  },
+  "Dialga-O": {
+   "species": "Dialga",
+   "form_index": 1,
+   "form_name": "Dialga (forma alternativa)",
+   "nota": "Origen"
+  },
+  "Palkia-O": {
+   "species": "Palkia",
+   "form_index": 1,
+   "form_name": "Palkia (forma alternativa)",
+   "nota": "Origen"
+  },
+  "Pikachu Starter": {
+   "species": "Pikachu",
+   "form_index": 1,
+   "form_name": "Compañero",
+   "nota": "Compañero (Let's Go)"
+  },
+  "Eeve Starter": {
+   "species": "Eevee",
+   "form_index": 1,
+   "form_name": "Compañero",
+   "nota": "Compañero (Let's Go)"
+  },
+  "Eevee Starter": {
+   "species": "Eevee",
+   "form_index": 1,
+   "form_name": "Compañero",
+   "nota": "Compañero (Let's Go)"
+  },
+  "Jolteon Starter": {
+   "species": "Jolteon",
+   "form_index": 0,
+   "form_name": "Jolteon",
+   "nota": "errata"
+  },
+  "Código 0": {
+   "species": "Código Cero",
+   "form_index": 0,
+   "form_name": "Código Cero",
+   "nota": ""
+  },
+  "Darmanitan-Zen": {
+   "species": "Darmanitan",
+   "form_index": 2,
+   "form_name": "Darmanitan (Fuego/Psíquico)",
+   "nota": "Zen"
+  },
+  "Darmanitan-G-Zen": {
+   "species": "Darmanitan",
+   "form_index": 3,
+   "form_name": "Darmanitan de Galar",
+   "nota": "Galar Zen"
+  },
+  "Palafin Héroe": {
+   "species": "Palafin",
+   "form_index": 1,
+   "form_name": "Palafin (forma alternativa)",
+   "nota": "Héroe"
+  },
+  "Honchcrow": {
+   "species": "Honchkrow",
+   "form_index": 0,
+   "form_name": "Honchkrow",
+   "nota": "errata"
+  },
+  "Elective-X": {
+   "species": "Electivire-X",
+   "form_index": 0,
+   "form_name": "Electivire-X",
+   "nota": "errata"
+  },
+  "Basculegion-F": {
+   "species": "Basculegion",
+   "form_index": 0,
+   "form_name": "Basculegion",
+   "nota": "según usuario: Basculegion (F podría ser forma idx1)"
+  },
+  "Ursaring Carmesí": {
+   "species": "Ursaluna",
+   "form_index": 1,
+   "form_name": "Ursaluna (forma alternativa)",
+   "nota": "Luna Carmesí"
+  },
+  "Calyrex Espectral": {
+   "species": "Calyrex",
+   "form_index": 2,
+   "form_name": "Calyrex (Psíquico/Fantasma)",
+   "nota": "Jinete Espectral"
+  },
+  "Calyrex Glaciar": {
+   "species": "Calyrex",
+   "form_index": 1,
+   "form_name": "Calyrex (Psíquico/Hielo)",
+   "nota": "Jinete Glacial"
+  },
+  "Necrozma-Crep": {
+   "species": "Necrozma",
+   "form_index": 1,
+   "form_name": "Necrozma (Psíquico/Acero)",
+   "nota": "Melena Crepuscular (Dusk Mane, Psíquico/Acero)"
+  },
+  "Ferromoles": {
+   "species": "Ferromole",
+   "form_index": 0,
+   "form_name": "Ferromole",
+   "nota": "errata"
+  },
+  "Cradily-Y": {
+   "species": "Cradily-P",
+   "form_index": 0,
+   "form_name": "Cradily-P",
+   "nota": "errata"
+  },
+  "Kyurem Blanco": {
+   "species": "Kyurem",
+   "form_index": 1,
+   "form_name": "Kyurem (forma alternativa)",
+   "nota": "Blanco"
+  },
+  "Kyurem Negro": {
+   "species": "Kyurem",
+   "form_index": 2,
+   "form_name": "Kyurem (forma alternativa)",
+   "nota": "Negro"
+  },
+  "Lycanrock-Dusk": {
+   "species": "Lycanroc",
+   "form_index": 2,
+   "form_name": "Lycanroc (forma alternativa)",
+   "nota": "Crepuscular"
+  },
+  "Vikabolt": {
+   "species": "Vikavolt",
+   "form_index": 0,
+   "form_name": "Vikavolt",
+   "nota": "errata"
+  },
+  "Urshifu-R": {
+   "species": "Urshifu",
+   "form_index": 1,
+   "form_name": "Urshifu (Lucha/Agua)",
+   "nota": "Fluido"
+  },
+  "Dragón-O": {
+   "species": "O-Dragon",
+   "form_index": 0,
+   "form_name": "O-Dragon",
+   "nota": "Fakemon TRE"
+  },
+  "Infernare": {
+   "species": "Infernape",
+   "form_index": 0,
+   "form_name": "Infernape",
+   "nota": "errata"
+  },
+  "Vigorish": {
+   "species": "Vigoroth",
+   "form_index": 0,
+   "form_name": "Vigoroth",
+   "nota": "errata: Vigoroth (Espíritu Vital, Corpulencia, Relajo)"
+  },
+  "Rotom Horno": {
+   "species": "Rotom",
+   "form_index": 1,
+   "form_name": "Rotom (Eléctrico/Fuego)",
+   "nota": "Horno"
+  },
+  "Rotom Ventilador": {
+   "species": "Rotom",
+   "form_index": 4,
+   "form_name": "Rotom (Eléctrico/Volador)",
+   "nota": "Ventilador"
+  },
+  "Zubat Inicial": {
+   "species": "Zubat",
+   "form_index": 1,
+   "form_name": "Zubat del inicio",
+   "nota": "del inicio"
+  }
+ },
+ "move": {
+  "aqua jet": "Acua Jet",
+  "colm.fuego": "Colm. Ígneo",
+  "Filo del abismo": "Filo Abismo",
+  "rayo meteoro": "Rayo Meteórico",
+  "chorro de vapor": "Chorro Vapor",
+  "aqua cola": "Acua Cola",
+  "Rayo meteoro": "Rayo Meteórico",
+  "Retroceso": "Doble Filo",
+  "liofilización": "Lioflización",
+  "Hipercolmillo": "Hip.Colmillo",
+  "retroceso": "Doble Filo",
+  "Fuego Azul": "Llama Azul",
+  "fuego azul": "Llama Azul",
+  "colm.psíquico": "Psicocolm.",
+  "hidroaeriete": "Hidroariete",
+  "hierba lado": "Hierba Lazo",
+  "gole bajo": "Golpe Bajo",
+  "aqua aro": "Acua Aro",
+  "filo del abismo": "Filo Abismo",
+  "Pulso origen": "P.Primigenio",
+  "branquicocado": "Branquiboca",
+  "puño incremento": "Puñoincremen",
+  "Fragor escamas": "Fragorescama",
+  "fragor escamas": "Fragorescama",
+  "cambio de cancha": "Cambiocancha",
+  "Fuego azul": "Llama Azul",
+  "Liofilización": "Lioflización",
+  "danza victoria": "Danza Triunfal",
+  "repetición": "Otra Vez",
+  "Hypercolmillo": "Hip.Colmillo",
+  "aqua yet": "Acua Jet",
+  "Fake out": "Sorpresa",
+  "hydrobomba": "Hidrobomba",
+  "Colmillo trueno": "Colm. Rayo",
+  "reciclar": "Reciclaje",
+  "Reciclar": "Reciclaje",
+  "Shuriken de agua": "Shurikenagua",
+  "Aqua cola": "Acua Cola",
+  "hipercolmillo": "Hip.Colmillo"
+ },
+ "ability": {
+  "Escama de Hielo": "Escama Hielo",
+  "Absorber Fuego": "Absorbefuego",
+  "Tierra del Ocaso": "Tierra Ocaso",
+  "Sincronización": "Sincronía",
+  "Mar del Arbor": "Mar Albor",
+  "Mar del Albor": "Mar Albor",
+  "Unidad Ecuestre": "Unid.Ecuestre",
+  "Torm.Arena": "Chorro Arena",
+  "Arm.Ultimate": "Ultimate Armor",
+  "M-Disparador": "Megadisparador",
+  "Ef.Espora": "Efectoespora",
+  "Abs.Fuego": "Absorbefuego",
+  "Guarda Espectro": "Guardia Espectro",
+  "Latido Oricarco": "Latido Oricalco",
+  "Teravoltaje": "Terravoltaje",
+  "Pereza": "Ausente",
+  "El.Estático": "Elec. Estática",
+  "Gulo": "Gula",
+  "Garra Duro": "Garra Dura"
+ },
+ "item": {
+  "Super Mineral": "Súper Min.Evo.",
+  "Floetita": "Floettita",
+  "Baya Kouba": "Baya Couba",
+  "Zeraorita": "Zeraoranita",
+  "Lucarionita Z": "Lucarita Z",
+  "Pyro Rom": "Piro Rom",
+  "Mewstal Z": "Mewnium Z",
+  "Raichunita": "Raichunita Y",
+  "Absoluta Z": "Absolita Z",
+  "Lopunita": "Lopunnita",
+  "Solgaleostal Z": "Solganium Z",
+  "Tabla Hielo": "Tabla Helada",
+  "Ultranecrostal Z": "Ultranecrozium Z",
+  "Snorlastal Z": "Snorlium Z",
+  "Guantes de Boxeo": "Guantes Boxeo",
+  "Espray Bucal": "Spray Bucal",
+  "Beedrilita": "Beedrillita",
+  "Starmietita": "Starmitita-Y",
+  "Scraftinita": "Scraftita",
+  "Barbaracita": "Barbaraclita",
+  "Pyroarite": "Pyroarita",
+  "Baya cardo": "Baya Acardo"
+ },
+ "sin_registro": {
+  "Dragón Sagrado": "Fakemon TRE sin registro en TREGuia",
+  "Shibirefugu": "Fakemon TRE sin registro en TREGuia",
+  "Missingno": "Fakemon (MissingNo.) sin registro en TREGuia"
+ },
+ "ability_erronea": {
+  "Refleluz": "es un objeto (Refleluz); el campo 'ability' de ese Pokémon está mal; habilidad real sin decidir"
+ },
+ "no_resuelto": [],
+ "inferidos": {
+  "move:Retroceso": {
+   "destino": "Doble Filo",
+   "motivo": "decisión del usuario: Retroceso = Doble Filo (Salamence/Vigoroth/Eevee/Pidgeot)"
+  },
+  "move:retroceso": {
+   "destino": "Doble Filo",
+   "motivo": "decisión del usuario; cambia el Sorpresa anterior: Salamence hoenn-s5-main-020 ya lleva Sorpresa aparte"
+  },
+  "move:colm.psíquico": {
+   "destino": "Psicocolm.",
+   "motivo": "Psychic Fangs = Psicocolm. (name_en)"
+  },
+  "move:cambio de cancha": {
+   "destino": "Cambiocancha",
+   "motivo": "Court Change = Cambiocancha (name_en); el usuario aceptó Cambiomarcha=Shift Gear"
+  },
+  "move:danza victoria": {
+   "destino": "Danza Triunfal",
+   "motivo": "Victory Dance = Danza Triunfal (name_en)"
+  },
+  "move:aqua yet": {
+   "destino": "Acua Jet",
+   "motivo": "Aqua Jet = Acua Jet (name_en)"
+  },
+  "ability:Torm.Arena": {
+   "destino": "Chorro Arena",
+   "motivo": "Tyranitar: Sand Stream = Chorro Arena; 'Tormenta de Arena' no existe como habilidad"
+  },
+  "item:Lucarionita Z": {
+   "destino": "Lucarita Z",
+   "motivo": "inferido: catálogo tiene Lucarita Z"
+  },
+  "item:Mewstal Z": {
+   "destino": "Mewnium Z",
+   "motivo": "inferido: Z exclusivo de Mew"
+  },
+  "item:Solgaleostal Z": {
+   "destino": "Solganium Z",
+   "motivo": "inferido: Z exclusivo de Solgaleo"
+  },
+  "item:Ultranecrostal Z": {
+   "destino": "Ultranecrozium Z",
+   "motivo": "inferido: Z exclusivo de Necrozma"
+  },
+  "item:Snorlastal Z": {
+   "destino": "Snorlium Z",
+   "motivo": "inferido: Z exclusivo de Snorlax"
+  }
+ },
+ "erratas_catalogo": {},
+ "mon_overrides": {
+  "arch7-s2-main-018": {
+   "Deoxys-S": {
+    "ability": "Psicogénesis",
+    "motivo": "usuario/captura: Deoxys Velocidad = Psicogénesis; el campo ability traía el objeto Refleluz"
+   }
+  }
+ }
+}

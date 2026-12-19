@@ -1,0 +1,836 @@
+{
+  "version": "Pokémon TRE",
+  "description": "Lista exhaustiva y estructurada de todos los objetos con efecto estratégico en Pokémon TRE, incluyendo sus modificaciones exclusivas, mecánicas estándar y ubicaciones de obtención.",
+  "categorias": {
+    "objetos_exclusivos_pokemon_especificos": [
+      {
+        "nombre": "Super Mineral Evolutivo",
+        "efecto": "+50% Ataque, Defensa, At. Esp, Def. Esp y +30% Velocidad en Pokémon que aún pueden evolucionar dos veces.",
+        "obtencion": "Base Rocket de Kanto / Misión P.Paleta"
+      },
+      {
+        "nombre": "Pluma Bella",
+        "efecto": "+30% Ataque, At. Esp y Velocidad en aves regionales (Pidgeot, Noctowl, Swellow, Staraptor, Unfezant, Talonflame, Toucannon, Corviknight, Kilowattrel).",
+        "obtencion": "Varias ubicaciones regionales"
+      },
+      {
+        "nombre": "Condensador Gas",
+        "efecto": "-30% Ataque, +30% At. Esp, Def. Esp y Defensa en Weezing.",
+        "obtencion": "Zona Central de los refugios de Kanto (T4: DLC - Misión 7)"
+      },
+      {
+        "nombre": "Piedra Espíritu",
+        "efecto": "+30% At. Esp y Def. Esp en Spiritomb.",
+        "obtencion": "S3 del Culto Lavanda, tumba zona sureste (T2: Archi7)"
+      },
+      {
+        "nombre": "Ala Arcoíris",
+        "efecto": "+20% Ataque y Defensa en Ho-Oh.",
+        "obtencion": "Regalo de científico en P9 de Torre Radio de C.Trigal (T3: Johto - Medalla 5)"
+      },
+      {
+        "nombre": "Ala Plateada",
+        "efecto": "+20% At. Esp y Def. Esp en Lugia.",
+        "obtencion": "Casa de la Ex Campeona Frida, zona secreta al norte de vías de tren (T4: DLC)"
+      },
+      {
+        "nombre": "Escamadragón",
+        "efecto": "+30% Velocidad y Defensa en Kingdra.",
+        "obtencion": "Vía Acuática hacia el sur de Isla Exta (T2: Archi7)"
+      },
+      {
+        "nombre": "Mejora",
+        "efecto": "+30% At. Esp y Velocidad en Porygon2. Funciona también como piedra evolutiva para Porygon.",
+        "obtencion": "Regalo de P.Silph (T1: Kanto) / Venta en subterráneo de C.Trigal (T3: Johto)"
+      },
+      {
+        "nombre": "Protector",
+        "efecto": "+30% Defensa y Def. Esp en Rhyperior.",
+        "obtencion": "Objeto de suelo en secundaria del bar Olivo (T3: Johto - Medalla 4)"
+      },
+      {
+        "nombre": "Electrizador",
+        "efecto": "+30% Ataque y Def. Esp en Electivire.",
+        "obtencion": "Objeto de suelo en secundaria de casa al noroeste de Caoba (T3: Johto - Medalla 6)"
+      },
+      {
+        "nombre": "Magmatizador",
+        "efecto": "+30% At. Esp y Def. Esp en Magmortar.",
+        "obtencion": "Objeto de suelo en misión del Volcán Canela (T4: DLC - Misión 5)"
+      },
+      {
+        "nombre": "Discoxtraño",
+        "efecto": "+30% Defensa y At. Esp en Porygon-Z.",
+        "obtencion": "Regalo Científico en S2 de Silph (T2: Archi7) / Venta subterráneo C.Trigal (T3: Johto)"
+      },
+      {
+        "nombre": "Telaterrible",
+        "efecto": "+30% Ataque y Velocidad en Dusknoir.",
+        "obtencion": "Cueva de Hypno (T2: Archi7) / 2da visita al Culto Lavanda (T3: Johto)"
+      },
+      {
+        "nombre": "Escama Bella",
+        "efecto": "+30% Def. Esp y Velocidad en Milotic.",
+        "obtencion": "Objeto de suelo en Ruta 51, Mar Oeste Cerezo (T3: Johto)"
+      },
+      {
+        "nombre": "Dulce de Nata",
+        "efecto": "+30% At. Esp y Def. Esp en Slurpuff.",
+        "obtencion": "No obtenible"
+      },
+      {
+        "nombre": "Saquito Fragante",
+        "efecto": "+30% Defensa y Def. Esp en Aromatisse.",
+        "obtencion": "No obtenible"
+      },
+      {
+        "nombre": "Discos de Genesect",
+        "efecto": "+30% Defensa y Def. Esp en Genesect. Mantiene efecto original de cambiar el tipo de Tecno Shock según el disco.",
+        "obtencion": "Los 4 en el Laboratorio del interior del Volcán Canela (T4: DLC - Misión 5)"
+      },
+      {
+        "nombre": "Discos de Silvally",
+        "efecto": "+30% Ataque y Def. Esp en Silvally, cambiando su tipo elemental y el de Multiataque.",
+        "obtencion": "Todos a la venta en Torre Radio de Pueblo Lavanda (T4: DLC - Misión 9)"
+      },
+      {
+        "nombre": "Escama Marina",
+        "efecto": "+30% At. Esp y Velocidad en Gorebyss (en Clamperl duplica el At. Esp).",
+        "obtencion": "Cámara Sellada Regigigas (T5: Hoenn - Misión 9)"
+      },
+      {
+        "nombre": "Diente Marino",
+        "efecto": "+30% Ataque y Velocidad en Huntail (en Clamperl duplica el Ataque).",
+        "obtencion": "Faro Ciudad Olivo (T3: Johto) / Nao Abandonada (T5: Hoenn)"
+      },
+      {
+        "nombre": "Roca del Rey",
+        "efecto": "+30% At. Esp y Velocidad en Slowking y Politoed. En otros Pokémon otorga un 10% de probabilidad de hacer retroceder al rival.",
+        "obtencion": "Cañón Sete de Isla Sétima (T2: Archi7)"
+      },
+      {
+        "nombre": "Revestimiento Metálico",
+        "efecto": "+30% Ataque y Defensa en Scizor y Steelix. En otros Pokémon potencia un 20% los movimientos de tipo Acero.",
+        "obtencion": "Pilar Recuerdo de Isla Inta (T1: Kanto)"
+      },
+      {
+        "nombre": "Garra Afilada",
+        "efecto": "+30% Ataque y Defensa en Weavile. En otros Pokémon aumenta en +1 nivel el índice de golpe crítico.",
+        "obtencion": "Torre Secundaria Recreativos (T2: Archi7)"
+      },
+      {
+        "nombre": "Colmillo Agudo",
+        "efecto": "+30% Ataque y Defensa en Gliscor. En otros Pokémon otorga un 10% de probabilidad de retroceso en ataques directos.",
+        "obtencion": "Senda Orquídea hacia Ruta 47 (T4: DLC)"
+      },
+      {
+        "nombre": "Escama Roja",
+        "efecto": "+30% Defensa y Def. Esp en Gyarados.",
+        "obtencion": "Interior del Lago Furia, zona más profunda (T4: DLC - Misión Lago Furia)"
+      },
+      {
+        "nombre": "Rocío Bondad",
+        "efecto": "+30% At. Esp y Def. Esp en Latios y Latias.",
+        "obtencion": "Eventos especiales"
+      },
+      {
+        "nombre": "Mineral Negro",
+        "efecto": "+30% Velocidad y Def. Esp en Kleavor.",
+        "obtencion": "Torre Dun, P11 (T4: DLC - Misión Ruta 47)"
+      },
+      {
+        "nombre": "Bolaluminosa",
+        "efecto": "Duplica Ataque y At. Esp tanto en Pikachu normal como en el Pikachu Starter de Let's Go.",
+        "obtencion": "Mansión Canela al final de Archi7 / Venta en subterráneo de C.Trigal (T3: Johto)"
+      },
+      {
+        "nombre": "Hueso Grueso",
+        "efecto": "Duplica el Ataque físico en Cubone, Marowak y Guardia.",
+        "obtencion": "En el Encinar (T3: Johto)"
+      },
+      {
+        "nombre": "Palo",
+        "efecto": "Aumenta en +2 niveles el índice de golpe crítico en Farfetch'd y Sirfetch'd.",
+        "obtencion": "En el Encinar (T3: Johto - Medalla 2)"
+      }
+    ],
+    "objetos_competitivos_modificados": [
+      {
+        "nombre": "Tablas de Arceus",
+        "efecto": "Potencian un +30% (subido desde el 20% original) los movimientos del tipo objetivo y cambian el tipo de Arceus y Sentencia.",
+        "obtencion": "Distribuidas por regiones (Volcán Canela, Nao Abandonada, Malvalanova, etc.)"
+      },
+      {
+        "nombre": "Gemas Elementales",
+        "efecto": "Potencian un +40% (subido desde el 30% original) el primer movimiento del tipo objetivo y se consumen.",
+        "obtencion": "Todas a la venta en Base Rocket de Hoenn (T4: DLC - Misión 4)"
+      },
+      {
+        "nombre": "Cola Plúmbea",
+        "efecto": "+35% Ataque físico. Mantiene el efecto original de hacer que el portador actúe último en su bracket de prioridad.",
+        "obtencion": "Cueva Vías de tren C.Trigal (T3: Johto)"
+      },
+      {
+        "nombre": "Bola Férrea",
+        "efecto": "+35% Defensa física. Mantiene el efecto original de reducir la Velocidad a la mitad y anular inmunidades al tipo Tierra.",
+        "obtencion": "Torre Secundaria Recreativos (T2: Archi7)"
+      },
+      {
+        "nombre": "Piedra Pómez",
+        "efecto": "+25% Velocidad. Mantiene el efecto original de reducir el peso del Pokémon a la mitad.",
+        "obtencion": "Ruta 47, al borde de la orilla (T4: DLC)"
+      },
+      {
+        "nombre": "Metal Compuesto",
+        "efecto": "+20% potencia en movimientos de tipo Acero.",
+        "obtencion": "Base Rocket Profunda, Sala Potencial Alcanzable (T1: Kanto)"
+      }
+    ],
+    "objetos_competitivos_estandar": [
+      {
+        "nombre": "Cinta Elegida",
+        "efecto": "Aumenta un +50% el Ataque físico, pero bloquea al usuario en el primer movimiento seleccionado.",
+        "obtencion": "Regalo Científico M.Plateada post 8 Medallas (T1: Kanto)"
+      },
+      {
+        "nombre": "Gafas Elegidas",
+        "efecto": "Aumenta un +50% el Ataque Especial, pero bloquea al usuario en el primer movimiento seleccionado.",
+        "obtencion": "Regalo Copiona en C.Azafrán post 8 Medallas (T1: Kanto)"
+      },
+      {
+        "nombre": "Pañuelo Elegido",
+        "efecto": "Aumenta un +50% la Velocidad, pero bloquea al usuario en el primer movimiento seleccionado.",
+        "obtencion": "Regalo Entrenador Guay Isla Sétima (T2: Archi7)"
+      },
+      {
+        "nombre": "Vidasfera",
+        "efecto": "Aumenta un +30% la potencia de todos los ataques a cambio de perder el 10% de PS máximos por ataque exitoso.",
+        "obtencion": "Último Entrenador Guay de Calle Victoria (T1: Kanto)"
+      },
+      {
+        "nombre": "Cinta Experto",
+        "efecto": "Aumenta un +20% la potencia de los movimientos que resulten supereficaces.",
+        "obtencion": "Cazabichos en C.Fucsia post 8 Medallas (T1: Kanto)"
+      },
+      {
+        "nombre": "Banda Fuerte",
+        "efecto": "Aumenta un +10% la potencia de todos los movimientos físicos.",
+        "obtencion": "Equipado en regalo del motorista en C.Azafrán (T1: Kanto)"
+      },
+      {
+        "nombre": "Gafas Especiales",
+        "efecto": "Aumenta un +10% la potencia de todos los movimientos especiales.",
+        "obtencion": "Objeto de suelo en S2 de Silph (T2: Archi7)"
+      },
+      {
+        "nombre": "Metrónomo",
+        "efecto": "Aumenta un +20% acumulable (hasta +100%) la potencia de un movimiento usado de forma consecutiva sin fallar.",
+        "obtencion": "Venta en el Casino de C.Trigal (T3: Johto)"
+      },
+      {
+        "nombre": "Mineral Evolutivo",
+        "efecto": "Aumenta un +50% la Defensa y Defensa Especial de un Pokémon que aún pueda evolucionar.",
+        "obtencion": "Regalo de Giovanni tras misión de P.Paleta (T1: Kanto)"
+      },
+      {
+        "nombre": "Chaleco Asalto",
+        "efecto": "Aumenta un +50% la Defensa Especial, pero impide usar movimientos de estado.",
+        "obtencion": "Regalo tutor metrónomo en Lab. Canela post 8 Medallas (T1: Kanto)"
+      },
+      {
+        "nombre": "Restos",
+        "efecto": "Restaura 1/16 (6.25%) de los PS máximos al final de cada turno.",
+        "obtencion": "Calle Victoria y oculto con Buscaobjetos donde dormía Snorlax (T1: Kanto)"
+      },
+      {
+        "nombre": "Lodo Negro",
+        "efecto": "Restaura 1/16 de PS máximos a tipos Veneno; daña 1/8 por turno a cualquier otro tipo.",
+        "obtencion": "Regalo tutor comesueños en C.Verde post 8 Medallas (T1: Kanto)"
+      },
+      {
+        "nombre": "Campana Concha",
+        "efecto": "Restaura PS equivalentes a 1/8 (12.5%) del daño infligido al rival.",
+        "obtencion": "Venta en Base Rocket Profunda (T1: Kanto)"
+      },
+      {
+        "nombre": "Raíz Grande",
+        "efecto": "Aumenta un +30% la cantidad de PS drenados por movimientos de absorción (Gigadrenado, Drenadoras, etc.).",
+        "obtencion": "Venta en Farmacia de C.Orquídea (T3: Johto)"
+      },
+      {
+        "nombre": "Banda Focus",
+        "efecto": "Permite sobrevivir con 1 PS a un golpe que haría OHKO teniendo los PS al 100% (un solo uso).",
+        "obtencion": "Venta en Base Rocket Profunda (T1: Kanto)"
+      },
+      {
+        "nombre": "Casco Dentado",
+        "efecto": "Inflige 1/6 (16.6%) de PS máximos al atacante cuando golpea con un movimiento de contacto.",
+        "obtencion": "Regalo NPC Golpe Cuerpo en Isla Cuarta (T2: Archi7)"
+      },
+      {
+        "nombre": "Botas Gruesas",
+        "efecto": "Inmunidad total a Trampa Rocas, Púas, Púas Tóxicas y Red Viscosa al entrar al campo.",
+        "obtencion": "Venta en Torre Radio Lavanda (T4: DLC)"
+      },
+      {
+        "nombre": "Globo Helio",
+        "efecto": "Otorga inmunidad al tipo Tierra hasta que el portador recibe cualquier golpe directo.",
+        "obtencion": "Venta en Centro Comercial Trigal (T3: Johto)"
+      },
+      {
+        "nombre": "Seguro Debilidad",
+        "efecto": "Sube +2 Ataque y +2 Ataque Especial al recibir un golpe supereficaz (un solo uso).",
+        "obtencion": "Venta en Centro Comercial Trigal (T3: Johto)"
+      },
+      {
+        "nombre": "Nerviosfera",
+        "efecto": "Sube +1 Velocidad cuando el portador recibe los efectos de Intimidación (un solo uso).",
+        "obtencion": "Venta en Torre Radio Lavanda (T4: DLC)"
+      },
+      {
+        "nombre": "Spray Bucal",
+        "efecto": "Sube +1 Ataque Especial después de usar un movimiento basado en sonido (un solo uso).",
+        "obtencion": "Venta en Torre Radio Lavanda (T4: DLC)"
+      },
+      {
+        "nombre": "Seguro Fallo",
+        "efecto": "Sube +2 Velocidad si el portador falla un movimiento por precisión (un solo uso).",
+        "obtencion": "Venta en Torre Radio Lavanda (T4: DLC)"
+      },
+      {
+        "nombre": "Llamasfera",
+        "efecto": "Quema al portador al final del turno.",
+        "obtencion": "Regalo anciano lago C.Azulona post 8 Medallas (T1: Kanto)"
+      },
+      {
+        "nombre": "Toxisfera",
+        "efecto": "Envenena gravemente al portador al final del turno.",
+        "obtencion": "Robado al Ayudante de Oak en Ruta 15 (T1: Kanto)"
+      },
+      {
+        "nombre": "Roca Lluvia",
+        "efecto": "Extiende la duración de Danza Lluvia o Llovizna de 5 a 8 turnos.",
+        "obtencion": "Isla Exta, caverna secreta de Cueva Punteada (T2: Archi7)"
+      },
+      {
+        "nombre": "Roca Calor",
+        "efecto": "Extiende la duración de Día Soleado o Sequía de 5 a 8 turnos.",
+        "obtencion": "Isla Prima, caverna secreta del Mt.Ascuas (T2: Archi7)"
+      },
+      {
+        "nombre": "Roca Suave",
+        "efecto": "Extiende la duración de Tormenta de Arena o Chorro Arena de 5 a 8 turnos.",
+        "obtencion": "Venta en Centro Comercial de C.Trigal (T3: Johto)"
+      },
+      {
+        "nombre": "Roca Helada",
+        "efecto": "Extiende la duración de Granizo o Nevada de 5 a 8 turnos.",
+        "obtencion": "Cueva Glaciada, zona secreta anciana isla (T2: Archi7)"
+      },
+      {
+        "nombre": "Periscopio",
+        "efecto": "Aumenta en +1 nivel el índice de golpe crítico.",
+        "obtencion": "Equipado en Machop regalado por anciano en C.Carmín (T1: Kanto)"
+      },
+      {
+        "nombre": "Lupa",
+        "efecto": "Aumenta en un +10% la precisión de los movimientos.",
+        "obtencion": "Isla Secunda, regalo exorcista de Cabo Extremo (T2: Archi7)"
+      },
+      {
+        "nombre": "Telescopio",
+        "efecto": "Aumenta en un +20% la precisión si el portador actúa después que el objetivo.",
+        "obtencion": "Silph S3 (T2: Archi7)"
+      },
+      {
+        "nombre": "Garra Garfio",
+        "efecto": "Fija en 7 turnos la duración de movimientos de atrapamiento parcial (Giro Fuego, Acoso, etc.).",
+        "obtencion": "Guarida Dragón, S3 (T3: Johto)"
+      },
+      {
+        "nombre": "Banda Atadura",
+        "efecto": "Aumenta el daño residual de atrapamiento parcial de 1/8 a 1/6 de los PS máximos.",
+        "obtencion": "Venta en Centro Comercial Trigal (T3: Johto)"
+      },
+      {
+        "nombre": "Tarjeta Roja",
+        "efecto": "Fuerza el cambio inmediato del rival que golpee al portador con un ataque directo (un solo uso).",
+        "obtencion": "Venta en Centro Comercial Trigal (T3: Johto)"
+      },
+      {
+        "nombre": "Botón Escape",
+        "efecto": "Permite al portador retirarse y ser relevado inmediatamente tras recibir un golpe directo (un solo uso).",
+        "obtencion": "Venta en Centro Comercial Trigal (T3: Johto)"
+      },
+      {
+        "nombre": "Mochila Escape",
+        "efecto": "Fuerza el cambio inmediato del portador si alguna de sus estadísticas es reducida (un solo uso).",
+        "obtencion": "Venta en Torre Radio Lavanda (T4: DLC)"
+      },
+      {
+        "nombre": "Blanco",
+        "efecto": "Elimina las inmunidades de tipo del portador (ej. permite que un Fantasma reciba ataques Normal/Lucha).",
+        "obtencion": "Venta en Centro Comercial Trigal (T3: Johto)"
+      },
+      {
+        "nombre": "Gafas Protectoras",
+        "efecto": "Inmunidad al daño residual de clima (Tormenta Arena, Granizo) y a movimientos de polvo o esporas.",
+        "obtencion": "Venta en Torre Radio Lavanda (T4: DLC)"
+      },
+      {
+        "nombre": "Cubresuelos",
+        "efecto": "Protege al portador de los efectos secundarios adicionales de los ataques enemigos (retrocesos, estados, etc.).",
+        "obtencion": "Venta en Torre Radio Lavanda (T4: DLC)"
+      },
+      {
+        "nombre": "Paracontacto",
+        "efecto": "Evita los efectos adversos de hacer contacto físico al atacar (inmunidad a Casco Dentado, Piel Tosca, etc.).",
+        "obtencion": "Venta en Torre Radio Lavanda (T4: DLC)"
+      },
+      {
+        "nombre": "Paraguas Multiuso",
+        "efecto": "Anula los efectos del Sol y la Lluvia sobre el portador (bonos de daño de Fuego/Agua y precisión de Trueno/Vendaval).",
+        "obtencion": "Venta en Torre Radio Lavanda (T4: DLC)"
+      },
+      {
+        "nombre": "Garra Rápida",
+        "efecto": "Aumenta la probabilidad de golpear primero (prioridad interna).",
+        "obtencion": "Competitivo TRE"
+      },
+      {
+        "nombre": "Hierba Mental",
+        "efecto": "Protege de movimientos de prioridad enemigos una vez.",
+        "obtencion": "Competitivo TRE"
+      },
+      {
+        "nombre": "Hierba Blanca",
+        "efecto": "Prioridad +1 en movimientos de estado la primera vez.",
+        "obtencion": "Competitivo TRE"
+      },
+      {
+        "nombre": "Hierba Fuego",
+        "efecto": "Prioridad +1 en movimientos de fuego la primera vez.",
+        "obtencion": "Competitivo TRE"
+      },
+      {
+        "nombre": "Pañuelo Seda",
+        "efecto": "+20% movimientos Normal.",
+        "obtencion": "Competitivo TRE"
+      },
+      {
+        "nombre": "Carbón",
+        "efecto": "+20% movimientos Fuego.",
+        "obtencion": "Competitivo TRE"
+      },
+      {
+        "nombre": "Aquaeléculo",
+        "efecto": "+20% movimientos Agua.",
+        "obtencion": "Competitivo TRE"
+      },
+      {
+        "nombre": "Imán",
+        "efecto": "+20% movimientos Eléctrico.",
+        "obtencion": "Competitivo TRE"
+      },
+      {
+        "nombre": "Semilla Milagro",
+        "efecto": "+20% movimientos Planta.",
+        "obtencion": "Competitivo TRE"
+      },
+      {
+        "nombre": "Hechizo",
+        "efecto": "+20% movimientos Psíquico.",
+        "obtencion": "Competitivo TRE"
+      },
+      {
+        "nombre": "Cinturón Negro",
+        "efecto": "+20% movimientos Lucha.",
+        "obtencion": "Competitivo TRE"
+      },
+      {
+        "nombre": "Colmillo Negro",
+        "efecto": "+20% movimientos Siniestro.",
+        "obtencion": "Competitivo TRE"
+      },
+      {
+        "nombre": "Polvo Plata",
+        "efecto": "+20% movimientos Bicho.",
+        "obtencion": "Competitivo TRE"
+      },
+      {
+        "nombre": "Roca Helada Tipo",
+        "efecto": "+20% movimientos Hielo.",
+        "obtencion": "Competitivo TRE"
+      }
+    ],
+    "potenciadores_tipo_20_por_ciento": [
+      {
+        "nombre": "Pañuelo Seda",
+        "tipo": "Normal",
+        "efecto": "+20% potencia en movimientos de tipo Normal.",
+        "obtencion": "Regalo Karatekas en Ruta 4 (T1: Kanto)"
+      },
+      {
+        "nombre": "Carbón",
+        "tipo": "Fuego",
+        "efecto": "+20% potencia en movimientos de tipo Fuego.",
+        "obtencion": "Equipado en Charmander secundaria estafadores (T1: Kanto)"
+      },
+      {
+        "nombre": "Agua Mística",
+        "tipo": "Agua",
+        "efecto": "+20% potencia en movimientos de tipo Agua.",
+        "obtencion": "Equipado en Omanyte tras salvar Museo Plateada (T1: Kanto)"
+      },
+      {
+        "nombre": "Imán",
+        "tipo": "Eléctrico",
+        "efecto": "+20% potencia en movimientos de tipo Eléctrico.",
+        "obtencion": "Regalo chica en P2 de Silph (T1: Kanto)"
+      },
+      {
+        "nombre": "Semilla Milagro",
+        "tipo": "Planta",
+        "efecto": "+20% potencia en movimientos de tipo Planta.",
+        "obtencion": "Base Rocket Profunda, Sala Potencial Máximo (T1: Kanto)"
+      },
+      {
+        "nombre": "Antiderretir",
+        "tipo": "Hielo",
+        "efecto": "+20% potencia en movimientos de tipo Hielo.",
+        "obtencion": "Cueva Glaciada de Isla Cuarta (T2: Archi7)"
+      },
+      {
+        "nombre": "Cinturón Negro",
+        "tipo": "Lucha",
+        "efecto": "+20% potencia en movimientos de tipo Lucha.",
+        "obtencion": "Regalo Rey del Kárate en C.Azafrán (T1: Kanto)"
+      },
+      {
+        "nombre": "Flecha Venenosa",
+        "tipo": "Veneno",
+        "efecto": "+20% potencia en movimientos de tipo Veneno.",
+        "obtencion": "Regalo Petrel tras salvar Museo Plateada (T1: Kanto)"
+      },
+      {
+        "nombre": "Arena Fina",
+        "tipo": "Tierra",
+        "efecto": "+20% potencia en movimientos de tipo Tierra.",
+        "obtencion": "Regalo Recluta Rocket tras Montañero C.Celeste (T1: Kanto)"
+      },
+      {
+        "nombre": "Pico Afilado",
+        "tipo": "Volador",
+        "efecto": "+20% potencia en movimientos de tipo Volador.",
+        "obtencion": "Equipado en Aerodactyl regalado tras misión Aves (T1: Kanto)"
+      },
+      {
+        "nombre": "Cuchara Torcida",
+        "tipo": "Psíquico",
+        "efecto": "+20% potencia en movimientos de tipo Psíquico.",
+        "obtencion": "Regalo Científico en B.Profunda, zona oeste (T1: Kanto)"
+      },
+      {
+        "nombre": "Polvo Plata",
+        "tipo": "Bicho",
+        "efecto": "+20% potencia en movimientos de tipo Bicho.",
+        "obtencion": "Equipado en Pinsir regalado en Bosque Verde (T1: Kanto)"
+      },
+      {
+        "nombre": "Piedra Dura",
+        "tipo": "Roca",
+        "efecto": "+20% potencia en movimientos de tipo Roca.",
+        "obtencion": "Equipado en Kabuto tras misión Kangaskhan (T1: Kanto)"
+      },
+      {
+        "nombre": "Hechizo",
+        "tipo": "Fantasma",
+        "efecto": "+20% potencia en movimientos de tipo Fantasma.",
+        "obtencion": "Base Rocket Profunda, Sala Potencial Máximo (T1: Kanto)"
+      },
+      {
+        "nombre": "Colmillodragón",
+        "tipo": "Dragón",
+        "efecto": "+20% potencia en movimientos de tipo Dragón.",
+        "obtencion": "Base Rocket Profunda, Sala Ejecutivos (T1: Kanto)"
+      },
+      {
+        "nombre": "Gafas de Sol",
+        "tipo": "Siniestro",
+        "efecto": "+20% potencia en movimientos de tipo Siniestro.",
+        "obtencion": "Regalo de Koga al llegar a C.Fucsia (T1: Kanto)"
+      },
+      {
+        "nombre": "Metal Compuesto",
+        "tipo": "Acero",
+        "efecto": "+20% potencia en movimientos de tipo Acero.",
+        "obtencion": "Base Rocket Profunda, Sala Potencial Alcanzable (T1: Kanto)"
+      }
+    ],
+    "tablas_arceus_30_por_ciento": [
+      {
+        "nombre": "Tabla Llama",
+        "tipo": "Fuego",
+        "efecto": "+30% potencia en movimientos de tipo Fuego y cambia tipo de Arceus/Sentencia.",
+        "obtencion": "Volcán de Isla Canela (T4: DLC - Misión 5)"
+      },
+      {
+        "nombre": "Tabla Linfa",
+        "tipo": "Agua",
+        "efecto": "+30% potencia en movimientos de tipo Agua y cambia tipo de Arceus/Sentencia.",
+        "obtencion": "Nao Abandonada (T5: Hoenn - Misión 3)"
+      },
+      {
+        "nombre": "Tabla Trueno",
+        "tipo": "Eléctrico",
+        "efecto": "+30% potencia en movimientos de tipo Eléctrico y cambia tipo de Arceus/Sentencia.",
+        "obtencion": "Malvalanova (T5: Hoenn - Misión 2)"
+      },
+      {
+        "nombre": "Tabla Pradal",
+        "tipo": "Planta",
+        "efecto": "+30% potencia en movimientos de tipo Planta y cambia tipo de Arceus/Sentencia.",
+        "obtencion": "Casa Desierta en Ruta 26 (T3: Johto - Medalla 5)"
+      },
+      {
+        "nombre": "Tabla Helada",
+        "tipo": "Hielo",
+        "efecto": "+30% potencia en movimientos de tipo Hielo y cambia tipo de Arceus/Sentencia.",
+        "obtencion": "Templo Puntaneva (T5: Hoenn - Misión 5)"
+      },
+      {
+        "nombre": "Tabla Fuerte",
+        "tipo": "Lucha",
+        "efecto": "+30% potencia en movimientos de tipo Lucha y cambia tipo de Arceus/Sentencia.",
+        "obtencion": "Mt.Mortero (T3: Johto - Medalla 4)"
+      },
+      {
+        "nombre": "Tabla Tóxica",
+        "tipo": "Veneno",
+        "efecto": "+30% potencia en movimientos de tipo Veneno y cambia tipo de Arceus/Sentencia.",
+        "obtencion": "Casa Ex-Campeón, Ruta 50 (T4: DLC - Misión Ruta 47)"
+      },
+      {
+        "nombre": "Tabla Terrax",
+        "tipo": "Tierra",
+        "efecto": "+30% potencia en movimientos de tipo Tierra y cambia tipo de Arceus/Sentencia.",
+        "obtencion": "Fosa Wringsparce, Noreste Ruta 50 (T4: DLC - Misión Ruta 47)"
+      },
+      {
+        "nombre": "Tabla Cielo",
+        "tipo": "Volador",
+        "efecto": "+30% potencia en movimientos de tipo Volador y cambia tipo de Arceus/Sentencia.",
+        "obtencion": "Cima Pilar Celeste (T5: Hoenn - Misión 9)"
+      },
+      {
+        "nombre": "Tabla Mental",
+        "tipo": "Psíquico",
+        "efecto": "+30% potencia en movimientos de tipo Psíquico y cambia tipo de Arceus/Sentencia.",
+        "obtencion": "Cima Pilar Dun (T4: DLC - Misión Ruta 47)"
+      },
+      {
+        "nombre": "Tabla Bicho",
+        "tipo": "Bicho",
+        "efecto": "+30% potencia en movimientos de tipo Bicho y cambia tipo de Arceus/Sentencia.",
+        "obtencion": "Bosque oculto al norte vías de tren (T4: DLC - Misión 6)"
+      },
+      {
+        "nombre": "Tabla Pétrea",
+        "tipo": "Roca",
+        "efecto": "+30% potencia en movimientos de tipo Roca y cambia tipo de Arceus/Sentencia.",
+        "obtencion": "Zona secreta de Cueva Granito (T5: Hoenn - Misión 4)"
+      },
+      {
+        "nombre": "Tabla Terror",
+        "tipo": "Fantasma",
+        "efecto": "+30% potencia en movimientos de tipo Fantasma y cambia tipo de Arceus/Sentencia.",
+        "obtencion": "Pasadizo que lleva al Culto Lavanda (T2: Archi7)"
+      },
+      {
+        "nombre": "Tabla Draco",
+        "tipo": "Dragón",
+        "efecto": "+30% potencia en movimientos de tipo Dragón y cambia tipo de Arceus/Sentencia.",
+        "obtencion": "Interior Guarida Dragón (T3: Johto - Medalla 8)"
+      },
+      {
+        "nombre": "Tabla Oscura",
+        "tipo": "Siniestro",
+        "efecto": "+30% potencia en movimientos de tipo Siniestro y cambia tipo de Arceus/Sentencia.",
+        "obtencion": "Culto Lavanda, última zona de 2da visita (T3: Johto - Medalla 7)"
+      },
+      {
+        "nombre": "Tabla Acero",
+        "tipo": "Acero",
+        "efecto": "+30% potencia en movimientos de tipo Acero y cambia tipo de Arceus/Sentencia.",
+        "obtencion": "Ruta 120, al lado de ruinas de Registeel (T5: Hoenn - Misión 7)"
+      },
+      {
+        "nombre": "Tabla Duende",
+        "tipo": "Hada",
+        "efecto": "+30% potencia en movimientos de tipo Hada y cambia tipo de Arceus/Sentencia.",
+        "obtencion": "Ruta 51, mar al oeste de Ciudad Cerezo (T3: Johto - Medalla 5)"
+      }
+    ],
+    "bayas_y_semillas": {
+      "bayas_reductoras_evs": {
+        "efecto": "Reducen en 10 puntos los EVs de una estadística específica (Grana: PS, Algama: Ataque, Ispero: Defensa, Meluce: At. Esp, Uvav: Def. Esp, Tamate: Velocidad) y aumentan la amistad.",
+        "obtencion": "Todas a la venta en la Base Rocket de Johto (T3: Johto - Medalla 5)"
+      },
+      "bayas_mitigadoras_superefectivo": {
+        "efecto": "Reducen a la mitad (50%) el daño recibido de un ataque supereficaz del tipo elemental correspondiente (un solo uso; Baya Chilan reduce un golpe Normal neutro).",
+        "obtencion": "Bosque Secreto de I.Sétima / Secundaria Atlas (T2: Archi7) / Casa noreste C.Trigal (T3: Johto)"
+      },
+      "bayas_stat_critico": [
+        {
+          "nombre": "Baya Lichi",
+          "efecto": "+1 Ataque al caer al 25% de PS o menos (50% con Gula)."
+        },
+        {
+          "nombre": "Baya Gonlan",
+          "efecto": "+1 Defensa al caer al 25% de PS o menos (50% con Gula)."
+        },
+        {
+          "nombre": "Baya Aslac",
+          "efecto": "+1 Velocidad al caer al 25% de PS o menos (50% con Gula)."
+        },
+        {
+          "nombre": "Baya Yapati",
+          "efecto": "+1 Ataque Especial al caer al 25% de PS o menos (50% con Gula)."
+        },
+        {
+          "nombre": "Baya Aricoc",
+          "efecto": "+1 Defensa Especial al caer al 25% de PS o menos (50% con Gula)."
+        },
+        {
+          "nombre": "Baya Zonlan",
+          "efecto": "+1 nivel de índice de golpe crítico al caer al 25% de PS o menos (50% con Gula)."
+        },
+        {
+          "nombre": "Baya Chiri",
+          "efecto": "Otorga prioridad absoluta dentro de su bracket de movimiento en el siguiente turno al caer al 25% de PS o menos (50% con Gula)."
+        },
+        {
+          "nombre": "Baya Arabol",
+          "efecto": "+2 a una estadística aleatoria al caer al 25% de PS o menos (50% con Gula)."
+        }
+      ],
+      "semillas_consumibles_campos": [
+        {
+          "nombre": "Semilla Electro",
+          "efecto": "+1 Defensa al activarse Campo Eléctrico (un solo uso).",
+          "obtencion": "Torre Radio de Pueblo Lavanda (T4: DLC - Misión 9)"
+        },
+        {
+          "nombre": "Semilla Hierba",
+          "efecto": "+1 Defensa al activarse Campo de Hierba (un solo uso).",
+          "obtencion": "Torre Radio de Pueblo Lavanda (T4: DLC - Misión 9)"
+        },
+        {
+          "nombre": "Semilla Psique",
+          "efecto": "+1 Defensa Especial al activarse Campo Psíquico (un solo uso).",
+          "obtencion": "Torre Radio de Pueblo Lavanda (T4: DLC - Misión 9)"
+        },
+        {
+          "nombre": "Semilla Bruma",
+          "efecto": "+1 Defensa Especial al activarse Campo de Niebla (un solo uso).",
+          "obtencion": "Torre Radio de Pueblo Lavanda (T4: DLC - Misión 9)"
+        }
+      ]
+    },
+    "cristales_z": {
+      "efecto_general": "Permiten transformar un movimiento del mismo tipo elemental en un Movimiento Z de alta potencia una vez por combate (atraviesa Protección infligiendo un 25% de daño) o potenciar un movimiento de estado con efectos secundarios extra. No pueden ser retirados ni intercambiados en combate.",
+      "obtencion": "Todos a la venta en la Torre Radio de Pueblo Lavanda (T4: DLC - Misión 9)"
+    },
+    "megapiedras": {
+      "efecto_general": "Permiten a su especie correspondiente Megaevolucionar en combate sin consumir turno, alterando estadísticas base, habilidad y, en varios casos, tipos elementales. Inmunes a Desarme (sin bono de daño), Truco y Ladrón.",
+      "oficiales": [
+        "Venusaurita",
+        "Charizardita-X",
+        "Charizardita-Y",
+        "Blastoisenita",
+        "Beedrillita",
+        "Pidgeotita",
+        "Alakazita",
+        "Slowbronita",
+        "Gengarita",
+        "Kangaskhanita",
+        "Pinsirita",
+        "Aerodactylita",
+        "Mewtwonita-X",
+        "Mewtwonita-Y",
+        "Ampharosita",
+        "Steelixita",
+        "Scizorita",
+        "Heracronita",
+        "Houndoomita",
+        "Tyranitarita",
+        "Sceptilita",
+        "Blazikenita",
+        "Swampertita",
+        "Gardevoirita",
+        "Sablenita",
+        "Mawilita",
+        "Aggronita",
+        "Medichamita",
+        "Manectita",
+        "Sharpedonita",
+        "Cameruptita",
+        "Altarianita",
+        "Banettita",
+        "Absolita",
+        "Glalita",
+        "Salamencita",
+        "Metagrossita",
+        "Latiasita",
+        "Latiosita",
+        "Lopunnita",
+        "Garchompita",
+        "Lucarionita",
+        "Abomasita",
+        "Galladita",
+        "Audinita",
+        "Diancita"
+      ],
+      "megapiedras_za": [
+        "Clefablita",
+        "Victreebelita",
+        "Starmita",
+        "Dragonitita",
+        "Meganiumita",
+        "Feraligatrita",
+        "Skarmorita",
+        "Scolipedita",
+        "Scraftita",
+        "Chandelurita",
+        "Chesnaughtita",
+        "Delphoxita",
+        "Greninjanita",
+        "Pyroarita",
+        "Floettita",
+        "Malamarita",
+        "Dragalgita",
+        "Drampanita",
+        "Zeraoranita",
+        "Raichunita X",
+        "Raichunita Y",
+        "Chimechita",
+        "Staraptorita",
+        "Garchompita Z",
+        "Golurkita",
+        "Meowsticita",
+        "Golisopodita",
+        "Baxcaliburita",
+        "Glimmoranita"
+      ],
+      "megapiedras_nuevas": [
+        "Flygonita",
+        "Miloticita",
+        "Starmitita",
+        "Butterfrita",
+        "Dusknoirita",
+        "Noivernita",
+        "Toxtricitita"
+      ]
+    }
+  }
+}

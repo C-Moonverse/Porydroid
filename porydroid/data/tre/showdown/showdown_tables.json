@@ -1,0 +1,6954 @@
+{
+ "items": {
+  "Pluma Bella": {
+   "en": "Pretty Feather",
+   "nivel": "es_oficial_exact"
+  },
+  "Escama dragón": {
+   "en": "Dragon Scale",
+   "nivel": "code_rom"
+  },
+  "Mejora": {
+   "en": "Up-Grade",
+   "nivel": "code_rom"
+  },
+  "Protector": {
+   "en": "Protector",
+   "nivel": "igual_showdown"
+  },
+  "Electrizador": {
+   "en": "Electirizer",
+   "nivel": "es_oficial_exact"
+  },
+  "Magmatizador": {
+   "en": "Magmarizer",
+   "nivel": "es_oficial_exact"
+  },
+  "Telaterrible": {
+   "en": "Reaper Cloth",
+   "nivel": "es_oficial_exact"
+  },
+  "Escama Bella": {
+   "en": "Prism Scale",
+   "nivel": "es_oficial_exact"
+  },
+  "Piedra Oval": {
+   "en": "Oval Stone",
+   "nivel": "es_oficial_exact"
+  },
+  "Tabla Llama": {
+   "en": "Flame Plate",
+   "nivel": "es_oficial_exact"
+  },
+  "Tabla Linfa": {
+   "en": "Splash Plate",
+   "nivel": "es_oficial_exact"
+  },
+  "Tabla Trueno": {
+   "en": "Zap Plate",
+   "nivel": "es_oficial_exact"
+  },
+  "Tabla Pradal": {
+   "en": "Meadow Plate",
+   "nivel": "es_oficial_exact"
+  },
+  "Tabla Helada": {
+   "en": "Icicle Plate",
+   "nivel": "es_oficial_exact"
+  },
+  "Tabla Fuerte": {
+   "en": "Fist Plate",
+   "nivel": "es_oficial_exact"
+  },
+  "Tabla Tóxica": {
+   "en": "Toxic Plate",
+   "nivel": "es_oficial_exact"
+  },
+  "Tabla Terrax": {
+   "en": "Earth Plate",
+   "nivel": "es_oficial_exact"
+  },
+  "Tabla Cielo": {
+   "en": "Sky Plate",
+   "nivel": "es_oficial_exact"
+  },
+  "Tabla Mental": {
+   "en": "Mind Plate",
+   "nivel": "es_oficial_exact"
+  },
+  "Tabla Bicho": {
+   "en": "Insect Plate",
+   "nivel": "es_oficial_exact"
+  },
+  "Tabla Pétrea": {
+   "en": "Stone Plate",
+   "nivel": "es_oficial_exact"
+  },
+  "Tabla Terror": {
+   "en": "Spooky Plate",
+   "nivel": "es_oficial_exact"
+  },
+  "Tabla Draco": {
+   "en": "Draco Plate",
+   "nivel": "es_oficial_exact"
+  },
+  "Tabla Oscura": {
+   "en": "Dread Plate",
+   "nivel": "es_oficial_exact"
+  },
+  "Tabla Acero": {
+   "en": "Iron Plate",
+   "nivel": "es_oficial_exact"
+  },
+  "Tabla Duende": {
+   "en": "Pixie Plate",
+   "nivel": "es_oficial_exact"
+  },
+  "Hidro Rom": {
+   "en": "Douse Drive",
+   "nivel": "es_oficial_exact"
+  },
+  "Fulgo Rom": {
+   "en": "Shock Drive",
+   "nivel": "es_oficial_exact"
+  },
+  "Piro Rom": {
+   "en": "Burn Drive",
+   "nivel": "es_oficial_exact"
+  },
+  "Crio Rom": {
+   "en": "Chill Drive",
+   "nivel": "es_oficial_exact"
+  },
+  "Disco Fuego": {
+   "en": "Fire Memory",
+   "nivel": "es_oficial_exact"
+  },
+  "Disco Agua": {
+   "en": "Water Memory",
+   "nivel": "es_oficial_exact"
+  },
+  "Disco Eléct": {
+   "en": "Electric Memory",
+   "nivel": "es_oficial_abbrev"
+  },
+  "Disco Planta": {
+   "en": "Grass Memory",
+   "nivel": "es_oficial_exact"
+  },
+  "Disco Hielo": {
+   "en": "Ice Memory",
+   "nivel": "es_oficial_exact"
+  },
+  "Disco Lucha": {
+   "en": "Fighting Memory",
+   "nivel": "es_oficial_exact"
+  },
+  "Disco Veneno": {
+   "en": "Poison Memory",
+   "nivel": "es_oficial_exact"
+  },
+  "Disco Tierra": {
+   "en": "Ground Memory",
+   "nivel": "es_oficial_exact"
+  },
+  "Disco Volador": {
+   "en": "Flying Memory",
+   "nivel": "es_oficial_exact"
+  },
+  "Disco Psíquic": {
+   "en": "Psychic Memory",
+   "nivel": "es_oficial_abbrev"
+  },
+  "Disco Bicho": {
+   "en": "Bug Memory",
+   "nivel": "es_oficial_exact"
+  },
+  "Disco Roca": {
+   "en": "Rock Memory",
+   "nivel": "es_oficial_exact"
+  },
+  "Disco Fantasm": {
+   "en": "Ghost Memory",
+   "nivel": "es_oficial_abbrev"
+  },
+  "Disco Dragón": {
+   "en": "Dragon Memory",
+   "nivel": "es_oficial_exact"
+  },
+  "Disco Siniest": {
+   "en": "Dark Memory",
+   "nivel": "es_oficial_abbrev"
+  },
+  "Disco Acero": {
+   "en": "Steel Memory",
+   "nivel": "es_oficial_exact"
+  },
+  "Disco Hada": {
+   "en": "Fairy Memory",
+   "nivel": "es_oficial_exact"
+  },
+  "Orbe Rojo": {
+   "en": "Red Orb",
+   "nivel": "manual_oficial"
+  },
+  "Orbe Azul": {
+   "en": "Blue Orb",
+   "nivel": "manual_oficial"
+  },
+  "Venusaurita": {
+   "en": "Venusaurite",
+   "nivel": "es_oficial_exact"
+  },
+  "CharizarditaX": {
+   "en": "Charizardite X",
+   "nivel": "es_oficial_exact"
+  },
+  "CharizarditaY": {
+   "en": "Charizardite Y",
+   "nivel": "es_oficial_exact"
+  },
+  "Blastoisenita": {
+   "en": "Blastoisinite",
+   "nivel": "megapiedra_por_nombre"
+  },
+  "Beedrillita": {
+   "en": "Beedrillite",
+   "nivel": "es_oficial_exact"
+  },
+  "Pidgeotita": {
+   "en": "Pidgeotite",
+   "nivel": "es_oficial_exact"
+  },
+  "Alakazita": {
+   "en": "Alakazite",
+   "nivel": "megapiedra_por_nombre"
+  },
+  "Slowbronita": {
+   "en": "Slowbronite",
+   "nivel": "es_oficial_exact"
+  },
+  "Gengarita": {
+   "en": "Gengarite",
+   "nivel": "es_oficial_exact"
+  },
+  "Kangaskhanita": {
+   "en": "Kangaskhanite",
+   "nivel": "es_oficial_exact"
+  },
+  "Pinsirita": {
+   "en": "Pinsirite",
+   "nivel": "es_oficial_exact"
+  },
+  "Gyaradosita": {
+   "en": "Gyaradosite",
+   "nivel": "es_oficial_exact"
+  },
+  "Aerodactylita": {
+   "en": "Aerodactylite",
+   "nivel": "es_oficial_exact"
+  },
+  "Mewtwonita X": {
+   "en": "Mewtwonite X",
+   "nivel": "megapiedra_por_nombre"
+  },
+  "Mewtwonita Y": {
+   "en": "Mewtwonite Y",
+   "nivel": "megapiedra_por_nombre"
+  },
+  "Ampharosita": {
+   "en": "Ampharosite",
+   "nivel": "es_oficial_exact"
+  },
+  "Steelixita": {
+   "en": "Steelixite",
+   "nivel": "es_oficial_exact"
+  },
+  "Scizorita": {
+   "en": "Scizorite",
+   "nivel": "es_oficial_exact"
+  },
+  "Heracronita": {
+   "en": "Heracronite",
+   "nivel": "megapiedra_por_nombre"
+  },
+  "Houndoomita": {
+   "en": "Houndoominite",
+   "nivel": "es_oficial_exact"
+  },
+  "Tyranitarita": {
+   "en": "Tyranitarite",
+   "nivel": "es_oficial_exact"
+  },
+  "Sceptilita": {
+   "en": "Sceptilite",
+   "nivel": "es_oficial_exact"
+  },
+  "Blazikenita": {
+   "en": "Blazikenite",
+   "nivel": "es_oficial_exact"
+  },
+  "Swampertita": {
+   "en": "Swampertite",
+   "nivel": "es_oficial_exact"
+  },
+  "Gardevoirita": {
+   "en": "Gardevoirite",
+   "nivel": "es_oficial_exact"
+  },
+  "Sablenita": {
+   "en": "Sablenite",
+   "nivel": "megapiedra_por_nombre"
+  },
+  "Mawilita": {
+   "en": "Mawilite",
+   "nivel": "es_oficial_exact"
+  },
+  "Aggronita": {
+   "en": "Aggronite",
+   "nivel": "es_oficial_exact"
+  },
+  "Medichamita": {
+   "en": "Medichamite",
+   "nivel": "es_oficial_exact"
+  },
+  "Manectita": {
+   "en": "Manectite",
+   "nivel": "megapiedra_por_nombre"
+  },
+  "Sharpedonita": {
+   "en": "Sharpedonite",
+   "nivel": "es_oficial_exact"
+  },
+  "Cameruptita": {
+   "en": "Cameruptite",
+   "nivel": "es_oficial_exact"
+  },
+  "Altarianita": {
+   "en": "Altarianite",
+   "nivel": "es_oficial_exact"
+  },
+  "Banettita": {
+   "en": "Banettite",
+   "nivel": "es_oficial_exact"
+  },
+  "Absolita": {
+   "en": "Absolite",
+   "nivel": "es_oficial_exact"
+  },
+  "Glalita": {
+   "en": "Glalitite",
+   "nivel": "es_oficial_exact"
+  },
+  "Salamencita": {
+   "en": "Salamencite",
+   "nivel": "es_oficial_exact"
+  },
+  "Metagrossita": {
+   "en": "Metagrossite",
+   "nivel": "es_oficial_exact"
+  },
+  "Latiasita": {
+   "en": "Latiasite",
+   "nivel": "es_oficial_exact"
+  },
+  "Latiosita": {
+   "en": "Latiosite",
+   "nivel": "es_oficial_exact"
+  },
+  "Lopunnita": {
+   "en": "Lopunnite",
+   "nivel": "es_oficial_exact"
+  },
+  "Garchompita": {
+   "en": "Garchompite",
+   "nivel": "es_oficial_exact"
+  },
+  "Lucarionita": {
+   "en": "Lucarionite",
+   "nivel": "megapiedra_por_nombre"
+  },
+  "Abomasita": {
+   "en": "Abomasite",
+   "nivel": "megapiedra_por_nombre"
+  },
+  "Galladita": {
+   "en": "Galladite",
+   "nivel": "es_oficial_exact"
+  },
+  "Audinita": {
+   "en": "Audinite",
+   "nivel": "es_oficial_exact"
+  },
+  "Diancita": {
+   "en": "Diancite",
+   "nivel": "es_oficial_exact"
+  },
+  "Gema Normal": {
+   "en": "Normal Gem",
+   "nivel": "es_oficial_exact"
+  },
+  "Gema Fuego": {
+   "en": "Fire Gem",
+   "nivel": "es_oficial_exact"
+  },
+  "Gema Agua": {
+   "en": "Water Gem",
+   "nivel": "es_oficial_exact"
+  },
+  "Gema Electr": {
+   "en": "Electric Gem",
+   "nivel": "es_oficial_abbrev"
+  },
+  "Gema Planta": {
+   "en": "Grass Gem",
+   "nivel": "es_oficial_exact"
+  },
+  "Gema Hielo": {
+   "en": "Ice Gem",
+   "nivel": "es_oficial_exact"
+  },
+  "Gema lucha": {
+   "en": "Fighting Gem",
+   "nivel": "es_oficial_exact"
+  },
+  "Gema Veneno": {
+   "en": "Poison Gem",
+   "nivel": "es_oficial_exact"
+  },
+  "Gema Tierra": {
+   "en": "Ground Gem",
+   "nivel": "es_oficial_exact"
+  },
+  "Gema Volador": {
+   "en": "Flying Gem",
+   "nivel": "es_oficial_abbrev"
+  },
+  "Gema Bicho": {
+   "en": "Bug Gem",
+   "nivel": "es_oficial_exact"
+  },
+  "Gema Roca": {
+   "en": "Rock Gem",
+   "nivel": "es_oficial_exact"
+  },
+  "Gema Fantasma": {
+   "en": "Ghost Gem",
+   "nivel": "es_oficial_exact"
+  },
+  "Gema Dragón": {
+   "en": "Dragon Gem",
+   "nivel": "es_oficial_exact"
+  },
+  "Gema Siniest": {
+   "en": "Dark Gem",
+   "nivel": "es_oficial_abbrev"
+  },
+  "Gema Acero": {
+   "en": "Steel Gem",
+   "nivel": "es_oficial_exact"
+  },
+  "Gema Hada": {
+   "en": "Fairy Gem",
+   "nivel": "es_oficial_exact"
+  },
+  "Normastal Z": {
+   "en": "Normalium Z",
+   "nivel": "es_oficial_exact"
+  },
+  "Pirostal Z": {
+   "en": "Firium Z",
+   "nivel": "es_oficial_exact"
+  },
+  "Hidrostal Z": {
+   "en": "Waterium Z",
+   "nivel": "es_oficial_exact"
+  },
+  "Electrostal Z": {
+   "en": "Electrium Z",
+   "nivel": "es_oficial_exact"
+  },
+  "Fitostal Z": {
+   "en": "Grassium Z",
+   "nivel": "es_oficial_exact"
+  },
+  "Criostal Z": {
+   "en": "Icium Z",
+   "nivel": "es_oficial_exact"
+  },
+  "Lizastal Z": {
+   "en": "Fightinium Z",
+   "nivel": "es_oficial_exact"
+  },
+  "Toxistal Z": {
+   "en": "Poisonium Z",
+   "nivel": "es_oficial_exact"
+  },
+  "Geostal Z": {
+   "en": "Groundium Z",
+   "nivel": "es_oficial_exact"
+  },
+  "Aerostal Z": {
+   "en": "Flyinium Z",
+   "nivel": "es_oficial_exact"
+  },
+  "Psicostal Z": {
+   "en": "Psychium Z",
+   "nivel": "es_oficial_exact"
+  },
+  "Insectostal Z": {
+   "en": "Buginium Z",
+   "nivel": "es_oficial_exact"
+  },
+  "Litostal Z": {
+   "en": "Rockium Z",
+   "nivel": "es_oficial_exact"
+  },
+  "Dracostal Z": {
+   "en": "Dragonium Z",
+   "nivel": "es_oficial_exact"
+  },
+  "Nictostal Z": {
+   "en": "Darkinium Z",
+   "nivel": "es_oficial_exact"
+  },
+  "Metalostal Z": {
+   "en": "Steelium Z",
+   "nivel": "es_oficial_exact"
+  },
+  "Feeristal Z": {
+   "en": "Fairium Z",
+   "nivel": "es_oficial_exact"
+  },
+  "Pikanium Z": {
+   "en": "Pikanium Z",
+   "nivel": "igual_showdown"
+  },
+  "Eevium Z": {
+   "en": "Eevium Z",
+   "nivel": "igual_showdown"
+  },
+  "Snorlium Z": {
+   "en": "Snorlium Z",
+   "nivel": "igual_showdown"
+  },
+  "Mewnium Z": {
+   "en": "Mewnium Z",
+   "nivel": "igual_showdown"
+  },
+  "Decidium Z": {
+   "en": "Decidium Z",
+   "nivel": "igual_showdown"
+  },
+  "Incinium Z": {
+   "en": "Incinium Z",
+   "nivel": "igual_showdown"
+  },
+  "Primarium Z": {
+   "en": "Primarium Z",
+   "nivel": "igual_showdown"
+  },
+  "Lycanium Z": {
+   "en": "Lycanium Z",
+   "nivel": "igual_showdown"
+  },
+  "Mimikium Z": {
+   "en": "Mimikium Z",
+   "nivel": "igual_showdown"
+  },
+  "Kommonium Z": {
+   "en": "Kommonium Z",
+   "nivel": "igual_showdown"
+  },
+  "Tapunium Z": {
+   "en": "Tapunium Z",
+   "nivel": "igual_showdown"
+  },
+  "Solganium Z": {
+   "en": "Solganium Z",
+   "nivel": "igual_showdown"
+  },
+  "Lunalium Z": {
+   "en": "Lunalium Z",
+   "nivel": "igual_showdown"
+  },
+  "Marshadium Z": {
+   "en": "Marshadium Z",
+   "nivel": "igual_showdown"
+  },
+  "Aloraichium Z": {
+   "en": "Aloraichium Z",
+   "nivel": "igual_showdown"
+  },
+  "Pikashunium Z": {
+   "en": "Pikashunium Z",
+   "nivel": "igual_showdown"
+  },
+  "Ultranecrozium Z": {
+   "en": "Ultranecrozium Z",
+   "nivel": "igual_showdown"
+  },
+  "Bolaluminosa": {
+   "en": "Light Ball",
+   "nivel": "code_rom"
+  },
+  "Palo": {
+   "en": "Leek",
+   "nivel": "code_rom"
+  },
+  "Hueso Grueso": {
+   "en": "Thick Club",
+   "nivel": "code_rom"
+  },
+  "Puño Suerte": {
+   "en": "Lucky Punch",
+   "nivel": "code_rom"
+  },
+  "P.Metálico": {
+   "en": "Metal Powder",
+   "nivel": "code_rom"
+  },
+  "Polvo Veloz": {
+   "en": "Quick Powder",
+   "nivel": "code_rom"
+  },
+  "Escama Mar.": {
+   "en": "Deep Sea Scale",
+   "nivel": "code_rom"
+  },
+  "Diente Mar.": {
+   "en": "Deep Sea Tooth",
+   "nivel": "code_rom"
+  },
+  "Rocío Bondad": {
+   "en": "Soul Dew",
+   "nivel": "code_rom"
+  },
+  "Griseosfera": {
+   "en": "Griseous Orb",
+   "nivel": "code_rom"
+  },
+  "Inc.Mar": {
+   "en": "Sea Incense",
+   "nivel": "es_oficial_abbrev"
+  },
+  "Inc.Suave": {
+   "en": "Lax Incense",
+   "nivel": "es_oficial_abbrev"
+  },
+  "Inc.Raro": {
+   "en": "Odd Incense",
+   "nivel": "es_oficial_abbrev"
+  },
+  "Inc.Roca": {
+   "en": "Rock Incense",
+   "nivel": "es_oficial_abbrev"
+  },
+  "Vestidura": {
+   "en": "Macho Brace",
+   "nivel": "code_rom"
+  },
+  "Carbón": {
+   "en": "Charcoal",
+   "nivel": "es_oficial_exact"
+  },
+  "Agua Mística": {
+   "en": "Mystic Water",
+   "nivel": "es_oficial_exact"
+  },
+  "Imán": {
+   "en": "Magnet",
+   "nivel": "es_oficial_exact"
+  },
+  "Sem.Milagro": {
+   "en": "Miracle Seed",
+   "nivel": "es_oficial_abbrev"
+  },
+  "Cint.Negro": {
+   "en": "Black Belt",
+   "nivel": "es_oficial_abbrev"
+  },
+  "Flecha Ven.": {
+   "en": "Poison Barb",
+   "nivel": "es_oficial_abbrev"
+  },
+  "Arena Fina": {
+   "en": "Soft Sand",
+   "nivel": "es_oficial_exact"
+  },
+  "Pico Afilado": {
+   "en": "Sharp Beak",
+   "nivel": "es_oficial_exact"
+  },
+  "Cuchara Tor.": {
+   "en": "Twisted Spoon",
+   "nivel": "es_oficial_abbrev"
+  },
+  "Polvo Plata": {
+   "en": "Silver Powder",
+   "nivel": "es_oficial_exact"
+  },
+  "Piedra Dura": {
+   "en": "Hard Stone",
+   "nivel": "es_oficial_exact"
+  },
+  "Hechizo": {
+   "en": "Spell Tag",
+   "nivel": "es_oficial_exact"
+  },
+  "Gafas de Sol": {
+   "en": "Black Glasses",
+   "nivel": "es_oficial_exact"
+  },
+  "Rev. metálico": {
+   "en": "Metal Coat",
+   "nivel": "es_oficial_abbrev"
+  },
+  "Cinta Elegida": {
+   "en": "Choice Band",
+   "nivel": "code_rom"
+  },
+  "Gaf.Elegidas": {
+   "en": "Choice Specs",
+   "nivel": "code_rom"
+  },
+  "Pañ.Elegido": {
+   "en": "Choice Scarf",
+   "nivel": "code_rom"
+  },
+  "Llamasfera": {
+   "en": "Flame Orb",
+   "nivel": "code_rom"
+  },
+  "Toxisfera": {
+   "en": "Toxic Orb",
+   "nivel": "code_rom"
+  },
+  "Roca Lluvia": {
+   "en": "Damp Rock",
+   "nivel": "code_rom"
+  },
+  "Roca Calor": {
+   "en": "Heat Rock",
+   "nivel": "code_rom"
+  },
+  "Roca Suave": {
+   "en": "Smooth Rock",
+   "nivel": "code_rom"
+  },
+  "Roca Helada": {
+   "en": "Icy Rock",
+   "nivel": "code_rom"
+  },
+  "Sem.Electro": {
+   "en": "Electric Seed",
+   "nivel": "es_oficial_abbrev"
+  },
+  "Sem.Psique": {
+   "en": "Psychic Seed",
+   "nivel": "es_oficial_abbrev"
+  },
+  "Sem.Bruma": {
+   "en": "Misty Seed",
+   "nivel": "es_oficial_abbrev"
+  },
+  "Sem.Hierba": {
+   "en": "Grassy Seed",
+   "nivel": "es_oficial_abbrev"
+  },
+  "Tubérculo": {
+   "en": "Absorb Bulb",
+   "nivel": "code_rom"
+  },
+  "Pila": {
+   "en": "Cell Battery",
+   "nivel": "code_rom"
+  },
+  "Musgo Brill": {
+   "en": "Luminous Moss",
+   "nivel": "code_rom"
+  },
+  "Bola de Nieve": {
+   "en": "Snowball",
+   "nivel": "code_rom"
+  },
+  "Hierba Blanca": {
+   "en": "White Herb",
+   "nivel": "code_rom"
+  },
+  "Garra Rápida": {
+   "en": "Quick Claw",
+   "nivel": "code_rom"
+  },
+  "Hierba Mental": {
+   "en": "Mental Herb",
+   "nivel": "code_rom"
+  },
+  "Roca del Rey": {
+   "en": "King's Rock",
+   "nivel": "es_oficial_exact"
+  },
+  "Cinta Focus": {
+   "en": "Focus Band",
+   "nivel": "code_rom"
+  },
+  "Periscopio": {
+   "en": "Scope Lens",
+   "nivel": "code_rom"
+  },
+  "Restos": {
+   "en": "Leftovers",
+   "nivel": "code_rom"
+  },
+  "Camp.Concha": {
+   "en": "Shell Bell",
+   "nivel": "code_rom"
+  },
+  "Lupa": {
+   "en": "Wide Lens",
+   "nivel": "code_rom"
+  },
+  "Cinta Fuerte": {
+   "en": "Muscle Band",
+   "nivel": "code_rom"
+  },
+  "G.Especiales": {
+   "en": "Wise Glasses",
+   "nivel": "code_rom"
+  },
+  "Cinta Xperto": {
+   "en": "Expert Belt",
+   "nivel": "code_rom"
+  },
+  "Refleluz": {
+   "en": "Light Clay",
+   "nivel": "code_rom"
+  },
+  "Vidasfera": {
+   "en": "Life Orb",
+   "nivel": "code_rom"
+  },
+  "Hierba Única": {
+   "en": "Power Herb",
+   "nivel": "code_rom"
+  },
+  "Banda Focus": {
+   "en": "Focus Sash",
+   "nivel": "code_rom"
+  },
+  "Telescopio": {
+   "en": "Zoom Lens",
+   "nivel": "code_rom"
+  },
+  "Metrónomo": {
+   "en": "Metronome",
+   "nivel": "code_rom"
+  },
+  "Bola férrea": {
+   "en": "Iron Ball",
+   "nivel": "code_rom"
+  },
+  "Cola plúmbea": {
+   "en": "Lagging Tail",
+   "nivel": "code_rom"
+  },
+  "Lodo Negro": {
+   "en": "Black Sludge",
+   "nivel": "code_rom"
+  },
+  "Garra Garfio": {
+   "en": "Grip Claw",
+   "nivel": "code_rom"
+  },
+  "Raíz Grande": {
+   "en": "Big Root",
+   "nivel": "code_rom"
+  },
+  "Garra Afilada": {
+   "en": "Razor Claw",
+   "nivel": "es_oficial_exact"
+  },
+  "Colm.Agudo": {
+   "en": "Razor Fang",
+   "nivel": "es_oficial_abbrev"
+  },
+  "Min.Evolutivo": {
+   "en": "Eviolite",
+   "nivel": "code_rom"
+  },
+  "Piedra Pómez": {
+   "en": "Float Stone",
+   "nivel": "code_rom"
+  },
+  "Casco Dentado": {
+   "en": "Rocky Helmet",
+   "nivel": "code_rom"
+  },
+  "Globo Helio": {
+   "en": "Air Balloon",
+   "nivel": "code_rom"
+  },
+  "Tarjeta Roja": {
+   "en": "Red Card",
+   "nivel": "code_rom"
+  },
+  "Blanco": {
+   "en": "Ring Target",
+   "nivel": "code_rom"
+  },
+  "Banda Atadura": {
+   "en": "Binding Band",
+   "nivel": "code_rom"
+  },
+  "Botón Escape": {
+   "en": "Eject Button",
+   "nivel": "code_rom"
+  },
+  "Seg.Debilidad": {
+   "en": "Weakness Policy",
+   "nivel": "code_rom"
+  },
+  "Chal.Asalto": {
+   "en": "Assault Vest",
+   "nivel": "code_rom"
+  },
+  "G.Protectoras": {
+   "en": "Safety Goggles",
+   "nivel": "code_rom"
+  },
+  "Nerviosfera": {
+   "en": "Adrenaline Orb",
+   "nivel": "code_rom"
+  },
+  "Cubresuelos": {
+   "en": "Terrain Extender",
+   "nivel": "code_rom"
+  },
+  "Paracontacto": {
+   "en": "Protective Pads",
+   "nivel": "code_rom"
+  },
+  "Spray Bucal": {
+   "en": "Throat Spray",
+   "nivel": "code_rom"
+  },
+  "Moch.Escape": {
+   "en": "Eject Pack",
+   "nivel": "code_rom"
+  },
+  "Botas Gruesas": {
+   "en": "Heavy-Duty Boots",
+   "nivel": "code_rom"
+  },
+  "Seguro Fallo": {
+   "en": "Blunder Policy",
+   "nivel": "code_rom"
+  },
+  "Servicio Raro": {
+   "en": "Room Service",
+   "nivel": "code_rom"
+  },
+  "Par.Multiuso": {
+   "en": "Utility Umbrella",
+   "nivel": "code_rom"
+  },
+  "Baya Zreza": {
+   "en": "Cheri Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Atania": {
+   "en": "Chesto Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Meloc": {
+   "en": "Pecha Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Safre": {
+   "en": "Rawst Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Perasi": {
+   "en": "Aspear Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Zanama": {
+   "en": "Leppa Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Aranja": {
+   "en": "Oran Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Caquic": {
+   "en": "Persim Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Ziuela": {
+   "en": "Lum Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Zidra": {
+   "en": "Sitrus Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Higog": {
+   "en": "Figy Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Wiki": {
+   "en": "Wiki Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Ango": {
+   "en": "Mago Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Guaya": {
+   "en": "Aguav Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Pabaya": {
+   "en": "Iapapa Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Chilan": {
+   "en": "Chilan Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Caoca": {
+   "en": "Occa Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Pasio": {
+   "en": "Passho Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Gualot": {
+   "en": "Wacan Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Tamar": {
+   "en": "Rindo Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Rimoya": {
+   "en": "Yache Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Pomaro": {
+   "en": "Chople Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Kebia": {
+   "en": "Kebia Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Acardo": {
+   "en": "Shuca Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Payapa": {
+   "en": "Payapa Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Yecana": {
+   "en": "Tanga Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Alcho": {
+   "en": "Charti Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Drasi": {
+   "en": "Kasib Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Anjiro": {
+   "en": "Haban Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Dillo": {
+   "en": "Colbur Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Baribá": {
+   "en": "Babiri Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Lichi": {
+   "en": "Liechi Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Gonlan": {
+   "en": "Ganlon Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Aslac": {
+   "en": "Salac Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Yapati": {
+   "en": "Petaya Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Aricoc": {
+   "en": "Apicot Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Zonlan": {
+   "en": "Lansat Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Arabol": {
+   "en": "Starf Berry",
+   "nivel": "es_oficial_exact"
+  },
+  "Baya Enigma": {
+   "en": "Enigma Berry",
+   "nivel": "code_rom"
+  },
+  "Baya Lagro": {
+   "en": "Micle Berry",
+   "nivel": "code_rom"
+  },
+  "Baya Chiri": {
+   "en": "Custap Berry",
+   "nivel": "code_rom"
+  },
+  "Baya Jaboca": {
+   "en": "Jaboca Berry",
+   "nivel": "code_rom"
+  },
+  "Baya Biglia": {
+   "en": "Kee Berry",
+   "nivel": "code_rom"
+  },
+  "Baya Maranga": {
+   "en": "Maranga Berry",
+   "nivel": "code_rom"
+  },
+  "Escudo Habilidad": {
+   "en": "Ability Shield",
+   "nivel": "code_rom"
+  },
+  "Guantes Boxeo": {
+   "en": "Punching Glove",
+   "nivel": "code_rom"
+  },
+  "Capa Furtiva": {
+   "en": "Covert Cloak",
+   "nivel": "code_rom"
+  },
+  "Dado Trucado": {
+   "en": "Loaded Dice",
+   "nivel": "code_rom"
+  },
+  "En.Potenciadora": {
+   "en": "Booster Energy",
+   "nivel": "code_rom"
+  },
+  "Mineral Negro": {
+   "en": "Black Augurite",
+   "nivel": "es_oficial_exact"
+  },
+  "Metal Compuesto": {
+   "en": "Metal Alloy",
+   "nivel": "es_oficial_exact"
+  },
+  "Clefablita": {
+   "en": "Clefablite",
+   "nivel": "es_oficial_exact"
+  },
+  "Victreebelita": {
+   "en": "Victreebelite",
+   "nivel": "es_oficial_exact"
+  },
+  "Dragonitita": {
+   "en": "Dragoninite",
+   "nivel": "es_oficial_exact"
+  },
+  "Meganiumita": {
+   "en": "Meganiumite",
+   "nivel": "es_oficial_exact"
+  },
+  "Feraligatrita": {
+   "en": "Feraligite",
+   "nivel": "es_oficial_exact"
+  },
+  "Skarmorita": {
+   "en": "Skarmorite",
+   "nivel": "es_oficial_exact"
+  },
+  "Froslassita": {
+   "en": "Froslassite",
+   "nivel": "es_oficial_exact"
+  },
+  "Emboarita": {
+   "en": "Emboarite",
+   "nivel": "es_oficial_exact"
+  },
+  "Excadrillita": {
+   "en": "Excadrite",
+   "nivel": "es_oficial_exact"
+  },
+  "Scolipedita": {
+   "en": "Scolipite",
+   "nivel": "es_oficial_exact"
+  },
+  "Scraftita": {
+   "en": "Scraftinite",
+   "nivel": "es_oficial_exact"
+  },
+  "Eelektrossita": {
+   "en": "Eelektrossite",
+   "nivel": "es_oficial_exact"
+  },
+  "Chandelurita": {
+   "en": "Chandelurite",
+   "nivel": "es_oficial_exact"
+  },
+  "Chesnaughtita": {
+   "en": "Chesnaughtite",
+   "nivel": "es_oficial_exact"
+  },
+  "Delphoxita": {
+   "en": "Delphoxite",
+   "nivel": "es_oficial_exact"
+  },
+  "Greninjanita": {
+   "en": "Greninjite",
+   "nivel": "es_oficial_exact"
+  },
+  "Pyroarita": {
+   "en": "Pyroarite",
+   "nivel": "es_oficial_exact"
+  },
+  "Floettita": {
+   "en": "Floettite",
+   "nivel": "es_oficial_exact"
+  },
+  "Malamarita": {
+   "en": "Malamarite",
+   "nivel": "es_oficial_exact"
+  },
+  "Barbaraclita": {
+   "en": "Barbaracite",
+   "nivel": "es_oficial_exact"
+  },
+  "Dragalgita": {
+   "en": "Dragalgite",
+   "nivel": "es_oficial_exact"
+  },
+  "Hawluchanita": {
+   "en": "Hawluchanite",
+   "nivel": "es_oficial_exact"
+  },
+  "Zygardita": {
+   "en": "Zygardite",
+   "nivel": "es_oficial_exact"
+  },
+  "Drampanita": {
+   "en": "Drampanite",
+   "nivel": "es_oficial_exact"
+  },
+  "Falinksita": {
+   "en": "Falinksite",
+   "nivel": "es_oficial_exact"
+  },
+  "Heatranita": {
+   "en": "Heatranite",
+   "nivel": "es_oficial_exact"
+  },
+  "Darkrainita": {
+   "en": "Darkranite",
+   "nivel": "es_oficial_exact"
+  },
+  "Zeraoranita": {
+   "en": "Zeraorite",
+   "nivel": "es_oficial_exact"
+  },
+  "Raichunita X": {
+   "en": "Raichunite X",
+   "nivel": "es_oficial_exact"
+  },
+  "Raichunita Y": {
+   "en": "Raichunite Y",
+   "nivel": "es_oficial_exact"
+  },
+  "Chimechita": {
+   "en": "Chimechite",
+   "nivel": "es_oficial_exact"
+  },
+  "Absolita Z": {
+   "en": "Absolite Z",
+   "nivel": "es_oficial_exact"
+  },
+  "Staraptorita": {
+   "en": "Staraptite",
+   "nivel": "es_oficial_exact"
+  },
+  "Garchompita Z": {
+   "en": "Garchompite Z",
+   "nivel": "es_oficial_exact"
+  },
+  "Lucarita Z": {
+   "en": "Lucarionite Z",
+   "nivel": "es_oficial_exact"
+  },
+  "Golurkita": {
+   "en": "Golurkite",
+   "nivel": "es_oficial_exact"
+  },
+  "Meowsticita": {
+   "en": "Meowsticite",
+   "nivel": "es_oficial_exact"
+  },
+  "Crabominablita": {
+   "en": "Crabominite",
+   "nivel": "es_oficial_exact"
+  },
+  "Golisopodita": {
+   "en": "Golisopite",
+   "nivel": "es_oficial_exact"
+  },
+  "Magearnita": {
+   "en": "Magearnite",
+   "nivel": "es_oficial_exact"
+  },
+  "Scovillainita": {
+   "en": "Scovillainite",
+   "nivel": "es_oficial_exact"
+  },
+  "Baxcaliburita": {
+   "en": "Baxcalibrite",
+   "nivel": "es_oficial_exact"
+  },
+  "Tatsugirita": {
+   "en": "Tatsugirinite",
+   "nivel": "es_oficial_exact"
+  },
+  "Glimmoranita": {
+   "en": "Glimmoranite",
+   "nivel": "es_oficial_exact"
+  }
+ },
+ "species": {
+  "Bulbasaur": {
+   "en": "Bulbasaur",
+   "nivel": "exacto"
+  },
+  "Ivysaur": {
+   "en": "Ivysaur",
+   "nivel": "exacto"
+  },
+  "Venusaur": {
+   "en": "Venusaur",
+   "nivel": "exacto"
+  },
+  "Charmander": {
+   "en": "Charmander",
+   "nivel": "exacto"
+  },
+  "Charmeleon": {
+   "en": "Charmeleon",
+   "nivel": "exacto"
+  },
+  "Charizard": {
+   "en": "Charizard",
+   "nivel": "exacto"
+  },
+  "Squirtle": {
+   "en": "Squirtle",
+   "nivel": "exacto"
+  },
+  "Wartortle": {
+   "en": "Wartortle",
+   "nivel": "exacto"
+  },
+  "Blastoise": {
+   "en": "Blastoise",
+   "nivel": "exacto"
+  },
+  "Caterpie": {
+   "en": "Caterpie",
+   "nivel": "exacto"
+  },
+  "Metapod": {
+   "en": "Metapod",
+   "nivel": "exacto"
+  },
+  "Butterfree": {
+   "en": "Butterfree",
+   "nivel": "exacto"
+  },
+  "Weedle": {
+   "en": "Weedle",
+   "nivel": "exacto"
+  },
+  "Kakuna": {
+   "en": "Kakuna",
+   "nivel": "exacto"
+  },
+  "Beedrill": {
+   "en": "Beedrill",
+   "nivel": "exacto"
+  },
+  "Pidgey": {
+   "en": "Pidgey",
+   "nivel": "exacto"
+  },
+  "Pidgeotto": {
+   "en": "Pidgeotto",
+   "nivel": "exacto"
+  },
+  "Pidgeot": {
+   "en": "Pidgeot",
+   "nivel": "exacto"
+  },
+  "Rattata": {
+   "en": "Rattata",
+   "nivel": "exacto"
+  },
+  "Raticate": {
+   "en": "Raticate",
+   "nivel": "exacto"
+  },
+  "Spearow": {
+   "en": "Spearow",
+   "nivel": "exacto"
+  },
+  "Fearow": {
+   "en": "Fearow",
+   "nivel": "exacto"
+  },
+  "Ekans": {
+   "en": "Ekans",
+   "nivel": "exacto"
+  },
+  "Arbok": {
+   "en": "Arbok",
+   "nivel": "exacto"
+  },
+  "Pikachu": {
+   "en": "Pikachu",
+   "nivel": "exacto"
+  },
+  "Raichu": {
+   "en": "Raichu",
+   "nivel": "exacto"
+  },
+  "Sandshrew": {
+   "en": "Sandshrew",
+   "nivel": "exacto"
+  },
+  "Sandslash": {
+   "en": "Sandslash",
+   "nivel": "exacto"
+  },
+  "Nidoran♀": {
+   "en": "Nidoran-F",
+   "nivel": "exacto"
+  },
+  "Nidorina": {
+   "en": "Nidorina",
+   "nivel": "exacto"
+  },
+  "Nidoqueen": {
+   "en": "Nidoqueen",
+   "nivel": "exacto"
+  },
+  "Nidoran♂": {
+   "en": "Nidoran-M",
+   "nivel": "exacto"
+  },
+  "Nidorino": {
+   "en": "Nidorino",
+   "nivel": "exacto"
+  },
+  "Nidoking": {
+   "en": "Nidoking",
+   "nivel": "exacto"
+  },
+  "Clefairy": {
+   "en": "Clefairy",
+   "nivel": "exacto"
+  },
+  "Clefable": {
+   "en": "Clefable",
+   "nivel": "exacto"
+  },
+  "Vulpix": {
+   "en": "Vulpix",
+   "nivel": "exacto"
+  },
+  "Ninetales": {
+   "en": "Ninetales",
+   "nivel": "exacto"
+  },
+  "Jigglypuff": {
+   "en": "Jigglypuff",
+   "nivel": "exacto"
+  },
+  "Wigglytuff": {
+   "en": "Wigglytuff",
+   "nivel": "exacto"
+  },
+  "Zubat": {
+   "en": "Zubat",
+   "nivel": "exacto"
+  },
+  "Golbat": {
+   "en": "Golbat",
+   "nivel": "exacto"
+  },
+  "Oddish": {
+   "en": "Oddish",
+   "nivel": "exacto"
+  },
+  "Gloom": {
+   "en": "Gloom",
+   "nivel": "exacto"
+  },
+  "Vileplume": {
+   "en": "Vileplume",
+   "nivel": "exacto"
+  },
+  "Paras": {
+   "en": "Paras",
+   "nivel": "exacto"
+  },
+  "Parasect": {
+   "en": "Parasect",
+   "nivel": "exacto"
+  },
+  "Venonat": {
+   "en": "Venonat",
+   "nivel": "exacto"
+  },
+  "Venomoth": {
+   "en": "Venomoth",
+   "nivel": "exacto"
+  },
+  "Diglett": {
+   "en": "Diglett",
+   "nivel": "exacto"
+  },
+  "Dugtrio": {
+   "en": "Dugtrio",
+   "nivel": "exacto"
+  },
+  "Meowth": {
+   "en": "Meowth",
+   "nivel": "exacto"
+  },
+  "Persian": {
+   "en": "Persian",
+   "nivel": "exacto"
+  },
+  "Psyduck": {
+   "en": "Psyduck",
+   "nivel": "exacto"
+  },
+  "Golduck": {
+   "en": "Golduck",
+   "nivel": "exacto"
+  },
+  "Mankey": {
+   "en": "Mankey",
+   "nivel": "exacto"
+  },
+  "Primeape": {
+   "en": "Primeape",
+   "nivel": "exacto"
+  },
+  "Growlithe": {
+   "en": "Growlithe",
+   "nivel": "exacto"
+  },
+  "Arcanine": {
+   "en": "Arcanine",
+   "nivel": "exacto"
+  },
+  "Poliwag": {
+   "en": "Poliwag",
+   "nivel": "exacto"
+  },
+  "Poliwhirl": {
+   "en": "Poliwhirl",
+   "nivel": "exacto"
+  },
+  "Poliwrath": {
+   "en": "Poliwrath",
+   "nivel": "exacto"
+  },
+  "Abra": {
+   "en": "Abra",
+   "nivel": "exacto"
+  },
+  "Kadabra": {
+   "en": "Kadabra",
+   "nivel": "exacto"
+  },
+  "Alakazam": {
+   "en": "Alakazam",
+   "nivel": "exacto"
+  },
+  "Machop": {
+   "en": "Machop",
+   "nivel": "exacto"
+  },
+  "Machoke": {
+   "en": "Machoke",
+   "nivel": "exacto"
+  },
+  "Machamp": {
+   "en": "Machamp",
+   "nivel": "exacto"
+  },
+  "Bellsprout": {
+   "en": "Bellsprout",
+   "nivel": "exacto"
+  },
+  "Weepinbell": {
+   "en": "Weepinbell",
+   "nivel": "exacto"
+  },
+  "Victreebel": {
+   "en": "Victreebel",
+   "nivel": "exacto"
+  },
+  "Tentacool": {
+   "en": "Tentacool",
+   "nivel": "exacto"
+  },
+  "Tentacruel": {
+   "en": "Tentacruel",
+   "nivel": "exacto"
+  },
+  "Geodude": {
+   "en": "Geodude",
+   "nivel": "exacto"
+  },
+  "Graveler": {
+   "en": "Graveler",
+   "nivel": "exacto"
+  },
+  "Golem": {
+   "en": "Golem",
+   "nivel": "exacto"
+  },
+  "Ponyta": {
+   "en": "Ponyta",
+   "nivel": "exacto"
+  },
+  "Rapidash": {
+   "en": "Rapidash",
+   "nivel": "exacto"
+  },
+  "Slowpoke": {
+   "en": "Slowpoke",
+   "nivel": "exacto"
+  },
+  "Slowbro": {
+   "en": "Slowbro",
+   "nivel": "exacto"
+  },
+  "Magnemite": {
+   "en": "Magnemite",
+   "nivel": "exacto"
+  },
+  "Magneton": {
+   "en": "Magneton",
+   "nivel": "exacto"
+  },
+  "Farfetch'd": {
+   "en": "Farfetch’d",
+   "nivel": "exacto"
+  },
+  "Doduo": {
+   "en": "Doduo",
+   "nivel": "exacto"
+  },
+  "Dodrio": {
+   "en": "Dodrio",
+   "nivel": "exacto"
+  },
+  "Seel": {
+   "en": "Seel",
+   "nivel": "exacto"
+  },
+  "Dewgong": {
+   "en": "Dewgong",
+   "nivel": "exacto"
+  },
+  "Grimer": {
+   "en": "Grimer",
+   "nivel": "exacto"
+  },
+  "Muk": {
+   "en": "Muk",
+   "nivel": "exacto"
+  },
+  "Shellder": {
+   "en": "Shellder",
+   "nivel": "exacto"
+  },
+  "Cloyster": {
+   "en": "Cloyster",
+   "nivel": "exacto"
+  },
+  "Gastly": {
+   "en": "Gastly",
+   "nivel": "exacto"
+  },
+  "Haunter": {
+   "en": "Haunter",
+   "nivel": "exacto"
+  },
+  "Gengar": {
+   "en": "Gengar",
+   "nivel": "exacto"
+  },
+  "Onix": {
+   "en": "Onix",
+   "nivel": "exacto"
+  },
+  "Drowzee": {
+   "en": "Drowzee",
+   "nivel": "exacto"
+  },
+  "Hypno": {
+   "en": "Hypno",
+   "nivel": "exacto"
+  },
+  "Krabby": {
+   "en": "Krabby",
+   "nivel": "exacto"
+  },
+  "Kingler": {
+   "en": "Kingler",
+   "nivel": "exacto"
+  },
+  "Voltorb": {
+   "en": "Voltorb",
+   "nivel": "exacto"
+  },
+  "Electrode": {
+   "en": "Electrode",
+   "nivel": "exacto"
+  },
+  "Exeggcute": {
+   "en": "Exeggcute",
+   "nivel": "exacto"
+  },
+  "Exeggutor": {
+   "en": "Exeggutor",
+   "nivel": "exacto"
+  },
+  "Cubone": {
+   "en": "Cubone",
+   "nivel": "exacto"
+  },
+  "Marowak": {
+   "en": "Marowak",
+   "nivel": "exacto"
+  },
+  "Hitmonlee": {
+   "en": "Hitmonlee",
+   "nivel": "exacto"
+  },
+  "Hitmonchan": {
+   "en": "Hitmonchan",
+   "nivel": "exacto"
+  },
+  "Lickitung": {
+   "en": "Lickitung",
+   "nivel": "exacto"
+  },
+  "Koffing": {
+   "en": "Koffing",
+   "nivel": "exacto"
+  },
+  "Weezing": {
+   "en": "Weezing",
+   "nivel": "exacto"
+  },
+  "Rhyhorn": {
+   "en": "Rhyhorn",
+   "nivel": "exacto"
+  },
+  "Rhydon": {
+   "en": "Rhydon",
+   "nivel": "exacto"
+  },
+  "Chansey": {
+   "en": "Chansey",
+   "nivel": "exacto"
+  },
+  "Tangela": {
+   "en": "Tangela",
+   "nivel": "exacto"
+  },
+  "Kangaskhan": {
+   "en": "Kangaskhan",
+   "nivel": "exacto"
+  },
+  "Horsea": {
+   "en": "Horsea",
+   "nivel": "exacto"
+  },
+  "Seadra": {
+   "en": "Seadra",
+   "nivel": "exacto"
+  },
+  "Goldeen": {
+   "en": "Goldeen",
+   "nivel": "exacto"
+  },
+  "Seaking": {
+   "en": "Seaking",
+   "nivel": "exacto"
+  },
+  "Staryu": {
+   "en": "Staryu",
+   "nivel": "exacto"
+  },
+  "Starmie": {
+   "en": "Starmie",
+   "nivel": "exacto"
+  },
+  "Mr. Mime": {
+   "en": "Mr. Mime",
+   "nivel": "exacto"
+  },
+  "Scyther": {
+   "en": "Scyther",
+   "nivel": "exacto"
+  },
+  "Jynx": {
+   "en": "Jynx",
+   "nivel": "exacto"
+  },
+  "Electabuzz": {
+   "en": "Electabuzz",
+   "nivel": "exacto"
+  },
+  "Magmar": {
+   "en": "Magmar",
+   "nivel": "exacto"
+  },
+  "Pinsir": {
+   "en": "Pinsir",
+   "nivel": "exacto"
+  },
+  "Tauros": {
+   "en": "Tauros",
+   "nivel": "exacto"
+  },
+  "Magikarp": {
+   "en": "Magikarp",
+   "nivel": "exacto"
+  },
+  "Gyarados": {
+   "en": "Gyarados",
+   "nivel": "exacto"
+  },
+  "Lapras": {
+   "en": "Lapras",
+   "nivel": "exacto"
+  },
+  "Ditto": {
+   "en": "Ditto",
+   "nivel": "exacto"
+  },
+  "Eevee": {
+   "en": "Eevee",
+   "nivel": "exacto"
+  },
+  "Vaporeon": {
+   "en": "Vaporeon",
+   "nivel": "exacto"
+  },
+  "Jolteon": {
+   "en": "Jolteon",
+   "nivel": "exacto"
+  },
+  "Flareon": {
+   "en": "Flareon",
+   "nivel": "exacto"
+  },
+  "Porygon": {
+   "en": "Porygon",
+   "nivel": "exacto"
+  },
+  "Omanyte": {
+   "en": "Omanyte",
+   "nivel": "exacto"
+  },
+  "Omastar": {
+   "en": "Omastar",
+   "nivel": "exacto"
+  },
+  "Kabuto": {
+   "en": "Kabuto",
+   "nivel": "exacto"
+  },
+  "Kabutops": {
+   "en": "Kabutops",
+   "nivel": "exacto"
+  },
+  "Aerodactyl": {
+   "en": "Aerodactyl",
+   "nivel": "exacto"
+  },
+  "Snorlax": {
+   "en": "Snorlax",
+   "nivel": "exacto"
+  },
+  "Articuno": {
+   "en": "Articuno",
+   "nivel": "exacto"
+  },
+  "Zapdos": {
+   "en": "Zapdos",
+   "nivel": "exacto"
+  },
+  "Moltres": {
+   "en": "Moltres",
+   "nivel": "exacto"
+  },
+  "Dratini": {
+   "en": "Dratini",
+   "nivel": "exacto"
+  },
+  "Dragonair": {
+   "en": "Dragonair",
+   "nivel": "exacto"
+  },
+  "Dragonite": {
+   "en": "Dragonite",
+   "nivel": "exacto"
+  },
+  "Mewtwo": {
+   "en": "Mewtwo",
+   "nivel": "exacto"
+  },
+  "Mew": {
+   "en": "Mew",
+   "nivel": "exacto"
+  },
+  "Chikorita": {
+   "en": "Chikorita",
+   "nivel": "exacto"
+  },
+  "Bayleef": {
+   "en": "Bayleef",
+   "nivel": "exacto"
+  },
+  "Meganium": {
+   "en": "Meganium",
+   "nivel": "exacto"
+  },
+  "Cyndaquil": {
+   "en": "Cyndaquil",
+   "nivel": "exacto"
+  },
+  "Quilava": {
+   "en": "Quilava",
+   "nivel": "exacto"
+  },
+  "Typhlosion": {
+   "en": "Typhlosion",
+   "nivel": "exacto"
+  },
+  "Totodile": {
+   "en": "Totodile",
+   "nivel": "exacto"
+  },
+  "Croconaw": {
+   "en": "Croconaw",
+   "nivel": "exacto"
+  },
+  "Feraligatr": {
+   "en": "Feraligatr",
+   "nivel": "exacto"
+  },
+  "Sentret": {
+   "en": "Sentret",
+   "nivel": "exacto"
+  },
+  "Furret": {
+   "en": "Furret",
+   "nivel": "exacto"
+  },
+  "Hoothoot": {
+   "en": "Hoothoot",
+   "nivel": "exacto"
+  },
+  "Noctowl": {
+   "en": "Noctowl",
+   "nivel": "exacto"
+  },
+  "Ledyba": {
+   "en": "Ledyba",
+   "nivel": "exacto"
+  },
+  "Ledian": {
+   "en": "Ledian",
+   "nivel": "exacto"
+  },
+  "Spinarak": {
+   "en": "Spinarak",
+   "nivel": "exacto"
+  },
+  "Ariados": {
+   "en": "Ariados",
+   "nivel": "exacto"
+  },
+  "Crobat": {
+   "en": "Crobat",
+   "nivel": "exacto"
+  },
+  "Chinchou": {
+   "en": "Chinchou",
+   "nivel": "exacto"
+  },
+  "Lanturn": {
+   "en": "Lanturn",
+   "nivel": "exacto"
+  },
+  "Pichu": {
+   "en": "Pichu",
+   "nivel": "exacto"
+  },
+  "Cleffa": {
+   "en": "Cleffa",
+   "nivel": "exacto"
+  },
+  "Igglybuff": {
+   "en": "Igglybuff",
+   "nivel": "exacto"
+  },
+  "Togepi": {
+   "en": "Togepi",
+   "nivel": "exacto"
+  },
+  "Togetic": {
+   "en": "Togetic",
+   "nivel": "exacto"
+  },
+  "Natu": {
+   "en": "Natu",
+   "nivel": "exacto"
+  },
+  "Xatu": {
+   "en": "Xatu",
+   "nivel": "exacto"
+  },
+  "Mareep": {
+   "en": "Mareep",
+   "nivel": "exacto"
+  },
+  "Flaaffy": {
+   "en": "Flaaffy",
+   "nivel": "exacto"
+  },
+  "Ampharos": {
+   "en": "Ampharos",
+   "nivel": "exacto"
+  },
+  "Bellossom": {
+   "en": "Bellossom",
+   "nivel": "exacto"
+  },
+  "Marill": {
+   "en": "Marill",
+   "nivel": "exacto"
+  },
+  "Azumarill": {
+   "en": "Azumarill",
+   "nivel": "exacto"
+  },
+  "Sudowoodo": {
+   "en": "Sudowoodo",
+   "nivel": "exacto"
+  },
+  "Politoed": {
+   "en": "Politoed",
+   "nivel": "exacto"
+  },
+  "Hoppip": {
+   "en": "Hoppip",
+   "nivel": "exacto"
+  },
+  "Skiploom": {
+   "en": "Skiploom",
+   "nivel": "exacto"
+  },
+  "Jumpluff": {
+   "en": "Jumpluff",
+   "nivel": "exacto"
+  },
+  "Aipom": {
+   "en": "Aipom",
+   "nivel": "exacto"
+  },
+  "Sunkern": {
+   "en": "Sunkern",
+   "nivel": "exacto"
+  },
+  "Sunflora": {
+   "en": "Sunflora",
+   "nivel": "exacto"
+  },
+  "Yanma": {
+   "en": "Yanma",
+   "nivel": "exacto"
+  },
+  "Wooper": {
+   "en": "Wooper",
+   "nivel": "exacto"
+  },
+  "Quagsire": {
+   "en": "Quagsire",
+   "nivel": "exacto"
+  },
+  "Espeon": {
+   "en": "Espeon",
+   "nivel": "exacto"
+  },
+  "Umbreon": {
+   "en": "Umbreon",
+   "nivel": "exacto"
+  },
+  "Murkrow": {
+   "en": "Murkrow",
+   "nivel": "exacto"
+  },
+  "Slowking": {
+   "en": "Slowking",
+   "nivel": "exacto"
+  },
+  "Misdreavus": {
+   "en": "Misdreavus",
+   "nivel": "exacto"
+  },
+  "Unown": {
+   "en": "Unown",
+   "nivel": "exacto"
+  },
+  "Wobbuffet": {
+   "en": "Wobbuffet",
+   "nivel": "exacto"
+  },
+  "Girafarig": {
+   "en": "Girafarig",
+   "nivel": "exacto"
+  },
+  "Pineco": {
+   "en": "Pineco",
+   "nivel": "exacto"
+  },
+  "Forretress": {
+   "en": "Forretress",
+   "nivel": "exacto"
+  },
+  "Dunsparce": {
+   "en": "Dunsparce",
+   "nivel": "exacto"
+  },
+  "Gligar": {
+   "en": "Gligar",
+   "nivel": "exacto"
+  },
+  "Steelix": {
+   "en": "Steelix",
+   "nivel": "exacto"
+  },
+  "Snubbull": {
+   "en": "Snubbull",
+   "nivel": "exacto"
+  },
+  "Granbull": {
+   "en": "Granbull",
+   "nivel": "exacto"
+  },
+  "Qwilfish": {
+   "en": "Qwilfish",
+   "nivel": "exacto"
+  },
+  "Scizor": {
+   "en": "Scizor",
+   "nivel": "exacto"
+  },
+  "Shuckle": {
+   "en": "Shuckle",
+   "nivel": "exacto"
+  },
+  "Heracross": {
+   "en": "Heracross",
+   "nivel": "exacto"
+  },
+  "Sneasel": {
+   "en": "Sneasel",
+   "nivel": "exacto"
+  },
+  "Teddiursa": {
+   "en": "Teddiursa",
+   "nivel": "exacto"
+  },
+  "Ursaring": {
+   "en": "Ursaring",
+   "nivel": "exacto"
+  },
+  "Slugma": {
+   "en": "Slugma",
+   "nivel": "exacto"
+  },
+  "Magcargo": {
+   "en": "Magcargo",
+   "nivel": "exacto"
+  },
+  "Swinub": {
+   "en": "Swinub",
+   "nivel": "exacto"
+  },
+  "Piloswine": {
+   "en": "Piloswine",
+   "nivel": "exacto"
+  },
+  "Corsola": {
+   "en": "Corsola",
+   "nivel": "exacto"
+  },
+  "Remoraid": {
+   "en": "Remoraid",
+   "nivel": "exacto"
+  },
+  "Octillery": {
+   "en": "Octillery",
+   "nivel": "exacto"
+  },
+  "Delibird": {
+   "en": "Delibird",
+   "nivel": "exacto"
+  },
+  "Mantine": {
+   "en": "Mantine",
+   "nivel": "exacto"
+  },
+  "Skarmory": {
+   "en": "Skarmory",
+   "nivel": "exacto"
+  },
+  "Houndour": {
+   "en": "Houndour",
+   "nivel": "exacto"
+  },
+  "Houndoom": {
+   "en": "Houndoom",
+   "nivel": "exacto"
+  },
+  "Kingdra": {
+   "en": "Kingdra",
+   "nivel": "exacto"
+  },
+  "Phanpy": {
+   "en": "Phanpy",
+   "nivel": "exacto"
+  },
+  "Donphan": {
+   "en": "Donphan",
+   "nivel": "exacto"
+  },
+  "Porygon2": {
+   "en": "Porygon2",
+   "nivel": "exacto"
+  },
+  "Stantler": {
+   "en": "Stantler",
+   "nivel": "exacto"
+  },
+  "Smeargle": {
+   "en": "Smeargle",
+   "nivel": "exacto"
+  },
+  "Tyrogue": {
+   "en": "Tyrogue",
+   "nivel": "exacto"
+  },
+  "Hitmontop": {
+   "en": "Hitmontop",
+   "nivel": "exacto"
+  },
+  "Smoochum": {
+   "en": "Smoochum",
+   "nivel": "exacto"
+  },
+  "Elekid": {
+   "en": "Elekid",
+   "nivel": "exacto"
+  },
+  "Magby": {
+   "en": "Magby",
+   "nivel": "exacto"
+  },
+  "Miltank": {
+   "en": "Miltank",
+   "nivel": "exacto"
+  },
+  "Blissey": {
+   "en": "Blissey",
+   "nivel": "exacto"
+  },
+  "Raikou": {
+   "en": "Raikou",
+   "nivel": "exacto"
+  },
+  "Entei": {
+   "en": "Entei",
+   "nivel": "exacto"
+  },
+  "Suicune": {
+   "en": "Suicune",
+   "nivel": "exacto"
+  },
+  "Larvitar": {
+   "en": "Larvitar",
+   "nivel": "exacto"
+  },
+  "Pupitar": {
+   "en": "Pupitar",
+   "nivel": "exacto"
+  },
+  "Tyranitar": {
+   "en": "Tyranitar",
+   "nivel": "exacto"
+  },
+  "Lugia": {
+   "en": "Lugia",
+   "nivel": "exacto"
+  },
+  "Ho-Oh": {
+   "en": "Ho-Oh",
+   "nivel": "exacto"
+  },
+  "Celebi": {
+   "en": "Celebi",
+   "nivel": "exacto"
+  },
+  "Treecko": {
+   "en": "Treecko",
+   "nivel": "exacto"
+  },
+  "Grovyle": {
+   "en": "Grovyle",
+   "nivel": "exacto"
+  },
+  "Sceptile": {
+   "en": "Sceptile",
+   "nivel": "exacto"
+  },
+  "Torchic": {
+   "en": "Torchic",
+   "nivel": "exacto"
+  },
+  "Combusken": {
+   "en": "Combusken",
+   "nivel": "exacto"
+  },
+  "Blaziken": {
+   "en": "Blaziken",
+   "nivel": "exacto"
+  },
+  "Mudkip": {
+   "en": "Mudkip",
+   "nivel": "exacto"
+  },
+  "Marshtomp": {
+   "en": "Marshtomp",
+   "nivel": "exacto"
+  },
+  "Swampert": {
+   "en": "Swampert",
+   "nivel": "exacto"
+  },
+  "Poochyena": {
+   "en": "Poochyena",
+   "nivel": "exacto"
+  },
+  "Mightyena": {
+   "en": "Mightyena",
+   "nivel": "exacto"
+  },
+  "Zigzagoon": {
+   "en": "Zigzagoon",
+   "nivel": "exacto"
+  },
+  "Linoone": {
+   "en": "Linoone",
+   "nivel": "exacto"
+  },
+  "Wurmple": {
+   "en": "Wurmple",
+   "nivel": "exacto"
+  },
+  "Silcoon": {
+   "en": "Silcoon",
+   "nivel": "exacto"
+  },
+  "Beautifly": {
+   "en": "Beautifly",
+   "nivel": "exacto"
+  },
+  "Cascoon": {
+   "en": "Cascoon",
+   "nivel": "exacto"
+  },
+  "Dustox": {
+   "en": "Dustox",
+   "nivel": "exacto"
+  },
+  "Lotad": {
+   "en": "Lotad",
+   "nivel": "exacto"
+  },
+  "Lombre": {
+   "en": "Lombre",
+   "nivel": "exacto"
+  },
+  "Ludicolo": {
+   "en": "Ludicolo",
+   "nivel": "exacto"
+  },
+  "Seedot": {
+   "en": "Seedot",
+   "nivel": "exacto"
+  },
+  "Nuzleaf": {
+   "en": "Nuzleaf",
+   "nivel": "exacto"
+  },
+  "Shiftry": {
+   "en": "Shiftry",
+   "nivel": "exacto"
+  },
+  "Taillow": {
+   "en": "Taillow",
+   "nivel": "exacto"
+  },
+  "Swellow": {
+   "en": "Swellow",
+   "nivel": "exacto"
+  },
+  "Wingull": {
+   "en": "Wingull",
+   "nivel": "exacto"
+  },
+  "Pelipper": {
+   "en": "Pelipper",
+   "nivel": "exacto"
+  },
+  "Ralts": {
+   "en": "Ralts",
+   "nivel": "exacto"
+  },
+  "Kirlia": {
+   "en": "Kirlia",
+   "nivel": "exacto"
+  },
+  "Gardevoir": {
+   "en": "Gardevoir",
+   "nivel": "exacto"
+  },
+  "Surskit": {
+   "en": "Surskit",
+   "nivel": "exacto"
+  },
+  "Masquerain": {
+   "en": "Masquerain",
+   "nivel": "exacto"
+  },
+  "Shroomish": {
+   "en": "Shroomish",
+   "nivel": "exacto"
+  },
+  "Breloom": {
+   "en": "Breloom",
+   "nivel": "exacto"
+  },
+  "Slakoth": {
+   "en": "Slakoth",
+   "nivel": "exacto"
+  },
+  "Vigoroth": {
+   "en": "Vigoroth",
+   "nivel": "exacto"
+  },
+  "Slaking": {
+   "en": "Slaking",
+   "nivel": "exacto"
+  },
+  "Nincada": {
+   "en": "Nincada",
+   "nivel": "exacto"
+  },
+  "Ninjask": {
+   "en": "Ninjask",
+   "nivel": "exacto"
+  },
+  "Shedinja": {
+   "en": "Shedinja",
+   "nivel": "exacto"
+  },
+  "Whismur": {
+   "en": "Whismur",
+   "nivel": "exacto"
+  },
+  "Loudred": {
+   "en": "Loudred",
+   "nivel": "exacto"
+  },
+  "Exploud": {
+   "en": "Exploud",
+   "nivel": "exacto"
+  },
+  "Makuhita": {
+   "en": "Makuhita",
+   "nivel": "exacto"
+  },
+  "Hariyama": {
+   "en": "Hariyama",
+   "nivel": "exacto"
+  },
+  "Azurill": {
+   "en": "Azurill",
+   "nivel": "exacto"
+  },
+  "Nosepass": {
+   "en": "Nosepass",
+   "nivel": "exacto"
+  },
+  "Skitty": {
+   "en": "Skitty",
+   "nivel": "exacto"
+  },
+  "Delcatty": {
+   "en": "Delcatty",
+   "nivel": "exacto"
+  },
+  "Sableye": {
+   "en": "Sableye",
+   "nivel": "exacto"
+  },
+  "Mawile": {
+   "en": "Mawile",
+   "nivel": "exacto"
+  },
+  "Aron": {
+   "en": "Aron",
+   "nivel": "exacto"
+  },
+  "Lairon": {
+   "en": "Lairon",
+   "nivel": "exacto"
+  },
+  "Aggron": {
+   "en": "Aggron",
+   "nivel": "exacto"
+  },
+  "Meditite": {
+   "en": "Meditite",
+   "nivel": "exacto"
+  },
+  "Medicham": {
+   "en": "Medicham",
+   "nivel": "exacto"
+  },
+  "Electrike": {
+   "en": "Electrike",
+   "nivel": "exacto"
+  },
+  "Manectric": {
+   "en": "Manectric",
+   "nivel": "exacto"
+  },
+  "Plusle": {
+   "en": "Plusle",
+   "nivel": "exacto"
+  },
+  "Minun": {
+   "en": "Minun",
+   "nivel": "exacto"
+  },
+  "Volbeat": {
+   "en": "Volbeat",
+   "nivel": "exacto"
+  },
+  "Illumise": {
+   "en": "Illumise",
+   "nivel": "exacto"
+  },
+  "Roselia": {
+   "en": "Roselia",
+   "nivel": "exacto"
+  },
+  "Gulpin": {
+   "en": "Gulpin",
+   "nivel": "exacto"
+  },
+  "Swalot": {
+   "en": "Swalot",
+   "nivel": "exacto"
+  },
+  "Carvanha": {
+   "en": "Carvanha",
+   "nivel": "exacto"
+  },
+  "Sharpedo": {
+   "en": "Sharpedo",
+   "nivel": "exacto"
+  },
+  "Wailmer": {
+   "en": "Wailmer",
+   "nivel": "exacto"
+  },
+  "Wailord": {
+   "en": "Wailord",
+   "nivel": "exacto"
+  },
+  "Numel": {
+   "en": "Numel",
+   "nivel": "exacto"
+  },
+  "Camerupt": {
+   "en": "Camerupt",
+   "nivel": "exacto"
+  },
+  "Torkoal": {
+   "en": "Torkoal",
+   "nivel": "exacto"
+  },
+  "Spoink": {
+   "en": "Spoink",
+   "nivel": "exacto"
+  },
+  "Grumpig": {
+   "en": "Grumpig",
+   "nivel": "exacto"
+  },
+  "Spinda": {
+   "en": "Spinda",
+   "nivel": "exacto"
+  },
+  "Trapinch": {
+   "en": "Trapinch",
+   "nivel": "exacto"
+  },
+  "Vibrava": {
+   "en": "Vibrava",
+   "nivel": "exacto"
+  },
+  "Flygon": {
+   "en": "Flygon",
+   "nivel": "exacto"
+  },
+  "Cacnea": {
+   "en": "Cacnea",
+   "nivel": "exacto"
+  },
+  "Cacturne": {
+   "en": "Cacturne",
+   "nivel": "exacto"
+  },
+  "Swablu": {
+   "en": "Swablu",
+   "nivel": "exacto"
+  },
+  "Altaria": {
+   "en": "Altaria",
+   "nivel": "exacto"
+  },
+  "Zangoose": {
+   "en": "Zangoose",
+   "nivel": "exacto"
+  },
+  "Seviper": {
+   "en": "Seviper",
+   "nivel": "exacto"
+  },
+  "Lunatone": {
+   "en": "Lunatone",
+   "nivel": "exacto"
+  },
+  "Solrock": {
+   "en": "Solrock",
+   "nivel": "exacto"
+  },
+  "Barboach": {
+   "en": "Barboach",
+   "nivel": "exacto"
+  },
+  "Whiscash": {
+   "en": "Whiscash",
+   "nivel": "exacto"
+  },
+  "Corphish": {
+   "en": "Corphish",
+   "nivel": "exacto"
+  },
+  "Crawdaunt": {
+   "en": "Crawdaunt",
+   "nivel": "exacto"
+  },
+  "Baltoy": {
+   "en": "Baltoy",
+   "nivel": "exacto"
+  },
+  "Claydol": {
+   "en": "Claydol",
+   "nivel": "exacto"
+  },
+  "Lileep": {
+   "en": "Lileep",
+   "nivel": "exacto"
+  },
+  "Cradily": {
+   "en": "Cradily",
+   "nivel": "exacto"
+  },
+  "Anorith": {
+   "en": "Anorith",
+   "nivel": "exacto"
+  },
+  "Armaldo": {
+   "en": "Armaldo",
+   "nivel": "exacto"
+  },
+  "Feebas": {
+   "en": "Feebas",
+   "nivel": "exacto"
+  },
+  "Milotic": {
+   "en": "Milotic",
+   "nivel": "exacto"
+  },
+  "Castform": {
+   "en": "Castform",
+   "nivel": "exacto"
+  },
+  "Kecleon": {
+   "en": "Kecleon",
+   "nivel": "exacto"
+  },
+  "Shuppet": {
+   "en": "Shuppet",
+   "nivel": "exacto"
+  },
+  "Banette": {
+   "en": "Banette",
+   "nivel": "exacto"
+  },
+  "Duskull": {
+   "en": "Duskull",
+   "nivel": "exacto"
+  },
+  "Dusclops": {
+   "en": "Dusclops",
+   "nivel": "exacto"
+  },
+  "Tropius": {
+   "en": "Tropius",
+   "nivel": "exacto"
+  },
+  "Chimecho": {
+   "en": "Chimecho",
+   "nivel": "exacto"
+  },
+  "Absol": {
+   "en": "Absol",
+   "nivel": "exacto"
+  },
+  "Wynaut": {
+   "en": "Wynaut",
+   "nivel": "exacto"
+  },
+  "Snorunt": {
+   "en": "Snorunt",
+   "nivel": "exacto"
+  },
+  "Glalie": {
+   "en": "Glalie",
+   "nivel": "exacto"
+  },
+  "Spheal": {
+   "en": "Spheal",
+   "nivel": "exacto"
+  },
+  "Sealeo": {
+   "en": "Sealeo",
+   "nivel": "exacto"
+  },
+  "Walrein": {
+   "en": "Walrein",
+   "nivel": "exacto"
+  },
+  "Clamperl": {
+   "en": "Clamperl",
+   "nivel": "exacto"
+  },
+  "Huntail": {
+   "en": "Huntail",
+   "nivel": "exacto"
+  },
+  "Gorebyss": {
+   "en": "Gorebyss",
+   "nivel": "exacto"
+  },
+  "Relicanth": {
+   "en": "Relicanth",
+   "nivel": "exacto"
+  },
+  "Luvdisc": {
+   "en": "Luvdisc",
+   "nivel": "exacto"
+  },
+  "Bagon": {
+   "en": "Bagon",
+   "nivel": "exacto"
+  },
+  "Shelgon": {
+   "en": "Shelgon",
+   "nivel": "exacto"
+  },
+  "Salamence": {
+   "en": "Salamence",
+   "nivel": "exacto"
+  },
+  "Beldum": {
+   "en": "Beldum",
+   "nivel": "exacto"
+  },
+  "Metang": {
+   "en": "Metang",
+   "nivel": "exacto"
+  },
+  "Metagross": {
+   "en": "Metagross",
+   "nivel": "exacto"
+  },
+  "Regirock": {
+   "en": "Regirock",
+   "nivel": "exacto"
+  },
+  "Regice": {
+   "en": "Regice",
+   "nivel": "exacto"
+  },
+  "Registeel": {
+   "en": "Registeel",
+   "nivel": "exacto"
+  },
+  "Latias": {
+   "en": "Latias",
+   "nivel": "exacto"
+  },
+  "Latios": {
+   "en": "Latios",
+   "nivel": "exacto"
+  },
+  "Kyogre": {
+   "en": "Kyogre",
+   "nivel": "exacto"
+  },
+  "Groudon": {
+   "en": "Groudon",
+   "nivel": "exacto"
+  },
+  "Rayquaza": {
+   "en": "Rayquaza",
+   "nivel": "exacto"
+  },
+  "Jirachi": {
+   "en": "Jirachi",
+   "nivel": "exacto"
+  },
+  "Deoxys": {
+   "en": "Deoxys",
+   "nivel": "exacto"
+  },
+  "Turtwig": {
+   "en": "Turtwig",
+   "nivel": "exacto"
+  },
+  "Grotle": {
+   "en": "Grotle",
+   "nivel": "exacto"
+  },
+  "Torterra": {
+   "en": "Torterra",
+   "nivel": "exacto"
+  },
+  "Chimchar": {
+   "en": "Chimchar",
+   "nivel": "exacto"
+  },
+  "Monferno": {
+   "en": "Monferno",
+   "nivel": "exacto"
+  },
+  "Infernape": {
+   "en": "Infernape",
+   "nivel": "exacto"
+  },
+  "Piplup": {
+   "en": "Piplup",
+   "nivel": "exacto"
+  },
+  "Prinplup": {
+   "en": "Prinplup",
+   "nivel": "exacto"
+  },
+  "Empoleon": {
+   "en": "Empoleon",
+   "nivel": "exacto"
+  },
+  "Starly": {
+   "en": "Starly",
+   "nivel": "exacto"
+  },
+  "Staravia": {
+   "en": "Staravia",
+   "nivel": "exacto"
+  },
+  "Staraptor": {
+   "en": "Staraptor",
+   "nivel": "exacto"
+  },
+  "Bidoof": {
+   "en": "Bidoof",
+   "nivel": "exacto"
+  },
+  "Bibarel": {
+   "en": "Bibarel",
+   "nivel": "exacto"
+  },
+  "Kricketot": {
+   "en": "Kricketot",
+   "nivel": "exacto"
+  },
+  "Kricketune": {
+   "en": "Kricketune",
+   "nivel": "exacto"
+  },
+  "Shinx": {
+   "en": "Shinx",
+   "nivel": "exacto"
+  },
+  "Luxio": {
+   "en": "Luxio",
+   "nivel": "exacto"
+  },
+  "Luxray": {
+   "en": "Luxray",
+   "nivel": "exacto"
+  },
+  "Budew": {
+   "en": "Budew",
+   "nivel": "exacto"
+  },
+  "Roserade": {
+   "en": "Roserade",
+   "nivel": "exacto"
+  },
+  "Cranidos": {
+   "en": "Cranidos",
+   "nivel": "exacto"
+  },
+  "Rampardos": {
+   "en": "Rampardos",
+   "nivel": "exacto"
+  },
+  "Shieldon": {
+   "en": "Shieldon",
+   "nivel": "exacto"
+  },
+  "Bastiodon": {
+   "en": "Bastiodon",
+   "nivel": "exacto"
+  },
+  "Burmy": {
+   "en": "Burmy",
+   "nivel": "exacto"
+  },
+  "Wormadam": {
+   "en": "Wormadam",
+   "nivel": "exacto"
+  },
+  "Mothim": {
+   "en": "Mothim",
+   "nivel": "exacto"
+  },
+  "Combee": {
+   "en": "Combee",
+   "nivel": "exacto"
+  },
+  "Vespiquen": {
+   "en": "Vespiquen",
+   "nivel": "exacto"
+  },
+  "Pachirisu": {
+   "en": "Pachirisu",
+   "nivel": "exacto"
+  },
+  "Buizel": {
+   "en": "Buizel",
+   "nivel": "exacto"
+  },
+  "Floatzel": {
+   "en": "Floatzel",
+   "nivel": "exacto"
+  },
+  "Cherubi": {
+   "en": "Cherubi",
+   "nivel": "exacto"
+  },
+  "Cherrim": {
+   "en": "Cherrim",
+   "nivel": "exacto"
+  },
+  "Shellos": {
+   "en": "Shellos",
+   "nivel": "exacto"
+  },
+  "Gastrodon": {
+   "en": "Gastrodon",
+   "nivel": "exacto"
+  },
+  "Ambipom": {
+   "en": "Ambipom",
+   "nivel": "exacto"
+  },
+  "Drifloon": {
+   "en": "Drifloon",
+   "nivel": "exacto"
+  },
+  "Drifblim": {
+   "en": "Drifblim",
+   "nivel": "exacto"
+  },
+  "Buneary": {
+   "en": "Buneary",
+   "nivel": "exacto"
+  },
+  "Lopunny": {
+   "en": "Lopunny",
+   "nivel": "exacto"
+  },
+  "Mismagius": {
+   "en": "Mismagius",
+   "nivel": "exacto"
+  },
+  "Honchkrow": {
+   "en": "Honchkrow",
+   "nivel": "exacto"
+  },
+  "Glameow": {
+   "en": "Glameow",
+   "nivel": "exacto"
+  },
+  "Purugly": {
+   "en": "Purugly",
+   "nivel": "exacto"
+  },
+  "Chingling": {
+   "en": "Chingling",
+   "nivel": "exacto"
+  },
+  "Stunky": {
+   "en": "Stunky",
+   "nivel": "exacto"
+  },
+  "Skuntank": {
+   "en": "Skuntank",
+   "nivel": "exacto"
+  },
+  "Bronzor": {
+   "en": "Bronzor",
+   "nivel": "exacto"
+  },
+  "Bronzong": {
+   "en": "Bronzong",
+   "nivel": "exacto"
+  },
+  "Bonsly": {
+   "en": "Bonsly",
+   "nivel": "exacto"
+  },
+  "Mime Jr.": {
+   "en": "Mime Jr.",
+   "nivel": "exacto"
+  },
+  "Happiny": {
+   "en": "Happiny",
+   "nivel": "exacto"
+  },
+  "Chatot": {
+   "en": "Chatot",
+   "nivel": "exacto"
+  },
+  "Spiritomb": {
+   "en": "Spiritomb",
+   "nivel": "exacto"
+  },
+  "Gible": {
+   "en": "Gible",
+   "nivel": "exacto"
+  },
+  "Gabite": {
+   "en": "Gabite",
+   "nivel": "exacto"
+  },
+  "Garchomp": {
+   "en": "Garchomp",
+   "nivel": "exacto"
+  },
+  "Munchlax": {
+   "en": "Munchlax",
+   "nivel": "exacto"
+  },
+  "Riolu": {
+   "en": "Riolu",
+   "nivel": "exacto"
+  },
+  "Lucario": {
+   "en": "Lucario",
+   "nivel": "exacto"
+  },
+  "Hippopotas": {
+   "en": "Hippopotas",
+   "nivel": "exacto"
+  },
+  "Hippowdon": {
+   "en": "Hippowdon",
+   "nivel": "exacto"
+  },
+  "Skorupi": {
+   "en": "Skorupi",
+   "nivel": "exacto"
+  },
+  "Drapion": {
+   "en": "Drapion",
+   "nivel": "exacto"
+  },
+  "Croagunk": {
+   "en": "Croagunk",
+   "nivel": "exacto"
+  },
+  "Toxicroak": {
+   "en": "Toxicroak",
+   "nivel": "exacto"
+  },
+  "Carnivine": {
+   "en": "Carnivine",
+   "nivel": "exacto"
+  },
+  "Finneon": {
+   "en": "Finneon",
+   "nivel": "exacto"
+  },
+  "Lumineon": {
+   "en": "Lumineon",
+   "nivel": "exacto"
+  },
+  "Mantyke": {
+   "en": "Mantyke",
+   "nivel": "exacto"
+  },
+  "Snover": {
+   "en": "Snover",
+   "nivel": "exacto"
+  },
+  "Abomasnow": {
+   "en": "Abomasnow",
+   "nivel": "exacto"
+  },
+  "Weavile": {
+   "en": "Weavile",
+   "nivel": "exacto"
+  },
+  "Magnezone": {
+   "en": "Magnezone",
+   "nivel": "exacto"
+  },
+  "Lickilicky": {
+   "en": "Lickilicky",
+   "nivel": "exacto"
+  },
+  "Rhyperior": {
+   "en": "Rhyperior",
+   "nivel": "exacto"
+  },
+  "Tangrowth": {
+   "en": "Tangrowth",
+   "nivel": "exacto"
+  },
+  "Electivire": {
+   "en": "Electivire",
+   "nivel": "exacto"
+  },
+  "Magmortar": {
+   "en": "Magmortar",
+   "nivel": "exacto"
+  },
+  "Togekiss": {
+   "en": "Togekiss",
+   "nivel": "exacto"
+  },
+  "Yanmega": {
+   "en": "Yanmega",
+   "nivel": "exacto"
+  },
+  "Leafeon": {
+   "en": "Leafeon",
+   "nivel": "exacto"
+  },
+  "Glaceon": {
+   "en": "Glaceon",
+   "nivel": "exacto"
+  },
+  "Gliscor": {
+   "en": "Gliscor",
+   "nivel": "exacto"
+  },
+  "Mamoswine": {
+   "en": "Mamoswine",
+   "nivel": "exacto"
+  },
+  "Porygon-Z": {
+   "en": "Porygon-Z",
+   "nivel": "exacto"
+  },
+  "Gallade": {
+   "en": "Gallade",
+   "nivel": "exacto"
+  },
+  "Probopass": {
+   "en": "Probopass",
+   "nivel": "exacto"
+  },
+  "Dusknoir": {
+   "en": "Dusknoir",
+   "nivel": "exacto"
+  },
+  "Froslass": {
+   "en": "Froslass",
+   "nivel": "exacto"
+  },
+  "Rotom": {
+   "en": "Rotom",
+   "nivel": "exacto"
+  },
+  "Uxie": {
+   "en": "Uxie",
+   "nivel": "exacto"
+  },
+  "Mesprit": {
+   "en": "Mesprit",
+   "nivel": "exacto"
+  },
+  "Azelf": {
+   "en": "Azelf",
+   "nivel": "exacto"
+  },
+  "Dialga": {
+   "en": "Dialga",
+   "nivel": "exacto"
+  },
+  "Palkia": {
+   "en": "Palkia",
+   "nivel": "exacto"
+  },
+  "Heatran": {
+   "en": "Heatran",
+   "nivel": "exacto"
+  },
+  "Regigigas": {
+   "en": "Regigigas",
+   "nivel": "exacto"
+  },
+  "Giratina": {
+   "en": "Giratina",
+   "nivel": "exacto"
+  },
+  "Cresselia": {
+   "en": "Cresselia",
+   "nivel": "exacto"
+  },
+  "Phione": {
+   "en": "Phione",
+   "nivel": "exacto"
+  },
+  "Manaphy": {
+   "en": "Manaphy",
+   "nivel": "exacto"
+  },
+  "Darkrai": {
+   "en": "Darkrai",
+   "nivel": "exacto"
+  },
+  "Shaymin": {
+   "en": "Shaymin",
+   "nivel": "exacto"
+  },
+  "Arceus": {
+   "en": "Arceus",
+   "nivel": "exacto"
+  },
+  "Victini": {
+   "en": "Victini",
+   "nivel": "exacto"
+  },
+  "Snivy": {
+   "en": "Snivy",
+   "nivel": "exacto"
+  },
+  "Servine": {
+   "en": "Servine",
+   "nivel": "exacto"
+  },
+  "Serperior": {
+   "en": "Serperior",
+   "nivel": "exacto"
+  },
+  "Tepig": {
+   "en": "Tepig",
+   "nivel": "exacto"
+  },
+  "Pignite": {
+   "en": "Pignite",
+   "nivel": "exacto"
+  },
+  "Emboar": {
+   "en": "Emboar",
+   "nivel": "exacto"
+  },
+  "Oshawott": {
+   "en": "Oshawott",
+   "nivel": "exacto"
+  },
+  "Dewott": {
+   "en": "Dewott",
+   "nivel": "exacto"
+  },
+  "Samurott": {
+   "en": "Samurott",
+   "nivel": "exacto"
+  },
+  "Patrat": {
+   "en": "Patrat",
+   "nivel": "exacto"
+  },
+  "Watchog": {
+   "en": "Watchog",
+   "nivel": "exacto"
+  },
+  "Lillipup": {
+   "en": "Lillipup",
+   "nivel": "exacto"
+  },
+  "Herdier": {
+   "en": "Herdier",
+   "nivel": "exacto"
+  },
+  "Stoutland": {
+   "en": "Stoutland",
+   "nivel": "exacto"
+  },
+  "Purrloin": {
+   "en": "Purrloin",
+   "nivel": "exacto"
+  },
+  "Liepard": {
+   "en": "Liepard",
+   "nivel": "exacto"
+  },
+  "Pansage": {
+   "en": "Pansage",
+   "nivel": "exacto"
+  },
+  "Simisage": {
+   "en": "Simisage",
+   "nivel": "exacto"
+  },
+  "Pansear": {
+   "en": "Pansear",
+   "nivel": "exacto"
+  },
+  "Simisear": {
+   "en": "Simisear",
+   "nivel": "exacto"
+  },
+  "Panpour": {
+   "en": "Panpour",
+   "nivel": "exacto"
+  },
+  "Simipour": {
+   "en": "Simipour",
+   "nivel": "exacto"
+  },
+  "Munna": {
+   "en": "Munna",
+   "nivel": "exacto"
+  },
+  "Musharna": {
+   "en": "Musharna",
+   "nivel": "exacto"
+  },
+  "Pidove": {
+   "en": "Pidove",
+   "nivel": "exacto"
+  },
+  "Tranquill": {
+   "en": "Tranquill",
+   "nivel": "exacto"
+  },
+  "Unfezant": {
+   "en": "Unfezant",
+   "nivel": "exacto"
+  },
+  "Blitzle": {
+   "en": "Blitzle",
+   "nivel": "exacto"
+  },
+  "Zebstrika": {
+   "en": "Zebstrika",
+   "nivel": "exacto"
+  },
+  "Roggenrola": {
+   "en": "Roggenrola",
+   "nivel": "exacto"
+  },
+  "Boldore": {
+   "en": "Boldore",
+   "nivel": "exacto"
+  },
+  "Gigalith": {
+   "en": "Gigalith",
+   "nivel": "exacto"
+  },
+  "Woobat": {
+   "en": "Woobat",
+   "nivel": "exacto"
+  },
+  "Swoobat": {
+   "en": "Swoobat",
+   "nivel": "exacto"
+  },
+  "Drilbur": {
+   "en": "Drilbur",
+   "nivel": "exacto"
+  },
+  "Excadrill": {
+   "en": "Excadrill",
+   "nivel": "exacto"
+  },
+  "Audino": {
+   "en": "Audino",
+   "nivel": "exacto"
+  },
+  "Timburr": {
+   "en": "Timburr",
+   "nivel": "exacto"
+  },
+  "Gurdurr": {
+   "en": "Gurdurr",
+   "nivel": "exacto"
+  },
+  "Conkeldurr": {
+   "en": "Conkeldurr",
+   "nivel": "exacto"
+  },
+  "Tympole": {
+   "en": "Tympole",
+   "nivel": "exacto"
+  },
+  "Palpitoad": {
+   "en": "Palpitoad",
+   "nivel": "exacto"
+  },
+  "Seismitoad": {
+   "en": "Seismitoad",
+   "nivel": "exacto"
+  },
+  "Throh": {
+   "en": "Throh",
+   "nivel": "exacto"
+  },
+  "Sawk": {
+   "en": "Sawk",
+   "nivel": "exacto"
+  },
+  "Sewaddle": {
+   "en": "Sewaddle",
+   "nivel": "exacto"
+  },
+  "Swadloon": {
+   "en": "Swadloon",
+   "nivel": "exacto"
+  },
+  "Leavanny": {
+   "en": "Leavanny",
+   "nivel": "exacto"
+  },
+  "Venipede": {
+   "en": "Venipede",
+   "nivel": "exacto"
+  },
+  "Whirlipede": {
+   "en": "Whirlipede",
+   "nivel": "exacto"
+  },
+  "Scolipede": {
+   "en": "Scolipede",
+   "nivel": "exacto"
+  },
+  "Cottonee": {
+   "en": "Cottonee",
+   "nivel": "exacto"
+  },
+  "Whimsicott": {
+   "en": "Whimsicott",
+   "nivel": "exacto"
+  },
+  "Petilil": {
+   "en": "Petilil",
+   "nivel": "exacto"
+  },
+  "Lilligant": {
+   "en": "Lilligant",
+   "nivel": "exacto"
+  },
+  "Basculin": {
+   "en": "Basculin",
+   "nivel": "exacto"
+  },
+  "Sandile": {
+   "en": "Sandile",
+   "nivel": "exacto"
+  },
+  "Krokorok": {
+   "en": "Krokorok",
+   "nivel": "exacto"
+  },
+  "Krookodile": {
+   "en": "Krookodile",
+   "nivel": "exacto"
+  },
+  "Darumaka": {
+   "en": "Darumaka",
+   "nivel": "exacto"
+  },
+  "Darmanitan": {
+   "en": "Darmanitan",
+   "nivel": "exacto"
+  },
+  "Maractus": {
+   "en": "Maractus",
+   "nivel": "exacto"
+  },
+  "Dwebble": {
+   "en": "Dwebble",
+   "nivel": "exacto"
+  },
+  "Crustle": {
+   "en": "Crustle",
+   "nivel": "exacto"
+  },
+  "Scraggy": {
+   "en": "Scraggy",
+   "nivel": "exacto"
+  },
+  "Scrafty": {
+   "en": "Scrafty",
+   "nivel": "exacto"
+  },
+  "Sigilyph": {
+   "en": "Sigilyph",
+   "nivel": "exacto"
+  },
+  "Yamask": {
+   "en": "Yamask",
+   "nivel": "exacto"
+  },
+  "Cofagrigus": {
+   "en": "Cofagrigus",
+   "nivel": "exacto"
+  },
+  "Tirtouga": {
+   "en": "Tirtouga",
+   "nivel": "exacto"
+  },
+  "Carracosta": {
+   "en": "Carracosta",
+   "nivel": "exacto"
+  },
+  "Archen": {
+   "en": "Archen",
+   "nivel": "exacto"
+  },
+  "Archeops": {
+   "en": "Archeops",
+   "nivel": "exacto"
+  },
+  "Trubbish": {
+   "en": "Trubbish",
+   "nivel": "exacto"
+  },
+  "Garbodor": {
+   "en": "Garbodor",
+   "nivel": "exacto"
+  },
+  "Zorua": {
+   "en": "Zorua",
+   "nivel": "exacto"
+  },
+  "Zoroark": {
+   "en": "Zoroark",
+   "nivel": "exacto"
+  },
+  "Minccino": {
+   "en": "Minccino",
+   "nivel": "exacto"
+  },
+  "Cinccino": {
+   "en": "Cinccino",
+   "nivel": "exacto"
+  },
+  "Gothita": {
+   "en": "Gothita",
+   "nivel": "exacto"
+  },
+  "Gothorita": {
+   "en": "Gothorita",
+   "nivel": "exacto"
+  },
+  "Gothitelle": {
+   "en": "Gothitelle",
+   "nivel": "exacto"
+  },
+  "Solosis": {
+   "en": "Solosis",
+   "nivel": "exacto"
+  },
+  "Duosion": {
+   "en": "Duosion",
+   "nivel": "exacto"
+  },
+  "Reuniclus": {
+   "en": "Reuniclus",
+   "nivel": "exacto"
+  },
+  "Ducklett": {
+   "en": "Ducklett",
+   "nivel": "exacto"
+  },
+  "Swanna": {
+   "en": "Swanna",
+   "nivel": "exacto"
+  },
+  "Vanillite": {
+   "en": "Vanillite",
+   "nivel": "exacto"
+  },
+  "Vanillish": {
+   "en": "Vanillish",
+   "nivel": "exacto"
+  },
+  "Vanilluxe": {
+   "en": "Vanilluxe",
+   "nivel": "exacto"
+  },
+  "Deerling": {
+   "en": "Deerling",
+   "nivel": "exacto"
+  },
+  "Sawsbuck": {
+   "en": "Sawsbuck",
+   "nivel": "exacto"
+  },
+  "Emolga": {
+   "en": "Emolga",
+   "nivel": "exacto"
+  },
+  "Karrablast": {
+   "en": "Karrablast",
+   "nivel": "exacto"
+  },
+  "Escavalier": {
+   "en": "Escavalier",
+   "nivel": "exacto"
+  },
+  "Foongus": {
+   "en": "Foongus",
+   "nivel": "exacto"
+  },
+  "Amoonguss": {
+   "en": "Amoonguss",
+   "nivel": "exacto"
+  },
+  "Frillish": {
+   "en": "Frillish",
+   "nivel": "exacto"
+  },
+  "Jellicent": {
+   "en": "Jellicent",
+   "nivel": "exacto"
+  },
+  "Alomomola": {
+   "en": "Alomomola",
+   "nivel": "exacto"
+  },
+  "Joltik": {
+   "en": "Joltik",
+   "nivel": "exacto"
+  },
+  "Galvantula": {
+   "en": "Galvantula",
+   "nivel": "exacto"
+  },
+  "Ferroseed": {
+   "en": "Ferroseed",
+   "nivel": "exacto"
+  },
+  "Ferrothorn": {
+   "en": "Ferrothorn",
+   "nivel": "exacto"
+  },
+  "Klink": {
+   "en": "Klink",
+   "nivel": "exacto"
+  },
+  "Klang": {
+   "en": "Klang",
+   "nivel": "exacto"
+  },
+  "Klinklang": {
+   "en": "Klinklang",
+   "nivel": "exacto"
+  },
+  "Tynamo": {
+   "en": "Tynamo",
+   "nivel": "exacto"
+  },
+  "Eelektrik": {
+   "en": "Eelektrik",
+   "nivel": "exacto"
+  },
+  "Eelektross": {
+   "en": "Eelektross",
+   "nivel": "exacto"
+  },
+  "Elgyem": {
+   "en": "Elgyem",
+   "nivel": "exacto"
+  },
+  "Beheeyem": {
+   "en": "Beheeyem",
+   "nivel": "exacto"
+  },
+  "Litwick": {
+   "en": "Litwick",
+   "nivel": "exacto"
+  },
+  "Lampent": {
+   "en": "Lampent",
+   "nivel": "exacto"
+  },
+  "Chandelure": {
+   "en": "Chandelure",
+   "nivel": "exacto"
+  },
+  "Axew": {
+   "en": "Axew",
+   "nivel": "exacto"
+  },
+  "Fraxure": {
+   "en": "Fraxure",
+   "nivel": "exacto"
+  },
+  "Haxorus": {
+   "en": "Haxorus",
+   "nivel": "exacto"
+  },
+  "Cubchoo": {
+   "en": "Cubchoo",
+   "nivel": "exacto"
+  },
+  "Beartic": {
+   "en": "Beartic",
+   "nivel": "exacto"
+  },
+  "Cryogonal": {
+   "en": "Cryogonal",
+   "nivel": "exacto"
+  },
+  "Shelmet": {
+   "en": "Shelmet",
+   "nivel": "exacto"
+  },
+  "Accelgor": {
+   "en": "Accelgor",
+   "nivel": "exacto"
+  },
+  "Stunfisk": {
+   "en": "Stunfisk",
+   "nivel": "exacto"
+  },
+  "Mienfoo": {
+   "en": "Mienfoo",
+   "nivel": "exacto"
+  },
+  "Mienshao": {
+   "en": "Mienshao",
+   "nivel": "exacto"
+  },
+  "Druddigon": {
+   "en": "Druddigon",
+   "nivel": "exacto"
+  },
+  "Golett": {
+   "en": "Golett",
+   "nivel": "exacto"
+  },
+  "Golurk": {
+   "en": "Golurk",
+   "nivel": "exacto"
+  },
+  "Pawniard": {
+   "en": "Pawniard",
+   "nivel": "exacto"
+  },
+  "Bisharp": {
+   "en": "Bisharp",
+   "nivel": "exacto"
+  },
+  "Bouffalant": {
+   "en": "Bouffalant",
+   "nivel": "exacto"
+  },
+  "Rufflet": {
+   "en": "Rufflet",
+   "nivel": "exacto"
+  },
+  "Braviary": {
+   "en": "Braviary",
+   "nivel": "exacto"
+  },
+  "Vullaby": {
+   "en": "Vullaby",
+   "nivel": "exacto"
+  },
+  "Mandibuzz": {
+   "en": "Mandibuzz",
+   "nivel": "exacto"
+  },
+  "Heatmor": {
+   "en": "Heatmor",
+   "nivel": "exacto"
+  },
+  "Durant": {
+   "en": "Durant",
+   "nivel": "exacto"
+  },
+  "Deino": {
+   "en": "Deino",
+   "nivel": "exacto"
+  },
+  "Zweilous": {
+   "en": "Zweilous",
+   "nivel": "exacto"
+  },
+  "Hydreigon": {
+   "en": "Hydreigon",
+   "nivel": "exacto"
+  },
+  "Larvesta": {
+   "en": "Larvesta",
+   "nivel": "exacto"
+  },
+  "Volcarona": {
+   "en": "Volcarona",
+   "nivel": "exacto"
+  },
+  "Cobalion": {
+   "en": "Cobalion",
+   "nivel": "exacto"
+  },
+  "Terrakion": {
+   "en": "Terrakion",
+   "nivel": "exacto"
+  },
+  "Virizion": {
+   "en": "Virizion",
+   "nivel": "exacto"
+  },
+  "Tornadus": {
+   "en": "Tornadus",
+   "nivel": "exacto"
+  },
+  "Thundurus": {
+   "en": "Thundurus",
+   "nivel": "exacto"
+  },
+  "Reshiram": {
+   "en": "Reshiram",
+   "nivel": "exacto"
+  },
+  "Zekrom": {
+   "en": "Zekrom",
+   "nivel": "exacto"
+  },
+  "Landorus": {
+   "en": "Landorus",
+   "nivel": "exacto"
+  },
+  "Kyurem": {
+   "en": "Kyurem",
+   "nivel": "exacto"
+  },
+  "Keldeo": {
+   "en": "Keldeo",
+   "nivel": "exacto"
+  },
+  "Meloetta": {
+   "en": "Meloetta",
+   "nivel": "exacto"
+  },
+  "Genesect": {
+   "en": "Genesect",
+   "nivel": "exacto"
+  },
+  "Chespin": {
+   "en": "Chespin",
+   "nivel": "exacto"
+  },
+  "Quilladin": {
+   "en": "Quilladin",
+   "nivel": "exacto"
+  },
+  "Chesnaught": {
+   "en": "Chesnaught",
+   "nivel": "exacto"
+  },
+  "Fennekin": {
+   "en": "Fennekin",
+   "nivel": "exacto"
+  },
+  "Braixen": {
+   "en": "Braixen",
+   "nivel": "exacto"
+  },
+  "Delphox": {
+   "en": "Delphox",
+   "nivel": "exacto"
+  },
+  "Froakie": {
+   "en": "Froakie",
+   "nivel": "exacto"
+  },
+  "Frogadier": {
+   "en": "Frogadier",
+   "nivel": "exacto"
+  },
+  "Greninja": {
+   "en": "Greninja",
+   "nivel": "exacto"
+  },
+  "Bunnelby": {
+   "en": "Bunnelby",
+   "nivel": "exacto"
+  },
+  "Diggersby": {
+   "en": "Diggersby",
+   "nivel": "exacto"
+  },
+  "Fletchling": {
+   "en": "Fletchling",
+   "nivel": "exacto"
+  },
+  "Fletchinder": {
+   "en": "Fletchinder",
+   "nivel": "exacto"
+  },
+  "Talonflame": {
+   "en": "Talonflame",
+   "nivel": "exacto"
+  },
+  "Scatterbug": {
+   "en": "Scatterbug",
+   "nivel": "exacto"
+  },
+  "Spewpa": {
+   "en": "Spewpa",
+   "nivel": "exacto"
+  },
+  "Vivillon": {
+   "en": "Vivillon",
+   "nivel": "exacto"
+  },
+  "Litleo": {
+   "en": "Litleo",
+   "nivel": "exacto"
+  },
+  "Pyroar": {
+   "en": "Pyroar",
+   "nivel": "exacto"
+  },
+  "Flabébé": {
+   "en": "Flabébé",
+   "nivel": "exacto"
+  },
+  "Floette": {
+   "en": "Floette",
+   "nivel": "exacto"
+  },
+  "Florges": {
+   "en": "Florges",
+   "nivel": "exacto"
+  },
+  "Skiddo": {
+   "en": "Skiddo",
+   "nivel": "exacto"
+  },
+  "Gogoat": {
+   "en": "Gogoat",
+   "nivel": "exacto"
+  },
+  "Pancham": {
+   "en": "Pancham",
+   "nivel": "exacto"
+  },
+  "Pangoro": {
+   "en": "Pangoro",
+   "nivel": "exacto"
+  },
+  "Furfrou": {
+   "en": "Furfrou",
+   "nivel": "exacto"
+  },
+  "Espurr": {
+   "en": "Espurr",
+   "nivel": "exacto"
+  },
+  "Meowstic": {
+   "en": "Meowstic",
+   "nivel": "exacto"
+  },
+  "Honedge": {
+   "en": "Honedge",
+   "nivel": "exacto"
+  },
+  "Doublade": {
+   "en": "Doublade",
+   "nivel": "exacto"
+  },
+  "Aegislash": {
+   "en": "Aegislash",
+   "nivel": "exacto"
+  },
+  "Spritzee": {
+   "en": "Spritzee",
+   "nivel": "exacto"
+  },
+  "Aromatisse": {
+   "en": "Aromatisse",
+   "nivel": "exacto"
+  },
+  "Swirlix": {
+   "en": "Swirlix",
+   "nivel": "exacto"
+  },
+  "Slurpuff": {
+   "en": "Slurpuff",
+   "nivel": "exacto"
+  },
+  "Inkay": {
+   "en": "Inkay",
+   "nivel": "exacto"
+  },
+  "Malamar": {
+   "en": "Malamar",
+   "nivel": "exacto"
+  },
+  "Binacle": {
+   "en": "Binacle",
+   "nivel": "exacto"
+  },
+  "Barbaracle": {
+   "en": "Barbaracle",
+   "nivel": "exacto"
+  },
+  "Skrelp": {
+   "en": "Skrelp",
+   "nivel": "exacto"
+  },
+  "Dragalge": {
+   "en": "Dragalge",
+   "nivel": "exacto"
+  },
+  "Clauncher": {
+   "en": "Clauncher",
+   "nivel": "exacto"
+  },
+  "Clawitzer": {
+   "en": "Clawitzer",
+   "nivel": "exacto"
+  },
+  "Helioptile": {
+   "en": "Helioptile",
+   "nivel": "exacto"
+  },
+  "Heliolisk": {
+   "en": "Heliolisk",
+   "nivel": "exacto"
+  },
+  "Tyrunt": {
+   "en": "Tyrunt",
+   "nivel": "exacto"
+  },
+  "Tyrantrum": {
+   "en": "Tyrantrum",
+   "nivel": "exacto"
+  },
+  "Amaura": {
+   "en": "Amaura",
+   "nivel": "exacto"
+  },
+  "Aurorus": {
+   "en": "Aurorus",
+   "nivel": "exacto"
+  },
+  "Sylveon": {
+   "en": "Sylveon",
+   "nivel": "exacto"
+  },
+  "Hawlucha": {
+   "en": "Hawlucha",
+   "nivel": "exacto"
+  },
+  "Dedenne": {
+   "en": "Dedenne",
+   "nivel": "exacto"
+  },
+  "Carbink": {
+   "en": "Carbink",
+   "nivel": "exacto"
+  },
+  "Goomy": {
+   "en": "Goomy",
+   "nivel": "exacto"
+  },
+  "Sliggoo": {
+   "en": "Sliggoo",
+   "nivel": "exacto"
+  },
+  "Goodra": {
+   "en": "Goodra",
+   "nivel": "exacto"
+  },
+  "Klefki": {
+   "en": "Klefki",
+   "nivel": "exacto"
+  },
+  "Phantump": {
+   "en": "Phantump",
+   "nivel": "exacto"
+  },
+  "Trevenant": {
+   "en": "Trevenant",
+   "nivel": "exacto"
+  },
+  "Pumpkaboo": {
+   "en": "Pumpkaboo",
+   "nivel": "exacto"
+  },
+  "Gourgeist": {
+   "en": "Gourgeist",
+   "nivel": "exacto"
+  },
+  "Bergmite": {
+   "en": "Bergmite",
+   "nivel": "exacto"
+  },
+  "Avalugg": {
+   "en": "Avalugg",
+   "nivel": "exacto"
+  },
+  "Noibat": {
+   "en": "Noibat",
+   "nivel": "exacto"
+  },
+  "Noivern": {
+   "en": "Noivern",
+   "nivel": "exacto"
+  },
+  "Xerneas": {
+   "en": "Xerneas",
+   "nivel": "exacto"
+  },
+  "Yveltal": {
+   "en": "Yveltal",
+   "nivel": "exacto"
+  },
+  "Zygarde": {
+   "en": "Zygarde",
+   "nivel": "exacto"
+  },
+  "Diancie": {
+   "en": "Diancie",
+   "nivel": "exacto"
+  },
+  "Hoopa": {
+   "en": "Hoopa",
+   "nivel": "exacto"
+  },
+  "Volcanion": {
+   "en": "Volcanion",
+   "nivel": "exacto"
+  },
+  "Rowlet": {
+   "en": "Rowlet",
+   "nivel": "exacto"
+  },
+  "Dartrix": {
+   "en": "Dartrix",
+   "nivel": "exacto"
+  },
+  "Decidueye": {
+   "en": "Decidueye",
+   "nivel": "exacto"
+  },
+  "Litten": {
+   "en": "Litten",
+   "nivel": "exacto"
+  },
+  "Torracat": {
+   "en": "Torracat",
+   "nivel": "exacto"
+  },
+  "Incineroar": {
+   "en": "Incineroar",
+   "nivel": "exacto"
+  },
+  "Popplio": {
+   "en": "Popplio",
+   "nivel": "exacto"
+  },
+  "Brionne": {
+   "en": "Brionne",
+   "nivel": "exacto"
+  },
+  "Primarina": {
+   "en": "Primarina",
+   "nivel": "exacto"
+  },
+  "Pikipek": {
+   "en": "Pikipek",
+   "nivel": "exacto"
+  },
+  "Trumbeak": {
+   "en": "Trumbeak",
+   "nivel": "exacto"
+  },
+  "Toucannon": {
+   "en": "Toucannon",
+   "nivel": "exacto"
+  },
+  "Yungoos": {
+   "en": "Yungoos",
+   "nivel": "exacto"
+  },
+  "Gumshoos": {
+   "en": "Gumshoos",
+   "nivel": "exacto"
+  },
+  "Grubbin": {
+   "en": "Grubbin",
+   "nivel": "exacto"
+  },
+  "Charjabug": {
+   "en": "Charjabug",
+   "nivel": "exacto"
+  },
+  "Vikavolt": {
+   "en": "Vikavolt",
+   "nivel": "exacto"
+  },
+  "Crabrawler": {
+   "en": "Crabrawler",
+   "nivel": "exacto"
+  },
+  "Crabominable": {
+   "en": "Crabominable",
+   "nivel": "exacto"
+  },
+  "Oricorio": {
+   "en": "Oricorio",
+   "nivel": "exacto"
+  },
+  "Cutiefly": {
+   "en": "Cutiefly",
+   "nivel": "exacto"
+  },
+  "Ribombee": {
+   "en": "Ribombee",
+   "nivel": "exacto"
+  },
+  "Rockruff": {
+   "en": "Rockruff",
+   "nivel": "exacto"
+  },
+  "Lycanroc": {
+   "en": "Lycanroc",
+   "nivel": "exacto"
+  },
+  "Wishiwashi": {
+   "en": "Wishiwashi",
+   "nivel": "exacto"
+  },
+  "Mareanie": {
+   "en": "Mareanie",
+   "nivel": "exacto"
+  },
+  "Toxapex": {
+   "en": "Toxapex",
+   "nivel": "exacto"
+  },
+  "Mudbray": {
+   "en": "Mudbray",
+   "nivel": "exacto"
+  },
+  "Mudsdale": {
+   "en": "Mudsdale",
+   "nivel": "exacto"
+  },
+  "Dewpider": {
+   "en": "Dewpider",
+   "nivel": "exacto"
+  },
+  "Araquanid": {
+   "en": "Araquanid",
+   "nivel": "exacto"
+  },
+  "Fomantis": {
+   "en": "Fomantis",
+   "nivel": "exacto"
+  },
+  "Lurantis": {
+   "en": "Lurantis",
+   "nivel": "exacto"
+  },
+  "Morelull": {
+   "en": "Morelull",
+   "nivel": "exacto"
+  },
+  "Shiinotic": {
+   "en": "Shiinotic",
+   "nivel": "exacto"
+  },
+  "Salandit": {
+   "en": "Salandit",
+   "nivel": "exacto"
+  },
+  "Salazzle": {
+   "en": "Salazzle",
+   "nivel": "exacto"
+  },
+  "Stufful": {
+   "en": "Stufful",
+   "nivel": "exacto"
+  },
+  "Bewear": {
+   "en": "Bewear",
+   "nivel": "exacto"
+  },
+  "Bounsweet": {
+   "en": "Bounsweet",
+   "nivel": "exacto"
+  },
+  "Steenee": {
+   "en": "Steenee",
+   "nivel": "exacto"
+  },
+  "Tsareena": {
+   "en": "Tsareena",
+   "nivel": "exacto"
+  },
+  "Comfey": {
+   "en": "Comfey",
+   "nivel": "exacto"
+  },
+  "Oranguru": {
+   "en": "Oranguru",
+   "nivel": "exacto"
+  },
+  "Passimian": {
+   "en": "Passimian",
+   "nivel": "exacto"
+  },
+  "Wimpod": {
+   "en": "Wimpod",
+   "nivel": "exacto"
+  },
+  "Golisopod": {
+   "en": "Golisopod",
+   "nivel": "exacto"
+  },
+  "Sandygast": {
+   "en": "Sandygast",
+   "nivel": "exacto"
+  },
+  "Palossand": {
+   "en": "Palossand",
+   "nivel": "exacto"
+  },
+  "Pyukumuku": {
+   "en": "Pyukumuku",
+   "nivel": "exacto"
+  },
+  "Código Cero": {
+   "en": "Type: Null",
+   "nivel": "exacto"
+  },
+  "Silvally": {
+   "en": "Silvally",
+   "nivel": "exacto"
+  },
+  "Minior": {
+   "en": "Minior",
+   "nivel": "exacto"
+  },
+  "Komala": {
+   "en": "Komala",
+   "nivel": "exacto"
+  },
+  "Turtonator": {
+   "en": "Turtonator",
+   "nivel": "exacto"
+  },
+  "Togedemaru": {
+   "en": "Togedemaru",
+   "nivel": "exacto"
+  },
+  "Mimikyu": {
+   "en": "Mimikyu",
+   "nivel": "exacto"
+  },
+  "Bruxish": {
+   "en": "Bruxish",
+   "nivel": "exacto"
+  },
+  "Drampa": {
+   "en": "Drampa",
+   "nivel": "exacto"
+  },
+  "Dhelmise": {
+   "en": "Dhelmise",
+   "nivel": "exacto"
+  },
+  "Jangmo-o": {
+   "en": "Jangmo-o",
+   "nivel": "exacto"
+  },
+  "Hakamo-o": {
+   "en": "Hakamo-o",
+   "nivel": "exacto"
+  },
+  "Kommo-o": {
+   "en": "Kommo-o",
+   "nivel": "exacto"
+  },
+  "Tapu Koko": {
+   "en": "Tapu Koko",
+   "nivel": "exacto"
+  },
+  "Tapu Lele": {
+   "en": "Tapu Lele",
+   "nivel": "exacto"
+  },
+  "Tapu Bulu": {
+   "en": "Tapu Bulu",
+   "nivel": "exacto"
+  },
+  "Tapu Fini": {
+   "en": "Tapu Fini",
+   "nivel": "exacto"
+  },
+  "Cosmog": {
+   "en": "Cosmog",
+   "nivel": "exacto"
+  },
+  "Cosmoem": {
+   "en": "Cosmoem",
+   "nivel": "exacto"
+  },
+  "Solgaleo": {
+   "en": "Solgaleo",
+   "nivel": "exacto"
+  },
+  "Lunala": {
+   "en": "Lunala",
+   "nivel": "exacto"
+  },
+  "Nihilego": {
+   "en": "Nihilego",
+   "nivel": "exacto"
+  },
+  "Buzzwole": {
+   "en": "Buzzwole",
+   "nivel": "exacto"
+  },
+  "Pheromosa": {
+   "en": "Pheromosa",
+   "nivel": "exacto"
+  },
+  "Xurkitree": {
+   "en": "Xurkitree",
+   "nivel": "exacto"
+  },
+  "Celesteela": {
+   "en": "Celesteela",
+   "nivel": "exacto"
+  },
+  "Kartana": {
+   "en": "Kartana",
+   "nivel": "exacto"
+  },
+  "Guzzlord": {
+   "en": "Guzzlord",
+   "nivel": "exacto"
+  },
+  "Necrozma": {
+   "en": "Necrozma",
+   "nivel": "exacto"
+  },
+  "Magearna": {
+   "en": "Magearna",
+   "nivel": "exacto"
+  },
+  "Marshadow": {
+   "en": "Marshadow",
+   "nivel": "exacto"
+  },
+  "Poipole": {
+   "en": "Poipole",
+   "nivel": "exacto"
+  },
+  "Naganadel": {
+   "en": "Naganadel",
+   "nivel": "exacto"
+  },
+  "Stakataka": {
+   "en": "Stakataka",
+   "nivel": "exacto"
+  },
+  "Blacephalon": {
+   "en": "Blacephalon",
+   "nivel": "exacto"
+  },
+  "Zeraora": {
+   "en": "Zeraora",
+   "nivel": "exacto"
+  },
+  "Meltan": {
+   "en": "Meltan",
+   "nivel": "exacto"
+  },
+  "Melmetal": {
+   "en": "Melmetal",
+   "nivel": "exacto"
+  },
+  "Grookey": {
+   "en": "Grookey",
+   "nivel": "exacto"
+  },
+  "Thwackey": {
+   "en": "Thwackey",
+   "nivel": "exacto"
+  },
+  "Rillaboom": {
+   "en": "Rillaboom",
+   "nivel": "exacto"
+  },
+  "Scorbunny": {
+   "en": "Scorbunny",
+   "nivel": "exacto"
+  },
+  "Raboot": {
+   "en": "Raboot",
+   "nivel": "exacto"
+  },
+  "Cinderace": {
+   "en": "Cinderace",
+   "nivel": "exacto"
+  },
+  "Sobble": {
+   "en": "Sobble",
+   "nivel": "exacto"
+  },
+  "Drizzile": {
+   "en": "Drizzile",
+   "nivel": "exacto"
+  },
+  "Inteleon": {
+   "en": "Inteleon",
+   "nivel": "exacto"
+  },
+  "Skwovet": {
+   "en": "Skwovet",
+   "nivel": "exacto"
+  },
+  "Greedent": {
+   "en": "Greedent",
+   "nivel": "exacto"
+  },
+  "Rookidee": {
+   "en": "Rookidee",
+   "nivel": "exacto"
+  },
+  "Corvisquire": {
+   "en": "Corvisquire",
+   "nivel": "exacto"
+  },
+  "Corviknight": {
+   "en": "Corviknight",
+   "nivel": "exacto"
+  },
+  "Blipbug": {
+   "en": "Blipbug",
+   "nivel": "exacto"
+  },
+  "Dottler": {
+   "en": "Dottler",
+   "nivel": "exacto"
+  },
+  "Orbeetle": {
+   "en": "Orbeetle",
+   "nivel": "exacto"
+  },
+  "Nickit": {
+   "en": "Nickit",
+   "nivel": "exacto"
+  },
+  "Thievul": {
+   "en": "Thievul",
+   "nivel": "exacto"
+  },
+  "Gossifleur": {
+   "en": "Gossifleur",
+   "nivel": "exacto"
+  },
+  "Eldegoss": {
+   "en": "Eldegoss",
+   "nivel": "exacto"
+  },
+  "Wooloo": {
+   "en": "Wooloo",
+   "nivel": "exacto"
+  },
+  "Dubwool": {
+   "en": "Dubwool",
+   "nivel": "exacto"
+  },
+  "Chewtle": {
+   "en": "Chewtle",
+   "nivel": "exacto"
+  },
+  "Drednaw": {
+   "en": "Drednaw",
+   "nivel": "exacto"
+  },
+  "Yamper": {
+   "en": "Yamper",
+   "nivel": "exacto"
+  },
+  "Boltund": {
+   "en": "Boltund",
+   "nivel": "exacto"
+  },
+  "Rolycoly": {
+   "en": "Rolycoly",
+   "nivel": "exacto"
+  },
+  "Carkol": {
+   "en": "Carkol",
+   "nivel": "exacto"
+  },
+  "Coalossal": {
+   "en": "Coalossal",
+   "nivel": "exacto"
+  },
+  "Applin": {
+   "en": "Applin",
+   "nivel": "exacto"
+  },
+  "Flapple": {
+   "en": "Flapple",
+   "nivel": "exacto"
+  },
+  "Appletun": {
+   "en": "Appletun",
+   "nivel": "exacto"
+  },
+  "Silicobra": {
+   "en": "Silicobra",
+   "nivel": "exacto"
+  },
+  "Sandaconda": {
+   "en": "Sandaconda",
+   "nivel": "exacto"
+  },
+  "Cramorant": {
+   "en": "Cramorant",
+   "nivel": "exacto"
+  },
+  "Arrokuda": {
+   "en": "Arrokuda",
+   "nivel": "exacto"
+  },
+  "Barraskewda": {
+   "en": "Barraskewda",
+   "nivel": "exacto"
+  },
+  "Toxel": {
+   "en": "Toxel",
+   "nivel": "exacto"
+  },
+  "Toxtricity": {
+   "en": "Toxtricity",
+   "nivel": "exacto"
+  },
+  "Sizzlipede": {
+   "en": "Sizzlipede",
+   "nivel": "exacto"
+  },
+  "Centiskorch": {
+   "en": "Centiskorch",
+   "nivel": "exacto"
+  },
+  "Clobbopus": {
+   "en": "Clobbopus",
+   "nivel": "exacto"
+  },
+  "Grapploct": {
+   "en": "Grapploct",
+   "nivel": "exacto"
+  },
+  "Sinistea": {
+   "en": "Sinistea",
+   "nivel": "exacto"
+  },
+  "Polteageist": {
+   "en": "Polteageist",
+   "nivel": "exacto"
+  },
+  "Hatenna": {
+   "en": "Hatenna",
+   "nivel": "exacto"
+  },
+  "Hattrem": {
+   "en": "Hattrem",
+   "nivel": "exacto"
+  },
+  "Hatterene": {
+   "en": "Hatterene",
+   "nivel": "exacto"
+  },
+  "Impidimp": {
+   "en": "Impidimp",
+   "nivel": "exacto"
+  },
+  "Morgrem": {
+   "en": "Morgrem",
+   "nivel": "exacto"
+  },
+  "Grimmsnarl": {
+   "en": "Grimmsnarl",
+   "nivel": "exacto"
+  },
+  "Obstagoon": {
+   "en": "Obstagoon",
+   "nivel": "exacto"
+  },
+  "Perrserker": {
+   "en": "Perrserker",
+   "nivel": "exacto"
+  },
+  "Cursola": {
+   "en": "Cursola",
+   "nivel": "exacto"
+  },
+  "Sirfetch'd": {
+   "en": "Sirfetch’d",
+   "nivel": "exacto"
+  },
+  "Mr. Rime": {
+   "en": "Mr. Rime",
+   "nivel": "exacto"
+  },
+  "Runerigus": {
+   "en": "Runerigus",
+   "nivel": "exacto"
+  },
+  "Milcery": {
+   "en": "Milcery",
+   "nivel": "exacto"
+  },
+  "Alcremie": {
+   "en": "Alcremie",
+   "nivel": "exacto"
+  },
+  "Falinks": {
+   "en": "Falinks",
+   "nivel": "exacto"
+  },
+  "Pincurchin": {
+   "en": "Pincurchin",
+   "nivel": "exacto"
+  },
+  "Snom": {
+   "en": "Snom",
+   "nivel": "exacto"
+  },
+  "Frosmoth": {
+   "en": "Frosmoth",
+   "nivel": "exacto"
+  },
+  "Stonjourner": {
+   "en": "Stonjourner",
+   "nivel": "exacto"
+  },
+  "Eiscue": {
+   "en": "Eiscue",
+   "nivel": "exacto"
+  },
+  "Indeedee": {
+   "en": "Indeedee",
+   "nivel": "exacto"
+  },
+  "Morpeko": {
+   "en": "Morpeko",
+   "nivel": "exacto"
+  },
+  "Cufant": {
+   "en": "Cufant",
+   "nivel": "exacto"
+  },
+  "Copperajah": {
+   "en": "Copperajah",
+   "nivel": "exacto"
+  },
+  "Dracozolt": {
+   "en": "Dracozolt",
+   "nivel": "exacto"
+  },
+  "Arctozolt": {
+   "en": "Arctozolt",
+   "nivel": "exacto"
+  },
+  "Dracovish": {
+   "en": "Dracovish",
+   "nivel": "exacto"
+  },
+  "Arctovish": {
+   "en": "Arctovish",
+   "nivel": "exacto"
+  },
+  "Duraludon": {
+   "en": "Duraludon",
+   "nivel": "exacto"
+  },
+  "Dreepy": {
+   "en": "Dreepy",
+   "nivel": "exacto"
+  },
+  "Drakloak": {
+   "en": "Drakloak",
+   "nivel": "exacto"
+  },
+  "Dragapult": {
+   "en": "Dragapult",
+   "nivel": "exacto"
+  },
+  "Zacian": {
+   "en": "Zacian",
+   "nivel": "exacto"
+  },
+  "Zamazenta": {
+   "en": "Zamazenta",
+   "nivel": "exacto"
+  },
+  "Eternatus": {
+   "en": "Eternatus",
+   "nivel": "exacto"
+  },
+  "Kubfu": {
+   "en": "Kubfu",
+   "nivel": "exacto"
+  },
+  "Urshifu": {
+   "en": "Urshifu",
+   "nivel": "exacto"
+  },
+  "Zarude": {
+   "en": "Zarude",
+   "nivel": "exacto"
+  },
+  "Regieleki": {
+   "en": "Regieleki",
+   "nivel": "exacto"
+  },
+  "Regidrago": {
+   "en": "Regidrago",
+   "nivel": "exacto"
+  },
+  "Glastrier": {
+   "en": "Glastrier",
+   "nivel": "exacto"
+  },
+  "Spectrier": {
+   "en": "Spectrier",
+   "nivel": "exacto"
+  },
+  "Calyrex": {
+   "en": "Calyrex",
+   "nivel": "exacto"
+  },
+  "Wyrdeer": {
+   "en": "Wyrdeer",
+   "nivel": "exacto"
+  },
+  "Kleavor": {
+   "en": "Kleavor",
+   "nivel": "exacto"
+  },
+  "Ursaluna": {
+   "en": "Ursaluna",
+   "nivel": "exacto"
+  },
+  "Basculegion": {
+   "en": "Basculegion",
+   "nivel": "exacto"
+  },
+  "Sneasler": {
+   "en": "Sneasler",
+   "nivel": "exacto"
+  },
+  "Overqwil": {
+   "en": "Overqwil",
+   "nivel": "exacto"
+  },
+  "Enamorus": {
+   "en": "Enamorus",
+   "nivel": "exacto"
+  },
+  "Sprigatito": {
+   "en": "Sprigatito",
+   "nivel": "exacto"
+  },
+  "Floragato": {
+   "en": "Floragato",
+   "nivel": "exacto"
+  },
+  "Meowscarada": {
+   "en": "Meowscarada",
+   "nivel": "exacto"
+  },
+  "Fuecoco": {
+   "en": "Fuecoco",
+   "nivel": "exacto"
+  },
+  "Crocalor": {
+   "en": "Crocalor",
+   "nivel": "exacto"
+  },
+  "Skeledirge": {
+   "en": "Skeledirge",
+   "nivel": "exacto"
+  },
+  "Quaxly": {
+   "en": "Quaxly",
+   "nivel": "exacto"
+  },
+  "Quaxwell": {
+   "en": "Quaxwell",
+   "nivel": "exacto"
+  },
+  "Quaquaval": {
+   "en": "Quaquaval",
+   "nivel": "exacto"
+  },
+  "Lechonk": {
+   "en": "Lechonk",
+   "nivel": "exacto"
+  },
+  "Oinkologne": {
+   "en": "Oinkologne",
+   "nivel": "exacto"
+  },
+  "Tarountula": {
+   "en": "Tarountula",
+   "nivel": "exacto"
+  },
+  "Spidops": {
+   "en": "Spidops",
+   "nivel": "exacto"
+  },
+  "Nymble": {
+   "en": "Nymble",
+   "nivel": "exacto"
+  },
+  "Lokix": {
+   "en": "Lokix",
+   "nivel": "exacto"
+  },
+  "Pawmi": {
+   "en": "Pawmi",
+   "nivel": "exacto"
+  },
+  "Pawmo": {
+   "en": "Pawmo",
+   "nivel": "exacto"
+  },
+  "Pawmot": {
+   "en": "Pawmot",
+   "nivel": "exacto"
+  },
+  "Tandemaus": {
+   "en": "Tandemaus",
+   "nivel": "exacto"
+  },
+  "Maushold": {
+   "en": "Maushold",
+   "nivel": "exacto"
+  },
+  "Fidough": {
+   "en": "Fidough",
+   "nivel": "exacto"
+  },
+  "Dachsbun": {
+   "en": "Dachsbun",
+   "nivel": "exacto"
+  },
+  "Smoliv": {
+   "en": "Smoliv",
+   "nivel": "exacto"
+  },
+  "Dolliv": {
+   "en": "Dolliv",
+   "nivel": "exacto"
+  },
+  "Arboliva": {
+   "en": "Arboliva",
+   "nivel": "exacto"
+  },
+  "Squawkabilly": {
+   "en": "Squawkabilly",
+   "nivel": "exacto"
+  },
+  "Nacli": {
+   "en": "Nacli",
+   "nivel": "exacto"
+  },
+  "Naclstack": {
+   "en": "Naclstack",
+   "nivel": "exacto"
+  },
+  "Garganacl": {
+   "en": "Garganacl",
+   "nivel": "exacto"
+  },
+  "Charcadet": {
+   "en": "Charcadet",
+   "nivel": "exacto"
+  },
+  "Armarouge": {
+   "en": "Armarouge",
+   "nivel": "exacto"
+  },
+  "Ceruledge": {
+   "en": "Ceruledge",
+   "nivel": "exacto"
+  },
+  "Tadbulb": {
+   "en": "Tadbulb",
+   "nivel": "exacto"
+  },
+  "Bellibolt": {
+   "en": "Bellibolt",
+   "nivel": "exacto"
+  },
+  "Wattrel": {
+   "en": "Wattrel",
+   "nivel": "exacto"
+  },
+  "Kilowattrel": {
+   "en": "Kilowattrel",
+   "nivel": "exacto"
+  },
+  "Maschiff": {
+   "en": "Maschiff",
+   "nivel": "exacto"
+  },
+  "Mabosstiff": {
+   "en": "Mabosstiff",
+   "nivel": "exacto"
+  },
+  "Shroodle": {
+   "en": "Shroodle",
+   "nivel": "exacto"
+  },
+  "Grafaiai": {
+   "en": "Grafaiai",
+   "nivel": "exacto"
+  },
+  "Bramblin": {
+   "en": "Bramblin",
+   "nivel": "exacto"
+  },
+  "Brambleghast": {
+   "en": "Brambleghast",
+   "nivel": "exacto"
+  },
+  "Toedscool": {
+   "en": "Toedscool",
+   "nivel": "exacto"
+  },
+  "Toedscruel": {
+   "en": "Toedscruel",
+   "nivel": "exacto"
+  },
+  "Klawf": {
+   "en": "Klawf",
+   "nivel": "exacto"
+  },
+  "Capsakid": {
+   "en": "Capsakid",
+   "nivel": "exacto"
+  },
+  "Scovillain": {
+   "en": "Scovillain",
+   "nivel": "exacto"
+  },
+  "Rellor": {
+   "en": "Rellor",
+   "nivel": "exacto"
+  },
+  "Rabsca": {
+   "en": "Rabsca",
+   "nivel": "exacto"
+  },
+  "Flittle": {
+   "en": "Flittle",
+   "nivel": "exacto"
+  },
+  "Espathra": {
+   "en": "Espathra",
+   "nivel": "exacto"
+  },
+  "Tinkatink": {
+   "en": "Tinkatink",
+   "nivel": "exacto"
+  },
+  "Tinkatuff": {
+   "en": "Tinkatuff",
+   "nivel": "exacto"
+  },
+  "Tinkaton": {
+   "en": "Tinkaton",
+   "nivel": "exacto"
+  },
+  "Wiglett": {
+   "en": "Wiglett",
+   "nivel": "exacto"
+  },
+  "Wugtrio": {
+   "en": "Wugtrio",
+   "nivel": "exacto"
+  },
+  "Bombirdier": {
+   "en": "Bombirdier",
+   "nivel": "exacto"
+  },
+  "Finizen": {
+   "en": "Finizen",
+   "nivel": "exacto"
+  },
+  "Palafin": {
+   "en": "Palafin",
+   "nivel": "exacto"
+  },
+  "Varoom": {
+   "en": "Varoom",
+   "nivel": "exacto"
+  },
+  "Revavroom": {
+   "en": "Revavroom",
+   "nivel": "exacto"
+  },
+  "Cyclizar": {
+   "en": "Cyclizar",
+   "nivel": "exacto"
+  },
+  "Orthworm": {
+   "en": "Orthworm",
+   "nivel": "exacto"
+  },
+  "Glimmet": {
+   "en": "Glimmet",
+   "nivel": "exacto"
+  },
+  "Glimmora": {
+   "en": "Glimmora",
+   "nivel": "exacto"
+  },
+  "Greavard": {
+   "en": "Greavard",
+   "nivel": "exacto"
+  },
+  "Houndstone": {
+   "en": "Houndstone",
+   "nivel": "exacto"
+  },
+  "Flamigo": {
+   "en": "Flamigo",
+   "nivel": "exacto"
+  },
+  "Cetoddle": {
+   "en": "Cetoddle",
+   "nivel": "exacto"
+  },
+  "Cetitan": {
+   "en": "Cetitan",
+   "nivel": "exacto"
+  },
+  "Veluza": {
+   "en": "Veluza",
+   "nivel": "exacto"
+  },
+  "Dondozo": {
+   "en": "Dondozo",
+   "nivel": "exacto"
+  },
+  "Tatsugiri": {
+   "en": "Tatsugiri",
+   "nivel": "exacto"
+  },
+  "Annihilape": {
+   "en": "Annihilape",
+   "nivel": "exacto"
+  },
+  "Clodsire": {
+   "en": "Clodsire",
+   "nivel": "exacto"
+  },
+  "Farigiraf": {
+   "en": "Farigiraf",
+   "nivel": "exacto"
+  },
+  "Dudunsparce": {
+   "en": "Dudunsparce",
+   "nivel": "exacto"
+  },
+  "Kingambit": {
+   "en": "Kingambit",
+   "nivel": "exacto"
+  },
+  "Colmilargo": {
+   "en": "Great Tusk",
+   "nivel": "exacto"
+  },
+  "Colagrito": {
+   "en": "Scream Tail",
+   "nivel": "exacto"
+  },
+  "Furioseta": {
+   "en": "Brute Bonnet",
+   "nivel": "exacto"
+  },
+  "Melenaleteo": {
+   "en": "Flutter Mane",
+   "nivel": "exacto"
+  },
+  "Reptalada": {
+   "en": "Slither Wing",
+   "nivel": "exacto"
+  },
+  "Pelarena": {
+   "en": "Sandy Shocks",
+   "nivel": "exacto"
+  },
+  "Ferrodada": {
+   "en": "Iron Treads",
+   "nivel": "exacto"
+  },
+  "Ferrosaco": {
+   "en": "Iron Bundle",
+   "nivel": "exacto"
+  },
+  "Ferropalmas": {
+   "en": "Iron Hands",
+   "nivel": "exacto"
+  },
+  "Ferrocuello": {
+   "en": "Iron Jugulis",
+   "nivel": "exacto"
+  },
+  "Ferropolilla": {
+   "en": "Iron Moth",
+   "nivel": "exacto"
+  },
+  "Ferropúas": {
+   "en": "Iron Thorns",
+   "nivel": "exacto"
+  },
+  "Frigibax": {
+   "en": "Frigibax",
+   "nivel": "exacto"
+  },
+  "Arctibax": {
+   "en": "Arctibax",
+   "nivel": "exacto"
+  },
+  "Baxcalibur": {
+   "en": "Baxcalibur",
+   "nivel": "exacto"
+  },
+  "Gimmighoul": {
+   "en": "Gimmighoul",
+   "nivel": "exacto"
+  },
+  "Gholdengo": {
+   "en": "Gholdengo",
+   "nivel": "exacto"
+  },
+  "Wo-Chien": {
+   "en": "Wo-Chien",
+   "nivel": "exacto"
+  },
+  "Chien-Pao": {
+   "en": "Chien-Pao",
+   "nivel": "exacto"
+  },
+  "Ting-Lu": {
+   "en": "Ting-Lu",
+   "nivel": "exacto"
+  },
+  "Chi-Yu": {
+   "en": "Chi-Yu",
+   "nivel": "exacto"
+  },
+  "Bramaluna": {
+   "en": "Roaring Moon",
+   "nivel": "exacto"
+  },
+  "Ferropaladín": {
+   "en": "Iron Valiant",
+   "nivel": "exacto"
+  },
+  "Koraidon": {
+   "en": "Koraidon",
+   "nivel": "exacto"
+  },
+  "Miraidon": {
+   "en": "Miraidon",
+   "nivel": "exacto"
+  },
+  "Ondulagua": {
+   "en": "Walking Wake",
+   "nivel": "exacto"
+  },
+  "Ferroverdor": {
+   "en": "Iron Leaves",
+   "nivel": "exacto"
+  },
+  "Dipplin": {
+   "en": "Dipplin",
+   "nivel": "exacto"
+  },
+  "Poltchageist": {
+   "en": "Poltchageist",
+   "nivel": "exacto"
+  },
+  "Sinistcha": {
+   "en": "Sinistcha",
+   "nivel": "exacto"
+  },
+  "Okidogi": {
+   "en": "Okidogi",
+   "nivel": "exacto"
+  },
+  "Munkidori": {
+   "en": "Munkidori",
+   "nivel": "exacto"
+  },
+  "Fezandipiti": {
+   "en": "Fezandipiti",
+   "nivel": "exacto"
+  },
+  "Ogerpon": {
+   "en": "Ogerpon",
+   "nivel": "exacto"
+  },
+  "Archaludon": {
+   "en": "Archaludon",
+   "nivel": "exacto"
+  },
+  "Hydrapple": {
+   "en": "Hydrapple",
+   "nivel": "exacto"
+  },
+  "Flamariete": {
+   "en": "Gouging Fire",
+   "nivel": "exacto"
+  },
+  "Electrofuria": {
+   "en": "Raging Bolt",
+   "nivel": "exacto"
+  },
+  "Ferromole": {
+   "en": "Iron Boulder",
+   "nivel": "exacto"
+  },
+  "Ferrotesta": {
+   "en": "Iron Crown",
+   "nivel": "exacto"
+  },
+  "Terapagos": {
+   "en": "Terapagos",
+   "nivel": "exacto"
+  },
+  "Pecharunt": {
+   "en": "Pecharunt",
+   "nivel": "exacto"
+  }
+ },
+ "natures": {
+  "Fuerte": {
+   "en": "Hardy",
+   "verificada_por_efecto": true
+  },
+  "Huraña": {
+   "en": "Lonely",
+   "verificada_por_efecto": true
+  },
+  "Audaz": {
+   "en": "Brave",
+   "verificada_por_efecto": true
+  },
+  "Firme": {
+   "en": "Adamant",
+   "verificada_por_efecto": true
+  },
+  "Pícara": {
+   "en": "Naughty",
+   "verificada_por_efecto": true
+  },
+  "Osada": {
+   "en": "Bold",
+   "verificada_por_efecto": true
+  },
+  "Dócil": {
+   "en": "Docile",
+   "verificada_por_efecto": true
+  },
+  "Plácida": {
+   "en": "Relaxed",
+   "verificada_por_efecto": true
+  },
+  "Agitada": {
+   "en": "Impish",
+   "verificada_por_efecto": true
+  },
+  "Floja": {
+   "en": "Lax",
+   "verificada_por_efecto": true
+  },
+  "Miedosa": {
+   "en": "Timid",
+   "verificada_por_efecto": true
+  },
+  "Activa": {
+   "en": "Hasty",
+   "verificada_por_efecto": true
+  },
+  "Seria": {
+   "en": "Serious",
+   "verificada_por_efecto": true
+  },
+  "Alegre": {
+   "en": "Jolly",
+   "verificada_por_efecto": true
+  },
+  "Ingenua": {
+   "en": "Naive",
+   "verificada_por_efecto": true
+  },
+  "Modesta": {
+   "en": "Modest",
+   "verificada_por_efecto": true
+  },
+  "Afable": {
+   "en": "Mild",
+   "verificada_por_efecto": true
+  },
+  "Mansa": {
+   "en": "Quiet",
+   "verificada_por_efecto": true
+  },
+  "Tímida": {
+   "en": "Bashful",
+   "verificada_por_efecto": true
+  },
+  "Alocada": {
+   "en": "Rash",
+   "verificada_por_efecto": true
+  },
+  "Serena": {
+   "en": "Calm",
+   "verificada_por_efecto": true
+  },
+  "Amable": {
+   "en": "Gentle",
+   "verificada_por_efecto": true
+  },
+  "Grosera": {
+   "en": "Sassy",
+   "verificada_por_efecto": true
+  },
+  "Cauta": {
+   "en": "Careful",
+   "verificada_por_efecto": true
+  },
+  "Rara": {
+   "en": "Quirky",
+   "verificada_por_efecto": true
+  }
+ },
+ "forms": {
+  "Venusaur|1": {
+   "en": "Venusaur-Mega",
+   "nivel": "regla"
+  },
+  "Venusaur|2": {
+   "en": "Venusaur-Gmax",
+   "nivel": "regla"
+  },
+  "Charizard|1": {
+   "en": "Charizard-Mega-X",
+   "nivel": "regla"
+  },
+  "Charizard|2": {
+   "en": "Charizard-Mega-Y",
+   "nivel": "regla"
+  },
+  "Charizard|3": {
+   "en": "Charizard-Gmax",
+   "nivel": "regla"
+  },
+  "Blastoise|1": {
+   "en": "Blastoise-Mega",
+   "nivel": "regla"
+  },
+  "Blastoise|2": {
+   "en": "Blastoise-Gmax",
+   "nivel": "regla"
+  },
+  "Butterfree|1": {
+   "en": "Butterfree-Gmax",
+   "nivel": "regla"
+  },
+  "Beedrill|1": {
+   "en": "Beedrill-Mega",
+   "nivel": "regla"
+  },
+  "Pidgeot|1": {
+   "en": "Pidgeot-Mega",
+   "nivel": "regla"
+  },
+  "Raticate|1": {
+   "en": "Raticate-Alola",
+   "nivel": "regla"
+  },
+  "Pikachu|1": {
+   "en": "Pikachu-Starter",
+   "nivel": "regla"
+  },
+  "Pikachu|2": {
+   "en": "Pikachu-Gmax",
+   "nivel": "regla"
+  },
+  "Raichu|1": {
+   "en": "Raichu-Alola",
+   "nivel": "regla"
+  },
+  "Sandshrew|1": {
+   "en": "Sandshrew-Alola",
+   "nivel": "regla"
+  },
+  "Sandslash|1": {
+   "en": "Sandslash-Alola",
+   "nivel": "regla"
+  },
+  "Clefable|1": {
+   "en": "Clefable-Mega",
+   "nivel": "regla"
+  },
+  "Vulpix|1": {
+   "en": "Vulpix-Alola",
+   "nivel": "regla"
+  },
+  "Ninetales|1": {
+   "en": "Ninetales-Alola",
+   "nivel": "regla"
+  },
+  "Diglett|1": {
+   "en": "Diglett-Alola",
+   "nivel": "regla"
+  },
+  "Dugtrio|1": {
+   "en": "Dugtrio-Alola",
+   "nivel": "regla"
+  },
+  "Meowth|1": {
+   "en": "Meowth-Alola",
+   "nivel": "regla"
+  },
+  "Meowth|2": {
+   "en": "Meowth-Galar",
+   "nivel": "regla"
+  },
+  "Meowth|3": {
+   "en": "Meowth-Gmax",
+   "nivel": "regla"
+  },
+  "Persian|1": {
+   "en": "Persian-Alola",
+   "nivel": "regla"
+  },
+  "Growlithe|1": {
+   "en": "Growlithe-Hisui",
+   "nivel": "regla"
+  },
+  "Arcanine|1": {
+   "en": "Arcanine-Hisui",
+   "nivel": "regla"
+  },
+  "Alakazam|1": {
+   "en": "Alakazam-Mega",
+   "nivel": "regla"
+  },
+  "Machamp|1": {
+   "en": "Machamp-Gmax",
+   "nivel": "regla"
+  },
+  "Victreebel|1": {
+   "en": "Victreebel-Mega",
+   "nivel": "regla"
+  },
+  "Geodude|1": {
+   "en": "Geodude-Alola",
+   "nivel": "regla"
+  },
+  "Graveler|1": {
+   "en": "Graveler-Alola",
+   "nivel": "regla"
+  },
+  "Golem|1": {
+   "en": "Golem-Alola",
+   "nivel": "regla"
+  },
+  "Ponyta|1": {
+   "en": "Ponyta-Galar",
+   "nivel": "regla"
+  },
+  "Rapidash|1": {
+   "en": "Rapidash-Galar",
+   "nivel": "regla"
+  },
+  "Slowpoke|1": {
+   "en": "Slowpoke-Galar",
+   "nivel": "regla"
+  },
+  "Slowbro|1": {
+   "en": "Slowbro-Mega",
+   "nivel": "regla"
+  },
+  "Slowbro|2": {
+   "en": "Slowbro-Galar",
+   "nivel": "regla"
+  },
+  "Farfetch'd|1": {
+   "en": "Farfetch’d-Galar",
+   "nivel": "regla"
+  },
+  "Grimer|1": {
+   "en": "Grimer-Alola",
+   "nivel": "regla"
+  },
+  "Muk|1": {
+   "en": "Muk-Alola",
+   "nivel": "regla"
+  },
+  "Gengar|1": {
+   "en": "Gengar-Mega",
+   "nivel": "regla"
+  },
+  "Gengar|2": {
+   "en": "Gengar-Gmax",
+   "nivel": "regla"
+  },
+  "Kingler|1": {
+   "en": "Kingler-Gmax",
+   "nivel": "regla"
+  },
+  "Voltorb|1": {
+   "en": "Voltorb-Hisui",
+   "nivel": "regla"
+  },
+  "Electrode|1": {
+   "en": "Electrode-Hisui",
+   "nivel": "regla"
+  },
+  "Exeggutor|1": {
+   "en": "Exeggutor-Alola",
+   "nivel": "regla"
+  },
+  "Marowak|1": {
+   "en": "Marowak-Alola",
+   "nivel": "regla"
+  },
+  "Weezing|1": {
+   "en": "Weezing-Galar",
+   "nivel": "regla"
+  },
+  "Kangaskhan|1": {
+   "en": "Kangaskhan-Mega",
+   "nivel": "regla"
+  },
+  "Mr. Mime|1": {
+   "en": "Mr. Mime-Galar",
+   "nivel": "regla"
+  },
+  "Pinsir|1": {
+   "en": "Pinsir-Mega",
+   "nivel": "regla"
+  },
+  "Gyarados|1": {
+   "en": "Gyarados-Mega",
+   "nivel": "regla"
+  },
+  "Lapras|1": {
+   "en": "Lapras-Gmax",
+   "nivel": "regla"
+  },
+  "Eevee|1": {
+   "en": "Eevee-Starter",
+   "nivel": "regla"
+  },
+  "Eevee|2": {
+   "en": "Eevee-Gmax",
+   "nivel": "regla"
+  },
+  "Aerodactyl|1": {
+   "en": "Aerodactyl-Mega",
+   "nivel": "regla"
+  },
+  "Snorlax|1": {
+   "en": "Snorlax-Gmax",
+   "nivel": "regla"
+  },
+  "Articuno|1": {
+   "en": "Articuno-Galar",
+   "nivel": "regla"
+  },
+  "Zapdos|1": {
+   "en": "Zapdos-Galar",
+   "nivel": "regla"
+  },
+  "Moltres|1": {
+   "en": "Moltres-Galar",
+   "nivel": "regla"
+  },
+  "Dragonite|1": {
+   "en": "Dragonite-Mega",
+   "nivel": "regla"
+  },
+  "Mewtwo|1": {
+   "en": "Mewtwo-Mega-X",
+   "nivel": "regla"
+  },
+  "Mewtwo|2": {
+   "en": "Mewtwo-Mega-Y",
+   "nivel": "regla"
+  },
+  "Meganium|1": {
+   "en": "Meganium-Mega",
+   "nivel": "regla"
+  },
+  "Typhlosion|1": {
+   "en": "Typhlosion-Hisui",
+   "nivel": "regla"
+  },
+  "Feraligatr|1": {
+   "en": "Feraligatr-Mega",
+   "nivel": "regla"
+  },
+  "Ampharos|1": {
+   "en": "Ampharos-Mega",
+   "nivel": "regla"
+  },
+  "Wooper|1": {
+   "en": "Wooper-Paldea",
+   "nivel": "regla"
+  },
+  "Slowking|1": {
+   "en": "Slowking-Galar",
+   "nivel": "regla"
+  },
+  "Steelix|1": {
+   "en": "Steelix-Mega",
+   "nivel": "regla"
+  },
+  "Qwilfish|1": {
+   "en": "Qwilfish-Hisui",
+   "nivel": "regla"
+  },
+  "Scizor|1": {
+   "en": "Scizor-Mega",
+   "nivel": "regla"
+  },
+  "Heracross|1": {
+   "en": "Heracross-Mega",
+   "nivel": "regla"
+  },
+  "Sneasel|1": {
+   "en": "Sneasel-Hisui",
+   "nivel": "regla"
+  },
+  "Corsola|1": {
+   "en": "Corsola-Galar",
+   "nivel": "regla"
+  },
+  "Skarmory|1": {
+   "en": "Skarmory-Mega",
+   "nivel": "regla"
+  },
+  "Houndoom|1": {
+   "en": "Houndoom-Mega",
+   "nivel": "regla"
+  },
+  "Tyranitar|1": {
+   "en": "Tyranitar-Mega",
+   "nivel": "regla"
+  },
+  "Sceptile|1": {
+   "en": "Sceptile-Mega",
+   "nivel": "regla"
+  },
+  "Blaziken|1": {
+   "en": "Blaziken-Mega",
+   "nivel": "regla"
+  },
+  "Swampert|1": {
+   "en": "Swampert-Mega",
+   "nivel": "regla"
+  },
+  "Zigzagoon|1": {
+   "en": "Zigzagoon-Galar",
+   "nivel": "regla"
+  },
+  "Linoone|1": {
+   "en": "Linoone-Galar",
+   "nivel": "regla"
+  },
+  "Gardevoir|1": {
+   "en": "Gardevoir-Mega",
+   "nivel": "regla"
+  },
+  "Sableye|1": {
+   "en": "Sableye-Mega",
+   "nivel": "regla"
+  },
+  "Mawile|1": {
+   "en": "Mawile-Mega",
+   "nivel": "regla"
+  },
+  "Aggron|1": {
+   "en": "Aggron-Mega",
+   "nivel": "regla"
+  },
+  "Medicham|1": {
+   "en": "Medicham-Mega",
+   "nivel": "regla"
+  },
+  "Manectric|1": {
+   "en": "Manectric-Mega",
+   "nivel": "regla"
+  },
+  "Sharpedo|1": {
+   "en": "Sharpedo-Mega",
+   "nivel": "regla"
+  },
+  "Camerupt|1": {
+   "en": "Camerupt-Mega",
+   "nivel": "regla"
+  },
+  "Altaria|1": {
+   "en": "Altaria-Mega",
+   "nivel": "regla"
+  },
+  "Banette|1": {
+   "en": "Banette-Mega",
+   "nivel": "regla"
+  },
+  "Chimecho|1": {
+   "en": "Chimecho-Mega",
+   "nivel": "regla"
+  },
+  "Glalie|1": {
+   "en": "Glalie-Mega",
+   "nivel": "regla"
+  },
+  "Salamence|1": {
+   "en": "Salamence-Mega",
+   "nivel": "regla"
+  },
+  "Metagross|1": {
+   "en": "Metagross-Mega",
+   "nivel": "regla"
+  },
+  "Latias|1": {
+   "en": "Latias-Mega",
+   "nivel": "regla"
+  },
+  "Latios|1": {
+   "en": "Latios-Mega",
+   "nivel": "regla"
+  },
+  "Kyogre|1": {
+   "en": "Kyogre-Primal",
+   "nivel": "regla"
+  },
+  "Groudon|1": {
+   "en": "Groudon-Primal",
+   "nivel": "regla"
+  },
+  "Rayquaza|1": {
+   "en": "Rayquaza-Mega",
+   "nivel": "regla"
+  },
+  "Deoxys|1": {
+   "en": "Deoxys-Attack",
+   "nivel": "regla"
+  },
+  "Deoxys|2": {
+   "en": "Deoxys-Defense",
+   "nivel": "regla"
+  },
+  "Deoxys|3": {
+   "en": "Deoxys-Speed",
+   "nivel": "regla"
+  },
+  "Staraptor|1": {
+   "en": "Staraptor-Mega",
+   "nivel": "regla"
+  },
+  "Lopunny|1": {
+   "en": "Lopunny-Mega",
+   "nivel": "regla"
+  },
+  "Abomasnow|1": {
+   "en": "Abomasnow-Mega",
+   "nivel": "regla"
+  },
+  "Gallade|1": {
+   "en": "Gallade-Mega",
+   "nivel": "regla"
+  },
+  "Froslass|1": {
+   "en": "Froslass-Mega",
+   "nivel": "regla"
+  },
+  "Rotom|1": {
+   "en": "Rotom-Heat",
+   "nivel": "regla"
+  },
+  "Rotom|2": {
+   "en": "Rotom-Wash",
+   "nivel": "regla"
+  },
+  "Rotom|3": {
+   "en": "Rotom-Frost",
+   "nivel": "regla"
+  },
+  "Rotom|4": {
+   "en": "Rotom-Fan",
+   "nivel": "regla"
+  },
+  "Rotom|5": {
+   "en": "Rotom-Mow",
+   "nivel": "regla"
+  },
+  "Dialga|1": {
+   "en": "Dialga-Origin",
+   "nivel": "regla"
+  },
+  "Palkia|1": {
+   "en": "Palkia-Origin",
+   "nivel": "regla"
+  },
+  "Heatran|1": {
+   "en": "Heatran-Mega",
+   "nivel": "regla"
+  },
+  "Giratina|1": {
+   "en": "Giratina-Origin",
+   "nivel": "regla"
+  },
+  "Darkrai|2": {
+   "en": "Darkrai-Mega",
+   "nivel": "regla"
+  },
+  "Shaymin|1": {
+   "en": "Shaymin-Sky",
+   "nivel": "regla"
+  },
+  "Arceus|1": {
+   "en": "Arceus-Fighting",
+   "nivel": "regla"
+  },
+  "Arceus|2": {
+   "en": "Arceus-Flying",
+   "nivel": "regla"
+  },
+  "Arceus|3": {
+   "en": "Arceus-Poison",
+   "nivel": "regla"
+  },
+  "Arceus|4": {
+   "en": "Arceus-Ground",
+   "nivel": "regla"
+  },
+  "Arceus|5": {
+   "en": "Arceus-Rock",
+   "nivel": "regla"
+  },
+  "Arceus|6": {
+   "en": "Arceus-Bug",
+   "nivel": "regla"
+  },
+  "Arceus|7": {
+   "en": "Arceus-Ghost",
+   "nivel": "regla"
+  },
+  "Arceus|8": {
+   "en": "Arceus-Steel",
+   "nivel": "regla"
+  },
+  "Arceus|9": {
+   "en": "Arceus-Fire",
+   "nivel": "regla"
+  },
+  "Arceus|10": {
+   "en": "Arceus-Water",
+   "nivel": "regla"
+  },
+  "Arceus|11": {
+   "en": "Arceus-Grass",
+   "nivel": "regla"
+  },
+  "Arceus|12": {
+   "en": "Arceus-Electric",
+   "nivel": "regla"
+  },
+  "Arceus|13": {
+   "en": "Arceus-Psychic",
+   "nivel": "regla"
+  },
+  "Arceus|14": {
+   "en": "Arceus-Ice",
+   "nivel": "regla"
+  },
+  "Arceus|15": {
+   "en": "Arceus-Dragon",
+   "nivel": "regla"
+  },
+  "Arceus|16": {
+   "en": "Arceus-Dark",
+   "nivel": "regla"
+  },
+  "Arceus|17": {
+   "en": "Arceus-Fairy",
+   "nivel": "regla"
+  },
+  "Emboar|1": {
+   "en": "Emboar-Mega",
+   "nivel": "regla"
+  },
+  "Samurott|1": {
+   "en": "Samurott-Hisui",
+   "nivel": "regla"
+  },
+  "Excadrill|1": {
+   "en": "Excadrill-Mega",
+   "nivel": "regla"
+  },
+  "Audino|1": {
+   "en": "Audino-Mega",
+   "nivel": "regla"
+  },
+  "Scolipede|1": {
+   "en": "Scolipede-Mega",
+   "nivel": "regla"
+  },
+  "Lilligant|1": {
+   "en": "Lilligant-Hisui",
+   "nivel": "regla"
+  },
+  "Darumaka|1": {
+   "en": "Darumaka-Galar",
+   "nivel": "regla"
+  },
+  "Darmanitan|1": {
+   "en": "Darmanitan-Galar",
+   "nivel": "regla"
+  },
+  "Darmanitan|2": {
+   "en": "Darmanitan-Zen",
+   "nivel": "regla"
+  },
+  "Darmanitan|3": {
+   "en": "Darmanitan-Galar-Zen",
+   "nivel": "regla"
+  },
+  "Scrafty|1": {
+   "en": "Scrafty-Mega",
+   "nivel": "regla"
+  },
+  "Yamask|1": {
+   "en": "Yamask-Galar",
+   "nivel": "regla"
+  },
+  "Garbodor|1": {
+   "en": "Garbodor-Gmax",
+   "nivel": "regla"
+  },
+  "Zorua|1": {
+   "en": "Zorua-Hisui",
+   "nivel": "regla"
+  },
+  "Zoroark|1": {
+   "en": "Zoroark-Hisui",
+   "nivel": "regla"
+  },
+  "Eelektross|1": {
+   "en": "Eelektross-Mega",
+   "nivel": "regla"
+  },
+  "Chandelure|1": {
+   "en": "Chandelure-Mega",
+   "nivel": "regla"
+  },
+  "Stunfisk|1": {
+   "en": "Stunfisk-Galar",
+   "nivel": "regla"
+  },
+  "Golurk|1": {
+   "en": "Golurk-Mega",
+   "nivel": "regla"
+  },
+  "Braviary|1": {
+   "en": "Braviary-Hisui",
+   "nivel": "regla"
+  },
+  "Tornadus|1": {
+   "en": "Tornadus-Therian",
+   "nivel": "regla"
+  },
+  "Thundurus|1": {
+   "en": "Thundurus-Therian",
+   "nivel": "regla"
+  },
+  "Landorus|1": {
+   "en": "Landorus-Therian",
+   "nivel": "regla"
+  },
+  "Kyurem|1": {
+   "en": "Kyurem-White",
+   "nivel": "regla"
+  },
+  "Kyurem|2": {
+   "en": "Kyurem-Black",
+   "nivel": "regla"
+  },
+  "Chesnaught|1": {
+   "en": "Chesnaught-Mega",
+   "nivel": "regla"
+  },
+  "Delphox|1": {
+   "en": "Delphox-Mega",
+   "nivel": "regla"
+  },
+  "Greninja|3": {
+   "en": "Greninja-Mega",
+   "nivel": "regla"
+  },
+  "Pyroar|1": {
+   "en": "Pyroar-Mega",
+   "nivel": "regla"
+  },
+  "Floette|5": {
+   "en": "Floette-Eternal",
+   "nivel": "regla"
+  },
+  "Floette|6": {
+   "en": "Floette-Mega",
+   "nivel": "regla"
+  },
+  "Malamar|1": {
+   "en": "Malamar-Mega",
+   "nivel": "regla"
+  },
+  "Barbaracle|1": {
+   "en": "Barbaracle-Mega",
+   "nivel": "regla"
+  },
+  "Dragalge|1": {
+   "en": "Dragalge-Mega",
+   "nivel": "regla"
+  },
+  "Hawlucha|1": {
+   "en": "Hawlucha-Mega",
+   "nivel": "regla"
+  },
+  "Sliggoo|1": {
+   "en": "Sliggoo-Hisui",
+   "nivel": "regla"
+  },
+  "Goodra|1": {
+   "en": "Goodra-Hisui",
+   "nivel": "regla"
+  },
+  "Avalugg|1": {
+   "en": "Avalugg-Hisui",
+   "nivel": "regla"
+  },
+  "Zygarde|5": {
+   "en": "Zygarde-Mega",
+   "nivel": "regla"
+  },
+  "Diancie|1": {
+   "en": "Diancie-Mega",
+   "nivel": "regla"
+  },
+  "Decidueye|1": {
+   "en": "Decidueye-Hisui",
+   "nivel": "regla"
+  },
+  "Crabominable|1": {
+   "en": "Crabominable-Mega",
+   "nivel": "regla"
+  },
+  "Lycanroc|1": {
+   "en": "Lycanroc-Midnight",
+   "nivel": "regla"
+  },
+  "Lycanroc|2": {
+   "en": "Lycanroc-Dusk",
+   "nivel": "regla"
+  },
+  "Golisopod|1": {
+   "en": "Golisopod-Mega",
+   "nivel": "regla"
+  },
+  "Silvally|1": {
+   "en": "Silvally-Fighting",
+   "nivel": "regla"
+  },
+  "Silvally|2": {
+   "en": "Silvally-Flying",
+   "nivel": "regla"
+  },
+  "Silvally|3": {
+   "en": "Silvally-Poison",
+   "nivel": "regla"
+  },
+  "Silvally|4": {
+   "en": "Silvally-Ground",
+   "nivel": "regla"
+  },
+  "Silvally|5": {
+   "en": "Silvally-Rock",
+   "nivel": "regla"
+  },
+  "Silvally|6": {
+   "en": "Silvally-Bug",
+   "nivel": "regla"
+  },
+  "Silvally|7": {
+   "en": "Silvally-Ghost",
+   "nivel": "regla"
+  },
+  "Silvally|8": {
+   "en": "Silvally-Steel",
+   "nivel": "regla"
+  },
+  "Silvally|9": {
+   "en": "Silvally-Fire",
+   "nivel": "regla"
+  },
+  "Silvally|10": {
+   "en": "Silvally-Water",
+   "nivel": "regla"
+  },
+  "Silvally|11": {
+   "en": "Silvally-Grass",
+   "nivel": "regla"
+  },
+  "Silvally|12": {
+   "en": "Silvally-Electric",
+   "nivel": "regla"
+  },
+  "Silvally|13": {
+   "en": "Silvally-Psychic",
+   "nivel": "regla"
+  },
+  "Silvally|14": {
+   "en": "Silvally-Ice",
+   "nivel": "regla"
+  },
+  "Silvally|15": {
+   "en": "Silvally-Dragon",
+   "nivel": "regla"
+  },
+  "Silvally|16": {
+   "en": "Silvally-Dark",
+   "nivel": "regla"
+  },
+  "Silvally|17": {
+   "en": "Silvally-Fairy",
+   "nivel": "regla"
+  },
+  "Drampa|1": {
+   "en": "Drampa-Mega",
+   "nivel": "regla"
+  },
+  "Necrozma|1": {
+   "en": "Necrozma-Dusk-Mane",
+   "nivel": "regla"
+  },
+  "Necrozma|2": {
+   "en": "Necrozma-Dawn-Wings",
+   "nivel": "regla"
+  },
+  "Zeraora|1": {
+   "en": "Zeraora-Mega",
+   "nivel": "regla"
+  },
+  "Melmetal|1": {
+   "en": "Melmetal-Gmax",
+   "nivel": "regla"
+  },
+  "Rillaboom|1": {
+   "en": "Rillaboom-Gmax",
+   "nivel": "regla"
+  },
+  "Cinderace|1": {
+   "en": "Cinderace-Gmax",
+   "nivel": "regla"
+  },
+  "Inteleon|1": {
+   "en": "Inteleon-Gmax",
+   "nivel": "regla"
+  },
+  "Corviknight|1": {
+   "en": "Corviknight-Gmax",
+   "nivel": "regla"
+  },
+  "Orbeetle|1": {
+   "en": "Orbeetle-Gmax",
+   "nivel": "regla"
+  },
+  "Drednaw|1": {
+   "en": "Drednaw-Gmax",
+   "nivel": "regla"
+  },
+  "Coalossal|1": {
+   "en": "Coalossal-Gmax",
+   "nivel": "regla"
+  },
+  "Flapple|1": {
+   "en": "Flapple-Gmax",
+   "nivel": "regla"
+  },
+  "Appletun|1": {
+   "en": "Appletun-Gmax",
+   "nivel": "regla"
+  },
+  "Sandaconda|1": {
+   "en": "Sandaconda-Gmax",
+   "nivel": "regla"
+  },
+  "Centiskorch|1": {
+   "en": "Centiskorch-Gmax",
+   "nivel": "regla"
+  },
+  "Hatterene|1": {
+   "en": "Hatterene-Gmax",
+   "nivel": "regla"
+  },
+  "Grimmsnarl|1": {
+   "en": "Grimmsnarl-Gmax",
+   "nivel": "regla"
+  },
+  "Alcremie|63": {
+   "en": "Alcremie-Gmax",
+   "nivel": "regla"
+  },
+  "Falinks|1": {
+   "en": "Falinks-Mega",
+   "nivel": "regla"
+  },
+  "Copperajah|1": {
+   "en": "Copperajah-Gmax",
+   "nivel": "regla"
+  },
+  "Duraludon|1": {
+   "en": "Duraludon-Gmax",
+   "nivel": "regla"
+  },
+  "Urshifu|1": {
+   "en": "Urshifu-Rapid-Strike",
+   "nivel": "regla"
+  },
+  "Urshifu|2": {
+   "en": "Urshifu-Gmax",
+   "nivel": "regla"
+  },
+  "Urshifu|3": {
+   "en": "Urshifu-Rapid-Strike-Gmax",
+   "nivel": "regla"
+  },
+  "Calyrex|1": {
+   "en": "Calyrex-Ice",
+   "nivel": "regla"
+  },
+  "Calyrex|2": {
+   "en": "Calyrex-Shadow",
+   "nivel": "regla"
+  },
+  "Ursaluna|1": {
+   "en": "Ursaluna-Bloodmoon",
+   "nivel": "regla"
+  },
+  "Basculegion|1": {
+   "en": "Basculegion-F",
+   "nivel": "regla"
+  },
+  "Scovillain|1": {
+   "en": "Scovillain-Mega",
+   "nivel": "regla"
+  },
+  "Palafin|1": {
+   "en": "Palafin-Hero",
+   "nivel": "regla"
+  },
+  "Glimmora|1": {
+   "en": "Glimmora-Mega",
+   "nivel": "regla"
+  },
+  "Baxcalibur|1": {
+   "en": "Baxcalibur-Mega",
+   "nivel": "regla"
+  }
+ },
+ "sin_mapear": {
+  "items": [
+   "P.Espíritu [H146]",
+   "Discoxtraño [H143]",
+   "Piedraeterna [PREVENT_EVOLVE]",
+   "Flygonita [MEGA_STONE]",
+   "Miloticita [MEGA_STONE]",
+   "Butterfrita [MEGA_STONE]",
+   "Dusknoirita [MEGA_STONE]",
+   "Noivernita [MEGA_STONE]",
+   "Toxtricitita [MEGA_STONE]",
+   "Porygonita [MEGA_STONE]",
+   "Gema Psíquico [GEMS]",
+   "Espectrstal Z [Z_CRYSTAL]",
+   "Ala Plateada [H134]",
+   "Ala Arcoiris [H138]",
+   "Inc.Puro [REPEL]",
+   "Pañ.Seda [TYPE_POWER]",
+   "Antiderretir [TYPE_POWER]",
+   "Colmillo Dragón [TYPE_POWER]",
+   "Repartir Exp. [EXP_SHARE]",
+   "Camp.Alivio [FRIENDSHIP_UP]",
+   "Mon.Amuleto [DOUBLE_PRIZE]",
+   "Bola Humo [CAN_ALWAYS_RUN]",
+   "Baya Couba [RESIST_BERRY]",
+   "Baya Roseli [RESIST_BERRY]",
+   "Gen loco [H140]",
+   "Escama Roja [H132]",
+   "Cond. Gas [H133]",
+   "Súper Min.Evo. [H153]",
+   "Starmitita-Y (ambiguo: varios TRE -> Starminite)",
+   "Starmita-X (ambiguo: varios TRE -> Starminite)"
+  ],
+  "species": [
+   "Trxatu",
+   "Ghost",
+   "Electrode-Y",
+   "Tauros-X",
+   "Porygon 3",
+   "Electivire-X",
+   "Magmortar-Y",
+   "Aerodactyl-P",
+   "Nidoqueen-Y",
+   "Nidoking-X",
+   "Nidogod",
+   "Kurusu",
+   "Akua",
+   "Akueria",
+   "Boohoo",
+   "Ikary",
+   "Purakkusu",
+   "Taaban",
+   "Wartillery",
+   "Bomushikaa",
+   "Madaamu",
+   "Qwoltfish",
+   "Gorochu",
+   "Yanmteura",
+   "Auredian",
+   "Guardia",
+   "Blessparce",
+   "Dun",
+   "Wrongsparce",
+   "Zapdos-P",
+   "Armaldo-P",
+   "Cradily-P",
+   "Relicanth-P",
+   "Gyarados-Z",
+   "Blastoise-Z",
+   "Porygon 3.1",
+   "Zapdos-Z",
+   "Unown Áureo",
+   "Rey Unown",
+   "O-Dragon",
+   "???",
+   "Ghost-P",
+   "???"
+  ],
+  "natures": [],
+  "forms": [
+   "Butterfree|2 (Butterfree-&, hack)",
+   "Butterfree|3 -> Butterfree-Mega (no existe en Showdown)",
+   "Rattata|1 (Rattata (Siniestro/Normal), alt)",
+   "Raticate|2 (Raticate Dominante, reg)",
+   "Raichu|2 (Mega Raichu X, mega)",
+   "Raichu|3 (Mega Raichu Y, mega)",
+   "Ninetales|2 (Ninetales-&, hack)",
+   "Zubat|1 (Zubat del inicio, hack)",
+   "Golbat|1 (Línea del Zubat del inicio, hack)",
+   "Poliwrath|1 (Poliwrath-&, hack)",
+   "Rapidash|2 (Rapidash-&, hack)",
+   "Hypno|1 (Hypno-&, hack)",
+   "Marowak|2 (Marowak Dominante, reg)",
+   "Marowak|3 (Maroghost, hack)",
+   "Starmie|1 (Mega Starmie, mega)",
+   "Starmie|2 (Mega Starmie, mega)",
+   "Tauros|1 -> Tauros-Paldea (no existe en Showdown)",
+   "Tauros|2 -> Tauros-Paldea (no existe en Showdown)",
+   "Tauros|3 -> Tauros-Paldea (no existe en Showdown)",
+   "Lapras|2 (Lapras-&, hack)",
+   "Eevee|3 (Eevee-&, hack)",
+   "Kabutops|1 (Kabu-Skel, hack)",
+   "Aerodactyl|2 (Aero-skel, hack)",
+   "Articuno|2 (Articuno-P, hack)",
+   "Moltres|2 (Moltres-P, hack)",
+   "Dragonite|2 (Dragonite-&, hack)",
+   "Mewtwo|3 (Mewtwo Arm., hack)",
+   "Mewtwo|4 (Ult. Project, hack)",
+   "Feraligatr|2 (Feraligatr-&, hack)",
+   "Crobat|1 (Crobat-&, hack)",
+   "Crobat|2 (Crobat-&, hack)",
+   "Crobat|3 (Línea del Zubat del inicio, hack)",
+   "Pichu|1 (Pichu (forma alternativa), alt)",
+   "Unown|1 (Unown (forma alternativa), alt)",
+   "Unown|2 (Unown (forma alternativa), alt)",
+   "Unown|3 (Unown (forma alternativa), alt)",
+   "Unown|4 (Unown (forma alternativa), alt)",
+   "Unown|5 (Unown (forma alternativa), alt)",
+   "Unown|6 (Unown (forma alternativa), alt)",
+   "Unown|7 (Unown (forma alternativa), alt)",
+   "Unown|8 (Unown (forma alternativa), alt)",
+   "Unown|9 (Unown (forma alternativa), alt)",
+   "Unown|10 (Unown (forma alternativa), alt)",
+   "Unown|11 (Unown (forma alternativa), alt)",
+   "Unown|12 (Unown (forma alternativa), alt)",
+   "Unown|13 (Unown (forma alternativa), alt)",
+   "Unown|14 (Unown (forma alternativa), alt)",
+   "Unown|15 (Unown (forma alternativa), alt)",
+   "Unown|16 (Unown (forma alternativa), alt)",
+   "Unown|17 (Unown (forma alternativa), alt)",
+   "Unown|18 (Unown (forma alternativa), alt)",
+   "Unown|19 (Unown (forma alternativa), alt)",
+   "Unown|20 (Unown (forma alternativa), alt)",
+   "Unown|21 (Unown (forma alternativa), alt)",
+   "Unown|22 (Unown (forma alternativa), alt)",
+   "Unown|23 (Unown (forma alternativa), alt)",
+   "Unown|24 (Unown (forma alternativa), alt)",
+   "Unown|25 (Unown (forma alternativa), alt)",
+   "Unown|26 (Unown (forma alternativa), alt)",
+   "Unown|27 (Unown (forma alternativa), alt)",
+   "Skarmory|2 (Skarmory-&, hack)",
+   "Kingdra|1 (Kingdra-&, hack)",
+   "Raikou|1 (Raikou-&, hack)",
+   "Raikou|2 (Rai, hack)",
+   "Entei|1 (Entei-&, hack)",
+   "Entei|2 (En, hack)",
+   "Suicune|1 (Suicune-&, hack)",
+   "Suicune|2 (Sui, hack)",
+   "Lugia|1 (Lugia-P, hack)",
+   "Lugia|2 (XD-001, hack)",
+   "Ho-Oh|1 (Ho-oh-P, hack)",
+   "Celebi|1 (Celebi-P, hack)",
+   "Flygon|1 -> Flygon-Mega (no existe en Showdown)",
+   "Milotic|1 -> Milotic-Mega (no existe en Showdown)",
+   "Milotic|2 (Milotic-&, hack)",
+   "Castform|1 (Castform (Fuego), alt)",
+   "Castform|2 (Castform (Agua), alt)",
+   "Castform|3 (Castform (Hielo), alt)",
+   "Absol|1 (Mega Absol, mega)",
+   "Absol|2 (Mega Absol, mega)",
+   "Relicanth|1 (Sharkanth, hack)",
+   "Salamence|2 (Salamence-&, hack)",
+   "Regirock|1 (Regirock-Z, hack)",
+   "Regice|1 (Regice-Z, hack)",
+   "Registeel|1 (Registeel-Z, hack)",
+   "Jirachi|1 (Jirachi-&, hack)",
+   "Deoxys|4 (Deoxys (forma alternativa), hack)",
+   "Deoxys|5 (Deoxys (forma alternativa), hack)",
+   "Infernape|1 (Infernape-&, hack)",
+   "Empoleon|1 (Empoleon-&, hack)",
+   "Rampardos|1 (Rampardos-X, hack)",
+   "Bastiodon|1 (Bastiodon-X, hack)",
+   "Burmy|1 (Burmy (forma alternativa), alt)",
+   "Burmy|2 (Burmy (forma alternativa), alt)",
+   "Wormadam|1 (Wormadam (Bicho/Tierra), alt)",
+   "Wormadam|2 (Wormadam (Bicho/Acero), alt)",
+   "Mothim|1 (Mothim (forma alternativa), alt)",
+   "Mothim|2 (Mothim (forma alternativa), alt)",
+   "Cherrim|1 (Cherrim (forma alternativa), alt)",
+   "Shellos|1 (Shellos (forma alternativa), alt)",
+   "Gastrodon|1 (Gastrodon (forma alternativa), alt)",
+   "Garchomp|1 (Mega Garchomp, mega)",
+   "Garchomp|2 (Mega Garchomp, mega)",
+   "Lucario|1 (Mega Lucario, mega)",
+   "Lucario|2 (Mega Lucario, mega)",
+   "Weavile|1 (Weavile-&, hack)",
+   "Rhyperior|1 (Rhyperior-&, hack)",
+   "Mamoswine|1 (Mamoswine-&, hack)",
+   "Porygon-Z|1 (PorygonZ-X, hack)",
+   "Porygon-Z|2 (PorygonZ-Y, hack)",
+   "Porygon-Z|3 -> Porygon-Z-Mega (no existe en Showdown)",
+   "Dusknoir|1 -> Dusknoir-Mega (no existe en Showdown)",
+   "Mesprit|1 (Mesprit-&, hack)",
+   "Regigigas|1 (Regigigas-P, hack)",
+   "Darkrai|1 (Darkrai (forma alternativa), hack)",
+   "Arceus|18 (Arceus-P, hack)",
+   "Victini|1 (Victini-P, hack)",
+   "Serperior|1 (Serperior-&, hack)",
+   "Basculin|1 (Basculin (forma alternativa), alt)",
+   "Basculin|2 (Basculin (forma alternativa), alt)",
+   "Darmanitan|4 (Darmanitan (Fuego/Psíquico), hack)",
+   "Darmanitan|5 (Darmanitan (Hielo/Fuego), hack)",
+   "Cofagrigus|1 -> Cofagrigus-Mega (no existe en Showdown)",
+   "Deerling|1 (Deerling (forma alternativa), alt)",
+   "Deerling|2 (Deerling (forma alternativa), alt)",
+   "Deerling|3 (Deerling (forma alternativa), alt)",
+   "Sawsbuck|1 (Sawsbuck (forma alternativa), alt)",
+   "Sawsbuck|2 (Sawsbuck (forma alternativa), alt)",
+   "Sawsbuck|3 (Sawsbuck (forma alternativa), alt)",
+   "Haxorus|1 (Haxorus-&, hack)",
+   "Hydreigon|1 (Hydreigon-&, hack)",
+   "Volcarona|1 (Volcarona-&, hack)",
+   "Kyurem|3 (Kyurem-P, hack)",
+   "Keldeo|1 (Keldeo (forma alternativa), alt)",
+   "Meloetta|1 (Meloetta (Normal/Lucha), alt)",
+   "Genesect|1 (Genesect (forma alternativa), alt)",
+   "Genesect|2 (Genesect (forma alternativa), alt)",
+   "Genesect|3 (Genesect (forma alternativa), alt)",
+   "Genesect|4 (Genesect (forma alternativa), alt)",
+   "Genesect|5 (Genesect (forma alternativa), hack)",
+   "Genesect|6 (Genesect (forma alternativa), hack)",
+   "Delphox|2 (Delphox-&, hack)",
+   "Greninja|1 (Greninja (forma alternativa), alt)",
+   "Greninja|2 (Greninja (forma alternativa), alt)",
+   "Scatterbug|1 (Scatterbug (forma alternativa), alt)",
+   "Scatterbug|2 (Scatterbug (forma alternativa), alt)",
+   "Scatterbug|3 (Scatterbug (forma alternativa), alt)",
+   "Scatterbug|4 (Scatterbug (forma alternativa), alt)",
+   "Scatterbug|5 (Scatterbug (forma alternativa), alt)",
+   "Scatterbug|6 (Scatterbug (forma alternativa), alt)",
+   "Scatterbug|7 (Scatterbug (forma alternativa), alt)",
+   "Scatterbug|8 (Scatterbug (forma alternativa), alt)",
+   "Scatterbug|9 (Scatterbug (forma alternativa), alt)",
+   "Scatterbug|10 (Scatterbug (forma alternativa), alt)",
+   "Scatterbug|11 (Scatterbug (forma alternativa), alt)",
+   "Scatterbug|12 (Scatterbug (forma alternativa), alt)",
+   "Scatterbug|13 (Scatterbug (forma alternativa), alt)",
+   "Scatterbug|14 (Scatterbug (forma alternativa), alt)",
+   "Scatterbug|15 (Scatterbug (forma alternativa), alt)",
+   "Scatterbug|16 (Scatterbug (forma alternativa), alt)",
+   "Scatterbug|17 (Scatterbug (forma alternativa), alt)",
+   "Scatterbug|18 (Scatterbug (forma alternativa), alt)",
+   "Scatterbug|19 (Scatterbug (forma alternativa), alt)",
+   "Spewpa|1 (Spewpa (forma alternativa), alt)",
+   "Spewpa|2 (Spewpa (forma alternativa), alt)",
+   "Spewpa|3 (Spewpa (forma alternativa), alt)",
+   "Spewpa|4 (Spewpa (forma alternativa), alt)",
+   "Spewpa|5 (Spewpa (forma alternativa), alt)",
+   "Spewpa|6 (Spewpa (forma alternativa), alt)",
+   "Spewpa|7 (Spewpa (forma alternativa), alt)",
+   "Spewpa|8 (Spewpa (forma alternativa), alt)",
+   "Spewpa|9 (Spewpa (forma alternativa), alt)",
+   "Spewpa|10 (Spewpa (forma alternativa), alt)",
+   "Spewpa|11 (Spewpa (forma alternativa), alt)",
+   "Spewpa|12 (Spewpa (forma alternativa), alt)",
+   "Spewpa|13 (Spewpa (forma alternativa), alt)",
+   "Spewpa|14 (Spewpa (forma alternativa), alt)",
+   "Spewpa|15 (Spewpa (forma alternativa), alt)",
+   "Spewpa|16 (Spewpa (forma alternativa), alt)",
+   "Spewpa|17 (Spewpa (forma alternativa), alt)",
+   "Spewpa|18 (Spewpa (forma alternativa), alt)",
+   "Spewpa|19 (Spewpa (forma alternativa), alt)",
+   "Vivillon|1 (Vivillon (forma alternativa), alt)",
+   "Vivillon|2 (Vivillon (forma alternativa), alt)",
+   "Vivillon|3 (Vivillon (forma alternativa), alt)",
+   "Vivillon|4 (Vivillon (forma alternativa), alt)",
+   "Vivillon|5 (Vivillon (forma alternativa), alt)",
+   "Vivillon|6 (Vivillon (forma alternativa), alt)",
+   "Vivillon|7 (Vivillon (forma alternativa), alt)",
+   "Vivillon|8 (Vivillon (forma alternativa), alt)",
+   "Vivillon|9 (Vivillon (forma alternativa), alt)",
+   "Vivillon|10 (Vivillon (forma alternativa), alt)",
+   "Vivillon|11 (Vivillon (forma alternativa), alt)",
+   "Vivillon|12 (Vivillon (forma alternativa), alt)",
+   "Vivillon|13 (Vivillon (forma alternativa), alt)",
+   "Vivillon|14 (Vivillon (forma alternativa), alt)",
+   "Vivillon|15 (Vivillon (forma alternativa), alt)",
+   "Vivillon|16 (Vivillon (forma alternativa), alt)",
+   "Vivillon|17 (Vivillon (forma alternativa), alt)",
+   "Vivillon|18 (Vivillon (forma alternativa), alt)",
+   "Vivillon|19 (Vivillon (forma alternativa), alt)",
+   "Flabébé|1 (Flabébé (forma alternativa), alt)",
+   "Flabébé|2 (Flabébé (forma alternativa), alt)",
+   "Flabébé|3 (Flabébé (forma alternativa), alt)",
+   "Flabébé|4 (Flabébé (forma alternativa), alt)",
+   "Floette|1 (Floette (forma alternativa), alt)",
+   "Floette|2 (Floette (forma alternativa), alt)",
+   "Floette|3 (Floette (forma alternativa), alt)",
+   "Floette|4 (Floette (forma alternativa), alt)",
+   "Florges|1 (Florges (forma alternativa), alt)",
+   "Florges|2 (Florges (forma alternativa), alt)",
+   "Florges|3 (Florges (forma alternativa), alt)",
+   "Florges|4 (Florges (forma alternativa), alt)",
+   "Furfrou|1 (Furfrou (forma alternativa), alt)",
+   "Furfrou|2 (Furfrou (forma alternativa), alt)",
+   "Furfrou|3 (Furfrou (forma alternativa), alt)",
+   "Furfrou|4 (Furfrou (forma alternativa), alt)",
+   "Furfrou|5 (Furfrou (forma alternativa), alt)",
+   "Furfrou|6 (Furfrou (forma alternativa), alt)",
+   "Furfrou|7 (Furfrou (forma alternativa), alt)",
+   "Furfrou|8 (Furfrou (forma alternativa), alt)",
+   "Furfrou|9 (Furfrou (forma alternativa), alt)",
+   "Meowstic|1 (Meowstic (forma alternativa), alt)",
+   "Meowstic|2 (Mega Meowstic (macho), mega)",
+   "Meowstic|3 (Mega Meowstic (hembra), mega)",
+   "Aegislash|1 (Aegislash (forma alternativa), alt)",
+   "Aegislash|2 (Aegislash-&, hack)",
+   "Tyrantrum|1 (Tyrantrum-X, hack)",
+   "Goodra|2 (Goodra-&, hack)",
+   "Pumpkaboo|1 (Pumpkaboo (forma alternativa), alt)",
+   "Pumpkaboo|2 (Pumpkaboo (forma alternativa), alt)",
+   "Pumpkaboo|3 (Pumpkaboo (forma alternativa), alt)",
+   "Gourgeist|1 (Gourgeist (forma alternativa), alt)",
+   "Gourgeist|2 (Gourgeist (forma alternativa), alt)",
+   "Gourgeist|3 (Gourgeist (forma alternativa), alt)",
+   "Noivern|1 -> Noivern-Mega (no existe en Showdown)",
+   "Xerneas|1 (Xerneas (forma alternativa), alt)",
+   "Zygarde|1 (Zygarde (forma alternativa), alt)",
+   "Zygarde|2 (Zygarde (forma alternativa), alt)",
+   "Zygarde|3 (Zygarde (forma alternativa), alt)",
+   "Zygarde|4 (Zygarde (forma alternativa), alt)",
+   "Hoopa|1 (Hoopa (Psíquico/Siniestro), alt)",
+   "Gumshoos|1 (Gumshoos Dominante, totem)",
+   "Vikavolt|1 (Vikavolt Dominante, totem)",
+   "Oricorio|1 (Oricorio (Eléctrico/Volador), alt)",
+   "Oricorio|2 (Oricorio (Psíquico/Volador), alt)",
+   "Oricorio|3 (Oricorio (Fantasma/Volador), alt)",
+   "Ribombee|1 (Ribombee Dominante, totem)",
+   "Rockruff|1 (Rockruff (forma alternativa), alt)",
+   "Wishiwashi|1 (Wishiwashi (forma alternativa), alt)",
+   "Wishiwashi|2 (Wishiwashi (forma alternativa), hack)",
+   "Araquanid|1 (Araquanid Dominante, totem)",
+   "Lurantis|1 (Lurantis Dominante, totem)",
+   "Salazzle|1 (Salazzle Dominante, totem)",
+   "Minior|1 (Minior (forma alternativa), alt)",
+   "Minior|2 (Minior (forma alternativa), alt)",
+   "Minior|3 (Minior (forma alternativa), alt)",
+   "Minior|4 (Minior (forma alternativa), alt)",
+   "Minior|5 (Minior (forma alternativa), alt)",
+   "Minior|6 (Minior (forma alternativa), alt)",
+   "Minior|7 (Minior (forma alternativa), alt)",
+   "Minior|8 (Minior (forma alternativa), alt)",
+   "Minior|9 (Minior (forma alternativa), alt)",
+   "Minior|10 (Minior (forma alternativa), alt)",
+   "Minior|11 (Minior (forma alternativa), alt)",
+   "Minior|12 (Minior (forma alternativa), alt)",
+   "Minior|13 (Minior (forma alternativa), alt)",
+   "Togedemaru|1 (Togedemaru Dominante, totem)",
+   "Mimikyu|1 (Mimikyu (forma alternativa), alt)",
+   "Mimikyu|2 (Mimikyu Dominante, totem)",
+   "Mimikyu|3 (Mimikyu Dominante, totem)",
+   "Kommo-o|1 (Kommo-o Dominante, totem)",
+   "Necrozma|3 -> Necrozma-Mega (no existe en Showdown)",
+   "Magearna|1 (Magearna (forma alternativa), alt)",
+   "Magearna|2 (Mega Magearna, mega)",
+   "Magearna|3 (Mega Magearna (forma original), mega)",
+   "Cramorant|1 (Cramorant (forma alternativa), alt)",
+   "Cramorant|2 (Cramorant (forma alternativa), alt)",
+   "Toxtricity|1 (Toxtricity (forma alternativa), alt)",
+   "Toxtricity|4 -> Toxtricity-Mega (no existe en Showdown)",
+   "Sinistea|1 (Sinistea (forma alternativa), alt)",
+   "Polteageist|1 (Polteageist (forma alternativa), alt)",
+   "Alcremie|1 (Alcremie (forma alternativa), alt)",
+   "Alcremie|2 (Alcremie (forma alternativa), alt)",
+   "Alcremie|3 (Alcremie (forma alternativa), alt)",
+   "Alcremie|4 (Alcremie (forma alternativa), alt)",
+   "Alcremie|5 (Alcremie (forma alternativa), alt)",
+   "Alcremie|6 (Alcremie (forma alternativa), alt)",
+   "Alcremie|7 (Alcremie (forma alternativa), alt)",
+   "Alcremie|8 (Alcremie (forma alternativa), alt)",
+   "Alcremie|9 (Alcremie (forma alternativa), alt)",
+   "Alcremie|10 (Alcremie (forma alternativa), alt)",
+   "Alcremie|11 (Alcremie (forma alternativa), alt)",
+   "Alcremie|12 (Alcremie (forma alternativa), alt)",
+   "Alcremie|13 (Alcremie (forma alternativa), alt)",
+   "Alcremie|14 (Alcremie (forma alternativa), alt)",
+   "Alcremie|15 (Alcremie (forma alternativa), alt)",
+   "Alcremie|16 (Alcremie (forma alternativa), alt)",
+   "Alcremie|17 (Alcremie (forma alternativa), alt)",
+   "Alcremie|18 (Alcremie (forma alternativa), alt)",
+   "Alcremie|19 (Alcremie (forma alternativa), alt)",
+   "Alcremie|20 (Alcremie (forma alternativa), alt)",
+   "Alcremie|21 (Alcremie (forma alternativa), alt)",
+   "Alcremie|22 (Alcremie (forma alternativa), alt)",
+   "Alcremie|23 (Alcremie (forma alternativa), alt)",
+   "Alcremie|24 (Alcremie (forma alternativa), alt)",
+   "Alcremie|25 (Alcremie (forma alternativa), alt)",
+   "Alcremie|26 (Alcremie (forma alternativa), alt)",
+   "Alcremie|27 (Alcremie (forma alternativa), alt)",
+   "Alcremie|28 (Alcremie (forma alternativa), alt)",
+   "Alcremie|29 (Alcremie (forma alternativa), alt)",
+   "Alcremie|30 (Alcremie (forma alternativa), alt)",
+   "Alcremie|31 (Alcremie (forma alternativa), alt)",
+   "Alcremie|32 (Alcremie (forma alternativa), alt)",
+   "Alcremie|33 (Alcremie (forma alternativa), alt)",
+   "Alcremie|34 (Alcremie (forma alternativa), alt)",
+   "Alcremie|35 (Alcremie (forma alternativa), alt)",
+   "Alcremie|36 (Alcremie (forma alternativa), alt)",
+   "Alcremie|37 (Alcremie (forma alternativa), alt)",
+   "Alcremie|38 (Alcremie (forma alternativa), alt)",
+   "Alcremie|39 (Alcremie (forma alternativa), alt)",
+   "Alcremie|40 (Alcremie (forma alternativa), alt)",
+   "Alcremie|41 (Alcremie (forma alternativa), alt)",
+   "Alcremie|42 (Alcremie (forma alternativa), alt)",
+   "Alcremie|43 (Alcremie (forma alternativa), alt)",
+   "Alcremie|44 (Alcremie (forma alternativa), alt)",
+   "Alcremie|45 (Alcremie (forma alternativa), alt)",
+   "Alcremie|46 (Alcremie (forma alternativa), alt)",
+   "Alcremie|47 (Alcremie (forma alternativa), alt)",
+   "Alcremie|48 (Alcremie (forma alternativa), alt)",
+   "Alcremie|49 (Alcremie (forma alternativa), alt)",
+   "Alcremie|50 (Alcremie (forma alternativa), alt)",
+   "Alcremie|51 (Alcremie (forma alternativa), alt)",
+   "Alcremie|52 (Alcremie (forma alternativa), alt)",
+   "Alcremie|53 (Alcremie (forma alternativa), alt)",
+   "Alcremie|54 (Alcremie (forma alternativa), alt)",
+   "Alcremie|55 (Alcremie (forma alternativa), alt)",
+   "Alcremie|56 (Alcremie (forma alternativa), alt)",
+   "Alcremie|57 (Alcremie (forma alternativa), alt)",
+   "Alcremie|58 (Alcremie (forma alternativa), alt)",
+   "Alcremie|59 (Alcremie (forma alternativa), alt)",
+   "Alcremie|60 (Alcremie (forma alternativa), alt)",
+   "Alcremie|61 (Alcremie (forma alternativa), alt)",
+   "Alcremie|62 (Alcremie (forma alternativa), alt)",
+   "Eiscue|1 (Eiscue (forma alternativa), alt)",
+   "Indeedee|1 (Indeedee (forma alternativa), alt)",
+   "Morpeko|1 (Morpeko (forma alternativa), alt)",
+   "Zacian|1 (Zacian (Hada/Acero), alt)",
+   "Zamazenta|1 (Zamazenta (Lucha/Acero), alt)",
+   "Eternatus|1 (Eternatus (forma alternativa), alt)",
+   "Zarude|1 (Zarude (forma alternativa), alt)",
+   "Enamorus|1 (Enamorus (forma alternativa), alt)",
+   "Oinkologne|1 (Oinkologne (forma alternativa), alt)",
+   "Maushold|1 (Maushold (forma alternativa), alt)",
+   "Squawkabilly|1 (Squawkabilly (forma alternativa), alt)",
+   "Squawkabilly|2 (Squawkabilly (forma alternativa), alt)",
+   "Squawkabilly|3 (Squawkabilly (forma alternativa), alt)",
+   "Tatsugiri|1 (Tatsugiri (forma alternativa), alt)",
+   "Tatsugiri|2 (Tatsugiri (forma alternativa), alt)",
+   "Tatsugiri|3 (Mega Tatsugiri, mega)",
+   "Tatsugiri|4 (Mega Tatsugiri, mega)",
+   "Tatsugiri|5 (Mega Tatsugiri, mega)",
+   "Dudunsparce|1 (Dudunsparce (forma alternativa), alt)",
+   "Gimmighoul|1 (Gimmighoul (forma alternativa), alt)",
+   "Poltchageist|1 (Poltchageist (forma alternativa), alt)",
+   "Sinistcha|1 (Sinistcha (forma alternativa), alt)",
+   "Ogerpon|1 (Ogerpon (Planta/Agua), alt)",
+   "Ogerpon|2 (Ogerpon (Planta/Fuego), alt)",
+   "Ogerpon|3 (Ogerpon (Planta/Roca), alt)",
+   "Ogerpon|4 (Ogerpon (forma alternativa), alt)",
+   "Ogerpon|5 (Ogerpon (Planta/Agua), alt)",
+   "Ogerpon|6 (Ogerpon (Planta/Fuego), alt)",
+   "Ogerpon|7 (Ogerpon (Planta/Roca), alt)",
+   "Terapagos|1 (Terapagos (forma alternativa), alt)",
+   "Terapagos|2 (Terapagos (forma alternativa), alt)",
+   "Dun|1 (especie base sin nombre EN)",
+   "Wrongsparce|1 (especie base sin nombre EN)",
+   "Toxtricity|2 (ambiguo: varios TRE -> Toxtricity-Gmax)",
+   "Toxtricity|3 (ambiguo: varios TRE -> Toxtricity-Gmax)"
+  ],
+  "abilities": [
+   "Ultimate Armor",
+   "Armadura Z",
+   "Aura protectora",
+   "Turbotaladro",
+   "Piel Dragontina",
+   "Impulso Anguila",
+   "Megasolar",
+   "Crin de Fuego",
+   "Salpicante"
+  ],
+  "moves": []
+ },
+ "moves_extra": {
+  "Hachazo Pétreo": "Stone Axe"
+ }
+}

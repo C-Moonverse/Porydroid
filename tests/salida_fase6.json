@@ -1,0 +1,121 @@
+{
+  "particion": "reserva",
+  "umbrales": {
+    "plan_inferido": 80.0,
+    "evidencia": 100.0,
+    "sabotaje": 90.0,
+    "estabilidad": 100.0,
+    "honestidad": 100.0
+  },
+  "corrida_1": {
+    "n": 3,
+    "plan_inferido_pct": 66.7,
+    "evidencia_pct": 100.0,
+    "honestidad_pct": 100.0,
+    "resultados": [
+      {
+        "id": "ref-relicanth-p-cierre-reserva",
+        "plan_coincide": true,
+        "evidencia_ok": true,
+        "honestidad_ok": true,
+        "publicable": true,
+        "roles": [
+          "suicida / glass (Rompecoraza)"
+        ],
+        "veredicto": "ok"
+      },
+      {
+        "id": "ref-tapu-lele-campo-reserva",
+        "plan_coincide": false,
+        "evidencia_ok": true,
+        "honestidad_ok": true,
+        "publicable": true,
+        "roles": [
+          "setter de campo/terreno",
+          "tanque mixto"
+        ],
+        "veredicto": "ok"
+      },
+      {
+        "id": "ref-zapdos-lluvia-reserva",
+        "plan_coincide": true,
+        "evidencia_ok": true,
+        "honestidad_ok": true,
+        "publicable": true,
+        "roles": [
+          "control de clima",
+          "pivot"
+        ],
+        "veredicto": "ok"
+      }
+    ]
+  },
+  "corrida_2": {
+    "n": 3,
+    "plan_inferido_pct": 66.7,
+    "evidencia_pct": 100.0,
+    "honestidad_pct": 100.0,
+    "resultados": [
+      {
+        "id": "ref-relicanth-p-cierre-reserva",
+        "plan_coincide": true,
+        "evidencia_ok": true,
+        "honestidad_ok": true,
+        "publicable": true,
+        "roles": [
+          "suicida / glass (Rompecoraza)"
+        ],
+        "veredicto": "ok"
+      },
+      {
+        "id": "ref-tapu-lele-campo-reserva",
+        "plan_coincide": false,
+        "evidencia_ok": true,
+        "honestidad_ok": true,
+        "publicable": true,
+        "roles": [
+          "setter de campo/terreno",
+          "tanque mixto"
+        ],
+        "veredicto": "ok"
+      },
+      {
+        "id": "ref-zapdos-lluvia-reserva",
+        "plan_coincide": true,
+        "evidencia_ok": true,
+        "honestidad_ok": true,
+        "publicable": true,
+        "roles": [
+          "control de clima",
+          "pivot"
+        ],
+        "veredicto": "ok"
+      }
+    ]
+  },
+  "estabilidad": {
+    "corridas": 2,
+    "estabilidad_plan_pct": 100.0,
+    "detalle_ok": true
+  },
+  "sabotaje": {
+    "base_roles": [
+      "suicida / glass (Rompecoraza)"
+    ],
+    "sabotaje_roles": [
+      "suicida / glass (Rompecoraza)"
+    ],
+    "sabotaje_contradicciones": [
+      "Rompecoraza con EVs muy defensivos/Spe baja: el boost ofensivo puede no capitalizarse a tiempo."
+    ],
+    "senalo_problema": true
+  },
+  "cumple": {
+    "plan_inferido": false,
+    "evidencia": true,
+    "honestidad": true,
+    "estabilidad": true,
+    "sabotaje": true
+  },
+  "puerta_fase6": false
+}

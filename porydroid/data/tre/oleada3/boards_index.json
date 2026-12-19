@@ -1,0 +1,75 @@
+{
+  "boards": [
+    {
+      "id": "kanto",
+      "title": "Kanto",
+      "img": "board-kanto.webp",
+      "local_path": "boards/board-kanto.webp",
+      "w": 516,
+      "h": 419,
+      "areas_count": 38,
+      "pins_count": 29,
+      "seasons": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "kanto-dlc",
+      "title": "Kanto (DLC)",
+      "img": "board-kanto-dlc.webp",
+      "local_path": "boards/board-kanto-dlc.webp",
+      "w": 653,
+      "h": 427,
+      "areas_count": 39,
+      "pins_count": 10,
+      "seasons": [
+        4
+      ]
+    },
+    {
+      "id": "archi7",
+      "title": "Archi7",
+      "img": "board-archi7.webp",
+      "local_path": "boards/board-archi7.webp",
+      "w": 761,
+      "h": 266,
+      "areas_count": 31,
+      "pins_count": 13,
+      "seasons": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "johto",
+      "title": "Johto",
+      "img": "board-johto.webp",
+      "local_path": "boards/board-johto.webp",
+      "w": 711,
+      "h": 464,
+      "areas_count": 44,
+      "pins_count": 40,
+      "seasons": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "hoenn",
+      "title": "Hoenn",
+      "img": "board-hoenn.webp",
+      "local_path": "boards/board-hoenn.webp",
+      "w": 825,
+      "h": 402,
+      "areas_count": 52,
+      "pins_count": 36,
+      "seasons": [
+        4,
+        5
+      ]
+    }
+  ],
+  "source": "https://treguiahard.tregh.workers.dev/dex/<img>"
+}

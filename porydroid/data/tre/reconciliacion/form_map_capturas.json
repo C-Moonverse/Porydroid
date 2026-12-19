@@ -1,0 +1,1030 @@
+[
+ {
+  "species": "Cryogonal",
+  "species_norm": "cryogonal",
+  "captura_form": "Normal",
+  "form_index": 0,
+  "form_key": "base",
+  "form_name_tre": "Cryogonal",
+  "stats": [
+   80,
+   50,
+   50,
+   95,
+   135,
+   105
+  ],
+  "abilities_captura": [
+   "Levitación"
+  ],
+  "effects_captura": {
+   "Levitación": "No sufre ataques tipo Tierra"
+  }
+ },
+ {
+  "species": "Charizard",
+  "species_norm": "charizard",
+  "captura_form": "Mega Charizard X",
+  "form_index": 1,
+  "form_key": "mega",
+  "form_name_tre": "Mega Charizard",
+  "stats": [
+   78,
+   144,
+   111,
+   119,
+   97,
+   100
+  ],
+  "abilities_captura": [
+   "Garra Dura"
+  ],
+  "effects_captura": {
+   "Garra Dura": "Potencia un 30% los movimientos de contacto"
+  }
+ },
+ {
+  "species": "Charizard",
+  "species_norm": "charizard",
+  "captura_form": "Mega Charizard Y",
+  "form_index": 2,
+  "form_key": "mega",
+  "form_name_tre": "Mega Charizard",
+  "stats": [
+   78,
+   104,
+   83,
+   159,
+   115,
+   110
+  ],
+  "abilities_captura": [
+   "Sequía"
+  ],
+  "effects_captura": {
+   "Sequía": "Convoca el clima soleado"
+  }
+ },
+ {
+  "species": "Sandslash",
+  "species_norm": "sandslash",
+  "captura_form": "Normal",
+  "form_index": 0,
+  "form_key": "base",
+  "form_name_tre": "Sandslash",
+  "stats": [
+   75,
+   100,
+   120,
+   25,
+   75,
+   65
+  ],
+  "abilities_captura": [
+   "Velo Arena",
+   "Garra Dura",
+   "Ímpetu Arena"
+  ],
+  "effects_captura": {
+   "Velo Arena": "Más evasión en Tormenta Arena",
+   "Garra Dura": "Potencia un 30% los movimientos de contacto",
+   "Ímpetu Arena": "Duplica la velocidad con Tormenta Arena"
+  }
+ },
+ {
+  "species": "Sandslash",
+  "species_norm": "sandslash",
+  "captura_form": "Alola",
+  "form_index": 1,
+  "form_key": "reg",
+  "form_name_tre": "Sandslash de Alola",
+  "stats": [
+   75,
+   100,
+   130,
+   25,
+   65,
+   70
+  ],
+  "abilities_captura": [
+   "Manto Níveo",
+   "Garra Dura",
+   "Quitanieves"
+  ],
+  "effects_captura": {
+   "Manto Níveo": "Sube la Evasión con Granizo",
+   "Garra Dura": "Potencia un 30% los movimientos de contacto",
+   "Quitanieves": "Duplica la velocidad en Granizo"
+  }
+ },
+ {
+  "species": "Hitmonlee",
+  "species_norm": "hitmonlee",
+  "captura_form": "Normal",
+  "form_index": 0,
+  "form_key": "base",
+  "form_name_tre": "Hitmonlee",
+  "stats": [
+   60,
+   120,
+   73,
+   35,
+   110,
+   87
+  ],
+  "abilities_captura": [
+   "Flexibilidad",
+   "Audaz",
+   "Liviano"
+  ],
+  "effects_captura": {
+   "Flexibilidad": "Evita la parálisis",
+   "Audaz": "+20% poder en movimientos de contacto",
+   "Liviano": "Si usa su objeto, duplica la Velocidad"
+  }
+ },
+ {
+  "species": "Jynx",
+  "species_norm": "jynx",
+  "captura_form": "Normal",
+  "form_index": 0,
+  "form_key": "base",
+  "form_name_tre": "Jynx",
+  "stats": [
+   65,
+   50,
+   45,
+   115,
+   105,
+   95
+  ],
+  "abilities_captura": [
+   "Despiste",
+   "Espejomágico",
+   "Piel Seca"
+  ],
+  "effects_captura": {
+   "Despiste": "Evita la atracción",
+   "Espejomágico": "Refleja movimientos de estado",
+   "Piel Seca": "Inmune a Agua. +1/8 PS en lluvia"
+  }
+ },
+ {
+  "species": "Weezing",
+  "species_norm": "weezing",
+  "captura_form": "Weezing-G (Alola/Galar)",
+  "form_index": 1,
+  "form_key": "reg",
+  "form_name_tre": "Weezing de Galar",
+  "stats": [
+   65,
+   90,
+   110,
+   95,
+   100,
+   60
+  ],
+  "abilities_captura": [
+   "Levitación",
+   "Gas Reactivo",
+   "Nebulogénesis"
+  ],
+  "effects_captura": {
+   "Levitación": "No sufre ataques tipo Tierra",
+   "Gas Reactivo": "Desactiva todas las habilidades",
+   "Nebulogénesis": "Activa Campo de Niebla"
+  }
+ },
+ {
+  "species": "Houndoom",
+  "species_norm": "houndoom",
+  "captura_form": "Mega Houndoom",
+  "form_index": 1,
+  "form_key": "mega",
+  "form_name_tre": "Mega Houndoom",
+  "stats": [
+   85,
+   80,
+   90,
+   145,
+   95,
+   115
+  ],
+  "abilities_captura": [
+   "Potencia Bruta"
+  ],
+  "effects_captura": {
+   "Potencia Bruta": "Cambia efecto secundario por más poder"
+  }
+ },
+ {
+  "species": "Ariados",
+  "species_norm": "ariados",
+  "captura_form": "Normal",
+  "form_index": 0,
+  "form_key": "base",
+  "form_name_tre": "Ariados",
+  "stats": [
+   70,
+   100,
+   70,
+   70,
+   70,
+   75
+  ],
+  "abilities_captura": [
+   "Enjambre",
+   "Francotirador",
+   "Adaptable"
+  ],
+  "effects_captura": {
+   "Enjambre": "+50% movimientos Bicho con ≤1/3 PS",
+   "Francotirador": "×2,25 daño en críticos",
+   "Adaptable": "+50% daño en movimientos del mismo tipo (STAB)"
+  }
+ },
+ {
+  "species": "Absol",
+  "species_norm": "absol",
+  "captura_form": "Mega Absol",
+  "form_index": 1,
+  "form_key": "mega",
+  "form_name_tre": "Mega Absol",
+  "stats": [
+   65,
+   150,
+   90,
+   135,
+   90,
+   115
+  ],
+  "abilities_captura": [
+   "Espejomágico"
+  ],
+  "effects_captura": {
+   "Espejomágico": "Refleja movimientos de estado"
+  }
+ },
+ {
+  "species": "Absol",
+  "species_norm": "absol",
+  "captura_form": "Mega Absol (variante TRE / 2ª mega)",
+  "form_index": 2,
+  "form_key": "mega",
+  "form_name_tre": "Mega Absol",
+  "stats": [
+   65,
+   154,
+   75,
+   125,
+   75,
+   151
+  ],
+  "abilities_captura": [
+   "Cortante"
+  ],
+  "effects_captura": {
+   "Cortante": "Aumenta un 50% el daño de movimientos de tipo cortante"
+  }
+ },
+ {
+  "species": "Lapras",
+  "species_norm": "lapras",
+  "captura_form": "Normal",
+  "form_index": 0,
+  "form_key": "base",
+  "form_name_tre": "Lapras",
+  "stats": [
+   140,
+   85,
+   80,
+   95,
+   105,
+   45
+  ],
+  "abilities_captura": [
+   "Absorbe Agua",
+   "Caparazón",
+   "Adaptable"
+  ],
+  "effects_captura": {
+   "Absorbe Agua": "Convierte el agua en PS",
+   "Caparazón": "Bloquea críticos; −10% de daño recibido",
+   "Adaptable": "+50% STAB"
+  }
+ },
+ {
+  "species": "Azelf",
+  "species_norm": "azelf",
+  "captura_form": "Normal",
+  "form_index": 0,
+  "form_key": "base",
+  "form_name_tre": "Azelf",
+  "stats": [
+   75,
+   80,
+   70,
+   125,
+   105,
+   125
+  ],
+  "abilities_captura": [
+   "Levitación",
+   "Psicogénesis",
+   "Fuerza Cerebral"
+  ],
+  "effects_captura": {
+   "Levitación": "No sufre ataques tipo Tierra",
+   "Psicogénesis": "Activa Campo Psíquico",
+   "Fuerza Cerebral": "Potencia un 20% los movimientos especiales"
+  }
+ },
+ {
+  "species": "Magearna",
+  "species_norm": "magearna",
+  "captura_form": "Normal",
+  "form_index": 0,
+  "form_key": "base",
+  "form_name_tre": "Magearna",
+  "stats": [
+   95,
+   65,
+   115,
+   130,
+   115,
+   80
+  ],
+  "abilities_captura": [
+   "Coránima",
+   "Cuerpo Puro",
+   "Alma Acerada"
+  ],
+  "effects_captura": {
+   "Coránima": "Los KO suben At. Esp.",
+   "Cuerpo Puro": "Evita bajadas de stats",
+   "Alma Acerada": "Potencia un 50% los movimientos de tipo Acero"
+  }
+ },
+ {
+  "species": "Magearna",
+  "species_norm": "magearna",
+  "captura_form": "Original Color (Vasuto)",
+  "form_index": 2,
+  "form_key": "mega",
+  "form_name_tre": "Mega Magearna",
+  "stats": [
+   80,
+   95,
+   115,
+   170,
+   115,
+   110
+  ],
+  "abilities_captura": [
+   "Coránima"
+  ],
+  "effects_captura": {
+   "Coránima": "Los KO suben At. Esp."
+  }
+ },
+ {
+  "species": "Magearna",
+  "species_norm": "magearna",
+  "captura_form": "Mega Magearna (solo Original Color / Vasuto)",
+  "form_index": 1,
+  "form_key": "alt",
+  "form_name_tre": "Magearna (forma alternativa)",
+  "stats": [
+   115,
+   95,
+   115,
+   145,
+   115,
+   65
+  ],
+  "abilities_captura": [
+   "Coránima",
+   "Cuerpo Puro",
+   "Ignífugo"
+  ],
+  "effects_captura": {
+   "Coránima": "Los KO suben At. Esp.",
+   "Cuerpo Puro": "Evita bajadas de stats",
+   "Ignífugo": "Resiste 1/2 calor y quemaduras"
+  }
+ },
+ {
+  "species": "Braviary",
+  "species_norm": "braviary",
+  "captura_form": "Normal (Unova)",
+  "form_index": 0,
+  "form_key": "base",
+  "form_name_tre": "Braviary",
+  "stats": [
+   100,
+   123,
+   85,
+   58,
+   85,
+   80
+  ],
+  "abilities_captura": [
+   "Cabeza Roca",
+   "Potencia Bruta",
+   "Competitivo"
+  ],
+  "effects_captura": {
+   "Cabeza Roca": "Evita daño de recoil",
+   "Potencia Bruta": "Cambia efecto secundario por más poder",
+   "Competitivo": "+2 en Ataque si le bajan stats"
+  }
+ },
+ {
+  "species": "Braviary",
+  "species_norm": "braviary",
+  "captura_form": "Hisui",
+  "form_index": 1,
+  "form_key": "reg",
+  "form_name_tre": "Braviary de Hisui",
+  "stats": [
+   110,
+   83,
+   85,
+   113,
+   85,
+   65
+  ],
+  "abilities_captura": [
+   "Vista Lince",
+   "Potencia Bruta",
+   "Cronolente"
+  ],
+  "effects_captura": {
+   "Vista Lince": "Evita que baje la precisión",
+   "Potencia Bruta": "Cambia efecto secundario por más poder",
+   "Cronolente": "Duplica el daño de movimientos retrasados / prioritarios según texto UI"
+  }
+ },
+ {
+  "species": "Deoxys",
+  "species_norm": "deoxys",
+  "captura_form": "Normal",
+  "form_index": 0,
+  "form_key": "base",
+  "form_name_tre": "Deoxys",
+  "stats": [
+   100,
+   50,
+   75,
+   150,
+   75,
+   150
+  ],
+  "abilities_captura": [
+   "Muro Mágico"
+  ],
+  "effects_captura": {
+   "Muro Mágico": "Solo es afectado por daño directo"
+  }
+ },
+ {
+  "species": "Deoxys",
+  "species_norm": "deoxys",
+  "captura_form": "Ataque",
+  "form_index": 1,
+  "form_key": "alt",
+  "form_name_tre": "Deoxys (forma alternativa)",
+  "stats": [
+   100,
+   70,
+   50,
+   180,
+   50,
+   150
+  ],
+  "abilities_captura": [
+   "Muro Mágico"
+  ],
+  "effects_captura": {
+   "Muro Mágico": "Solo es afectado por daño directo"
+  }
+ },
+ {
+  "species": "Deoxys",
+  "species_norm": "deoxys",
+  "captura_form": "Velocidad",
+  "form_index": 3,
+  "form_key": "alt",
+  "form_name_tre": "Deoxys (forma alternativa)",
+  "stats": [
+   100,
+   20,
+   90,
+   120,
+   90,
+   180
+  ],
+  "abilities_captura": [
+   "Psicogénesis"
+  ],
+  "effects_captura": {
+   "Psicogénesis": "Activa Campo Psíquico"
+  }
+ },
+ {
+  "species": "Deoxys",
+  "species_norm": "deoxys",
+  "captura_form": "Defensa",
+  "form_index": 2,
+  "form_key": "alt",
+  "form_name_tre": "Deoxys (forma alternativa)",
+  "stats": [
+   100,
+   20,
+   160,
+   70,
+   160,
+   90
+  ],
+  "abilities_captura": [
+   "Espejomágico"
+  ],
+  "effects_captura": {
+   "Espejomágico": "Refleja movimientos de estado"
+  }
+ },
+ {
+  "species": "Ursaluna",
+  "species_norm": "ursaluna",
+  "captura_form": "Luna Carmesí (Bloodmoon)",
+  "form_index": 1,
+  "form_key": "alt",
+  "form_name_tre": "Ursaluna (forma alternativa)",
+  "stats": [
+   133,
+   100,
+   120,
+   135,
+   85,
+   77
+  ],
+  "abilities_captura": [
+   "Ojo Mental"
+  ],
+  "effects_captura": {
+   "Ojo Mental": "Intrépido + Vista Lince"
+  }
+ },
+ {
+  "species": "Giratina",
+  "species_norm": "giratina",
+  "captura_form": "Origen",
+  "form_index": 1,
+  "form_key": "alt",
+  "form_name_tre": "Giratina (forma alternativa)",
+  "stats": [
+   150,
+   150,
+   100,
+   100,
+   100,
+   100
+  ],
+  "abilities_captura": [
+   "Levitación",
+   "Cuerpo Mortal",
+   "Escudo Recio"
+  ],
+  "effects_captura": {
+   "Levitación": "No sufre ataques tipo Tierra",
+   "Cuerpo Mortal": "Debilita al rival en 3 turnos",
+   "Escudo Recio": "Sube Defensa al entrar"
+  }
+ },
+ {
+  "species": "Honchkrow",
+  "species_norm": "honchkrow",
+  "captura_form": "Normal",
+  "form_index": 0,
+  "form_key": "base",
+  "form_name_tre": "Honchkrow",
+  "stats": [
+   103,
+   125,
+   82,
+   52,
+   82,
+   81
+  ],
+  "abilities_captura": [
+   "Insomnio",
+   "Afortunado",
+   "Autoestima"
+  ],
+  "effects_captura": {
+   "Insomnio": "Evita quedarse dormido",
+   "Afortunado": "Los críticos aciertan más",
+   "Autoestima": "Debilitar a un rival sube el AT"
+  }
+ },
+ {
+  "species": "Keldeo",
+  "species_norm": "keldeo",
+  "captura_form": "Forma Resolute (Alta)",
+  "form_index": 1,
+  "form_key": "alt",
+  "form_name_tre": "Keldeo (forma alternativa)",
+  "stats": [
+   91,
+   122,
+   75,
+   119,
+   75,
+   138
+  ],
+  "abilities_captura": [
+   "Justiciero",
+   "Rompenoldes",
+   "Audaz"
+  ],
+  "effects_captura": {
+   "Justiciero": "+1 Ataque si recibe un movimiento de cierto tipo",
+   "Rompenoldes": "Suprime la habilidad del rival",
+   "Audaz": "+20% poder en movimientos de contacto"
+  }
+ },
+ {
+  "species": "Garchomp",
+  "species_norm": "garchomp",
+  "captura_form": "Mega Garchomp-Z",
+  "form_index": 2,
+  "form_key": "mega",
+  "form_name_tre": "Mega Garchomp",
+  "stats": [
+   108,
+   100,
+   95,
+   161,
+   85,
+   151
+  ],
+  "abilities_captura": [
+   "Levitación"
+  ],
+  "effects_captura": {
+   "Levitación": "No sufre ataques tipo Tierra"
+  }
+ },
+ {
+  "species": "Shaymin",
+  "species_norm": "shaymin",
+  "captura_form": "Cielo (Sky)",
+  "form_index": 1,
+  "form_key": "alt",
+  "form_name_tre": "Shaymin (Planta/Volador)",
+  "stats": [
+   100,
+   53,
+   85,
+   120,
+   115,
+   127
+  ],
+  "abilities_captura": [
+   "Dicha",
+   "Robustez",
+   "Piel Celeste"
+  ],
+  "effects_captura": {
+   "Dicha": "Añade efectos secundarios",
+   "Robustez": "Anula golpes fulminantes",
+   "Piel Celeste": "Los movimientos Normales pasan a ser tipo Volador"
+  }
+ },
+ {
+  "species": "Darmanitan",
+  "species_norm": "darmanitan",
+  "captura_form": "Normal (Daruma / Zen)",
+  "form_index": 0,
+  "form_key": "base",
+  "form_name_tre": "Darmanitan",
+  "stats": [
+   105,
+   140,
+   65,
+   30,
+   65,
+   95
+  ],
+  "abilities_captura": [
+   "Monotema",
+   "Modo Daruma"
+  ],
+  "effects_captura": {
+   "Monotema": "+50% Ataque; se bloquea en un tipo de movimiento",
+   "Modo Daruma": "Transforma a mitad de PS"
+  }
+ },
+ {
+  "species": "Darmanitan",
+  "species_norm": "darmanitan",
+  "captura_form": "Galar",
+  "form_index": 3,
+  "form_key": "reg",
+  "form_name_tre": "Darmanitan de Galar",
+  "stats": [
+   105,
+   160,
+   65,
+   30,
+   65,
+   135
+  ],
+  "abilities_captura": [
+   "Filtro"
+  ],
+  "effects_captura": {
+   "Filtro": "Mitiga 1/4 de los movimientos super efectivos"
+  }
+ },
+ {
+  "species": "Darmanitan",
+  "species_norm": "darmanitan",
+  "captura_form": "Galar Zen",
+  "form_index": 2,
+  "form_key": "alt",
+  "form_name_tre": "Darmanitan (Fuego/Psíquico)",
+  "stats": [
+   105,
+   30,
+   105,
+   160,
+   105,
+   55
+  ],
+  "abilities_captura": [
+   "Potencia Bruta"
+  ],
+  "effects_captura": {
+   "Potencia Bruta": "Cambia efecto secundario por más poder"
+  }
+ },
+ {
+  "species": "Xerneas",
+  "species_norm": "xerneas",
+  "captura_form": "Activo",
+  "form_index": 1,
+  "form_key": "alt",
+  "form_name_tre": "Xerneas (forma alternativa)",
+  "stats": [
+   126,
+   101,
+   100,
+   151,
+   103,
+   99
+  ],
+  "abilities_captura": [
+   "Aura Feérica"
+  ],
+  "effects_captura": {
+   "Aura Feérica": "+33% poder en movimientos Hada"
+  }
+ },
+ {
+  "species": "Vikavolt",
+  "species_norm": "vikavolt",
+  "captura_form": "Normal",
+  "form_index": 0,
+  "form_key": "base",
+  "form_name_tre": "Vikavolt",
+  "stats": [
+   77,
+   42,
+   105,
+   145,
+   75,
+   56
+  ],
+  "abilities_captura": [
+   "Levitación"
+  ],
+  "effects_captura": {
+   "Levitación": "No sufre ataques tipo Tierra"
+  }
+ },
+ {
+  "species": "Zarude",
+  "species_norm": "zarude",
+  "captura_form": "Dada",
+  "form_index": 1,
+  "form_key": "alt",
+  "form_name_tre": "Zarude (forma alternativa)",
+  "stats": [
+   105,
+   135,
+   120,
+   80,
+   105,
+   95
+  ],
+  "abilities_captura": [
+   "Defensa Hoja",
+   "Amor Filial",
+   "Garra Dura"
+  ],
+  "effects_captura": {
+   "Defensa Hoja": "Evita cambios de estado con sol",
+   "Amor Filial": "Golpea 2 veces; 1/4 de daño en el segundo golpe",
+   "Garra Dura": "Potencia un 30% los movimientos de contacto"
+  }
+ },
+ {
+  "species": "Sinistcha",
+  "species_norm": "sinistcha",
+  "captura_form": "Alterna (Masterpiece / forma no-Phony)",
+  "form_index": 1,
+  "form_key": "alt",
+  "form_name_tre": "Sinistcha (forma alternativa)",
+  "stats": [
+   81,
+   50,
+   126,
+   101,
+   100,
+   90
+  ],
+  "abilities_captura": [
+   "Hospitalidad"
+  ],
+  "effects_captura": {
+   "Hospitalidad": "+25% de salud al aliado"
+  }
+ },
+ {
+  "species": "Sharpedo",
+  "species_norm": "sharpedo",
+  "captura_form": "Mega Sharpedo",
+  "form_index": 1,
+  "form_key": "mega",
+  "form_name_tre": "Mega Sharpedo",
+  "stats": [
+   70,
+   150,
+   90,
+   120,
+   85,
+   125
+  ],
+  "abilities_captura": [
+   "Mandíbula Fuerte"
+  ],
+  "effects_captura": {
+   "Mandíbula Fuerte": "+50% daño en movimientos de mordisco"
+  }
+ },
+ {
+  "species": "Lunatone",
+  "species_norm": "lunatone",
+  "captura_form": "Normal",
+  "form_index": 0,
+  "form_key": "base",
+  "form_name_tre": "Lunatone",
+  "stats": [
+   100,
+   55,
+   95,
+   105,
+   95,
+   70
+  ],
+  "abilities_captura": [
+   "Levitación"
+  ],
+  "effects_captura": {
+   "Levitación": "No sufre ataques tipo Tierra"
+  }
+ },
+ {
+  "species": "Solrock",
+  "species_norm": "solrock",
+  "captura_form": "Normal",
+  "form_index": 0,
+  "form_key": "base",
+  "form_name_tre": "Solrock",
+  "stats": [
+   100,
+   105,
+   95,
+   55,
+   95,
+   70
+  ],
+  "abilities_captura": [
+   "Levitación"
+  ],
+  "effects_captura": {
+   "Levitación": "No sufre ataques tipo Tierra"
+  }
+ },
+ {
+  "species": "Tropius",
+  "species_norm": "tropius",
+  "captura_form": "Normal",
+  "form_index": 0,
+  "form_key": "base",
+  "form_name_tre": "Tropius",
+  "stats": [
+   109,
+   78,
+   93,
+   82,
+   97,
+   61
+  ],
+  "abilities_captura": [
+   "Respondón",
+   "Poder Solar",
+   "Adaptable"
+  ],
+  "effects_captura": {
+   "Respondón": "Invierte cambios de estadísticas",
+   "Poder Solar": "+50% At. Esp. con sol; −1/8 PS",
+   "Adaptable": "+50% STAB"
+  }
+ },
+ {
+  "species": "Hitmonchan",
+  "species_norm": "hitmonchan",
+  "captura_form": "Normal",
+  "form_index": 0,
+  "form_key": "base",
+  "form_name_tre": "Hitmonchan",
+  "stats": [
+   50,
+   105,
+   99,
+   35,
+   110,
+   76
+  ],
+  "abilities_captura": [
+   "Vista Lince",
+   "Puño Férreo",
+   "Foco Interno"
+  ],
+  "effects_captura": {
+   "Vista Lince": "Evita que baje la precisión",
+   "Puño Férreo": "Sube un 20% la potencia de sus puños",
+   "Foco Interno": "Evita el retroceso y ser intimidado"
+  }
+ },
+ {
+  "species": "Polteageist",
+  "species_norm": "polteageist",
+  "captura_form": "Phony / Normal (stats 60/65/65/134/114/70)",
+  "form_index": 0,
+  "form_key": "base",
+  "form_name_tre": "Polteageist",
+  "stats": [
+   60,
+   65,
+   65,
+   134,
+   114,
+   70
+  ],
+  "abilities_captura": [
+   "Armadura Frágil",
+   "Cuerpo Maldito"
+  ],
+  "effects_captura": {
+   "Armadura Frágil": "Si recibe ataque físico, +2 Velocidad",
+   "Cuerpo Maldito": "Desactiva movimientos al contacto"
+  }
+ },
+ {
+  "species": "Polteageist",
+  "species_norm": "polteageist",
+  "captura_form": "Genuina / Antique (stats 70/55/85/114/134/90)",
+  "form_index": 1,
+  "form_key": "alt",
+  "form_name_tre": "Polteageist (forma alternativa)",
+  "stats": [
+   70,
+   55,
+   85,
+   114,
+   134,
+   90
+  ],
+  "abilities_captura": [
+   "Armadura Frágil",
+   "Cuerpo Maldito"
+  ],
+  "effects_captura": {
+   "Armadura Frágil": "Si recibe ataque físico, +2 Velocidad",
+   "Cuerpo Maldito": "Desactiva movimientos al contacto"
+  }
+ }
+]

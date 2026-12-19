@@ -1,0 +1,10326 @@
+{
+  "Kurusu": [
+    {
+      "level": 107,
+      "move_es": "Deseo"
+    },
+    {
+      "level": 115,
+      "move_es": "Vapodrenaje"
+    },
+    {
+      "level": 125,
+      "move_es": "Pulso Primigenio"
+    }
+  ],
+  "Akua": [
+    {
+      "level": 107,
+      "move_es": "Deseo"
+    },
+    {
+      "level": 115,
+      "move_es": "Vapodrenaje"
+    },
+    {
+      "level": 125,
+      "move_es": "Pulso Primigenio"
+    }
+  ],
+  "Akueria": [
+    {
+      "level": 107,
+      "move_es": "Deseo"
+    },
+    {
+      "level": 115,
+      "move_es": "Vapodrenaje"
+    },
+    {
+      "level": 125,
+      "move_es": "Pulso Primigenio"
+    }
+  ],
+  "Taaban": [
+    {
+      "level": 105,
+      "move_es": "Semilladora"
+    },
+    {
+      "level": 112,
+      "move_es": "Shuriken de Agua"
+    },
+    {
+      "level": 121,
+      "move_es": "Bunker"
+    }
+  ],
+  "Ikary": [
+    {
+      "level": 102,
+      "move_es": "Hidroariete"
+    },
+    {
+      "level": 115,
+      "move_es": "Danza Espada"
+    },
+    {
+      "level": 125,
+      "move_es": "Azote Torrencial"
+    }
+  ],
+  "Bomushikaa": [
+    {
+      "level": 104,
+      "move_es": "Viraje"
+    },
+    {
+      "level": 117,
+      "move_es": "Danza Aleteo"
+    },
+    {
+      "level": 125,
+      "move_es": "Chorro de vapor"
+    }
+  ],
+  "Cradily": [
+    {
+      "level": 102,
+      "move_es": "Leafitobombas"
+    },
+    {
+      "level": 108,
+      "move_es": "Absorbefuerza"
+    },
+    {
+      "level": 116,
+      "move_es": "Tormenta de Diamantes"
+    },
+    {
+      "level": 124,
+      "move_es": "Espora"
+    },
+    {
+      "level": 102,
+      "move_es": "Leafitobombas"
+    },
+    {
+      "level": 116,
+      "move_es": "Tormenta de Diamantes"
+    }
+  ],
+  "Bulbasaur": [
+    {
+      "level": 115,
+      "move_es": "Absorbefuerza"
+    },
+    {
+      "level": 125,
+      "move_es": "Leafitobombas"
+    }
+  ],
+  "Ivysaur": [
+    {
+      "level": 115,
+      "move_es": "Absorbefuerza"
+    },
+    {
+      "level": 125,
+      "move_es": "Leafitobombas"
+    }
+  ],
+  "Venusaur": [
+    {
+      "level": 115,
+      "move_es": "Absorbefuerza"
+    },
+    {
+      "level": 125,
+      "move_es": "Leafitobombas"
+    }
+  ],
+  "Charmander": [
+    {
+      "level": 115,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 125,
+      "move_es": "Flambestida"
+    }
+  ],
+  "Charmeleon": [
+    {
+      "level": 115,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 125,
+      "move_es": "Flambestida"
+    }
+  ],
+  "Charizard": [
+    {
+      "level": 115,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 125,
+      "move_es": "Flambestida"
+    }
+  ],
+  "Squirtle": [
+    {
+      "level": 115,
+      "move_es": "Rompecoraza"
+    },
+    {
+      "level": 125,
+      "move_es": "Vapodrenaje"
+    }
+  ],
+  "Wartortle": [
+    {
+      "level": 115,
+      "move_es": "Rompecoraza"
+    },
+    {
+      "level": 125,
+      "move_es": "Vapodrenaje"
+    }
+  ],
+  "Blastoise": [
+    {
+      "level": 115,
+      "move_es": "Rompecoraza"
+    },
+    {
+      "level": 125,
+      "move_es": "Vapodrenaje"
+    }
+  ],
+  "Caterpie": [
+    {
+      "level": 104,
+      "move_es": "A defender"
+    },
+    {
+      "level": 113,
+      "move_es": "Conjuro Funesto"
+    },
+    {
+      "level": 120,
+      "move_es": "Vendaval"
+    }
+  ],
+  "Metapod": [
+    {
+      "level": 104,
+      "move_es": "A defender"
+    },
+    {
+      "level": 113,
+      "move_es": "Conjuro Funesto"
+    },
+    {
+      "level": 120,
+      "move_es": "Vendaval"
+    }
+  ],
+  "Butterfree": [
+    {
+      "level": 104,
+      "move_es": "A defender"
+    },
+    {
+      "level": 113,
+      "move_es": "Conjuro Funesto"
+    },
+    {
+      "level": 120,
+      "move_es": "Vendaval"
+    }
+  ],
+  "Weedle": [
+    {
+      "level": 104,
+      "move_es": "Al Ataque"
+    },
+    {
+      "level": 112,
+      "move_es": "Taladradora"
+    },
+    {
+      "level": 120,
+      "move_es": "Lanzamugre"
+    }
+  ],
+  "Kakuna": [
+    {
+      "level": 104,
+      "move_es": "Al Ataque"
+    },
+    {
+      "level": 112,
+      "move_es": "Taladradora"
+    },
+    {
+      "level": 120,
+      "move_es": "Lanzamugre"
+    }
+  ],
+  "Beedrill": [
+    {
+      "level": 104,
+      "move_es": "Al Ataque"
+    },
+    {
+      "level": 112,
+      "move_es": "Taladradora"
+    },
+    {
+      "level": 120,
+      "move_es": "Lanzamugre"
+    }
+  ],
+  "Pidgey": [
+    {
+      "level": 103,
+      "move_es": "Onda Certera"
+    },
+    {
+      "level": 117,
+      "move_es": "Estruendo"
+    }
+  ],
+  "Pidgeotto": [
+    {
+      "level": 103,
+      "move_es": "Onda Certera"
+    },
+    {
+      "level": 117,
+      "move_es": "Estruendo"
+    }
+  ],
+  "Pidgeot": [
+    {
+      "level": 103,
+      "move_es": "Onda Certera"
+    },
+    {
+      "level": 117,
+      "move_es": "Estruendo"
+    }
+  ],
+  "1. Rattata": [
+    {
+      "level": 110,
+      "move_es": "Velocidad Extrema"
+    },
+    {
+      "level": 119,
+      "move_es": "Sorpresa"
+    }
+  ],
+  "Raticate": [
+    {
+      "level": 110,
+      "move_es": "Velocidad Extrema"
+    },
+    {
+      "level": 119,
+      "move_es": "Sorpresa"
+    }
+  ],
+  "2 Rattata": [
+    {
+      "level": 110,
+      "move_es": "Velocidad Extrema"
+    },
+    {
+      "level": 119,
+      "move_es": "Golpe Mordaza"
+    }
+  ],
+  "Raticate (ALOLA)": [
+    {
+      "level": 110,
+      "move_es": "Velocidad Extrema"
+    },
+    {
+      "level": 119,
+      "move_es": "Golpe Mordaza"
+    }
+  ],
+  "Spearow": [
+    {
+      "level": 109,
+      "move_es": "Pájaro Osado"
+    },
+    {
+      "level": 114,
+      "move_es": "Cuchillada"
+    },
+    {
+      "level": 122,
+      "move_es": "Danza Pluma"
+    }
+  ],
+  "Fearow": [
+    {
+      "level": 109,
+      "move_es": "Pájaro Osado"
+    },
+    {
+      "level": 114,
+      "move_es": "Cuchillada"
+    },
+    {
+      "level": 122,
+      "move_es": "Danza Pluma"
+    }
+  ],
+  "Ekans": [
+    {
+      "level": 107,
+      "move_es": "Danza Dragón"
+    },
+    {
+      "level": 114,
+      "move_es": "Sorpresa"
+    },
+    {
+      "level": 120,
+      "move_es": "Desarme"
+    }
+  ],
+  "Arbok": [
+    {
+      "level": 107,
+      "move_es": "Danza Dragón"
+    },
+    {
+      "level": 114,
+      "move_es": "Sorpresa"
+    },
+    {
+      "level": 120,
+      "move_es": "Desarme"
+    }
+  ],
+  "1 Pichu": [
+    {
+      "level": 105,
+      "move_es": "Pikatormenta"
+    },
+    {
+      "level": 120,
+      "move_es": "Salpikasurf"
+    }
+  ],
+  "Pikachu": [
+    {
+      "level": 105,
+      "move_es": "Pikatormenta"
+    },
+    {
+      "level": 120,
+      "move_es": "Salpikasurf"
+    }
+  ],
+  "2 Raichu": [
+    {
+      "level": 105,
+      "move_es": "Pikatormenta"
+    },
+    {
+      "level": 110,
+      "move_es": "Joltioparalisis"
+    },
+    {
+      "level": 120,
+      "move_es": "Salpikasurf"
+    }
+  ],
+  "3 Raichu (Alola)": [
+    {
+      "level": 105,
+      "move_es": "Pikatormenta"
+    },
+    {
+      "level": 110,
+      "move_es": "Espeaura"
+    },
+    {
+      "level": 120,
+      "move_es": "Salpikasurf"
+    }
+  ],
+  "4 Gorochu": [
+    {
+      "level": 105,
+      "move_es": "Pikatormenta"
+    },
+    {
+      "level": 110,
+      "move_es": "Joltioparalisis"
+    },
+    {
+      "level": 115,
+      "move_es": "Esfera Aural"
+    },
+    {
+      "level": 120,
+      "move_es": "Salpikasurf"
+    },
+    {
+      "level": 125,
+      "move_es": "Electropunzada"
+    }
+  ],
+  "1. Sandshrew": [
+    {
+      "level": 110,
+      "move_es": "Pataleta"
+    },
+    {
+      "level": 121,
+      "move_es": "Puño Incremento"
+    }
+  ],
+  "Sandslash": [
+    {
+      "level": 110,
+      "move_es": "Pataleta"
+    },
+    {
+      "level": 121,
+      "move_es": "Puño Incremento"
+    }
+  ],
+  "2. Sandshrew": [
+    {
+      "level": 110,
+      "move_es": "Triple Axel"
+    },
+    {
+      "level": 121,
+      "move_es": "Puño Meteoro"
+    }
+  ],
+  "Sandslash (ALOLA)": [
+    {
+      "level": 110,
+      "move_es": "Triple Axel"
+    },
+    {
+      "level": 121,
+      "move_es": "Puño Meteoro"
+    }
+  ],
+  "1 Nidoran♀": [
+    {
+      "level": 114,
+      "move_es": "Batido"
+    },
+    {
+      "level": 120,
+      "move_es": "Carga Toxica"
+    }
+  ],
+  "Nidorina": [
+    {
+      "level": 114,
+      "move_es": "Batido"
+    },
+    {
+      "level": 120,
+      "move_es": "Carga Toxica"
+    }
+  ],
+  "Nidoqueen": [
+    {
+      "level": 114,
+      "move_es": "Batido"
+    },
+    {
+      "level": 120,
+      "move_es": "Carga Toxica"
+    }
+  ],
+  "2 Nidoqueen": [
+    {
+      "level": 108,
+      "move_es": "Esporagodon"
+    },
+    {
+      "level": 114,
+      "move_es": "Batido"
+    },
+    {
+      "level": 120,
+      "move_es": "Carga Toxica"
+    },
+    {
+      "level": 125,
+      "move_es": "Bunker"
+    }
+  ],
+  "1 Nidoran♂": [
+    {
+      "level": 114,
+      "move_es": "Lanzamugre"
+    },
+    {
+      "level": 120,
+      "move_es": "Enfado"
+    }
+  ],
+  "Nidorino": [
+    {
+      "level": 114,
+      "move_es": "Lanzamugre"
+    },
+    {
+      "level": 120,
+      "move_es": "Enfado"
+    }
+  ],
+  "Nidoking": [
+    {
+      "level": 114,
+      "move_es": "Lanzamugre"
+    },
+    {
+      "level": 120,
+      "move_es": "Enfado"
+    }
+  ],
+  "2 Nidoking": [
+    {
+      "level": 105,
+      "move_es": "Hoja Aguda"
+    },
+    {
+      "level": 114,
+      "move_es": "Lanzamugre"
+    },
+    {
+      "level": 120,
+      "move_es": "Enfado"
+    },
+    {
+      "level": 125,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "Cleffa": [
+    {
+      "level": 101,
+      "move_es": "Amortiguador"
+    },
+    {
+      "level": 114,
+      "move_es": "Vozarrón"
+    }
+  ],
+  "Clefairy": [
+    {
+      "level": 101,
+      "move_es": "Amortiguador"
+    },
+    {
+      "level": 114,
+      "move_es": "Vozarrón"
+    }
+  ],
+  "Clefable": [
+    {
+      "level": 101,
+      "move_es": "Amortiguador"
+    },
+    {
+      "level": 114,
+      "move_es": "Vozarrón"
+    }
+  ],
+  "1. Vulpix": [
+    {
+      "level": 114,
+      "move_es": "Llama Embrujada"
+    },
+    {
+      "level": 125,
+      "move_es": "Psíquico"
+    }
+  ],
+  "Ninetales": [
+    {
+      "level": 114,
+      "move_es": "Llama Embrujada"
+    },
+    {
+      "level": 125,
+      "move_es": "Psíquico"
+    }
+  ],
+  "2. Vulpix": [
+    {
+      "level": 114,
+      "move_es": "Agua Lodosa"
+    },
+    {
+      "level": 125,
+      "move_es": "Fuerza Lunar"
+    }
+  ],
+  "Ninetales(ALOLA)": [
+    {
+      "level": 114,
+      "move_es": "Agua Lodosa"
+    },
+    {
+      "level": 125,
+      "move_es": "Fuerza Lunar"
+    }
+  ],
+  "Igglybuff": [
+    {
+      "level": 111,
+      "move_es": "Recuperación"
+    },
+    {
+      "level": 116,
+      "move_es": "Sylveotornado"
+    }
+  ],
+  "Jigglypuff": [
+    {
+      "level": 111,
+      "move_es": "Recuperación"
+    },
+    {
+      "level": 116,
+      "move_es": "Sylveotornado"
+    }
+  ],
+  "Wigglytuff": [
+    {
+      "level": 111,
+      "move_es": "Recuperación"
+    },
+    {
+      "level": 116,
+      "move_es": "Sylveotornado"
+    }
+  ],
+  "1 Zubat": [
+    {
+      "level": 114,
+      "move_es": "Púas Tóxicas"
+    },
+    {
+      "level": 120,
+      "move_es": "Ala Bis"
+    }
+  ],
+  "Golbat": [
+    {
+      "level": 114,
+      "move_es": "Púas Tóxicas"
+    },
+    {
+      "level": 120,
+      "move_es": "Ala Bis"
+    }
+  ],
+  "Crobat": [
+    {
+      "level": 114,
+      "move_es": "Púas Tóxicas"
+    },
+    {
+      "level": 120,
+      "move_es": "Ala Bis"
+    }
+  ],
+  "2 &Crobat": [
+    {
+      "level": 108,
+      "move_es": "Beso Amoroso"
+    },
+    {
+      "level": 114,
+      "move_es": "Púas Tóxicas"
+    },
+    {
+      "level": 120,
+      "move_es": "Ala Bis"
+    },
+    {
+      "level": 125,
+      "move_es": "Danza Aleteo"
+    }
+  ],
+  "1 Oddish": [
+    {
+      "level": 112,
+      "move_es": "Absorbefuerza"
+    }
+  ],
+  "Gloom": [
+    {
+      "level": 112,
+      "move_es": "Absorbefuerza"
+    }
+  ],
+  "2 Vileplume": [
+    {
+      "level": 112,
+      "move_es": "Absorbefuerza"
+    },
+    {
+      "level": 121,
+      "move_es": "Onda Tóxica"
+    }
+  ],
+  "3 Bellossom": [
+    {
+      "level": 112,
+      "move_es": "Absorbefuerza"
+    },
+    {
+      "level": 121,
+      "move_es": "Leafitobombas"
+    }
+  ],
+  "Paras": [
+    {
+      "level": 108,
+      "move_es": "Leafitobombas"
+    },
+    {
+      "level": 117,
+      "move_es": "Plancha"
+    }
+  ],
+  "Parasect": [
+    {
+      "level": 108,
+      "move_es": "Leafitobombas"
+    },
+    {
+      "level": 117,
+      "move_es": "Plancha"
+    }
+  ],
+  "Venonat": [
+    {
+      "level": 103,
+      "move_es": "Vendaval"
+    },
+    {
+      "level": 114,
+      "move_es": "Hilo Venenoso"
+    },
+    {
+      "level": 120,
+      "move_es": "Onda tóxica"
+    }
+  ],
+  "Venomoth": [
+    {
+      "level": 103,
+      "move_es": "Vendaval"
+    },
+    {
+      "level": 114,
+      "move_es": "Hilo Venenoso"
+    },
+    {
+      "level": 120,
+      "move_es": "Onda tóxica"
+    }
+  ],
+  "1 Diglett": [
+    {
+      "level": 103,
+      "move_es": "Antiaereo"
+    },
+    {
+      "level": 107,
+      "move_es": "Fuerza Bruta"
+    }
+  ],
+  "Dugtrio": [
+    {
+      "level": 103,
+      "move_es": "Antiaereo"
+    },
+    {
+      "level": 107,
+      "move_es": "Fuerza Bruta"
+    }
+  ],
+  "2 Diglett": [
+    {
+      "level": 103,
+      "move_es": "Danza Espada"
+    },
+    {
+      "level": 107,
+      "move_es": "Fuerza Bruta"
+    }
+  ],
+  "Dugtrio (ALOLA)": [
+    {
+      "level": 103,
+      "move_es": "Danza Espada"
+    },
+    {
+      "level": 107,
+      "move_es": "Fuerza Bruta"
+    }
+  ],
+  "1 Meowth": [
+    {
+      "level": 107,
+      "move_es": "Plumerazo"
+    },
+    {
+      "level": 118,
+      "move_es": "Doble Golpe"
+    }
+  ],
+  "Persian": [
+    {
+      "level": 107,
+      "move_es": "Plumerazo"
+    },
+    {
+      "level": 118,
+      "move_es": "Doble Golpe"
+    }
+  ],
+  "2 Meowth": [
+    {
+      "level": 107,
+      "move_es": "Última palabra"
+    },
+    {
+      "level": 118,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "Persian (ALOLA)": [
+    {
+      "level": 107,
+      "move_es": "Última palabra"
+    },
+    {
+      "level": 118,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "3 Meowth (Galar)": [
+    {
+      "level": 107,
+      "move_es": "Puño Meteoro"
+    },
+    {
+      "level": 118,
+      "move_es": "Puño Bala"
+    }
+  ],
+  "Persserker": [
+    {
+      "level": 107,
+      "move_es": "Puño Meteoro"
+    },
+    {
+      "level": 118,
+      "move_es": "Puño Bala"
+    }
+  ],
+  "Psyduck": [
+    {
+      "level": 102,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 109,
+      "move_es": "Paranormal"
+    }
+  ],
+  "Golduck": [
+    {
+      "level": 102,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 109,
+      "move_es": "Paranormal"
+    }
+  ],
+  "Mankey": [
+    {
+      "level": 104,
+      "move_es": "Sombra Vil"
+    },
+    {
+      "level": 121,
+      "move_es": "Mazazo"
+    }
+  ],
+  "Primeape": [
+    {
+      "level": 104,
+      "move_es": "Sombra Vil"
+    },
+    {
+      "level": 121,
+      "move_es": "Mazazo"
+    }
+  ],
+  "Annihilape": [
+    {
+      "level": 104,
+      "move_es": "Sombra Vil"
+    },
+    {
+      "level": 121,
+      "move_es": "Mazazo"
+    }
+  ],
+  "1 Growlithe": [
+    {
+      "level": 107,
+      "move_es": "Fuerza Equina"
+    },
+    {
+      "level": 116,
+      "move_es": "Fuego Fatuo"
+    }
+  ],
+  "Arcanine": [
+    {
+      "level": 107,
+      "move_es": "Fuerza Equina"
+    },
+    {
+      "level": 116,
+      "move_es": "Fuego Fatuo"
+    }
+  ],
+  "2 Growlithe": [
+    {
+      "level": 107,
+      "move_es": "Roca Veloz"
+    },
+    {
+      "level": 116,
+      "move_es": "Roca Afilada"
+    }
+  ],
+  "Arcanine(HISUI)": [
+    {
+      "level": 107,
+      "move_es": "Roca Veloz"
+    },
+    {
+      "level": 116,
+      "move_es": "Roca Afilada"
+    }
+  ],
+  "1 Poliwag": [
+    {
+      "level": 112,
+      "move_es": "Avivar"
+    }
+  ],
+  "Poliwhirl": [
+    {
+      "level": 112,
+      "move_es": "Avivar"
+    }
+  ],
+  "2 Poliwrath": [
+    {
+      "level": 112,
+      "move_es": "Avivar"
+    },
+    {
+      "level": 123,
+      "move_es": "Azote Torrencial"
+    }
+  ],
+  "3 Politoed": [
+    {
+      "level": 112,
+      "move_es": "Avivar"
+    },
+    {
+      "level": 123,
+      "move_es": "Aria Burbuja"
+    }
+  ],
+  "Abra": [
+    {
+      "level": 103,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 118,
+      "move_es": "Llama Embrujada"
+    }
+  ],
+  "Kadabra": [
+    {
+      "level": 103,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 118,
+      "move_es": "Llama Embrujada"
+    }
+  ],
+  "Alakazam": [
+    {
+      "level": 103,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 118,
+      "move_es": "Llama Embrujada"
+    }
+  ],
+  "Machop": [
+    {
+      "level": 113,
+      "move_es": "Puño Meteoro"
+    },
+    {
+      "level": 125,
+      "move_es": "Fisura"
+    }
+  ],
+  "Machoke": [
+    {
+      "level": 113,
+      "move_es": "Puño Meteoro"
+    },
+    {
+      "level": 125,
+      "move_es": "Fisura"
+    }
+  ],
+  "Machamp": [
+    {
+      "level": 113,
+      "move_es": "Puño Meteoro"
+    },
+    {
+      "level": 125,
+      "move_es": "Fisura"
+    }
+  ],
+  "Bellsprout": [
+    {
+      "level": 115,
+      "move_es": "Colmillo Veneno"
+    },
+    {
+      "level": 120,
+      "move_es": "Absorbefuerza"
+    }
+  ],
+  "Weepinbell": [
+    {
+      "level": 115,
+      "move_es": "Colmillo Veneno"
+    },
+    {
+      "level": 120,
+      "move_es": "Absorbefuerza"
+    }
+  ],
+  "Victreebel": [
+    {
+      "level": 115,
+      "move_es": "Colmillo Veneno"
+    },
+    {
+      "level": 120,
+      "move_es": "Absorbefuerza"
+    }
+  ],
+  "Tentacool": [
+    {
+      "level": 110,
+      "move_es": "Recuperación"
+    },
+    {
+      "level": 116,
+      "move_es": "Maquinación"
+    }
+  ],
+  "Tentacruel": [
+    {
+      "level": 110,
+      "move_es": "Recuperación"
+    },
+    {
+      "level": 116,
+      "move_es": "Maquinación"
+    }
+  ],
+  "1 Geodude": [
+    {
+      "level": 107,
+      "move_es": "Vasta guardia"
+    },
+    {
+      "level": 125,
+      "move_es": "Tormenta de diamantes"
+    }
+  ],
+  "Graveler": [
+    {
+      "level": 107,
+      "move_es": "Vasta guardia"
+    },
+    {
+      "level": 125,
+      "move_es": "Tormenta de diamantes"
+    },
+    {
+      "level": 107,
+      "move_es": "Garra Brutal"
+    },
+    {
+      "level": 125,
+      "move_es": "Roca Veloz"
+    }
+  ],
+  "Golem": [
+    {
+      "level": 107,
+      "move_es": "Vasta guardia"
+    },
+    {
+      "level": 125,
+      "move_es": "Tormenta de diamantes"
+    }
+  ],
+  "2 Geodude": [
+    {
+      "level": 107,
+      "move_es": "Garra Brutal"
+    },
+    {
+      "level": 125,
+      "move_es": "Roca Veloz"
+    }
+  ],
+  "Golem (ALOLA)": [
+    {
+      "level": 107,
+      "move_es": "Garra Brutal"
+    },
+    {
+      "level": 125,
+      "move_es": "Roca Veloz"
+    }
+  ],
+  "1 Ponyta": [
+    {
+      "level": 116,
+      "move_es": "Patada Ignea"
+    },
+    {
+      "level": 120,
+      "move_es": "Acróbata"
+    }
+  ],
+  "Rapidash": [
+    {
+      "level": 116,
+      "move_es": "Patada Ignea"
+    },
+    {
+      "level": 120,
+      "move_es": "Acróbata"
+    }
+  ],
+  "2 Ponyta": [
+    {
+      "level": 116,
+      "move_es": "Fuerza Equina"
+    },
+    {
+      "level": 120,
+      "move_es": "Carantoña"
+    }
+  ],
+  "Rapidash (GALAR)": [
+    {
+      "level": 116,
+      "move_es": "Fuerza Equina"
+    },
+    {
+      "level": 120,
+      "move_es": "Carantoña"
+    }
+  ],
+  "1 Slowpoke": [
+    {
+      "level": 104,
+      "move_es": "Teletransporte"
+    },
+    {
+      "level": 112,
+      "move_es": "Conjuro Funesto (Solo Slowking)"
+    },
+    {
+      "level": 112,
+      "move_es": "Moluscañón (Solo Slowbro)"
+    }
+  ],
+  "Slowking": [
+    {
+      "level": 104,
+      "move_es": "Teletransporte"
+    },
+    {
+      "level": 112,
+      "move_es": "Conjuro Funesto (Solo Slowking)"
+    },
+    {
+      "level": 112,
+      "move_es": "Moluscañón (Solo Slowbro)"
+    }
+  ],
+  "Slowbro": [
+    {
+      "level": 104,
+      "move_es": "Teletransporte"
+    },
+    {
+      "level": 112,
+      "move_es": "Conjuro Funesto (Solo Slowking)"
+    },
+    {
+      "level": 112,
+      "move_es": "Moluscañón (Solo Slowbro)"
+    },
+    {
+      "level": 104,
+      "move_es": "Teletransporte"
+    },
+    {
+      "level": 112,
+      "move_es": "Esfera Aural (Solo Slowking)"
+    },
+    {
+      "level": 112,
+      "move_es": "Psicocarga (Solo Slowbro)"
+    }
+  ],
+  "2 Slowpoke": [
+    {
+      "level": 104,
+      "move_es": "Teletransporte"
+    },
+    {
+      "level": 112,
+      "move_es": "Esfera Aural (Solo Slowking)"
+    },
+    {
+      "level": 112,
+      "move_es": "Psicocarga (Solo Slowbro)"
+    }
+  ],
+  "Slowking (GALAR)": [
+    {
+      "level": 104,
+      "move_es": "Teletransporte"
+    },
+    {
+      "level": 112,
+      "move_es": "Esfera Aural (Solo Slowking)"
+    },
+    {
+      "level": 112,
+      "move_es": "Psicocarga (Solo Slowbro)"
+    }
+  ],
+  "Magnemite": [
+    {
+      "level": 116,
+      "move_es": "Rayo Fusión"
+    },
+    {
+      "level": 125,
+      "move_es": "Metalaser"
+    }
+  ],
+  "Magneton": [
+    {
+      "level": 116,
+      "move_es": "Rayo Fusión"
+    },
+    {
+      "level": 125,
+      "move_es": "Metalaser"
+    }
+  ],
+  "Magnezone": [
+    {
+      "level": 116,
+      "move_es": "Rayo Fusión"
+    },
+    {
+      "level": 125,
+      "move_es": "Metalaser"
+    }
+  ],
+  "1 Farfetch'd": [
+    {
+      "level": 101,
+      "move_es": "Psicocorte"
+    },
+    {
+      "level": 114,
+      "move_es": "Hoja Aguda"
+    }
+  ],
+  "2 Madaamu": [
+    {
+      "level": 101,
+      "move_es": "Psicocorte"
+    },
+    {
+      "level": 114,
+      "move_es": "Mazazo"
+    },
+    {
+      "level": 119,
+      "move_es": "Escaramuza"
+    },
+    {
+      "level": 125,
+      "move_es": "Espadasanta"
+    }
+  ],
+  "3 Farfetch’d (Galar)": [
+    {
+      "level": 101,
+      "move_es": "Plancha Voladora"
+    },
+    {
+      "level": 114,
+      "move_es": "Escudo Real"
+    },
+    {
+      "level": 125,
+      "move_es": "Espadasanta"
+    }
+  ],
+  "Sirfetch’d": [
+    {
+      "level": 101,
+      "move_es": "Plancha Voladora"
+    },
+    {
+      "level": 114,
+      "move_es": "Escudo Real"
+    },
+    {
+      "level": 125,
+      "move_es": "Espadasanta"
+    }
+  ],
+  "Doduo": [
+    {
+      "level": 108,
+      "move_es": "Triple Axel"
+    },
+    {
+      "level": 115,
+      "move_es": "Patada Ignea"
+    },
+    {
+      "level": 120,
+      "move_es": "Patada Relampago"
+    }
+  ],
+  "Dodrio": [
+    {
+      "level": 108,
+      "move_es": "Triple Axel"
+    },
+    {
+      "level": 115,
+      "move_es": "Patada Ignea"
+    },
+    {
+      "level": 120,
+      "move_es": "Patada Relampago"
+    }
+  ],
+  "Seel": [
+    {
+      "level": 109,
+      "move_es": "Viraje"
+    },
+    {
+      "level": 116,
+      "move_es": "Vapodrenaje"
+    },
+    {
+      "level": 125,
+      "move_es": "Recuperación"
+    }
+  ],
+  "Dewgong": [
+    {
+      "level": 109,
+      "move_es": "Viraje"
+    },
+    {
+      "level": 116,
+      "move_es": "Vapodrenaje"
+    },
+    {
+      "level": 125,
+      "move_es": "Recuperación"
+    }
+  ],
+  "1. Grimer": [
+    {
+      "level": 115,
+      "move_es": "Golpe Bajo"
+    },
+    {
+      "level": 122,
+      "move_es": "Puño Drenaje"
+    }
+  ],
+  "Muk": [
+    {
+      "level": 115,
+      "move_es": "Golpe Bajo"
+    },
+    {
+      "level": 122,
+      "move_es": "Puño Drenaje"
+    }
+  ],
+  "2. Grimer": [
+    {
+      "level": 115,
+      "move_es": "Golpe Bajo"
+    },
+    {
+      "level": 122,
+      "move_es": "Chupavidas"
+    }
+  ],
+  "Muk (ALOLA)": [
+    {
+      "level": 115,
+      "move_es": "Golpe Bajo"
+    },
+    {
+      "level": 122,
+      "move_es": "Chupavidas"
+    }
+  ],
+  "Shellder": [
+    {
+      "level": 110,
+      "move_es": "Semilladora"
+    },
+    {
+      "level": 120,
+      "move_es": "Pedrada"
+    }
+  ],
+  "Cloyster": [
+    {
+      "level": 110,
+      "move_es": "Semilladora"
+    },
+    {
+      "level": 120,
+      "move_es": "Pedrada"
+    }
+  ],
+  "Gastly": [
+    {
+      "level": 101,
+      "move_es": "Carga Toxica"
+    },
+    {
+      "level": 111,
+      "move_es": "Onda Ignea"
+    }
+  ],
+  "Haunter": [
+    {
+      "level": 101,
+      "move_es": "Carga Toxica"
+    },
+    {
+      "level": 111,
+      "move_es": "Onda Ignea"
+    }
+  ],
+  "Gengar": [
+    {
+      "level": 101,
+      "move_es": "Carga Toxica"
+    },
+    {
+      "level": 111,
+      "move_es": "Onda Ignea"
+    }
+  ],
+  "Onix": [
+    {
+      "level": 110,
+      "move_es": "Danza Dragón"
+    },
+    {
+      "level": 117,
+      "move_es": "Plancha corporal"
+    }
+  ],
+  "Steelix": [
+    {
+      "level": 110,
+      "move_es": "Danza Dragón"
+    },
+    {
+      "level": 117,
+      "move_es": "Plancha corporal"
+    }
+  ],
+  "Drowzee": [
+    {
+      "level": 104,
+      "move_es": "Pulso Noche"
+    },
+    {
+      "level": 117,
+      "move_es": "Bostezo"
+    }
+  ],
+  "Hypno": [
+    {
+      "level": 104,
+      "move_es": "Pulso Noche"
+    },
+    {
+      "level": 117,
+      "move_es": "Bostezo"
+    }
+  ],
+  "Krabby": [
+    {
+      "level": 110,
+      "move_es": "Martillo Hielo"
+    },
+    {
+      "level": 114,
+      "move_es": "Mazazo"
+    }
+  ],
+  "Kingler": [
+    {
+      "level": 110,
+      "move_es": "Martillo Hielo"
+    },
+    {
+      "level": 114,
+      "move_es": "Mazazo"
+    }
+  ],
+  "1 Voltorb": [
+    {
+      "level": 113,
+      "move_es": "Amplificador"
+    },
+    {
+      "level": 120,
+      "move_es": "Onda Anomala"
+    }
+  ],
+  "Electrode": [
+    {
+      "level": 113,
+      "move_es": "Amplificador"
+    },
+    {
+      "level": 120,
+      "move_es": "Onda Anomala"
+    }
+  ],
+  "2 Voltorb": [
+    {
+      "level": 113,
+      "move_es": "Drenadoras"
+    },
+    {
+      "level": 120,
+      "move_es": "Energibola"
+    }
+  ],
+  "Electrode (HISUI)": [
+    {
+      "level": 113,
+      "move_es": "Drenadoras"
+    },
+    {
+      "level": 120,
+      "move_es": "Energibola"
+    }
+  ],
+  "3 Electrode": [
+    {
+      "level": 108,
+      "move_es": "Onda Mental"
+    },
+    {
+      "level": 113,
+      "move_es": "Amplificador"
+    },
+    {
+      "level": 120,
+      "move_es": "Onda Anomala"
+    },
+    {
+      "level": 125,
+      "move_es": "Escudo Real"
+    }
+  ],
+  "1 Exeggcute": [
+    {
+      "level": 106,
+      "move_es": "Espora"
+    }
+  ],
+  "2 Exeggutor": [
+    {
+      "level": 106,
+      "move_es": "Espora"
+    },
+    {
+      "level": 113,
+      "move_es": "Bola Neblina"
+    },
+    {
+      "level": 125,
+      "move_es": "Acido Malico"
+    }
+  ],
+  "3 Exeggutor (ALOLA)": [
+    {
+      "level": 106,
+      "move_es": "Espora"
+    },
+    {
+      "level": 113,
+      "move_es": "Danza Dragón"
+    },
+    {
+      "level": 125,
+      "move_es": "Fuerza G"
+    }
+  ],
+  "1 Cubone": [
+    {
+      "level": 106,
+      "move_es": "Maldición"
+    }
+  ],
+  "2 Marowak": [
+    {
+      "level": 106,
+      "move_es": "Maldición"
+    },
+    {
+      "level": 115,
+      "move_es": "Concha filo"
+    },
+    {
+      "level": 125,
+      "move_es": "Hueso sombrío"
+    }
+  ],
+  "3 Marowak (ALOLA)": [
+    {
+      "level": 106,
+      "move_es": "Maldición"
+    },
+    {
+      "level": 115,
+      "move_es": "Sombra Vil"
+    },
+    {
+      "level": 125,
+      "move_es": "Robasombra"
+    }
+  ],
+  "Tyrogue": [
+    {
+      "level": 107,
+      "move_es": "Sacrificio"
+    },
+    {
+      "level": 120,
+      "move_es": "Patada Relámpago"
+    },
+    {
+      "level": 107,
+      "move_es": "Sacrificio"
+    },
+    {
+      "level": 120,
+      "move_es": "Puño Meteoro"
+    },
+    {
+      "level": 107,
+      "move_es": "Sacrificio"
+    },
+    {
+      "level": 116,
+      "move_es": "Giro Vil"
+    }
+  ],
+  "Hitmonlee": [
+    {
+      "level": 107,
+      "move_es": "Sacrificio"
+    },
+    {
+      "level": 120,
+      "move_es": "Patada Relámpago"
+    }
+  ],
+  "Hitmonchan": [
+    {
+      "level": 107,
+      "move_es": "Sacrificio"
+    },
+    {
+      "level": 120,
+      "move_es": "Puño Meteoro"
+    }
+  ],
+  "Lickitung": [
+    {
+      "level": 105,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 115,
+      "move_es": "Recuperación"
+    }
+  ],
+  "Lickilicky": [
+    {
+      "level": 105,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 115,
+      "move_es": "Recuperación"
+    }
+  ],
+  "1 Koffing": [
+    {
+      "level": 110,
+      "move_es": "Lanzamugre"
+    }
+  ],
+  "2 Weezing": [
+    {
+      "level": 110,
+      "move_es": "Lanzamugre"
+    },
+    {
+      "level": 119,
+      "move_es": "Última Palabra"
+    }
+  ],
+  "3 Weezing (Galar)": [
+    {
+      "level": 110,
+      "move_es": "Lanzamugre"
+    },
+    {
+      "level": 119,
+      "move_es": "Brillo Mágico"
+    }
+  ],
+  "Rhyhorn": [
+    {
+      "level": 110,
+      "move_es": "Pulimento"
+    },
+    {
+      "level": 125,
+      "move_es": "Puño Meteoro"
+    }
+  ],
+  "Rhydon": [
+    {
+      "level": 110,
+      "move_es": "Pulimento"
+    },
+    {
+      "level": 125,
+      "move_es": "Puño Meteoro"
+    }
+  ],
+  "Rhyperior": [
+    {
+      "level": 110,
+      "move_es": "Pulimento"
+    },
+    {
+      "level": 125,
+      "move_es": "Puño Meteoro"
+    }
+  ],
+  "Happiny": [
+    {
+      "level": 115,
+      "move_es": "Última palabra"
+    },
+    {
+      "level": 125,
+      "move_es": "Espeaura"
+    }
+  ],
+  "Chansey": [
+    {
+      "level": 115,
+      "move_es": "Última palabra"
+    },
+    {
+      "level": 125,
+      "move_es": "Espeaura"
+    }
+  ],
+  "Blissey": [
+    {
+      "level": 115,
+      "move_es": "Última palabra"
+    },
+    {
+      "level": 125,
+      "move_es": "Espeaura"
+    }
+  ],
+  "Tangela": [
+    {
+      "level": 106,
+      "move_es": "Ida y Vuelta"
+    },
+    {
+      "level": 115,
+      "move_es": "Leafitobombas"
+    }
+  ],
+  "Tangrowth": [
+    {
+      "level": 106,
+      "move_es": "Ida y Vuelta"
+    },
+    {
+      "level": 115,
+      "move_es": "Leafitobombas"
+    }
+  ],
+  "Kangaskhan": [
+    {
+      "level": 110,
+      "move_es": "Velocidad Extrema"
+    },
+    {
+      "level": 125,
+      "move_es": "Puño Incremento"
+    }
+  ],
+  "Horsea": [
+    {
+      "level": 109,
+      "move_es": "Pulso Noche"
+    },
+    {
+      "level": 120,
+      "move_es": "Dracoenergia"
+    }
+  ],
+  "Seadra": [
+    {
+      "level": 109,
+      "move_es": "Pulso Noche"
+    },
+    {
+      "level": 120,
+      "move_es": "Dracoenergia"
+    }
+  ],
+  "Kingdra": [
+    {
+      "level": 109,
+      "move_es": "Pulso Noche"
+    },
+    {
+      "level": 120,
+      "move_es": "Dracoenergia"
+    }
+  ],
+  "Goldeen": [
+    {
+      "level": 101,
+      "move_es": "Taladradora"
+    },
+    {
+      "level": 110,
+      "move_es": "Viraje"
+    },
+    {
+      "level": 114,
+      "move_es": "Aqua Jet"
+    }
+  ],
+  "Seaking": [
+    {
+      "level": 101,
+      "move_es": "Taladradora"
+    },
+    {
+      "level": 110,
+      "move_es": "Viraje"
+    },
+    {
+      "level": 114,
+      "move_es": "Aqua Jet"
+    }
+  ],
+  "Staryu": [
+    {
+      "level": 105,
+      "move_es": "Viraje"
+    },
+    {
+      "level": 112,
+      "move_es": "Glaceoprisma"
+    }
+  ],
+  "Starmie": [
+    {
+      "level": 105,
+      "move_es": "Viraje"
+    },
+    {
+      "level": 112,
+      "move_es": "Glaceoprisma"
+    }
+  ],
+  "1 Mr. Mime Jr.": [
+    {
+      "level": 115,
+      "move_es": "Fuerza Lunar"
+    }
+  ],
+  "Mr. Mime": [
+    {
+      "level": 115,
+      "move_es": "Fuerza Lunar"
+    }
+  ],
+  "2 Mr. Mime (Galar)": [
+    {
+      "level": 115,
+      "move_es": "Glaceoprisma"
+    }
+  ],
+  "Mr. Rime": [
+    {
+      "level": 115,
+      "move_es": "Glaceoprisma"
+    }
+  ],
+  "1 Scyther": [
+    {
+      "level": 110,
+      "move_es": "Chupavidas"
+    }
+  ],
+  "2 Scizor": [
+    {
+      "level": 110,
+      "move_es": "A Bocajarro"
+    },
+    {
+      "level": 121,
+      "move_es": "Ferropuño Doble"
+    }
+  ],
+  "3 Kleavor": [
+    {
+      "level": 110,
+      "move_es": "Chupavidas"
+    },
+    {
+      "level": 121,
+      "move_es": "Avalancha"
+    }
+  ],
+  "Smoochum": [
+    {
+      "level": 104,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 117,
+      "move_es": "Espeaura"
+    }
+  ],
+  "Jynx": [
+    {
+      "level": 104,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 117,
+      "move_es": "Espeaura"
+    }
+  ],
+  "1 Elekid": [
+    {
+      "level": 112,
+      "move_es": "Corpulencia"
+    }
+  ],
+  "Electabuzz": [
+    {
+      "level": 112,
+      "move_es": "Corpulencia"
+    }
+  ],
+  "Electivire": [
+    {
+      "level": 112,
+      "move_es": "Corpulencia"
+    }
+  ],
+  "2 ElectivireX": [
+    {
+      "level": 106,
+      "move_es": "Placaje Eléctrico"
+    },
+    {
+      "level": 112,
+      "move_es": "Corpulencia"
+    },
+    {
+      "level": 121,
+      "move_es": "Velocidad Extrema"
+    }
+  ],
+  "1 Magby": [
+    {
+      "level": 114,
+      "move_es": "Tierra Viva"
+    }
+  ],
+  "Magmar": [
+    {
+      "level": 114,
+      "move_es": "Tierra Viva"
+    }
+  ],
+  "Magmortar": [
+    {
+      "level": 114,
+      "move_es": "Tierra Viva"
+    }
+  ],
+  "2 Magmortar": [
+    {
+      "level": 106,
+      "move_es": "Electrocañon"
+    },
+    {
+      "level": 114,
+      "move_es": "Tierra Viva"
+    },
+    {
+      "level": 120,
+      "move_es": "Lluvia Ignea"
+    }
+  ],
+  "1 Pinsir": [
+    {
+      "level": 104,
+      "move_es": "Megacuerno"
+    },
+    {
+      "level": 115,
+      "move_es": "Sorpresa"
+    }
+  ],
+  "2 Purakkusu": [
+    {
+      "level": 104,
+      "move_es": "Megacuerno"
+    },
+    {
+      "level": 115,
+      "move_es": "Sorpresa"
+    },
+    {
+      "level": 115,
+      "move_es": "Veneno X"
+    }
+  ],
+  "1 Tauros": [
+    {
+      "level": 105,
+      "move_es": "Roca Veloz"
+    },
+    {
+      "level": 125,
+      "move_es": "Ida y Vuelta"
+    }
+  ],
+  "2 Tauros": [
+    {
+      "level": 105,
+      "move_es": "Roca Veloz"
+    },
+    {
+      "level": 108,
+      "move_es": "Envite Igneo"
+    },
+    {
+      "level": 117,
+      "move_es": "Asta Drenaje"
+    },
+    {
+      "level": 125,
+      "move_es": "Ida y Vuelta"
+    }
+  ],
+  "3 Tauros (Paldea)": [
+    {
+      "level": 105,
+      "move_es": "Flarembestida"
+    },
+    {
+      "level": 125,
+      "move_es": "Viraje"
+    }
+  ],
+  "Magikarp": [
+    {
+      "level": 107,
+      "move_es": "Vasto Impacto"
+    },
+    {
+      "level": 114,
+      "move_es": "Enfado"
+    },
+    {
+      "level": 120,
+      "move_es": "Hidroariete"
+    }
+  ],
+  "Gyarados": [
+    {
+      "level": 107,
+      "move_es": "Vasto Impacto"
+    },
+    {
+      "level": 114,
+      "move_es": "Enfado"
+    },
+    {
+      "level": 120,
+      "move_es": "Hidroariete"
+    }
+  ],
+  "Lapras": [
+    {
+      "level": 105,
+      "move_es": "Rompecoraza"
+    },
+    {
+      "level": 113,
+      "move_es": "Psicocarga"
+    }
+  ],
+  "Ditto": [
+    {
+      "level": 101,
+      "move_es": "Conversión 2"
+    }
+  ],
+  "1 Eevee": [
+    {
+      "level": 125,
+      "move_es": "Eevimpacto"
+    }
+  ],
+  "2 Vaporeon": [
+    {
+      "level": 110,
+      "move_es": "Paz Mental"
+    },
+    {
+      "level": 125,
+      "move_es": "Vapodrenaje"
+    }
+  ],
+  "3 Jolteon": [
+    {
+      "level": 110,
+      "move_es": "Ráfaga"
+    },
+    {
+      "level": 125,
+      "move_es": "Joltioparalisis"
+    }
+  ],
+  "4 Flareon": [
+    {
+      "level": 110,
+      "move_es": "Danza Dragón"
+    },
+    {
+      "level": 125,
+      "move_es": "Flarembestida"
+    }
+  ],
+  "5 Espeon": [
+    {
+      "level": 110,
+      "move_es": "Masa Cósmica"
+    },
+    {
+      "level": 125,
+      "move_es": "Espeaura"
+    }
+  ],
+  "6 Umbreon": [
+    {
+      "level": 110,
+      "move_es": "Corpulencia"
+    },
+    {
+      "level": 125,
+      "move_es": "Umbreozona"
+    }
+  ],
+  "7 Leafeon": [
+    {
+      "level": 110,
+      "move_es": "Danza Espada"
+    },
+    {
+      "level": 125,
+      "move_es": "Leafitobombas"
+    }
+  ],
+  "8 Glaceon": [
+    {
+      "level": 110,
+      "move_es": "Armadura Ácida"
+    },
+    {
+      "level": 125,
+      "move_es": "Glaceoprisma"
+    }
+  ],
+  "9 Sylveon": [
+    {
+      "level": 110,
+      "move_es": "Danza Aleteo"
+    },
+    {
+      "level": 125,
+      "move_es": "Sylveotornado"
+    }
+  ],
+  "1 Porygon": [
+    {
+      "level": 110,
+      "move_es": "Doble-Filo"
+    },
+    {
+      "level": 117,
+      "move_es": "Avivar"
+    }
+  ],
+  "Porygon2": [
+    {
+      "level": 110,
+      "move_es": "Doble-Filo"
+    },
+    {
+      "level": 117,
+      "move_es": "Avivar"
+    }
+  ],
+  "2 Porygon": [
+    {
+      "level": 110,
+      "move_es": "Doble-Filo"
+    },
+    {
+      "level": 117,
+      "move_es": "Avivar"
+    },
+    {
+      "level": 122,
+      "move_es": "Cabeza Sorpresa"
+    }
+  ],
+  "3 Porygon3": [
+    {
+      "level": 105,
+      "move_es": "Rayo Umbrio"
+    },
+    {
+      "level": 110,
+      "move_es": "Doble Filo"
+    },
+    {
+      "level": 117,
+      "move_es": "Avivar"
+    }
+  ],
+  "Omanyte": [
+    {
+      "level": 101,
+      "move_es": "Pulpocañon"
+    },
+    {
+      "level": 117,
+      "move_es": "Joya de luz"
+    }
+  ],
+  "Omastar": [
+    {
+      "level": 101,
+      "move_es": "Pulpocañon"
+    },
+    {
+      "level": 117,
+      "move_es": "Joya de luz"
+    }
+  ],
+  "Kabuto": [
+    {
+      "level": 101,
+      "move_es": "Rompecoraza"
+    },
+    {
+      "level": 117,
+      "move_es": "Hidroariete"
+    }
+  ],
+  "Kabutops": [
+    {
+      "level": 101,
+      "move_es": "Rompecoraza"
+    },
+    {
+      "level": 117,
+      "move_es": "Hidroariete"
+    }
+  ],
+  "1 Aerodactyl": [
+    {
+      "level": 104,
+      "move_es": "Pájaro Osado"
+    },
+    {
+      "level": 116,
+      "move_es": "Testarazo"
+    }
+  ],
+  "2 Aerodactyl": [
+    {
+      "level": 104,
+      "move_es": "Pájaro Osado"
+    },
+    {
+      "level": 104,
+      "move_es": "Roca Veloz"
+    },
+    {
+      "level": 116,
+      "move_es": "Testarazo"
+    },
+    {
+      "level": 125,
+      "move_es": "Carga Dragón"
+    }
+  ],
+  "Munchlax": [
+    {
+      "level": 108,
+      "move_es": "Puño Mareo"
+    },
+    {
+      "level": 115,
+      "move_es": "Relajo"
+    }
+  ],
+  "Snorlax": [
+    {
+      "level": 108,
+      "move_es": "Puño Mareo"
+    },
+    {
+      "level": 115,
+      "move_es": "Relajo"
+    }
+  ],
+  "1 Articuno": [
+    {
+      "level": 101,
+      "move_es": "Glaceoprisma"
+    },
+    {
+      "level": 108,
+      "move_es": "Aerochorro"
+    },
+    {
+      "level": 125,
+      "move_es": "Vapodrenaje"
+    }
+  ],
+  "2 Articuno (Galar)": [
+    {
+      "level": 101,
+      "move_es": "Espeaura"
+    },
+    {
+      "level": 108,
+      "move_es": "Aerochorro"
+    },
+    {
+      "level": 125,
+      "move_es": "Sylveotornado"
+    }
+  ],
+  "1 Zapdos": [
+    {
+      "level": 102,
+      "move_es": "Joltioparalisis"
+    },
+    {
+      "level": 108,
+      "move_es": "Aerochorro"
+    },
+    {
+      "level": 125,
+      "move_es": "Umbreozona"
+    }
+  ],
+  "2 Zapdos (Galar)": [
+    {
+      "level": 102,
+      "move_es": "Asalto Estelar"
+    },
+    {
+      "level": 108,
+      "move_es": "Pajaro Osado"
+    },
+    {
+      "level": 125,
+      "move_es": "Triple Axel"
+    }
+  ],
+  "1 Moltres": [
+    {
+      "level": 103,
+      "move_es": "Flarembestida"
+    },
+    {
+      "level": 108,
+      "move_es": "Aerochorro"
+    },
+    {
+      "level": 125,
+      "move_es": "Cometa Draco"
+    }
+  ],
+  "2 Moltres (Galar)": [
+    {
+      "level": 103,
+      "move_es": "Umbreozona"
+    },
+    {
+      "level": 108,
+      "move_es": "Aerochorro"
+    },
+    {
+      "level": 125,
+      "move_es": "Ala Mortifera"
+    }
+  ],
+  "Dratini": [
+    {
+      "level": 105,
+      "move_es": "Fragor Escama"
+    },
+    {
+      "level": 120,
+      "move_es": "Carantoña"
+    }
+  ],
+  "Dragonair": [
+    {
+      "level": 105,
+      "move_es": "Fragor Escama"
+    },
+    {
+      "level": 120,
+      "move_es": "Carantoña"
+    }
+  ],
+  "Dragonite": [
+    {
+      "level": 105,
+      "move_es": "Fragor Escama"
+    },
+    {
+      "level": 120,
+      "move_es": "Carantoña"
+    }
+  ],
+  "Mewtwo": [
+    {
+      "level": 110,
+      "move_es": "Cabezazo Zen"
+    },
+    {
+      "level": 121,
+      "move_es": "Puño Drenaje"
+    }
+  ],
+  "Mew": [
+    {
+      "level": 110,
+      "move_es": "Onda Mental"
+    }
+  ],
+  "Chikorita": [
+    {
+      "level": 115,
+      "move_es": "Absorbefuerza"
+    },
+    {
+      "level": 125,
+      "move_es": "Brillo Mágico"
+    }
+  ],
+  "Bayleef": [
+    {
+      "level": 115,
+      "move_es": "Absorbefuerza"
+    },
+    {
+      "level": 125,
+      "move_es": "Brillo Mágico"
+    }
+  ],
+  "Meganium": [
+    {
+      "level": 115,
+      "move_es": "Absorbefuerza"
+    },
+    {
+      "level": 125,
+      "move_es": "Brillo Mágico"
+    }
+  ],
+  "1 Cyndaquil": [
+    {
+      "level": 115,
+      "move_es": "Bomba Ignea"
+    }
+  ],
+  "Quilava": [
+    {
+      "level": 115,
+      "move_es": "Bomba Ignea"
+    }
+  ],
+  "2 Typhlosion": [
+    {
+      "level": 115,
+      "move_es": "Bomba Ignea"
+    },
+    {
+      "level": 125,
+      "move_es": "Tierra Viva"
+    }
+  ],
+  "3 Typhlosion (Hisui)": [
+    {
+      "level": 115,
+      "move_es": "Bomba Ignea"
+    },
+    {
+      "level": 125,
+      "move_es": "Orbes Espectro"
+    }
+  ],
+  "Totodile": [
+    {
+      "level": 115,
+      "move_es": "Danza Dragón"
+    },
+    {
+      "level": 125,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "Croconaw": [
+    {
+      "level": 115,
+      "move_es": "Danza Dragón"
+    },
+    {
+      "level": 125,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "Feraligatr": [
+    {
+      "level": 115,
+      "move_es": "Danza Dragón"
+    },
+    {
+      "level": 125,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "Sentret": [
+    {
+      "level": 105,
+      "move_es": "Velocidad Extrema"
+    },
+    {
+      "level": 115,
+      "move_es": "A Bocajarro"
+    },
+    {
+      "level": 125,
+      "move_es": "Tambor"
+    }
+  ],
+  "Furret": [
+    {
+      "level": 105,
+      "move_es": "Velocidad Extrema"
+    },
+    {
+      "level": 115,
+      "move_es": "A Bocajarro"
+    },
+    {
+      "level": 125,
+      "move_es": "Tambor"
+    }
+  ],
+  "1 Hoothoot": [
+    {
+      "level": 112,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 125,
+      "move_es": "Vendaval"
+    }
+  ],
+  "Noctowl": [
+    {
+      "level": 112,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 125,
+      "move_es": "Vendaval"
+    }
+  ],
+  "2 Boohoo": [
+    {
+      "level": 112,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 119,
+      "move_es": "Onda Mental"
+    },
+    {
+      "level": 125,
+      "move_es": "Vendaval"
+    }
+  ],
+  "Ledyba": [
+    {
+      "level": 102,
+      "move_es": "Red Viscosa"
+    },
+    {
+      "level": 110,
+      "move_es": "Escaramuza"
+    },
+    {
+      "level": 118,
+      "move_es": "Ala Bis"
+    }
+  ],
+  "Ledian": [
+    {
+      "level": 102,
+      "move_es": "Red Viscosa"
+    },
+    {
+      "level": 110,
+      "move_es": "Escaramuza"
+    },
+    {
+      "level": 118,
+      "move_es": "Ala Bis"
+    }
+  ],
+  "Spinarak": [
+    {
+      "level": 103,
+      "move_es": "Púas Tóxicas"
+    },
+    {
+      "level": 109,
+      "move_es": "Colmillo Veneno"
+    },
+    {
+      "level": 117,
+      "move_es": "Megacuerno"
+    }
+  ],
+  "Ariados": [
+    {
+      "level": 103,
+      "move_es": "Púas Tóxicas"
+    },
+    {
+      "level": 109,
+      "move_es": "Colmillo Veneno"
+    },
+    {
+      "level": 117,
+      "move_es": "Megacuerno"
+    }
+  ],
+  "Chinchou": [
+    {
+      "level": 109,
+      "move_es": "Voltiocambio"
+    },
+    {
+      "level": 114,
+      "move_es": "Viraje"
+    },
+    {
+      "level": 120,
+      "move_es": "Salpikasurf"
+    }
+  ],
+  "Lanturn": [
+    {
+      "level": 109,
+      "move_es": "Voltiocambio"
+    },
+    {
+      "level": 114,
+      "move_es": "Viraje"
+    },
+    {
+      "level": 120,
+      "move_es": "Salpikasurf"
+    }
+  ],
+  "Togepi": [
+    {
+      "level": 107,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 114,
+      "move_es": "Fuerza Lunar"
+    }
+  ],
+  "Togetic": [
+    {
+      "level": 107,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 114,
+      "move_es": "Fuerza Lunar"
+    }
+  ],
+  "Togekiss": [
+    {
+      "level": 107,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 114,
+      "move_es": "Fuerza Lunar"
+    }
+  ],
+  "1 Natu": [
+    {
+      "level": 108,
+      "move_es": "Vendaval"
+    },
+    {
+      "level": 113,
+      "move_es": "Espeaura"
+    }
+  ],
+  "Xatu": [
+    {
+      "level": 108,
+      "move_es": "Vendaval"
+    },
+    {
+      "level": 113,
+      "move_es": "Espeaura"
+    }
+  ],
+  "2 Trxatu": [
+    {
+      "level": 108,
+      "move_es": "Vendaval"
+    },
+    {
+      "level": 113,
+      "move_es": "Espeaura"
+    },
+    {
+      "level": 120,
+      "move_es": "Onda Mental"
+    }
+  ],
+  "Mareep": [
+    {
+      "level": 114,
+      "move_es": "Dracoenergia"
+    },
+    {
+      "level": 121,
+      "move_es": "Electrojaula"
+    }
+  ],
+  "Flaaffy": [
+    {
+      "level": 114,
+      "move_es": "Dracoenergia"
+    },
+    {
+      "level": 121,
+      "move_es": "Electrojaula"
+    }
+  ],
+  "Ampharos": [
+    {
+      "level": 114,
+      "move_es": "Dracoenergia"
+    },
+    {
+      "level": 121,
+      "move_es": "Electrojaula"
+    }
+  ],
+  "Azurill": [
+    {
+      "level": 102,
+      "move_es": "Aqua Jet"
+    },
+    {
+      "level": 117,
+      "move_es": "Tambor"
+    },
+    {
+      "level": 107,
+      "move_es": "Golpe bajo"
+    }
+  ],
+  "Marill": [
+    {
+      "level": 102,
+      "move_es": "Aqua Jet"
+    },
+    {
+      "level": 117,
+      "move_es": "Tambor"
+    },
+    {
+      "level": 107,
+      "move_es": "Golpe bajo"
+    }
+  ],
+  "Azumarill": [
+    {
+      "level": 102,
+      "move_es": "Aqua Jet"
+    },
+    {
+      "level": 117,
+      "move_es": "Tambor"
+    },
+    {
+      "level": 107,
+      "move_es": "Golpe bajo"
+    }
+  ],
+  "Bonsly": [
+    {
+      "level": 106,
+      "move_es": "Roca Veloz"
+    },
+    {
+      "level": 112,
+      "move_es": "Tajo Cruzado"
+    },
+    {
+      "level": 120,
+      "move_es": "Mazazo"
+    }
+  ],
+  "Sudowoodo": [
+    {
+      "level": 106,
+      "move_es": "Roca Veloz"
+    },
+    {
+      "level": 112,
+      "move_es": "Tajo Cruzado"
+    },
+    {
+      "level": 120,
+      "move_es": "Mazazo"
+    }
+  ],
+  "Hoppip": [
+    {
+      "level": 109,
+      "move_es": "Vendaval"
+    },
+    {
+      "level": 120,
+      "move_es": "Absorbefuerza"
+    }
+  ],
+  "Skiploom": [
+    {
+      "level": 109,
+      "move_es": "Vendaval"
+    },
+    {
+      "level": 120,
+      "move_es": "Absorbefuerza"
+    }
+  ],
+  "Jumpluff": [
+    {
+      "level": 109,
+      "move_es": "Vendaval"
+    },
+    {
+      "level": 120,
+      "move_es": "Absorbefuerza"
+    }
+  ],
+  "Aipom": [
+    {
+      "level": 110,
+      "move_es": "Triple Axel"
+    },
+    {
+      "level": 119,
+      "move_es": "Azote Torrencial"
+    }
+  ],
+  "Ambipom": [
+    {
+      "level": 110,
+      "move_es": "Triple Axel"
+    },
+    {
+      "level": 119,
+      "move_es": "Azote Torrencial"
+    }
+  ],
+  "Sunkern": [
+    {
+      "level": 112,
+      "move_es": "Meteorobola"
+    },
+    {
+      "level": 125,
+      "move_es": "Leafitobombas"
+    }
+  ],
+  "Sunflora": [
+    {
+      "level": 112,
+      "move_es": "Meteorobola"
+    },
+    {
+      "level": 125,
+      "move_es": "Leafitobombas"
+    }
+  ],
+  "Yanma": [
+    {
+      "level": 113,
+      "move_es": "Fragor Escama"
+    },
+    {
+      "level": 120,
+      "move_es": "Danza Pluma"
+    }
+  ],
+  "Yanmega": [
+    {
+      "level": 113,
+      "move_es": "Fragor Escama"
+    },
+    {
+      "level": 120,
+      "move_es": "Danza Pluma"
+    }
+  ],
+  "Wooper": [
+    {
+      "level": 108,
+      "move_es": "Viraje"
+    },
+    {
+      "level": 115,
+      "move_es": "Recogearena"
+    }
+  ],
+  "Quagsire": [
+    {
+      "level": 108,
+      "move_es": "Viraje"
+    },
+    {
+      "level": 115,
+      "move_es": "Recogearena"
+    }
+  ],
+  "Wooper (Paldea)": [
+    {
+      "level": 108,
+      "move_es": "Colmillo veneno"
+    },
+    {
+      "level": 115,
+      "move_es": "Enrosque"
+    }
+  ],
+  "Clodsire": [
+    {
+      "level": 108,
+      "move_es": "Colmillo veneno"
+    },
+    {
+      "level": 115,
+      "move_es": "Enrosque"
+    }
+  ],
+  "Murkrow": [
+    {
+      "level": 105,
+      "move_es": "Golpe Oscuro"
+    }
+  ],
+  "Honchkrow": [
+    {
+      "level": 105,
+      "move_es": "Golpe Oscuro"
+    }
+  ],
+  "Misdreavus": [
+    {
+      "level": 105,
+      "move_es": "Absorbefuerza"
+    },
+    {
+      "level": 113,
+      "move_es": "Fuerza Lunar"
+    }
+  ],
+  "Mismagius": [
+    {
+      "level": 105,
+      "move_es": "Absorbefuerza"
+    },
+    {
+      "level": 113,
+      "move_es": "Fuerza Lunar"
+    }
+  ],
+  "Unown": [
+    {
+      "level": 110,
+      "move_es": "Onda Mental"
+    }
+  ],
+  "Wynaut": [
+    {
+      "level": 104,
+      "move_es": "Recuperación"
+    },
+    {
+      "level": 116,
+      "move_es": "Legado"
+    }
+  ],
+  "Wobbuffet": [
+    {
+      "level": 104,
+      "move_es": "Recuperación"
+    },
+    {
+      "level": 116,
+      "move_es": "Legado"
+    }
+  ],
+  "Girafarig": [
+    {
+      "level": 114,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 124,
+      "move_es": "Estruendo"
+    }
+  ],
+  "Farigiraf": [
+    {
+      "level": 114,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 124,
+      "move_es": "Estruendo"
+    }
+  ],
+  "Pineco": [
+    {
+      "level": 107,
+      "move_es": "Red Viscosa"
+    },
+    {
+      "level": 116,
+      "move_es": "Metalaser"
+    }
+  ],
+  "Forretress": [
+    {
+      "level": 107,
+      "move_es": "Red Viscosa"
+    },
+    {
+      "level": 116,
+      "move_es": "Metalaser"
+    }
+  ],
+  "Dunsparce": [
+    {
+      "level": 112,
+      "move_es": "Estruendo"
+    }
+  ],
+  "1 Dudunsparce": [
+    {
+      "level": 112,
+      "move_es": "Estruendo"
+    },
+    {
+      "level": 118,
+      "move_es": "Sorpresa"
+    }
+  ],
+  "2 Blessparce": [
+    {
+      "level": 105,
+      "move_es": "Aerochorro"
+    },
+    {
+      "level": 112,
+      "move_es": "Estruendo"
+    },
+    {
+      "level": 118,
+      "move_es": "Pulso de Campo"
+    },
+    {
+      "level": 124,
+      "move_es": "Cometa Draco"
+    }
+  ],
+  "Dun": [
+    {
+      "level": 105,
+      "move_es": "Aerochorro"
+    },
+    {
+      "level": 112,
+      "move_es": "Estruendo"
+    },
+    {
+      "level": 118,
+      "move_es": "Pulso de Campo"
+    },
+    {
+      "level": 124,
+      "move_es": "Cometa Draco"
+    }
+  ],
+  "Gligar": [
+    {
+      "level": 111,
+      "move_es": "Ala Bis"
+    },
+    {
+      "level": 120,
+      "move_es": "Chupavidas"
+    }
+  ],
+  "Gliscor": [
+    {
+      "level": 111,
+      "move_es": "Ala Bis"
+    },
+    {
+      "level": 120,
+      "move_es": "Chupavidas"
+    }
+  ],
+  "Snubbull": [
+    {
+      "level": 111,
+      "move_es": "Sorpresa"
+    },
+    {
+      "level": 119,
+      "move_es": "A bocajarro"
+    }
+  ],
+  "Granbull": [
+    {
+      "level": 111,
+      "move_es": "Sorpresa"
+    },
+    {
+      "level": 119,
+      "move_es": "A bocajarro"
+    }
+  ],
+  "1 Qwilfish": [
+    {
+      "level": 106,
+      "move_es": "Viraje"
+    }
+  ],
+  "2 Qwilfish (Hisui)": [
+    {
+      "level": 106,
+      "move_es": "Golpe Bajo"
+    },
+    {
+      "level": 114,
+      "move_es": "Triturar"
+    }
+  ],
+  "Overquil": [
+    {
+      "level": 106,
+      "move_es": "Golpe Bajo"
+    },
+    {
+      "level": 114,
+      "move_es": "Triturar"
+    }
+  ],
+  "3 Shibirefugu": [
+    {
+      "level": 106,
+      "move_es": "Viraje"
+    },
+    {
+      "level": 114,
+      "move_es": "Pulso de Campo"
+    }
+  ],
+  "Shuckle": [
+    {
+      "level": 111,
+      "move_es": "Plancha corporal"
+    }
+  ],
+  "Heracross": [
+    {
+      "level": 108,
+      "move_es": "Desarme"
+    },
+    {
+      "level": 115,
+      "move_es": "Pedrada"
+    }
+  ],
+  "1 Sneasel": [
+    {
+      "level": 109,
+      "move_es": "Golpe Bajo"
+    },
+    {
+      "level": 114,
+      "move_es": "Espadasanta"
+    }
+  ],
+  "Weavile": [
+    {
+      "level": 109,
+      "move_es": "Golpe Bajo"
+    },
+    {
+      "level": 114,
+      "move_es": "Espadasanta"
+    }
+  ],
+  "2 Sneasel (Hisui)": [
+    {
+      "level": 109,
+      "move_es": "Lanzamugre"
+    },
+    {
+      "level": 120,
+      "move_es": "Puño Drenaje"
+    }
+  ],
+  "Sneasler": [
+    {
+      "level": 109,
+      "move_es": "Lanzamugre"
+    },
+    {
+      "level": 120,
+      "move_es": "Puño Drenaje"
+    }
+  ],
+  "Teddiursa": [
+    {
+      "level": 105,
+      "move_es": "Pulimento"
+    },
+    {
+      "level": 120,
+      "move_es": "Relajo"
+    }
+  ],
+  "Ursaring": [
+    {
+      "level": 105,
+      "move_es": "Pulimento"
+    },
+    {
+      "level": 120,
+      "move_es": "Relajo"
+    }
+  ],
+  "Ursaluna": [
+    {
+      "level": 105,
+      "move_es": "Pulimento"
+    },
+    {
+      "level": 120,
+      "move_es": "Relajo"
+    }
+  ],
+  "Slugma": [
+    {
+      "level": 115,
+      "move_es": "Vasta Guardia"
+    },
+    {
+      "level": 125,
+      "move_es": "Golpe Calor"
+    }
+  ],
+  "Magcargo": [
+    {
+      "level": 115,
+      "move_es": "Vasta Guardia"
+    },
+    {
+      "level": 125,
+      "move_es": "Golpe Calor"
+    }
+  ],
+  "Swinub": [
+    {
+      "level": 115,
+      "move_es": "Testarazo"
+    },
+    {
+      "level": 124,
+      "move_es": "Taladradora"
+    }
+  ],
+  "Piloswine": [
+    {
+      "level": 115,
+      "move_es": "Testarazo"
+    },
+    {
+      "level": 124,
+      "move_es": "Taladradora"
+    }
+  ],
+  "Mamoswine": [
+    {
+      "level": 115,
+      "move_es": "Testarazo"
+    },
+    {
+      "level": 124,
+      "move_es": "Taladradora"
+    }
+  ],
+  "1 Corsola": [
+    {
+      "level": 115,
+      "move_es": "Recuperación"
+    }
+  ],
+  "2 Corsola (Galar)": [
+    {
+      "level": 115,
+      "move_es": "Poltergeist"
+    }
+  ],
+  "Cursola": [
+    {
+      "level": 115,
+      "move_es": "Poltergeist"
+    }
+  ],
+  "1 Remoraid": [
+    {
+      "level": 101,
+      "move_es": "Hidrocañón"
+    }
+  ],
+  "Octillery": [
+    {
+      "level": 101,
+      "move_es": "Hidrocañón"
+    }
+  ],
+  "2 Wartillery": [
+    {
+      "level": 101,
+      "move_es": "Hidrocañón"
+    },
+    {
+      "level": 109,
+      "move_es": "Esfera Aural"
+    },
+    {
+      "level": 119,
+      "move_es": "Pulso de Campo"
+    }
+  ],
+  "Delibird": [
+    {
+      "level": 101,
+      "move_es": "Pájaro Osado"
+    },
+    {
+      "level": 110,
+      "move_es": "Liofilización"
+    }
+  ],
+  "Mantyke": [
+    {
+      "level": 105,
+      "move_es": "Viraje"
+    },
+    {
+      "level": 110,
+      "move_es": "Aqua Jet"
+    },
+    {
+      "level": 115,
+      "move_es": "Vendaval"
+    }
+  ],
+  "Mantine": [
+    {
+      "level": 105,
+      "move_es": "Viraje"
+    },
+    {
+      "level": 110,
+      "move_es": "Aqua Jet"
+    },
+    {
+      "level": 115,
+      "move_es": "Vendaval"
+    }
+  ],
+  "Skarmory": [
+    {
+      "level": 109,
+      "move_es": "Pikapicado"
+    },
+    {
+      "level": 116,
+      "move_es": "Plancha corporal"
+    }
+  ],
+  "Houndour": [
+    {
+      "level": 105,
+      "move_es": "Furia Candente"
+    },
+    {
+      "level": 115,
+      "move_es": "Bomba Ignea"
+    }
+  ],
+  "Houndoom": [
+    {
+      "level": 105,
+      "move_es": "Furia Candente"
+    },
+    {
+      "level": 115,
+      "move_es": "Bomba Ignea"
+    }
+  ],
+  "Phanpy": [
+    {
+      "level": 107,
+      "move_es": "Roca Veloz"
+    },
+    {
+      "level": 114,
+      "move_es": "Testarazo"
+    }
+  ],
+  "Donphan": [
+    {
+      "level": 107,
+      "move_es": "Roca Veloz"
+    },
+    {
+      "level": 114,
+      "move_es": "Testarazo"
+    }
+  ],
+  "Stantler": [
+    {
+      "level": 103,
+      "move_es": "Fuerza Esquina"
+    },
+    {
+      "level": 108,
+      "move_es": "Psicocolmillo"
+    }
+  ],
+  "Wyrdeer": [
+    {
+      "level": 103,
+      "move_es": "Fuerza Esquina"
+    },
+    {
+      "level": 108,
+      "move_es": "Psicocolmillo"
+    }
+  ],
+  "Smeargle": [
+    {
+      "level": 110,
+      "move_es": "Esquema"
+    },
+    {
+      "level": 120,
+      "move_es": "Esquema"
+    },
+    {
+      "level": 125,
+      "move_es": "Transformación"
+    }
+  ],
+  "Hitmontop": [
+    {
+      "level": 107,
+      "move_es": "Sacrificio"
+    },
+    {
+      "level": 116,
+      "move_es": "Giro Vil"
+    }
+  ],
+  "Miltank": [
+    {
+      "level": 109,
+      "move_es": "Ariete"
+    },
+    {
+      "level": 116,
+      "move_es": "Desarme"
+    }
+  ],
+  "Raikou": [
+    {
+      "level": 101,
+      "move_es": "Joltioparalisis"
+    },
+    {
+      "level": 125,
+      "move_es": "Furia Candente"
+    }
+  ],
+  "Entei": [
+    {
+      "level": 102,
+      "move_es": "Flarembestida"
+    },
+    {
+      "level": 125,
+      "move_es": "Pataleta"
+    }
+  ],
+  "Suicune": [
+    {
+      "level": 103,
+      "move_es": "Vapodrenaje"
+    },
+    {
+      "level": 125,
+      "move_es": "Sylveotornado"
+    }
+  ],
+  "Larvitar": [
+    {
+      "level": 102,
+      "move_es": "Desarme"
+    },
+    {
+      "level": 114,
+      "move_es": "Recogearena"
+    }
+  ],
+  "Pupitar": [
+    {
+      "level": 102,
+      "move_es": "Desarme"
+    },
+    {
+      "level": 114,
+      "move_es": "Recogearena"
+    }
+  ],
+  "Tyranitar": [
+    {
+      "level": 102,
+      "move_es": "Desarme"
+    },
+    {
+      "level": 114,
+      "move_es": "Recogearena"
+    }
+  ],
+  "Lugia": [
+    {
+      "level": 107,
+      "move_es": "Tierra Viva"
+    },
+    {
+      "level": 120,
+      "move_es": "Salpicar"
+    }
+  ],
+  "Ho": [
+    {
+      "level": 106,
+      "move_es": "Ataque Aereo"
+    },
+    {
+      "level": 120,
+      "move_es": "Fuerza Lunar"
+    }
+  ],
+  "Oh": [
+    {
+      "level": 106,
+      "move_es": "Ataque Aereo"
+    },
+    {
+      "level": 120,
+      "move_es": "Fuerza Lunar"
+    }
+  ],
+  "Celebi": [
+    {
+      "level": 102,
+      "move_es": "Leafitobombas"
+    },
+    {
+      "level": 120,
+      "move_es": "Beso Drenaje"
+    }
+  ],
+  "Treecko": [
+    {
+      "level": 115,
+      "move_es": "Cometa Draco"
+    },
+    {
+      "level": 125,
+      "move_es": "Ácido Malico"
+    }
+  ],
+  "Grovyle": [
+    {
+      "level": 115,
+      "move_es": "Cometa Draco"
+    },
+    {
+      "level": 125,
+      "move_es": "Ácido Malico"
+    }
+  ],
+  "Sceptile": [
+    {
+      "level": 115,
+      "move_es": "Cometa Draco"
+    },
+    {
+      "level": 125,
+      "move_es": "Ácido Malico"
+    }
+  ],
+  "Torchic": [
+    {
+      "level": 115,
+      "move_es": "Tajo Cruzado"
+    },
+    {
+      "level": 125,
+      "move_es": "Látigo Igneo"
+    }
+  ],
+  "Combusken": [
+    {
+      "level": 115,
+      "move_es": "Tajo Cruzado"
+    },
+    {
+      "level": 125,
+      "move_es": "Látigo Igneo"
+    }
+  ],
+  "Blaziken": [
+    {
+      "level": 115,
+      "move_es": "Tajo Cruzado"
+    },
+    {
+      "level": 125,
+      "move_es": "Látigo Igneo"
+    }
+  ],
+  "Mudkip": [
+    {
+      "level": 115,
+      "move_es": "Enfado"
+    },
+    {
+      "level": 125,
+      "move_es": "Hidroariete"
+    }
+  ],
+  "Marshtomp": [
+    {
+      "level": 115,
+      "move_es": "Enfado"
+    },
+    {
+      "level": 125,
+      "move_es": "Hidroariete"
+    }
+  ],
+  "Swampert": [
+    {
+      "level": 115,
+      "move_es": "Enfado"
+    },
+    {
+      "level": 125,
+      "move_es": "Hidroariete"
+    }
+  ],
+  "Poochyena": [
+    {
+      "level": 103,
+      "move_es": "Leafitobombas"
+    },
+    {
+      "level": 120,
+      "move_es": "Beso Drenaje"
+    }
+  ],
+  "Mightyena": [
+    {
+      "level": 103,
+      "move_es": "Leafitobombas"
+    },
+    {
+      "level": 120,
+      "move_es": "Beso Drenaje"
+    }
+  ],
+  "1 Zigzagoon": [
+    {
+      "level": 102,
+      "move_es": "Velocidad Extrema"
+    },
+    {
+      "level": 110,
+      "move_es": "Sorpresa"
+    }
+  ],
+  "Linoone": [
+    {
+      "level": 102,
+      "move_es": "Velocidad Extrema"
+    },
+    {
+      "level": 110,
+      "move_es": "Sorpresa"
+    }
+  ],
+  "2 Zigzagoon": [
+    {
+      "level": 102,
+      "move_es": "Velocidad Extrema"
+    },
+    {
+      "level": 110,
+      "move_es": "Giro Vil"
+    },
+    {
+      "level": 120,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "Linoone (Galar)": [
+    {
+      "level": 102,
+      "move_es": "Velocidad Extrema"
+    },
+    {
+      "level": 110,
+      "move_es": "Giro Vil"
+    },
+    {
+      "level": 120,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "Obstagoon": [
+    {
+      "level": 102,
+      "move_es": "Velocidad Extrema"
+    },
+    {
+      "level": 110,
+      "move_es": "Giro Vil"
+    },
+    {
+      "level": 120,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "1 Wurmple": [
+    {
+      "level": 101,
+      "move_es": "Al Ataque"
+    }
+  ],
+  "2 Silcoon": [
+    {
+      "level": 101,
+      "move_es": "Al Ataque"
+    },
+    {
+      "level": 105,
+      "move_es": "Viento Afín"
+    },
+    {
+      "level": 117,
+      "move_es": "Vendaval"
+    }
+  ],
+  "Beautifly": [
+    {
+      "level": 101,
+      "move_es": "Al Ataque"
+    },
+    {
+      "level": 105,
+      "move_es": "Viento Afín"
+    },
+    {
+      "level": 117,
+      "move_es": "Vendaval"
+    }
+  ],
+  "3 Cascoon": [
+    {
+      "level": 101,
+      "move_es": "Al Ataque"
+    },
+    {
+      "level": 105,
+      "move_es": "Púas Tóxicas"
+    },
+    {
+      "level": 117,
+      "move_es": "Lanzamugre"
+    }
+  ],
+  "Dustox": [
+    {
+      "level": 101,
+      "move_es": "Al Ataque"
+    },
+    {
+      "level": 105,
+      "move_es": "Púas Tóxicas"
+    },
+    {
+      "level": 117,
+      "move_es": "Lanzamugre"
+    }
+  ],
+  "Lotad": [
+    {
+      "level": 110,
+      "move_es": "Vapodrenaje"
+    },
+    {
+      "level": 121,
+      "move_es": "Leafitobombas"
+    }
+  ],
+  "Lombre": [
+    {
+      "level": 110,
+      "move_es": "Vapodrenaje"
+    },
+    {
+      "level": 121,
+      "move_es": "Leafitobombas"
+    }
+  ],
+  "Ludicolo": [
+    {
+      "level": 110,
+      "move_es": "Vapodrenaje"
+    },
+    {
+      "level": 121,
+      "move_es": "Leafitobombas"
+    }
+  ],
+  "Seedot": [
+    {
+      "level": 104,
+      "move_es": "Lariat Oscuro"
+    },
+    {
+      "level": 116,
+      "move_es": "Latigazo"
+    }
+  ],
+  "Nuzleaf": [
+    {
+      "level": 104,
+      "move_es": "Lariat Oscuro"
+    },
+    {
+      "level": 116,
+      "move_es": "Latigazo"
+    }
+  ],
+  "Shiftry": [
+    {
+      "level": 104,
+      "move_es": "Lariat Oscuro"
+    },
+    {
+      "level": 116,
+      "move_es": "Latigazo"
+    }
+  ],
+  "Taillow": [
+    {
+      "level": 102,
+      "move_es": "Sorpresa"
+    },
+    {
+      "level": 123,
+      "move_es": "Velocidad Extrema"
+    }
+  ],
+  "Swellow": [
+    {
+      "level": 102,
+      "move_es": "Sorpresa"
+    },
+    {
+      "level": 123,
+      "move_es": "Velocidad Extrema"
+    }
+  ],
+  "Wingull": [
+    {
+      "level": 113,
+      "move_es": "Meteorobola"
+    }
+  ],
+  "Pelipper": [
+    {
+      "level": 113,
+      "move_es": "Meteorobola"
+    }
+  ],
+  "1 Ralts": [
+    {
+      "level": 102,
+      "move_es": "Espeaura"
+    }
+  ],
+  "Kirlia": [
+    {
+      "level": 102,
+      "move_es": "Espeaura"
+    }
+  ],
+  "2 Gardevoir": [
+    {
+      "level": 102,
+      "move_es": "Espeaura"
+    },
+    {
+      "level": 115,
+      "move_es": "Esfera Aural"
+    },
+    {
+      "level": 121,
+      "move_es": "Estruendo"
+    }
+  ],
+  "3 Gallade": [
+    {
+      "level": 102,
+      "move_es": "Espeaura"
+    },
+    {
+      "level": 115,
+      "move_es": "Espadasanta"
+    },
+    {
+      "level": 121,
+      "move_es": "Psicocolmillo"
+    }
+  ],
+  "Surskit": [
+    {
+      "level": 101,
+      "move_es": "Vendaval"
+    },
+    {
+      "level": 110,
+      "move_es": "Hidrobomba"
+    }
+  ],
+  "Masquerain": [
+    {
+      "level": 101,
+      "move_es": "Vendaval"
+    },
+    {
+      "level": 110,
+      "move_es": "Hidrobomba"
+    }
+  ],
+  "Shroomish": [
+    {
+      "level": 106,
+      "move_es": "A bocajarro"
+    },
+    {
+      "level": 120,
+      "move_es": "Mazazo"
+    }
+  ],
+  "Breloom": [
+    {
+      "level": 106,
+      "move_es": "A bocajarro"
+    },
+    {
+      "level": 120,
+      "move_es": "Mazazo"
+    }
+  ],
+  "Slakoth": [
+    {
+      "level": 114,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "Vigoroth": [
+    {
+      "level": 114,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "Slaking": [
+    {
+      "level": 114,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "1 Nincada": [
+    {
+      "level": 101,
+      "move_es": "Protección"
+    }
+  ],
+  "2 Ninjask": [
+    {
+      "level": 101,
+      "move_es": "Protección"
+    },
+    {
+      "level": 115,
+      "move_es": "Ala Bis"
+    }
+  ],
+  "3 Shedinja": [
+    {
+      "level": 101,
+      "move_es": "Protección"
+    },
+    {
+      "level": 115,
+      "move_es": "Poltergeist"
+    }
+  ],
+  "Whismur": [
+    {
+      "level": 110,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 120,
+      "move_es": "Aria Burbuja"
+    }
+  ],
+  "Loudred": [
+    {
+      "level": 110,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 120,
+      "move_es": "Aria Burbuja"
+    }
+  ],
+  "Exploud": [
+    {
+      "level": 110,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 120,
+      "move_es": "Aria Burbuja"
+    }
+  ],
+  "Makuhita": [
+    {
+      "level": 105,
+      "move_es": "Golpe Calor"
+    },
+    {
+      "level": 120,
+      "move_es": "Ultrapuño"
+    }
+  ],
+  "Hariyama": [
+    {
+      "level": 105,
+      "move_es": "Golpe Calor"
+    },
+    {
+      "level": 120,
+      "move_es": "Ultrapuño"
+    }
+  ],
+  "Nosepass": [
+    {
+      "level": 102,
+      "move_es": "Plancha corporal"
+    },
+    {
+      "level": 115,
+      "move_es": "Roca veloz"
+    }
+  ],
+  "Probopass": [
+    {
+      "level": 102,
+      "move_es": "Plancha corporal"
+    },
+    {
+      "level": 115,
+      "move_es": "Roca veloz"
+    }
+  ],
+  "Skitty": [
+    {
+      "level": 111,
+      "move_es": "Estruendo"
+    },
+    {
+      "level": 120,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "Delcatty": [
+    {
+      "level": 111,
+      "move_es": "Estruendo"
+    },
+    {
+      "level": 120,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "Sableye": [
+    {
+      "level": 107,
+      "move_es": "Poltergeist"
+    },
+    {
+      "level": 112,
+      "move_es": "Trampa rocas"
+    }
+  ],
+  "Mawile": [
+    {
+      "level": 107,
+      "move_es": "Branquibocado"
+    },
+    {
+      "level": 112,
+      "move_es": "Puas"
+    }
+  ],
+  "Aron": [
+    {
+      "level": 103,
+      "move_es": "Plancha Corporal"
+    },
+    {
+      "level": 115,
+      "move_es": "Romperrocas"
+    }
+  ],
+  "Lairon": [
+    {
+      "level": 103,
+      "move_es": "Plancha Corporal"
+    },
+    {
+      "level": 115,
+      "move_es": "Romperrocas"
+    }
+  ],
+  "Aggron": [
+    {
+      "level": 103,
+      "move_es": "Plancha Corporal"
+    },
+    {
+      "level": 115,
+      "move_es": "Romperrocas"
+    }
+  ],
+  "Meditite": [
+    {
+      "level": 103,
+      "move_es": "A Bocajarro"
+    },
+    {
+      "level": 105,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "Medicham": [
+    {
+      "level": 103,
+      "move_es": "A Bocajarro"
+    },
+    {
+      "level": 105,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "Electrike": [
+    {
+      "level": 112,
+      "move_es": "Sorpresa"
+    },
+    {
+      "level": 125,
+      "move_es": "Rafaga"
+    }
+  ],
+  "Manectric": [
+    {
+      "level": 112,
+      "move_es": "Sorpresa"
+    },
+    {
+      "level": 125,
+      "move_es": "Rafaga"
+    }
+  ],
+  "Plusle": [
+    {
+      "level": 115,
+      "move_es": "Brillo Mágico"
+    }
+  ],
+  "Minun": [
+    {
+      "level": 115,
+      "move_es": "Esfera Aural"
+    }
+  ],
+  "Volbeat": [
+    {
+      "level": 113,
+      "move_es": "Mismodestino"
+    }
+  ],
+  "Illumise": [
+    {
+      "level": 113,
+      "move_es": "Mismodestino"
+    }
+  ],
+  "Budew": [
+    {
+      "level": 104,
+      "move_es": "Onda Tóxica"
+    },
+    {
+      "level": 117,
+      "move_es": "Lluevehojas"
+    }
+  ],
+  "Roselia": [
+    {
+      "level": 104,
+      "move_es": "Onda Tóxica"
+    },
+    {
+      "level": 117,
+      "move_es": "Lluevehojas"
+    }
+  ],
+  "Roserade": [
+    {
+      "level": 104,
+      "move_es": "Onda Tóxica"
+    },
+    {
+      "level": 117,
+      "move_es": "Lluevehojas"
+    }
+  ],
+  "Gulpin": [
+    {
+      "level": 112,
+      "move_es": "Relajo"
+    }
+  ],
+  "Swalot": [
+    {
+      "level": 112,
+      "move_es": "Relajo"
+    }
+  ],
+  "Carvanha": [
+    {
+      "level": 109,
+      "move_es": "Afilar"
+    },
+    {
+      "level": 120,
+      "move_es": "Branquibocado"
+    }
+  ],
+  "Sharpedo": [
+    {
+      "level": 109,
+      "move_es": "Afilar"
+    },
+    {
+      "level": 120,
+      "move_es": "Branquibocado"
+    }
+  ],
+  "Wailmer": [
+    {
+      "level": 121,
+      "move_es": "Vapodrenaje"
+    }
+  ],
+  "Wailord": [
+    {
+      "level": 121,
+      "move_es": "Vapodrenaje"
+    }
+  ],
+  "Numel": [
+    {
+      "level": 121,
+      "move_es": "Fuego Sagrado"
+    }
+  ],
+  "Camerupt": [
+    {
+      "level": 121,
+      "move_es": "Fuego Sagrado"
+    }
+  ],
+  "Torkoal": [
+    {
+      "level": 101,
+      "move_es": "Espacio Raro"
+    },
+    {
+      "level": 107,
+      "move_es": "Estallido"
+    }
+  ],
+  "Spoink": [
+    {
+      "level": 110,
+      "move_es": "Conjuro Funesto"
+    }
+  ],
+  "Grumpig": [
+    {
+      "level": 110,
+      "move_es": "Conjuro Funesto"
+    }
+  ],
+  "Spinda": [
+    {
+      "level": 110,
+      "move_es": "A Bocajarro"
+    }
+  ],
+  "Trapinch": [
+    {
+      "level": 111,
+      "move_es": "Fragor Escamas"
+    },
+    {
+      "level": 125,
+      "move_es": "Cometa Draco"
+    }
+  ],
+  "Vibrava": [
+    {
+      "level": 111,
+      "move_es": "Fragor Escamas"
+    },
+    {
+      "level": 125,
+      "move_es": "Cometa Draco"
+    }
+  ],
+  "Flygon": [
+    {
+      "level": 111,
+      "move_es": "Fragor Escamas"
+    },
+    {
+      "level": 125,
+      "move_es": "Cometa Draco"
+    }
+  ],
+  "Cacnea": [
+    {
+      "level": 107,
+      "move_es": "Puas Tóxicas"
+    },
+    {
+      "level": 115,
+      "move_es": "Latigazo"
+    }
+  ],
+  "Cacturne": [
+    {
+      "level": 107,
+      "move_es": "Puas Tóxicas"
+    },
+    {
+      "level": 115,
+      "move_es": "Latigazo"
+    }
+  ],
+  "Swablu": [
+    {
+      "level": 111,
+      "move_es": "Fuego Fatuo"
+    }
+  ],
+  "Altaria": [
+    {
+      "level": 111,
+      "move_es": "Fuego Fatuo"
+    }
+  ],
+  "Zangoose": [
+    {
+      "level": 106,
+      "move_es": "Velocidad Extrema"
+    }
+  ],
+  "Seviper": [
+    {
+      "level": 106,
+      "move_es": "Púas Tóxicas"
+    }
+  ],
+  "Lunatone": [
+    {
+      "level": 107,
+      "move_es": "Luz Lunar"
+    },
+    {
+      "level": 120,
+      "move_es": "Rayo Umbrio"
+    }
+  ],
+  "Solrock": [
+    {
+      "level": 107,
+      "move_es": "Sol Matinal"
+    },
+    {
+      "level": 120,
+      "move_es": "Meteoimpacto"
+    }
+  ],
+  "Barboach": [
+    {
+      "level": 102,
+      "move_es": "Danza Dragón"
+    },
+    {
+      "level": 125,
+      "move_es": "Branquibocado"
+    }
+  ],
+  "Whiscash": [
+    {
+      "level": 102,
+      "move_es": "Danza Dragón"
+    },
+    {
+      "level": 125,
+      "move_es": "Branquibocado"
+    }
+  ],
+  "Corphish": [
+    {
+      "level": 107,
+      "move_es": "Golpe Bajo"
+    },
+    {
+      "level": 115,
+      "move_es": "Branquibocado"
+    }
+  ],
+  "Crawdaunt": [
+    {
+      "level": 107,
+      "move_es": "Golpe Bajo"
+    },
+    {
+      "level": 115,
+      "move_es": "Branquibocado"
+    }
+  ],
+  "Baltoy": [
+    {
+      "level": 104,
+      "move_es": "Espeaura"
+    },
+    {
+      "level": 117,
+      "move_es": "Recogearena"
+    }
+  ],
+  "Claydol": [
+    {
+      "level": 104,
+      "move_es": "Espeaura"
+    },
+    {
+      "level": 117,
+      "move_es": "Recogearena"
+    }
+  ],
+  "Lileep": [
+    {
+      "level": 102,
+      "move_es": "Leafitobombas"
+    },
+    {
+      "level": 116,
+      "move_es": "Tormenta de Diamantes"
+    }
+  ],
+  "Anorith": [
+    {
+      "level": 102,
+      "move_es": "Chupavidas"
+    },
+    {
+      "level": 116,
+      "move_es": "Tormenta de Diamantes"
+    }
+  ],
+  "Armaldo": [
+    {
+      "level": 102,
+      "move_es": "Chupavidas"
+    },
+    {
+      "level": 116,
+      "move_es": "Tormenta de Diamantes"
+    }
+  ],
+  "Feebas": [
+    {
+      "level": 110,
+      "move_es": "Rayo Confuso"
+    },
+    {
+      "level": 125,
+      "move_es": "Salpikasurf"
+    }
+  ],
+  "Milotic": [
+    {
+      "level": 110,
+      "move_es": "Rayo Confuso"
+    },
+    {
+      "level": 125,
+      "move_es": "Salpikasurf"
+    }
+  ],
+  "Castform": [
+    {
+      "level": 109,
+      "move_es": "Pulso de Campo"
+    },
+    {
+      "level": 122,
+      "move_es": "Transformación"
+    }
+  ],
+  "Kecleon": [
+    {
+      "level": 106,
+      "move_es": "Conversión"
+    },
+    {
+      "level": 109,
+      "move_es": "Conversión2"
+    }
+  ],
+  "Shuppet": [
+    {
+      "level": 116,
+      "move_es": "Poltergeist"
+    }
+  ],
+  "Banette": [
+    {
+      "level": 116,
+      "move_es": "Poltergeist"
+    }
+  ],
+  "Duskull": [
+    {
+      "level": 110,
+      "move_es": "Absorbefuerza"
+    },
+    {
+      "level": 118,
+      "move_es": "Pulso Noche"
+    },
+    {
+      "level": 120,
+      "move_es": "Espacio Raro"
+    }
+  ],
+  "Dusclops": [
+    {
+      "level": 110,
+      "move_es": "Absorbefuerza"
+    },
+    {
+      "level": 118,
+      "move_es": "Pulso Noche"
+    },
+    {
+      "level": 120,
+      "move_es": "Espacio Raro"
+    }
+  ],
+  "Dusknoir": [
+    {
+      "level": 110,
+      "move_es": "Absorbefuerza"
+    },
+    {
+      "level": 118,
+      "move_es": "Pulso Noche"
+    },
+    {
+      "level": 120,
+      "move_es": "Espacio Raro"
+    }
+  ],
+  "Tropius": [
+    {
+      "level": 105,
+      "move_es": "Furia Dragón"
+    },
+    {
+      "level": 114,
+      "move_es": "Cuchilla Solar"
+    }
+  ],
+  "Chingling": [
+    {
+      "level": 102,
+      "move_es": "Recuperación"
+    }
+  ],
+  "Chimecho": [
+    {
+      "level": 102,
+      "move_es": "Recuperación"
+    }
+  ],
+  "Absol": [
+    {
+      "level": 104,
+      "move_es": "Veneno X"
+    },
+    {
+      "level": 112,
+      "move_es": "Desarme"
+    }
+  ],
+  "1 Snorunt": [
+    {
+      "level": 102,
+      "move_es": "Maquinación"
+    }
+  ],
+  "2 Glalie": [
+    {
+      "level": 102,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 114,
+      "move_es": "Estruendo"
+    }
+  ],
+  "3 Froslass": [
+    {
+      "level": 102,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 114,
+      "move_es": "Liofilización"
+    }
+  ],
+  "Spheal": [
+    {
+      "level": 105,
+      "move_es": "Vapodrenaje"
+    },
+    {
+      "level": 109,
+      "move_es": "Canto Helado"
+    },
+    {
+      "level": 118,
+      "move_es": "Hidroariete"
+    }
+  ],
+  "Sealeo": [
+    {
+      "level": 105,
+      "move_es": "Vapodrenaje"
+    },
+    {
+      "level": 109,
+      "move_es": "Canto Helado"
+    },
+    {
+      "level": 118,
+      "move_es": "Hidroariete"
+    }
+  ],
+  "Walrein": [
+    {
+      "level": 105,
+      "move_es": "Vapodrenaje"
+    },
+    {
+      "level": 109,
+      "move_es": "Canto Helado"
+    },
+    {
+      "level": 118,
+      "move_es": "Hidroariete"
+    }
+  ],
+  "Clamperl": [
+    {
+      "level": 102,
+      "move_es": "Brillo Mágico"
+    }
+  ],
+  "2 Huntail": [
+    {
+      "level": 102,
+      "move_es": "Brillo Mágico"
+    },
+    {
+      "level": 110,
+      "move_es": "Danza Aleteo"
+    }
+  ],
+  "3 Gorebyss": [
+    {
+      "level": 102,
+      "move_es": "Brillo Mágico"
+    },
+    {
+      "level": 110,
+      "move_es": "Masa Cósmica"
+    }
+  ],
+  "Relicanth": [
+    {
+      "level": 108,
+      "move_es": "Viraje"
+    },
+    {
+      "level": 113,
+      "move_es": "Roca Veloz"
+    }
+  ],
+  "Luvdisc": [
+    {
+      "level": 108,
+      "move_es": "Viraje"
+    }
+  ],
+  "Bagon": [
+    {
+      "level": 104,
+      "move_es": "Sorpresa"
+    },
+    {
+      "level": 115,
+      "move_es": "Ascenso Draco"
+    },
+    {
+      "level": 121,
+      "move_es": "Energibola"
+    }
+  ],
+  "Shelgon": [
+    {
+      "level": 104,
+      "move_es": "Sorpresa"
+    },
+    {
+      "level": 115,
+      "move_es": "Ascenso Draco"
+    },
+    {
+      "level": 121,
+      "move_es": "Energibola"
+    }
+  ],
+  "Salamence": [
+    {
+      "level": 104,
+      "move_es": "Sorpresa"
+    },
+    {
+      "level": 115,
+      "move_es": "Ascenso Draco"
+    },
+    {
+      "level": 121,
+      "move_es": "Energibola"
+    }
+  ],
+  "Beldum": [
+    {
+      "level": 109,
+      "move_es": "Psicocolmillo"
+    },
+    {
+      "level": 112,
+      "move_es": "Desarme"
+    },
+    {
+      "level": 120,
+      "move_es": "Ferropuño Doble"
+    }
+  ],
+  "Metang": [
+    {
+      "level": 109,
+      "move_es": "Psicocolmillo"
+    },
+    {
+      "level": 112,
+      "move_es": "Desarme"
+    },
+    {
+      "level": 120,
+      "move_es": "Ferropuño Doble"
+    }
+  ],
+  "Metagross": [
+    {
+      "level": 109,
+      "move_es": "Psicocolmillo"
+    },
+    {
+      "level": 112,
+      "move_es": "Desarme"
+    },
+    {
+      "level": 120,
+      "move_es": "Ferropuño Doble"
+    }
+  ],
+  "Regirock": [
+    {
+      "level": 108,
+      "move_es": "Mil Temblores"
+    },
+    {
+      "level": 125,
+      "move_es": "Romperrocas"
+    }
+  ],
+  "Regice": [
+    {
+      "level": 109,
+      "move_es": "Pulso Primigenio"
+    },
+    {
+      "level": 125,
+      "move_es": "Mundo Gélido"
+    }
+  ],
+  "Registeel": [
+    {
+      "level": 110,
+      "move_es": "Moflete Estatico"
+    },
+    {
+      "level": 125,
+      "move_es": "Ferropuño Doble"
+    }
+  ],
+  "Latias": [
+    {
+      "level": 110,
+      "move_es": "Espeaura"
+    },
+    {
+      "level": 125,
+      "move_es": "Psicoataque"
+    }
+  ],
+  "Latios": [
+    {
+      "level": 110,
+      "move_es": "Fragor Escamas"
+    },
+    {
+      "level": 125,
+      "move_es": "Psicoataque"
+    }
+  ],
+  "Kyogre": [
+    {
+      "level": 115,
+      "move_es": "Vapodrenaje"
+    },
+    {
+      "level": 125,
+      "move_es": "Salpikasurf"
+    }
+  ],
+  "Groudon": [
+    {
+      "level": 115,
+      "move_es": "Flarembestida"
+    },
+    {
+      "level": 125,
+      "move_es": "Arenas Ardientes"
+    }
+  ],
+  "Rayquaza": [
+    {
+      "level": 115,
+      "move_es": "Pulso Primigenio"
+    },
+    {
+      "level": 115,
+      "move_es": "V de Fuego"
+    },
+    {
+      "level": 125,
+      "move_es": "Ascenso Draco"
+    }
+  ],
+  "Jirachi": [
+    {
+      "level": 101,
+      "move_es": "Cometa Draco"
+    },
+    {
+      "level": 111,
+      "move_es": "Puño Meteoro"
+    }
+  ],
+  "Deoxys": [
+    {
+      "level": 112,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 120,
+      "move_es": "Detección"
+    }
+  ],
+  "Turtwig": [
+    {
+      "level": 103,
+      "move_es": "Leafitobombas"
+    },
+    {
+      "level": 115,
+      "move_es": "Rompecoraza"
+    }
+  ],
+  "Grotle": [
+    {
+      "level": 103,
+      "move_es": "Leafitobombas"
+    },
+    {
+      "level": 115,
+      "move_es": "Rompecoraza"
+    }
+  ],
+  "Torterra": [
+    {
+      "level": 103,
+      "move_es": "Leafitobombas"
+    },
+    {
+      "level": 115,
+      "move_es": "Rompecoraza"
+    }
+  ],
+  "Chimchar": [
+    {
+      "level": 103,
+      "move_es": "Puño Drenaje"
+    },
+    {
+      "level": 115,
+      "move_es": "Desarme"
+    }
+  ],
+  "Monferno": [
+    {
+      "level": 103,
+      "move_es": "Puño Drenaje"
+    },
+    {
+      "level": 115,
+      "move_es": "Desarme"
+    }
+  ],
+  "Infernape": [
+    {
+      "level": 103,
+      "move_es": "Puño Drenaje"
+    },
+    {
+      "level": 115,
+      "move_es": "Desarme"
+    }
+  ],
+  "Piplup": [
+    {
+      "level": 103,
+      "move_es": "Metalaser"
+    },
+    {
+      "level": 115,
+      "move_es": "Respiro"
+    }
+  ],
+  "Prinplup": [
+    {
+      "level": 103,
+      "move_es": "Metalaser"
+    },
+    {
+      "level": 115,
+      "move_es": "Respiro"
+    }
+  ],
+  "Empoleon": [
+    {
+      "level": 103,
+      "move_es": "Metalaser"
+    },
+    {
+      "level": 115,
+      "move_es": "Respiro"
+    }
+  ],
+  "Starly": [
+    {
+      "level": 103,
+      "move_es": "Velocidad Extrema"
+    },
+    {
+      "level": 112,
+      "move_es": "Danza Pluma"
+    }
+  ],
+  "Staravia": [
+    {
+      "level": 103,
+      "move_es": "Velocidad Extrema"
+    },
+    {
+      "level": 112,
+      "move_es": "Danza Pluma"
+    }
+  ],
+  "Staraptor": [
+    {
+      "level": 103,
+      "move_es": "Velocidad Extrema"
+    },
+    {
+      "level": 112,
+      "move_es": "Danza Pluma"
+    }
+  ],
+  "Bidoof": [
+    {
+      "level": 113,
+      "move_es": "Protección"
+    },
+    {
+      "level": 125,
+      "move_es": "Velocidad Extrema"
+    }
+  ],
+  "Bibarel": [
+    {
+      "level": 113,
+      "move_es": "Protección"
+    },
+    {
+      "level": 125,
+      "move_es": "Velocidad Extrema"
+    }
+  ],
+  "Kricketot": [
+    {
+      "level": 103,
+      "move_es": "Hoja Aguda"
+    },
+    {
+      "level": 112,
+      "move_es": "Escaramuza"
+    }
+  ],
+  "Kricketune": [
+    {
+      "level": 103,
+      "move_es": "Hoja Aguda"
+    },
+    {
+      "level": 112,
+      "move_es": "Escaramuza"
+    }
+  ],
+  "Shinx": [
+    {
+      "level": 105,
+      "move_es": "Ida y vuelta"
+    },
+    {
+      "level": 112,
+      "move_es": "Placaje Electrico"
+    }
+  ],
+  "Luxio": [
+    {
+      "level": 105,
+      "move_es": "Ida y vuelta"
+    },
+    {
+      "level": 112,
+      "move_es": "Placaje Electrico"
+    }
+  ],
+  "Luxray": [
+    {
+      "level": 105,
+      "move_es": "Ida y vuelta"
+    },
+    {
+      "level": 112,
+      "move_es": "Placaje Electrico"
+    }
+  ],
+  "Cranidos": [
+    {
+      "level": 102,
+      "move_es": "Roca Veloz"
+    },
+    {
+      "level": 114,
+      "move_es": "Romperrocas"
+    }
+  ],
+  "Rampardos": [
+    {
+      "level": 102,
+      "move_es": "Roca Veloz"
+    },
+    {
+      "level": 114,
+      "move_es": "Romperrocas"
+    }
+  ],
+  "Shieldon": [
+    {
+      "level": 102,
+      "move_es": "Escudo Real"
+    },
+    {
+      "level": 114,
+      "move_es": "Plancha Corporal"
+    }
+  ],
+  "Bastiodon": [
+    {
+      "level": 102,
+      "move_es": "Escudo Real"
+    },
+    {
+      "level": 114,
+      "move_es": "Plancha Corporal"
+    }
+  ],
+  "1 Burmy": [
+    {
+      "level": 104,
+      "move_es": "Somnifero"
+    }
+  ],
+  "Wormadam": [
+    {
+      "level": 104,
+      "move_es": "Somnifero"
+    }
+  ],
+  "Mothim": [
+    {
+      "level": 104,
+      "move_es": "Somnifero"
+    }
+  ],
+  "2 Wormadam": [
+    {
+      "level": 104,
+      "move_es": "Somnifero"
+    },
+    {
+      "level": 115,
+      "move_es": "Drenadoras"
+    },
+    {
+      "level": 115,
+      "move_es": "Escudo Real"
+    },
+    {
+      "level": 115,
+      "move_es": "Recogearena"
+    }
+  ],
+  "3 Mothim": [
+    {
+      "level": 104,
+      "move_es": "Somnifero"
+    },
+    {
+      "level": 115,
+      "move_es": "Vendaval"
+    }
+  ],
+  "Combee": [
+    {
+      "level": 111,
+      "move_es": "Vendaval"
+    },
+    {
+      "level": 120,
+      "move_es": "Barrera Espinosa"
+    }
+  ],
+  "Vespiquen": [
+    {
+      "level": 111,
+      "move_es": "Vendaval"
+    },
+    {
+      "level": 120,
+      "move_es": "Barrera Espinosa"
+    }
+  ],
+  "Pachirisu": [
+    {
+      "level": 110,
+      "move_es": "Garra Dragón"
+    },
+    {
+      "level": 122,
+      "move_es": "Esfuerzo"
+    }
+  ],
+  "Buizel": [
+    {
+      "level": 115,
+      "move_es": "Branquibocado"
+    },
+    {
+      "level": 123,
+      "move_es": "Psicocolmillo"
+    }
+  ],
+  "Floatzel": [
+    {
+      "level": 115,
+      "move_es": "Branquibocado"
+    },
+    {
+      "level": 123,
+      "move_es": "Psicocolmillo"
+    }
+  ],
+  "Cherubi": [
+    {
+      "level": 110,
+      "move_es": "Tierra Viva"
+    },
+    {
+      "level": 120,
+      "move_es": "Planta Feroz"
+    }
+  ],
+  "Cherrim": [
+    {
+      "level": 110,
+      "move_es": "Tierra Viva"
+    },
+    {
+      "level": 120,
+      "move_es": "Planta Feroz"
+    }
+  ],
+  "Shellos": [
+    {
+      "level": 115,
+      "move_es": "Puas"
+    },
+    {
+      "level": 120,
+      "move_es": "Trampa Rocas"
+    }
+  ],
+  "Gastrodon": [
+    {
+      "level": 115,
+      "move_es": "Puas"
+    },
+    {
+      "level": 120,
+      "move_es": "Trampa Rocas"
+    }
+  ],
+  "Drifloon": [
+    {
+      "level": 113,
+      "move_es": "Vendaval"
+    },
+    {
+      "level": 119,
+      "move_es": "Maquinación"
+    }
+  ],
+  "Drifblim": [
+    {
+      "level": 113,
+      "move_es": "Vendaval"
+    },
+    {
+      "level": 119,
+      "move_es": "Maquinación"
+    }
+  ],
+  "Buneary": [
+    {
+      "level": 113,
+      "move_es": "Triple Axel"
+    },
+    {
+      "level": 123,
+      "move_es": "A Bocajarro"
+    }
+  ],
+  "Lopunny": [
+    {
+      "level": 113,
+      "move_es": "Triple Axel"
+    },
+    {
+      "level": 123,
+      "move_es": "A Bocajarro"
+    }
+  ],
+  "Glameow": [
+    {
+      "level": 108,
+      "move_es": "Desarme"
+    },
+    {
+      "level": 117,
+      "move_es": "Sorpresa"
+    }
+  ],
+  "Purugly": [
+    {
+      "level": 108,
+      "move_es": "Desarme"
+    },
+    {
+      "level": 117,
+      "move_es": "Sorpresa"
+    }
+  ],
+  "Stunky": [
+    {
+      "level": 109,
+      "move_es": "Desarme"
+    },
+    {
+      "level": 120,
+      "move_es": "Púas Tóxicas"
+    }
+  ],
+  "Skuntank": [
+    {
+      "level": 109,
+      "move_es": "Desarme"
+    },
+    {
+      "level": 120,
+      "move_es": "Púas Tóxicas"
+    }
+  ],
+  "Bronzor": [
+    {
+      "level": 105,
+      "move_es": "Recuperación"
+    },
+    {
+      "level": 114,
+      "move_es": "Maldición"
+    }
+  ],
+  "Bronzong": [
+    {
+      "level": 105,
+      "move_es": "Recuperación"
+    },
+    {
+      "level": 114,
+      "move_es": "Maldición"
+    }
+  ],
+  "Chatot": [
+    {
+      "level": 101,
+      "move_es": "Estruendo"
+    },
+    {
+      "level": 114,
+      "move_es": "Maquinación"
+    }
+  ],
+  "Spiritomb": [
+    {
+      "level": 104,
+      "move_es": "Recuperación"
+    },
+    {
+      "level": 114,
+      "move_es": "Onda Ignea"
+    }
+  ],
+  "Gible": [
+    {
+      "level": 114,
+      "move_es": "Filo del Abismo"
+    },
+    {
+      "level": 120,
+      "move_es": "Danza Dragón"
+    },
+    {
+      "level": 124,
+      "move_es": "Fragor Escamas"
+    }
+  ],
+  "Gabite": [
+    {
+      "level": 114,
+      "move_es": "Filo del Abismo"
+    },
+    {
+      "level": 120,
+      "move_es": "Danza Dragón"
+    },
+    {
+      "level": 124,
+      "move_es": "Fragor Escamas"
+    }
+  ],
+  "Garchomp": [
+    {
+      "level": 114,
+      "move_es": "Filo del Abismo"
+    },
+    {
+      "level": 120,
+      "move_es": "Danza Dragón"
+    },
+    {
+      "level": 124,
+      "move_es": "Fragor Escamas"
+    }
+  ],
+  "Riolu": [
+    {
+      "level": 110,
+      "move_es": "Ultrapuño"
+    },
+    {
+      "level": 120,
+      "move_es": "Metalaser"
+    }
+  ],
+  "Lucario": [
+    {
+      "level": 110,
+      "move_es": "Ultrapuño"
+    },
+    {
+      "level": 120,
+      "move_es": "Metalaser"
+    }
+  ],
+  "Hippopotas": [
+    {
+      "level": 105,
+      "move_es": "Recogearena"
+    },
+    {
+      "level": 112,
+      "move_es": "Canto Helado"
+    }
+  ],
+  "Hippowdon": [
+    {
+      "level": 105,
+      "move_es": "Recogearena"
+    },
+    {
+      "level": 112,
+      "move_es": "Canto Helado"
+    }
+  ],
+  "Skorupi": [
+    {
+      "level": 108,
+      "move_es": "Lariat Oscuro"
+    },
+    {
+      "level": 115,
+      "move_es": "Lanzamugre"
+    }
+  ],
+  "Drapion": [
+    {
+      "level": 108,
+      "move_es": "Lariat Oscuro"
+    },
+    {
+      "level": 115,
+      "move_es": "Lanzamugre"
+    }
+  ],
+  "Croagunk": [
+    {
+      "level": 105,
+      "move_es": "Puño Drenaje"
+    },
+    {
+      "level": 114,
+      "move_es": "A bocajarro"
+    }
+  ],
+  "Toxicroak": [
+    {
+      "level": 105,
+      "move_es": "Puño Drenaje"
+    },
+    {
+      "level": 114,
+      "move_es": "A bocajarro"
+    }
+  ],
+  "Carnivine": [
+    {
+      "level": 102,
+      "move_es": "Brazo Pincho"
+    },
+    {
+      "level": 109,
+      "move_es": "Leafitobombas"
+    }
+  ],
+  "Finneon": [
+    {
+      "level": 104,
+      "move_es": "Hidrobomba"
+    },
+    {
+      "level": 116,
+      "move_es": "Viraje"
+    }
+  ],
+  "Lumineon": [
+    {
+      "level": 104,
+      "move_es": "Hidrobomba"
+    },
+    {
+      "level": 116,
+      "move_es": "Viraje"
+    }
+  ],
+  "Snover": [
+    {
+      "level": 106,
+      "move_es": "Meteorobola"
+    },
+    {
+      "level": 120,
+      "move_es": "Drenadoras"
+    }
+  ],
+  "Abomasnow": [
+    {
+      "level": 106,
+      "move_es": "Meteorobola"
+    },
+    {
+      "level": 120,
+      "move_es": "Drenadoras"
+    }
+  ],
+  "Rotom": [
+    {
+      "level": 105,
+      "move_es": "Rayo Fusión"
+    },
+    {
+      "level": 115,
+      "move_es": "Moflete Estatico"
+    }
+  ],
+  "Uxie": [
+    {
+      "level": 110,
+      "move_es": "Espeaura"
+    },
+    {
+      "level": 120,
+      "move_es": "Masa Cósmica"
+    }
+  ],
+  "Mesprit": [
+    {
+      "level": 110,
+      "move_es": "Espeaura"
+    },
+    {
+      "level": 120,
+      "move_es": "Onda Mental"
+    }
+  ],
+  "Azelf": [
+    {
+      "level": 110,
+      "move_es": "Espeaura"
+    },
+    {
+      "level": 120,
+      "move_es": "Psicoataque"
+    }
+  ],
+  "Dialga": [
+    {
+      "level": 105,
+      "move_es": "Metalaser"
+    },
+    {
+      "level": 120,
+      "move_es": "Escudo Real"
+    }
+  ],
+  "Palkia": [
+    {
+      "level": 106,
+      "move_es": "Pulso Primigenio"
+    },
+    {
+      "level": 120,
+      "move_es": "Aqua Jet"
+    }
+  ],
+  "Heatran": [
+    {
+      "level": 102,
+      "move_es": "Erupción"
+    },
+    {
+      "level": 114,
+      "move_es": "Metalaser"
+    }
+  ],
+  "Regigigas": [
+    {
+      "level": 104,
+      "move_es": "Recuperación"
+    },
+    {
+      "level": 112,
+      "move_es": "Taladradora"
+    }
+  ],
+  "Giratina": [
+    {
+      "level": 107,
+      "move_es": "Fragor Escamas"
+    },
+    {
+      "level": 120,
+      "move_es": "Brecha Negra"
+    }
+  ],
+  "Cresselia": [
+    {
+      "level": 104,
+      "move_es": "Espeaura"
+    },
+    {
+      "level": 116,
+      "move_es": "Onda Mental"
+    }
+  ],
+  "Phione": [
+    {
+      "level": 112,
+      "move_es": "Hidrobomba"
+    },
+    {
+      "level": 120,
+      "move_es": "Rafaga"
+    }
+  ],
+  "Manaphy": [
+    {
+      "level": 113,
+      "move_es": "Vapodrenaje"
+    },
+    {
+      "level": 121,
+      "move_es": "Pulso Primigeneo"
+    }
+  ],
+  "Darkrai": [
+    {
+      "level": 109,
+      "move_es": "Pulso Noche"
+    },
+    {
+      "level": 121,
+      "move_es": "Última palabra"
+    }
+  ],
+  "Shaymin": [
+    {
+      "level": 106,
+      "move_es": "Leafitobombas"
+    },
+    {
+      "level": 114,
+      "move_es": "Vendaval"
+    },
+    {
+      "level": 119,
+      "move_es": "Maquinación"
+    }
+  ],
+  "Arceus": [
+    {
+      "level": 105,
+      "move_es": "Distorsión"
+    },
+    {
+      "level": 109,
+      "move_es": "Corte Vacío"
+    },
+    {
+      "level": 114,
+      "move_es": "Golpe Umbrio"
+    }
+  ],
+  "Victini": [
+    {
+      "level": 101,
+      "move_es": "V de Fuego"
+    },
+    {
+      "level": 120,
+      "move_es": "Onda Mental"
+    }
+  ],
+  "Snivy": [
+    {
+      "level": 115,
+      "move_es": "Cometa Draco"
+    },
+    {
+      "level": 123,
+      "move_es": "A bocajarro"
+    }
+  ],
+  "Servine": [
+    {
+      "level": 115,
+      "move_es": "Cometa Draco"
+    },
+    {
+      "level": 123,
+      "move_es": "A bocajarro"
+    }
+  ],
+  "Serperior": [
+    {
+      "level": 115,
+      "move_es": "Cometa Draco"
+    },
+    {
+      "level": 123,
+      "move_es": "A bocajarro"
+    }
+  ],
+  "Tepig": [
+    {
+      "level": 115,
+      "move_es": "Sumisión"
+    },
+    {
+      "level": 124,
+      "move_es": "Puño Incremento"
+    }
+  ],
+  "Pignite": [
+    {
+      "level": 115,
+      "move_es": "Sumisión"
+    },
+    {
+      "level": 124,
+      "move_es": "Puño Incremento"
+    }
+  ],
+  "Emboar": [
+    {
+      "level": 115,
+      "move_es": "Sumisión"
+    },
+    {
+      "level": 124,
+      "move_es": "Puño Incremento"
+    }
+  ],
+  "1 Oshawott": [
+    {
+      "level": 115,
+      "move_es": "Hidroariete"
+    }
+  ],
+  "Dewott": [
+    {
+      "level": 115,
+      "move_es": "Hidroariete"
+    }
+  ],
+  "2 Samurott": [
+    {
+      "level": 115,
+      "move_es": "Hidroariete"
+    },
+    {
+      "level": 125,
+      "move_es": "Espadasanta"
+    }
+  ],
+  "3 Samurott (Hisui)": [
+    {
+      "level": 115,
+      "move_es": "Hidroariete"
+    },
+    {
+      "level": 125,
+      "move_es": "Golpe Oscuro"
+    }
+  ],
+  "Patrat": [
+    {
+      "level": 107,
+      "move_es": "Pataleta"
+    },
+    {
+      "level": 119,
+      "move_es": "Danza Espada"
+    }
+  ],
+  "Watchog": [
+    {
+      "level": 107,
+      "move_es": "Pataleta"
+    },
+    {
+      "level": 119,
+      "move_es": "Danza Espada"
+    }
+  ],
+  "Lillipup": [
+    {
+      "level": 105,
+      "move_es": "Sorpresa"
+    },
+    {
+      "level": 113,
+      "move_es": "Corpulencia"
+    }
+  ],
+  "Herdier": [
+    {
+      "level": 105,
+      "move_es": "Sorpresa"
+    },
+    {
+      "level": 113,
+      "move_es": "Corpulencia"
+    }
+  ],
+  "Stoutland": [
+    {
+      "level": 105,
+      "move_es": "Sorpresa"
+    },
+    {
+      "level": 113,
+      "move_es": "Corpulencia"
+    }
+  ],
+  "Purrloin": [
+    {
+      "level": 106,
+      "move_es": "Rayo Confuso"
+    },
+    {
+      "level": 112,
+      "move_es": "Relevo"
+    },
+    {
+      "level": 120,
+      "move_es": "Canto Mortal"
+    }
+  ],
+  "Liepard": [
+    {
+      "level": 106,
+      "move_es": "Rayo Confuso"
+    },
+    {
+      "level": 112,
+      "move_es": "Relevo"
+    },
+    {
+      "level": 120,
+      "move_es": "Canto Mortal"
+    }
+  ],
+  "Pansage": [
+    {
+      "level": 101,
+      "move_es": "Barrera Espinosa"
+    },
+    {
+      "level": 107,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 115,
+      "move_es": "Leafitobombas"
+    },
+    {
+      "level": 121,
+      "move_es": "Lluevehojas"
+    }
+  ],
+  "Simisage": [
+    {
+      "level": 101,
+      "move_es": "Barrera Espinosa"
+    },
+    {
+      "level": 107,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 115,
+      "move_es": "Leafitobombas"
+    },
+    {
+      "level": 121,
+      "move_es": "Lluevehojas"
+    }
+  ],
+  "Pansear": [
+    {
+      "level": 101,
+      "move_es": "Erupción"
+    },
+    {
+      "level": 107,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 115,
+      "move_es": "Flambestida"
+    },
+    {
+      "level": 121,
+      "move_es": "Envite Igneo"
+    }
+  ],
+  "Simisear": [
+    {
+      "level": 101,
+      "move_es": "Erupción"
+    },
+    {
+      "level": 107,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 115,
+      "move_es": "Flambestida"
+    },
+    {
+      "level": 121,
+      "move_es": "Envite Igneo"
+    }
+  ],
+  "Panpour": [
+    {
+      "level": 101,
+      "move_es": "Salpicar"
+    },
+    {
+      "level": 107,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 115,
+      "move_es": "Vapodrenaje"
+    },
+    {
+      "level": 121,
+      "move_es": "Azote Torrencial"
+    }
+  ],
+  "Simipour": [
+    {
+      "level": 101,
+      "move_es": "Salpicar"
+    },
+    {
+      "level": 107,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 115,
+      "move_es": "Vapodrenaje"
+    },
+    {
+      "level": 121,
+      "move_es": "Azote Torrencial"
+    }
+  ],
+  "Munna": [
+    {
+      "level": 109,
+      "move_es": "Onda Mental"
+    },
+    {
+      "level": 117,
+      "move_es": "Espacio Raro"
+    }
+  ],
+  "Musharna": [
+    {
+      "level": 109,
+      "move_es": "Onda Mental"
+    },
+    {
+      "level": 117,
+      "move_es": "Espacio Raro"
+    }
+  ],
+  "Pidove": [
+    {
+      "level": 106,
+      "move_es": "Ala Bis"
+    },
+    {
+      "level": 110,
+      "move_es": "Velocidad Extrema"
+    },
+    {
+      "level": 120,
+      "move_es": "Pájaro Osado"
+    }
+  ],
+  "Tranquill": [
+    {
+      "level": 106,
+      "move_es": "Ala Bis"
+    },
+    {
+      "level": 110,
+      "move_es": "Velocidad Extrema"
+    },
+    {
+      "level": 120,
+      "move_es": "Pájaro Osado"
+    }
+  ],
+  "Unfezant": [
+    {
+      "level": 106,
+      "move_es": "Ala Bis"
+    },
+    {
+      "level": 110,
+      "move_es": "Velocidad Extrema"
+    },
+    {
+      "level": 120,
+      "move_es": "Pájaro Osado"
+    }
+  ],
+  "Blitzle": [
+    {
+      "level": 111,
+      "move_es": "Placaje Eléctrico"
+    },
+    {
+      "level": 116,
+      "move_es": "Fuerza Equina"
+    },
+    {
+      "level": 122,
+      "move_es": "Patada Tropical"
+    }
+  ],
+  "Zebstrika": [
+    {
+      "level": 111,
+      "move_es": "Placaje Eléctrico"
+    },
+    {
+      "level": 116,
+      "move_es": "Fuerza Equina"
+    },
+    {
+      "level": 122,
+      "move_es": "Patada Tropical"
+    }
+  ],
+  "Roggenrola": [
+    {
+      "level": 109,
+      "move_es": "Tormenta de Diamantes"
+    },
+    {
+      "level": 117,
+      "move_es": "Recogearena"
+    }
+  ],
+  "Boldore": [
+    {
+      "level": 109,
+      "move_es": "Tormenta de Diamantes"
+    },
+    {
+      "level": 117,
+      "move_es": "Recogearena"
+    }
+  ],
+  "Gigalith": [
+    {
+      "level": 109,
+      "move_es": "Tormenta de Diamantes"
+    },
+    {
+      "level": 117,
+      "move_es": "Recogearena"
+    }
+  ],
+  "Woobat": [
+    {
+      "level": 106,
+      "move_es": "Vendaval"
+    },
+    {
+      "level": 112,
+      "move_es": "Masa Cosmica"
+    },
+    {
+      "level": 119,
+      "move_es": "Beso Amoroso"
+    }
+  ],
+  "Swoobat": [
+    {
+      "level": 106,
+      "move_es": "Vendaval"
+    },
+    {
+      "level": 112,
+      "move_es": "Masa Cosmica"
+    },
+    {
+      "level": 119,
+      "move_es": "Beso Amoroso"
+    }
+  ],
+  "Drilbur": [
+    {
+      "level": 102,
+      "move_es": "Corpulencia"
+    },
+    {
+      "level": 117,
+      "move_es": "Tajo Cruzado"
+    }
+  ],
+  "Excadrill": [
+    {
+      "level": 102,
+      "move_es": "Corpulencia"
+    },
+    {
+      "level": 117,
+      "move_es": "Tajo Cruzado"
+    }
+  ],
+  "Audino": [
+    {
+      "level": 102,
+      "move_es": "Fuerza Lunar"
+    },
+    {
+      "level": 113,
+      "move_es": "Teletransporte"
+    },
+    {
+      "level": 120,
+      "move_es": "Amortiguador"
+    }
+  ],
+  "Timburr": [
+    {
+      "level": 112,
+      "move_es": "Roca Veloz"
+    },
+    {
+      "level": 121,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "Gurdurr": [
+    {
+      "level": 112,
+      "move_es": "Roca Veloz"
+    },
+    {
+      "level": 121,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "Conkeldurr": [
+    {
+      "level": 112,
+      "move_es": "Roca Veloz"
+    },
+    {
+      "level": 121,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "Tympole": [
+    {
+      "level": 110,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 125,
+      "move_es": "Hidrocañon"
+    }
+  ],
+  "Palpitoad": [
+    {
+      "level": 110,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 125,
+      "move_es": "Hidrocañon"
+    }
+  ],
+  "Seismitoad": [
+    {
+      "level": 110,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 125,
+      "move_es": "Hidrocañon"
+    }
+  ],
+  "Throh": [
+    {
+      "level": 112,
+      "move_es": "Golpe Calor"
+    },
+    {
+      "level": 120,
+      "move_es": "Plancha Corporal"
+    }
+  ],
+  "Sawk": [
+    {
+      "level": 112,
+      "move_es": "Desquite"
+    },
+    {
+      "level": 120,
+      "move_es": "Tajo Cruzado"
+    }
+  ],
+  "Sewaddle": [
+    {
+      "level": 110,
+      "move_es": "Escaramuza"
+    },
+    {
+      "level": 115,
+      "move_es": "Red Viscosa"
+    },
+    {
+      "level": 120,
+      "move_es": "Ida y Vuelta"
+    }
+  ],
+  "Swadloon": [
+    {
+      "level": 110,
+      "move_es": "Escaramuza"
+    },
+    {
+      "level": 115,
+      "move_es": "Red Viscosa"
+    },
+    {
+      "level": 120,
+      "move_es": "Ida y Vuelta"
+    }
+  ],
+  "Leavanny": [
+    {
+      "level": 110,
+      "move_es": "Escaramuza"
+    },
+    {
+      "level": 115,
+      "move_es": "Red Viscosa"
+    },
+    {
+      "level": 120,
+      "move_es": "Ida y Vuelta"
+    }
+  ],
+  "Venipede": [
+    {
+      "level": 110,
+      "move_es": "Barrera Espinosa"
+    },
+    {
+      "level": 115,
+      "move_es": "Electropunzada"
+    },
+    {
+      "level": 125,
+      "move_es": "Lanzamugre"
+    }
+  ],
+  "Whirlipede": [
+    {
+      "level": 110,
+      "move_es": "Barrera Espinosa"
+    },
+    {
+      "level": 115,
+      "move_es": "Electropunzada"
+    },
+    {
+      "level": 125,
+      "move_es": "Lanzamugre"
+    }
+  ],
+  "Scolipede": [
+    {
+      "level": 110,
+      "move_es": "Barrera Espinosa"
+    },
+    {
+      "level": 115,
+      "move_es": "Electropunzada"
+    },
+    {
+      "level": 125,
+      "move_es": "Lanzamugre"
+    }
+  ],
+  "Cottonee": [
+    {
+      "level": 109,
+      "move_es": "Fertilizante"
+    },
+    {
+      "level": 116,
+      "move_es": "Mismodestino"
+    }
+  ],
+  "Whimsicott": [
+    {
+      "level": 109,
+      "move_es": "Fertilizante"
+    },
+    {
+      "level": 116,
+      "move_es": "Mismodestino"
+    }
+  ],
+  "1 Petilil": [
+    {
+      "level": 101,
+      "move_es": "Espora"
+    }
+  ],
+  "2 Lilligant": [
+    {
+      "level": 101,
+      "move_es": "Espora"
+    },
+    {
+      "level": 106,
+      "move_es": "Tierra viva"
+    },
+    {
+      "level": 114,
+      "move_es": "Ácido Malico"
+    }
+  ],
+  "3 Lilligant (Hisui)": [
+    {
+      "level": 101,
+      "move_es": "Espora"
+    },
+    {
+      "level": 106,
+      "move_es": "Fuerza Equina"
+    },
+    {
+      "level": 114,
+      "move_es": "Patada Tropical"
+    }
+  ],
+  "Basculin, Basculegion": [
+    {
+      "level": 106,
+      "move_es": "Viraje"
+    },
+    {
+      "level": 119,
+      "move_es": "Poltergeist"
+    }
+  ],
+  "Sandile": [
+    {
+      "level": 109,
+      "move_es": "Danza Dragón"
+    },
+    {
+      "level": 116,
+      "move_es": "Desarme"
+    }
+  ],
+  "Krokorok": [
+    {
+      "level": 109,
+      "move_es": "Danza Dragón"
+    },
+    {
+      "level": 116,
+      "move_es": "Desarme"
+    }
+  ],
+  "Krookodile": [
+    {
+      "level": 109,
+      "move_es": "Danza Dragón"
+    },
+    {
+      "level": 116,
+      "move_es": "Desarme"
+    }
+  ],
+  "1 Darumaka": [
+    {
+      "level": 106,
+      "move_es": "Balón Igneo"
+    },
+    {
+      "level": 115,
+      "move_es": "Ultrapuño"
+    }
+  ],
+  "Darmanitan": [
+    {
+      "level": 106,
+      "move_es": "Balón Igneo"
+    },
+    {
+      "level": 115,
+      "move_es": "Ultrapuño"
+    }
+  ],
+  "2 Darumaka": [
+    {
+      "level": 106,
+      "move_es": "Martillo Hielo"
+    },
+    {
+      "level": 115,
+      "move_es": "Canto Helado"
+    }
+  ],
+  "Darmanitan (Galar)": [
+    {
+      "level": 106,
+      "move_es": "Martillo Hielo"
+    },
+    {
+      "level": 115,
+      "move_es": "Canto Helado"
+    }
+  ],
+  "Maractus": [
+    {
+      "level": 107,
+      "move_es": "Meteorobola"
+    },
+    {
+      "level": 112,
+      "move_es": "Leafitobombas"
+    },
+    {
+      "level": 120,
+      "move_es": "Espora"
+    }
+  ],
+  "Dwebble": [
+    {
+      "level": 117,
+      "move_es": "Desarme"
+    },
+    {
+      "level": 121,
+      "move_es": "Escaramuza"
+    }
+  ],
+  "Crustle": [
+    {
+      "level": 117,
+      "move_es": "Desarme"
+    },
+    {
+      "level": 121,
+      "move_es": "Escaramuza"
+    }
+  ],
+  "Scraggy": [
+    {
+      "level": 101,
+      "move_es": "Golpe Bajo"
+    },
+    {
+      "level": 111,
+      "move_es": "Danza dragón"
+    },
+    {
+      "level": 121,
+      "move_es": "Lariat Oscuro"
+    }
+  ],
+  "Scrafty": [
+    {
+      "level": 101,
+      "move_es": "Golpe Bajo"
+    },
+    {
+      "level": 111,
+      "move_es": "Danza dragón"
+    },
+    {
+      "level": 121,
+      "move_es": "Lariat Oscuro"
+    }
+  ],
+  "Sigilyph": [
+    {
+      "level": 109,
+      "move_es": "Psicoataque"
+    },
+    {
+      "level": 115,
+      "move_es": "Aerochorro"
+    }
+  ],
+  "1 Yamask": [
+    {
+      "level": 101,
+      "move_es": "Acoso"
+    },
+    {
+      "level": 112,
+      "move_es": "Robasombra"
+    },
+    {
+      "level": 119,
+      "move_es": "Masa cósmica"
+    }
+  ],
+  "Cofagrigus": [
+    {
+      "level": 101,
+      "move_es": "Acoso"
+    },
+    {
+      "level": 112,
+      "move_es": "Robasombra"
+    },
+    {
+      "level": 119,
+      "move_es": "Masa cósmica"
+    }
+  ],
+  "2 Yamask (Galar)": [
+    {
+      "level": 101,
+      "move_es": "Acoso"
+    },
+    {
+      "level": 112,
+      "move_es": "Poltergeist"
+    },
+    {
+      "level": 119,
+      "move_es": "Recogearena"
+    }
+  ],
+  "Runerigus": [
+    {
+      "level": 101,
+      "move_es": "Acoso"
+    },
+    {
+      "level": 112,
+      "move_es": "Poltergeist"
+    },
+    {
+      "level": 119,
+      "move_es": "Recogearena"
+    }
+  ],
+  "Tirtouga": [
+    {
+      "level": 109,
+      "move_es": "Martillazo"
+    },
+    {
+      "level": 117,
+      "move_es": "Tormenta de Diamantes"
+    }
+  ],
+  "Carracosta": [
+    {
+      "level": 109,
+      "move_es": "Martillazo"
+    },
+    {
+      "level": 117,
+      "move_es": "Tormenta de Diamantes"
+    }
+  ],
+  "Archen": [
+    {
+      "level": 109,
+      "move_es": "Pajaro Osado"
+    },
+    {
+      "level": 117,
+      "move_es": "Enfado"
+    }
+  ],
+  "Archeops": [
+    {
+      "level": 109,
+      "move_es": "Pajaro Osado"
+    },
+    {
+      "level": 117,
+      "move_es": "Enfado"
+    }
+  ],
+  "Trubbish": [
+    {
+      "level": 115,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 123,
+      "move_es": "Fuego Fatuo"
+    }
+  ],
+  "Garbodor": [
+    {
+      "level": 115,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 123,
+      "move_es": "Fuego Fatuo"
+    }
+  ],
+  "1 Zorua": [
+    {
+      "level": 113,
+      "move_es": "Ultima Palabra"
+    },
+    {
+      "level": 120,
+      "move_es": "Lariat Oscuro"
+    }
+  ],
+  "Zoroark": [
+    {
+      "level": 113,
+      "move_es": "Ultima Palabra"
+    },
+    {
+      "level": 120,
+      "move_es": "Lariat Oscuro"
+    }
+  ],
+  "2 Zorua": [
+    {
+      "level": 113,
+      "move_es": "Última Palabra"
+    },
+    {
+      "level": 120,
+      "move_es": "Vozarrón"
+    }
+  ],
+  "Zoroark (Hisui)": [
+    {
+      "level": 113,
+      "move_es": "Última Palabra"
+    },
+    {
+      "level": 120,
+      "move_es": "Vozarrón"
+    }
+  ],
+  "Minccino": [
+    {
+      "level": 113,
+      "move_es": "Triple Axel"
+    },
+    {
+      "level": 120,
+      "move_es": "Deseo"
+    }
+  ],
+  "Cinccino": [
+    {
+      "level": 113,
+      "move_es": "Triple Axel"
+    },
+    {
+      "level": 120,
+      "move_es": "Deseo"
+    }
+  ],
+  "Gothita": [
+    {
+      "level": 107,
+      "move_es": "Masa Cósmica"
+    },
+    {
+      "level": 119,
+      "move_es": "Espeaura"
+    }
+  ],
+  "Gothorita": [
+    {
+      "level": 107,
+      "move_es": "Masa Cósmica"
+    },
+    {
+      "level": 119,
+      "move_es": "Espeaura"
+    }
+  ],
+  "Gothitelle": [
+    {
+      "level": 107,
+      "move_es": "Masa Cósmica"
+    },
+    {
+      "level": 119,
+      "move_es": "Espeaura"
+    }
+  ],
+  "Solosis": [
+    {
+      "level": 104,
+      "move_es": "Ida y Vuelta"
+    },
+    {
+      "level": 112,
+      "move_es": "Espeaura"
+    }
+  ],
+  "Duosion": [
+    {
+      "level": 104,
+      "move_es": "Ida y Vuelta"
+    },
+    {
+      "level": 112,
+      "move_es": "Espeaura"
+    }
+  ],
+  "Reuniclus": [
+    {
+      "level": 104,
+      "move_es": "Ida y Vuelta"
+    },
+    {
+      "level": 112,
+      "move_es": "Espeaura"
+    }
+  ],
+  "Ducklett": [
+    {
+      "level": 109,
+      "move_es": "Aqua Jet"
+    },
+    {
+      "level": 117,
+      "move_es": "Hidrobomba"
+    }
+  ],
+  "Swanna": [
+    {
+      "level": 109,
+      "move_es": "Aqua Jet"
+    },
+    {
+      "level": 117,
+      "move_es": "Hidrobomba"
+    }
+  ],
+  "Vanillite": [
+    {
+      "level": 113,
+      "move_es": "Glaceoprisma"
+    },
+    {
+      "level": 121,
+      "move_es": "Velo Aurora"
+    }
+  ],
+  "Vanillish": [
+    {
+      "level": 113,
+      "move_es": "Glaceoprisma"
+    },
+    {
+      "level": 121,
+      "move_es": "Velo Aurora"
+    }
+  ],
+  "Vanilluxe": [
+    {
+      "level": 113,
+      "move_es": "Glaceoprisma"
+    },
+    {
+      "level": 121,
+      "move_es": "Velo Aurora"
+    }
+  ],
+  "Deerling": [
+    {
+      "level": 107,
+      "move_es": "Patada Tropical"
+    },
+    {
+      "level": 111,
+      "move_es": "Psicocolmillo"
+    },
+    {
+      "level": 120,
+      "move_es": "Velocidad Extrema"
+    }
+  ],
+  "Sawsbuck": [
+    {
+      "level": 107,
+      "move_es": "Patada Tropical"
+    },
+    {
+      "level": 111,
+      "move_es": "Psicocolmillo"
+    },
+    {
+      "level": 120,
+      "move_es": "Velocidad Extrema"
+    }
+  ],
+  "Emolga": [
+    {
+      "level": 101,
+      "move_es": "Pikapicado"
+    },
+    {
+      "level": 112,
+      "move_es": "Danza Pluma"
+    }
+  ],
+  "Karrablast": [
+    {
+      "level": 106,
+      "move_es": "Hoja Aguda"
+    },
+    {
+      "level": 112,
+      "move_es": "Electropunzada"
+    },
+    {
+      "level": 120,
+      "move_es": "Escaramuza"
+    }
+  ],
+  "Escavalier": [
+    {
+      "level": 106,
+      "move_es": "Hoja Aguda"
+    },
+    {
+      "level": 112,
+      "move_es": "Electropunzada"
+    },
+    {
+      "level": 120,
+      "move_es": "Escaramuza"
+    }
+  ],
+  "Foongus": [
+    {
+      "level": 102,
+      "move_es": "Ida y Vuelta"
+    },
+    {
+      "level": 110,
+      "move_es": "Leafitobombas"
+    }
+  ],
+  "Amoonguss": [
+    {
+      "level": 102,
+      "move_es": "Ida y Vuelta"
+    },
+    {
+      "level": 110,
+      "move_es": "Leafitobombas"
+    }
+  ],
+  "Frillish": [
+    {
+      "level": 106,
+      "move_es": "Fuego Fatuo"
+    },
+    {
+      "level": 114,
+      "move_es": "Maquinación"
+    }
+  ],
+  "Jellicent": [
+    {
+      "level": 106,
+      "move_es": "Fuego Fatuo"
+    },
+    {
+      "level": 114,
+      "move_es": "Maquinación"
+    }
+  ],
+  "Alomomola": [
+    {
+      "level": 106,
+      "move_es": "Hidroariete"
+    },
+    {
+      "level": 119,
+      "move_es": "Viraje"
+    }
+  ],
+  "Joltik": [
+    {
+      "level": 106,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 118,
+      "move_es": "Electrocañón"
+    }
+  ],
+  "Galvantula": [
+    {
+      "level": 106,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 118,
+      "move_es": "Electrocañón"
+    }
+  ],
+  "Ferroseed": [
+    {
+      "level": 112,
+      "move_es": "Brazo Pincho"
+    },
+    {
+      "level": 125,
+      "move_es": "Recuperación"
+    }
+  ],
+  "Ferrothorn": [
+    {
+      "level": 112,
+      "move_es": "Brazo Pincho"
+    },
+    {
+      "level": 125,
+      "move_es": "Recuperación"
+    }
+  ],
+  "Klink": [
+    {
+      "level": 115,
+      "move_es": "Recuperación"
+    },
+    {
+      "level": 125,
+      "move_es": "Metalaser"
+    }
+  ],
+  "Klang": [
+    {
+      "level": 115,
+      "move_es": "Recuperación"
+    },
+    {
+      "level": 125,
+      "move_es": "Metalaser"
+    }
+  ],
+  "Klinklang": [
+    {
+      "level": 115,
+      "move_es": "Recuperación"
+    },
+    {
+      "level": 125,
+      "move_es": "Metalaser"
+    }
+  ],
+  "Tynamo": [
+    {
+      "level": 107,
+      "move_es": "Placaje Eléctrico"
+    },
+    {
+      "level": 115,
+      "move_es": "Chupavidas"
+    },
+    {
+      "level": 120,
+      "move_es": "Electropunzada"
+    }
+  ],
+  "Eelektrik": [
+    {
+      "level": 107,
+      "move_es": "Placaje Eléctrico"
+    },
+    {
+      "level": 115,
+      "move_es": "Chupavidas"
+    },
+    {
+      "level": 120,
+      "move_es": "Electropunzada"
+    }
+  ],
+  "Eelektross": [
+    {
+      "level": 107,
+      "move_es": "Placaje Eléctrico"
+    },
+    {
+      "level": 115,
+      "move_es": "Chupavidas"
+    },
+    {
+      "level": 120,
+      "move_es": "Electropunzada"
+    }
+  ],
+  "Elgyem": [
+    {
+      "level": 102,
+      "move_es": "Rayo Hielo"
+    },
+    {
+      "level": 116,
+      "move_es": "Onda Mental"
+    }
+  ],
+  "Beheeyem": [
+    {
+      "level": 102,
+      "move_es": "Rayo Hielo"
+    },
+    {
+      "level": 116,
+      "move_es": "Onda Mental"
+    }
+  ],
+  "Litwick": [
+    {
+      "level": 105,
+      "move_es": "Agilidad"
+    },
+    {
+      "level": 112,
+      "move_es": "Bomba Ignea"
+    },
+    {
+      "level": 124,
+      "move_es": "Rayo"
+    }
+  ],
+  "Lampent": [
+    {
+      "level": 105,
+      "move_es": "Agilidad"
+    },
+    {
+      "level": 112,
+      "move_es": "Bomba Ignea"
+    },
+    {
+      "level": 124,
+      "move_es": "Rayo"
+    }
+  ],
+  "Chandelure": [
+    {
+      "level": 105,
+      "move_es": "Agilidad"
+    },
+    {
+      "level": 112,
+      "move_es": "Bomba Ignea"
+    },
+    {
+      "level": 124,
+      "move_es": "Rayo"
+    }
+  ],
+  "Axew": [
+    {
+      "level": 105,
+      "move_es": "A Bocajarro"
+    },
+    {
+      "level": 116,
+      "move_es": "Puño Meteoro"
+    }
+  ],
+  "Fraxure": [
+    {
+      "level": 105,
+      "move_es": "A Bocajarro"
+    },
+    {
+      "level": 116,
+      "move_es": "Puño Meteoro"
+    }
+  ],
+  "Haxorus": [
+    {
+      "level": 105,
+      "move_es": "A Bocajarro"
+    },
+    {
+      "level": 116,
+      "move_es": "Puño Meteoro"
+    }
+  ],
+  "Cubchoo": [
+    {
+      "level": 106,
+      "move_es": "Machada"
+    },
+    {
+      "level": 112,
+      "move_es": "Martillo Hielo"
+    }
+  ],
+  "Beartic": [
+    {
+      "level": 106,
+      "move_es": "Machada"
+    },
+    {
+      "level": 112,
+      "move_es": "Martillo Hielo"
+    }
+  ],
+  "Cryogonal": [
+    {
+      "level": 107,
+      "move_es": "Glaceoprisma"
+    },
+    {
+      "level": 114,
+      "move_es": "Mundo Gelido"
+    }
+  ],
+  "Shelmet": [
+    {
+      "level": 116,
+      "move_es": "Joya de Luz"
+    },
+    {
+      "level": 121,
+      "move_es": "Maquinación"
+    }
+  ],
+  "Accelgor": [
+    {
+      "level": 116,
+      "move_es": "Joya de Luz"
+    },
+    {
+      "level": 121,
+      "move_es": "Maquinación"
+    }
+  ],
+  "1 Stunfisk": [
+    {
+      "level": 111,
+      "move_es": "Electrojaula"
+    },
+    {
+      "level": 114,
+      "move_es": "Recogearena"
+    }
+  ],
+  "Mienfoo": [
+    {
+      "level": 101,
+      "move_es": "Desarme"
+    },
+    {
+      "level": 124,
+      "move_es": "Ultrapuño"
+    }
+  ],
+  "Mienshao": [
+    {
+      "level": 101,
+      "move_es": "Desarme"
+    },
+    {
+      "level": 124,
+      "move_es": "Ultrapuño"
+    }
+  ],
+  "Druddigon": [
+    {
+      "level": 112,
+      "move_es": "Puya Nociva"
+    },
+    {
+      "level": 121,
+      "move_es": "Rafaga Escamas"
+    }
+  ],
+  "Golett": [
+    {
+      "level": 111,
+      "move_es": "Poltergeist"
+    },
+    {
+      "level": 125,
+      "move_es": "Fisura"
+    }
+  ],
+  "Golurk": [
+    {
+      "level": 111,
+      "move_es": "Poltergeist"
+    },
+    {
+      "level": 125,
+      "move_es": "Fisura"
+    }
+  ],
+  "Pawniard": [
+    {
+      "level": 107,
+      "move_es": "Tajo cruzado"
+    },
+    {
+      "level": 118,
+      "move_es": "Golpe bajo"
+    },
+    {
+      "level": 125,
+      "move_es": "Pulimento"
+    }
+  ],
+  "Bisharp": [
+    {
+      "level": 107,
+      "move_es": "Tajo cruzado"
+    },
+    {
+      "level": 118,
+      "move_es": "Golpe bajo"
+    },
+    {
+      "level": 125,
+      "move_es": "Pulimento"
+    }
+  ],
+  "Kingambit": [
+    {
+      "level": 107,
+      "move_es": "Tajo cruzado"
+    },
+    {
+      "level": 118,
+      "move_es": "Golpe bajo"
+    },
+    {
+      "level": 125,
+      "move_es": "Pulimento"
+    }
+  ],
+  "Bouffalant": [
+    {
+      "level": 110,
+      "move_es": "Envite Ígneo"
+    },
+    {
+      "level": 120,
+      "move_es": "Testarazo"
+    }
+  ],
+  "1 Rufflet": [
+    {
+      "level": 101,
+      "move_es": "Avalancha"
+    }
+  ],
+  "2 Braviary": [
+    {
+      "level": 101,
+      "move_es": "Avalancha"
+    },
+    {
+      "level": 115,
+      "move_es": "Doble Filo"
+    },
+    {
+      "level": 122,
+      "move_es": "A bocajarro"
+    }
+  ],
+  "3 Braviary (Hisui)": [
+    {
+      "level": 101,
+      "move_es": "Avalancha"
+    },
+    {
+      "level": 115,
+      "move_es": "Psicocolmillo"
+    },
+    {
+      "level": 122,
+      "move_es": "Vendaval"
+    }
+  ],
+  "Vullaby": [
+    {
+      "level": 114,
+      "move_es": "Masa cósmica"
+    },
+    {
+      "level": 125,
+      "move_es": "Rizo algodón"
+    }
+  ],
+  "Mandibuzz": [
+    {
+      "level": 114,
+      "move_es": "Masa cósmica"
+    },
+    {
+      "level": 125,
+      "move_es": "Rizo algodón"
+    }
+  ],
+  "Heatmor": [
+    {
+      "level": 101,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 111,
+      "move_es": "Estallido"
+    }
+  ],
+  "Durant": [
+    {
+      "level": 101,
+      "move_es": "Danza Espada"
+    },
+    {
+      "level": 111,
+      "move_es": "Escaramuza"
+    }
+  ],
+  "Deino": [
+    {
+      "level": 101,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 112,
+      "move_es": "Furia Candente"
+    },
+    {
+      "level": 123,
+      "move_es": "Hidrobomba"
+    }
+  ],
+  "Zweilous": [
+    {
+      "level": 101,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 112,
+      "move_es": "Furia Candente"
+    },
+    {
+      "level": 123,
+      "move_es": "Hidrobomba"
+    }
+  ],
+  "Hydreigon": [
+    {
+      "level": 101,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 112,
+      "move_es": "Furia Candente"
+    },
+    {
+      "level": 123,
+      "move_es": "Hidrobomba"
+    }
+  ],
+  "Larvesta": [
+    {
+      "level": 110,
+      "move_es": "Arenas Ardientes"
+    },
+    {
+      "level": 120,
+      "move_es": "Estallido"
+    }
+  ],
+  "Volcarona": [
+    {
+      "level": 110,
+      "move_es": "Arenas Ardientes"
+    },
+    {
+      "level": 120,
+      "move_es": "Estallido"
+    }
+  ],
+  "Cobalion": [
+    {
+      "level": 111,
+      "move_es": "Metalaser"
+    },
+    {
+      "level": 120,
+      "move_es": "Sacrificio"
+    }
+  ],
+  "Terrakion": [
+    {
+      "level": 111,
+      "move_es": "Testarazo"
+    },
+    {
+      "level": 120,
+      "move_es": "Sacrificio"
+    }
+  ],
+  "Virizion": [
+    {
+      "level": 111,
+      "move_es": "Asta drenaje"
+    },
+    {
+      "level": 120,
+      "move_es": "Sacrificio"
+    }
+  ],
+  "Tornadus": [
+    {
+      "level": 108,
+      "move_es": "Respiro"
+    },
+    {
+      "level": 117,
+      "move_es": "Maquinación"
+    }
+  ],
+  "Thundurus": [
+    {
+      "level": 108,
+      "move_es": "Respiro"
+    },
+    {
+      "level": 117,
+      "move_es": "Onda Trueno"
+    }
+  ],
+  "Reshiram": [
+    {
+      "level": 110,
+      "move_es": "Arenas ardientes"
+    },
+    {
+      "level": 125,
+      "move_es": "Estallido"
+    }
+  ],
+  "Zekrom": [
+    {
+      "level": 110,
+      "move_es": "Danza dragón"
+    },
+    {
+      "level": 120,
+      "move_es": "Carga Dragón"
+    }
+  ],
+  "Landorus": [
+    {
+      "level": 108,
+      "move_es": "Respiro"
+    },
+    {
+      "level": 117,
+      "move_es": "Recogearena"
+    }
+  ],
+  "Kyurem": [
+    {
+      "level": 101,
+      "move_es": "Puño hielo"
+    },
+    {
+      "level": 117,
+      "move_es": "Danza Dragón"
+    }
+  ],
+  "Keldeo": [
+    {
+      "level": 111,
+      "move_es": "Liofilización"
+    },
+    {
+      "level": 120,
+      "move_es": "Sacrificio"
+    }
+  ],
+  "Meloetta": [
+    {
+      "level": 110,
+      "move_es": "Estruendo"
+    },
+    {
+      "level": 125,
+      "move_es": "Aria Burbuja"
+    }
+  ],
+  "Genesect": [
+    {
+      "level": 110,
+      "move_es": "Metalaser"
+    },
+    {
+      "level": 125,
+      "move_es": "Al Ataque"
+    }
+  ],
+  "Chespin": [
+    {
+      "level": 105,
+      "move_es": "A bocajarro"
+    },
+    {
+      "level": 115,
+      "move_es": "Leafitobombas"
+    }
+  ],
+  "Quilladin": [
+    {
+      "level": 105,
+      "move_es": "A bocajarro"
+    },
+    {
+      "level": 115,
+      "move_es": "Leafitobombas"
+    }
+  ],
+  "Chesnaught": [
+    {
+      "level": 105,
+      "move_es": "A bocajarro"
+    },
+    {
+      "level": 115,
+      "move_es": "Leafitobombas"
+    }
+  ],
+  "Fennekin": [
+    {
+      "level": 106,
+      "move_es": "Psicoataque"
+    },
+    {
+      "level": 116,
+      "move_es": "Bomba Ignea"
+    }
+  ],
+  "Braixen": [
+    {
+      "level": 106,
+      "move_es": "Psicoataque"
+    },
+    {
+      "level": 116,
+      "move_es": "Bomba Ignea"
+    }
+  ],
+  "Delphox": [
+    {
+      "level": 106,
+      "move_es": "Psicoataque"
+    },
+    {
+      "level": 116,
+      "move_es": "Bomba Ignea"
+    }
+  ],
+  "Froakie": [
+    {
+      "level": 107,
+      "move_es": "Juego Sucio"
+    },
+    {
+      "level": 117,
+      "move_es": "Viraje"
+    }
+  ],
+  "Frogadier": [
+    {
+      "level": 107,
+      "move_es": "Juego Sucio"
+    },
+    {
+      "level": 117,
+      "move_es": "Viraje"
+    }
+  ],
+  "Greninja": [
+    {
+      "level": 107,
+      "move_es": "Juego Sucio"
+    },
+    {
+      "level": 117,
+      "move_es": "Viraje"
+    }
+  ],
+  "Bunnelby": [
+    {
+      "level": 105,
+      "move_es": "Sorpresa"
+    },
+    {
+      "level": 114,
+      "move_es": "Recogearena"
+    }
+  ],
+  "Diggersby": [
+    {
+      "level": 105,
+      "move_es": "Sorpresa"
+    },
+    {
+      "level": 114,
+      "move_es": "Recogearena"
+    }
+  ],
+  "Fletchling": [
+    {
+      "level": 112,
+      "move_es": "Flarembestida"
+    },
+    {
+      "level": 119,
+      "move_es": "Picoteo"
+    }
+  ],
+  "Fletchinder": [
+    {
+      "level": 112,
+      "move_es": "Flarembestida"
+    },
+    {
+      "level": 119,
+      "move_es": "Picoteo"
+    }
+  ],
+  "Talonflame": [
+    {
+      "level": 112,
+      "move_es": "Flarembestida"
+    },
+    {
+      "level": 119,
+      "move_es": "Picoteo"
+    }
+  ],
+  "Scatterbug": [
+    {
+      "level": 109,
+      "move_es": "Rayo Confuso"
+    },
+    {
+      "level": 115,
+      "move_es": "A Defender"
+    }
+  ],
+  "Spewpa": [
+    {
+      "level": 109,
+      "move_es": "Rayo Confuso"
+    },
+    {
+      "level": 115,
+      "move_es": "A Defender"
+    }
+  ],
+  "Vivillon": [
+    {
+      "level": 109,
+      "move_es": "Rayo Confuso"
+    },
+    {
+      "level": 115,
+      "move_es": "A Defender"
+    }
+  ],
+  "Litleo": [
+    {
+      "level": 110,
+      "move_es": "Estruendo"
+    },
+    {
+      "level": 116,
+      "move_es": "Fuego Fatuo"
+    }
+  ],
+  "Pyroar": [
+    {
+      "level": 110,
+      "move_es": "Estruendo"
+    },
+    {
+      "level": 116,
+      "move_es": "Fuego Fatuo"
+    }
+  ],
+  "Flabébé": [
+    {
+      "level": 105,
+      "move_es": "Beso Drenaje"
+    },
+    {
+      "level": 112,
+      "move_es": "Luz Aniquiladora"
+    }
+  ],
+  "Floette": [
+    {
+      "level": 105,
+      "move_es": "Beso Drenaje"
+    },
+    {
+      "level": 112,
+      "move_es": "Luz Aniquiladora"
+    }
+  ],
+  "Florges": [
+    {
+      "level": 105,
+      "move_es": "Beso Drenaje"
+    },
+    {
+      "level": 112,
+      "move_es": "Luz Aniquiladora"
+    }
+  ],
+  "Skiddo": [
+    {
+      "level": 106,
+      "move_es": "Ariete"
+    },
+    {
+      "level": 110,
+      "move_es": "Patada Tropical"
+    },
+    {
+      "level": 119,
+      "move_es": "Testarazo"
+    }
+  ],
+  "Gogoat": [
+    {
+      "level": 106,
+      "move_es": "Ariete"
+    },
+    {
+      "level": 110,
+      "move_es": "Patada Tropical"
+    },
+    {
+      "level": 119,
+      "move_es": "Testarazo"
+    }
+  ],
+  "Pancham": [
+    {
+      "level": 111,
+      "move_es": "Golpe Oscuro"
+    },
+    {
+      "level": 120,
+      "move_es": "Puño Drenaje"
+    }
+  ],
+  "Pangoro": [
+    {
+      "level": 111,
+      "move_es": "Golpe Oscuro"
+    },
+    {
+      "level": 120,
+      "move_es": "Puño Drenaje"
+    }
+  ],
+  "Furfrou": [
+    {
+      "level": 102,
+      "move_es": "Absorbefuerza"
+    },
+    {
+      "level": 114,
+      "move_es": "Obstrucción"
+    }
+  ],
+  "Espurr": [
+    {
+      "level": 105,
+      "move_es": "Fuerza Lunar"
+    },
+    {
+      "level": 119,
+      "move_es": "Mismodestino"
+    }
+  ],
+  "Meowstic": [
+    {
+      "level": 105,
+      "move_es": "Fuerza Lunar"
+    },
+    {
+      "level": 119,
+      "move_es": "Mismodestino"
+    }
+  ],
+  "Honedge": [
+    {
+      "level": 103,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 121,
+      "move_es": "Mismodestino"
+    }
+  ],
+  "Doublade": [
+    {
+      "level": 103,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 121,
+      "move_es": "Mismodestino"
+    }
+  ],
+  "Aegislash": [
+    {
+      "level": 103,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 121,
+      "move_es": "Mismodestino"
+    }
+  ],
+  "Spritzee": [
+    {
+      "level": 101,
+      "move_es": "Espeaura"
+    },
+    {
+      "level": 115,
+      "move_es": "Luz lunar"
+    }
+  ],
+  "Aromatisse": [
+    {
+      "level": 101,
+      "move_es": "Espeaura"
+    },
+    {
+      "level": 115,
+      "move_es": "Luz lunar"
+    }
+  ],
+  "Swirlix": [
+    {
+      "level": 102,
+      "move_es": "Sylveotornado"
+    },
+    {
+      "level": 111,
+      "move_es": "Batido"
+    }
+  ],
+  "Slurpuff": [
+    {
+      "level": 102,
+      "move_es": "Sylveotornado"
+    },
+    {
+      "level": 111,
+      "move_es": "Batido"
+    }
+  ],
+  "Inkay": [
+    {
+      "level": 113,
+      "move_es": "A Bocajarro"
+    },
+    {
+      "level": 120,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "Malamar": [
+    {
+      "level": 113,
+      "move_es": "A Bocajarro"
+    },
+    {
+      "level": 120,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "Binacle": [
+    {
+      "level": 105,
+      "move_es": "Martillazo"
+    },
+    {
+      "level": 113,
+      "move_es": "Roca Veloz"
+    }
+  ],
+  "Barbaracle": [
+    {
+      "level": 105,
+      "move_es": "Martillazo"
+    },
+    {
+      "level": 113,
+      "move_es": "Roca Veloz"
+    }
+  ],
+  "Skrelp": [
+    {
+      "level": 110,
+      "move_es": "Furia Dragón"
+    },
+    {
+      "level": 120,
+      "move_es": "Dracoenergia"
+    }
+  ],
+  "Dragalge": [
+    {
+      "level": 110,
+      "move_es": "Furia Dragón"
+    },
+    {
+      "level": 120,
+      "move_es": "Dracoenergia"
+    }
+  ],
+  "Clauncher": [
+    {
+      "level": 108,
+      "move_es": "Pulso de Campo"
+    },
+    {
+      "level": 119,
+      "move_es": "Danza Aleteo"
+    }
+  ],
+  "Clawitzer": [
+    {
+      "level": 108,
+      "move_es": "Pulso de Campo"
+    },
+    {
+      "level": 119,
+      "move_es": "Danza Aleteo"
+    }
+  ],
+  "Helioptile": [
+    {
+      "level": 104,
+      "move_es": "Estruendo"
+    },
+    {
+      "level": 110,
+      "move_es": "Pulso de Campo"
+    },
+    {
+      "level": 120,
+      "move_es": "Meteorobola"
+    }
+  ],
+  "Heliolisk": [
+    {
+      "level": 104,
+      "move_es": "Estruendo"
+    },
+    {
+      "level": 110,
+      "move_es": "Pulso de Campo"
+    },
+    {
+      "level": 120,
+      "move_es": "Meteorobola"
+    }
+  ],
+  "Tyrunt": [
+    {
+      "level": 105,
+      "move_es": "Envite igneo"
+    },
+    {
+      "level": 117,
+      "move_es": "Enfado"
+    }
+  ],
+  "Tyrantrum": [
+    {
+      "level": 105,
+      "move_es": "Envite igneo"
+    },
+    {
+      "level": 117,
+      "move_es": "Enfado"
+    }
+  ],
+  "Amaura": [
+    {
+      "level": 105,
+      "move_es": "Recuperación"
+    },
+    {
+      "level": 117,
+      "move_es": "Estruendo"
+    }
+  ],
+  "Aurorus": [
+    {
+      "level": 105,
+      "move_es": "Recuperación"
+    },
+    {
+      "level": 117,
+      "move_es": "Estruendo"
+    }
+  ],
+  "Hawlucha": [
+    {
+      "level": 107,
+      "move_es": "Ultrapuño"
+    },
+    {
+      "level": 115,
+      "move_es": "Sorpresa"
+    }
+  ],
+  "Dedenne": [
+    {
+      "level": 102,
+      "move_es": "Desarme"
+    },
+    {
+      "level": 111,
+      "move_es": "Reciclaje"
+    }
+  ],
+  "Carbink": [
+    {
+      "level": 109,
+      "move_es": "Tormenta de Diamantes"
+    },
+    {
+      "level": 117,
+      "move_es": "Plancha Corporal"
+    }
+  ],
+  "1 Goomy": [
+    {
+      "level": 104,
+      "move_es": "Relajo"
+    }
+  ],
+  "2 Sliggoo": [
+    {
+      "level": 104,
+      "move_es": "Relajo"
+    },
+    {
+      "level": 115,
+      "move_es": "Pulso de Campo"
+    },
+    {
+      "level": 120,
+      "move_es": "Carga Toxica"
+    }
+  ],
+  "Goodra": [
+    {
+      "level": 104,
+      "move_es": "Relajo"
+    },
+    {
+      "level": 115,
+      "move_es": "Pulso de Campo"
+    },
+    {
+      "level": 120,
+      "move_es": "Carga Toxica"
+    }
+  ],
+  "3 Sliggoo": [
+    {
+      "level": 104,
+      "move_es": "Relajo"
+    },
+    {
+      "level": 115,
+      "move_es": "Foco Resplandor"
+    },
+    {
+      "level": 120,
+      "move_es": "Masa Cósmica"
+    }
+  ],
+  "Goodra (Hisui)": [
+    {
+      "level": 104,
+      "move_es": "Relajo"
+    },
+    {
+      "level": 115,
+      "move_es": "Foco Resplandor"
+    },
+    {
+      "level": 120,
+      "move_es": "Masa Cósmica"
+    }
+  ],
+  "Klefki": [
+    {
+      "level": 109,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 114,
+      "move_es": "Recuperación"
+    }
+  ],
+  "Phantump": [
+    {
+      "level": 111,
+      "move_es": "Hoja Aguda"
+    },
+    {
+      "level": 124,
+      "move_es": "Poltergeist"
+    }
+  ],
+  "Trevenant": [
+    {
+      "level": 111,
+      "move_es": "Hoja Aguda"
+    },
+    {
+      "level": 124,
+      "move_es": "Poltergeist"
+    }
+  ],
+  "Pumpkaboo": [
+    {
+      "level": 111,
+      "move_es": "Leafitobombas"
+    },
+    {
+      "level": 124,
+      "move_es": "Poltergeist"
+    }
+  ],
+  "Gourgeist": [
+    {
+      "level": 111,
+      "move_es": "Leafitobombas"
+    },
+    {
+      "level": 124,
+      "move_es": "Poltergeist"
+    }
+  ],
+  "1 Bergmite": [
+    {
+      "level": 107,
+      "move_es": "Plancha Corporal"
+    }
+  ],
+  "2 Avalugg": [
+    {
+      "level": 107,
+      "move_es": "Plancha Corporal"
+    },
+    {
+      "level": 116,
+      "move_es": "Meteorobola"
+    }
+  ],
+  "3 Avalugg (Hisui)": [
+    {
+      "level": 107,
+      "move_es": "Plancha Corporal"
+    },
+    {
+      "level": 116,
+      "move_es": "Avalancha"
+    }
+  ],
+  "Noibat": [
+    {
+      "level": 106,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 114,
+      "move_es": "Dracoenergia"
+    },
+    {
+      "level": 120,
+      "move_es": "Infierno"
+    }
+  ],
+  "Noivern": [
+    {
+      "level": 106,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 114,
+      "move_es": "Dracoenergia"
+    },
+    {
+      "level": 120,
+      "move_es": "Infierno"
+    }
+  ],
+  "Xerneas": [
+    {
+      "level": 113,
+      "move_es": "Sol Matinal"
+    },
+    {
+      "level": 120,
+      "move_es": "Beso Drenaje"
+    }
+  ],
+  "Yveltal": [
+    {
+      "level": 113,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 120,
+      "move_es": "Furia Candente"
+    }
+  ],
+  "Zygarde": [
+    {
+      "level": 113,
+      "move_es": "Recogearena"
+    },
+    {
+      "level": 120,
+      "move_es": "Fragor Escamas"
+    }
+  ],
+  "Diancie": [
+    {
+      "level": 104,
+      "move_es": "Plancha Corporal"
+    },
+    {
+      "level": 124,
+      "move_es": "Puas"
+    }
+  ],
+  "Hoopa": [
+    {
+      "level": 104,
+      "move_es": "Pulso Noche"
+    },
+    {
+      "level": 124,
+      "move_es": "Recuperación"
+    }
+  ],
+  "Volcanion": [
+    {
+      "level": 104,
+      "move_es": "Pulso Primigenio"
+    },
+    {
+      "level": 124,
+      "move_es": "Estallido"
+    }
+  ],
+  "1 Rowlet": [
+    {
+      "level": 110,
+      "move_es": "Tijera X"
+    }
+  ],
+  "Dartrix": [
+    {
+      "level": 110,
+      "move_es": "Tijera X"
+    }
+  ],
+  "2 Decidueye": [
+    {
+      "level": 110,
+      "move_es": "Tijera X"
+    },
+    {
+      "level": 120,
+      "move_es": "Robasombra"
+    }
+  ],
+  "3 Decidueye (Hisui):": [
+    {
+      "level": 110,
+      "move_es": "Tijera X"
+    },
+    {
+      "level": 120,
+      "move_es": "Espadasanta"
+    }
+  ],
+  "Litten": [
+    {
+      "level": 110,
+      "move_es": "Desarme"
+    },
+    {
+      "level": 120,
+      "move_es": "Patada Ignea"
+    }
+  ],
+  "Torracat": [
+    {
+      "level": 110,
+      "move_es": "Desarme"
+    },
+    {
+      "level": 120,
+      "move_es": "Patada Ignea"
+    }
+  ],
+  "Incineroar": [
+    {
+      "level": 110,
+      "move_es": "Desarme"
+    },
+    {
+      "level": 120,
+      "move_es": "Patada Ignea"
+    }
+  ],
+  "Popplio": [
+    {
+      "level": 110,
+      "move_es": "Beso drenaje"
+    },
+    {
+      "level": 120,
+      "move_es": "Estruendo"
+    }
+  ],
+  "Brionne": [
+    {
+      "level": 110,
+      "move_es": "Beso drenaje"
+    },
+    {
+      "level": 120,
+      "move_es": "Estruendo"
+    }
+  ],
+  "Primarina": [
+    {
+      "level": 110,
+      "move_es": "Beso drenaje"
+    },
+    {
+      "level": 120,
+      "move_es": "Estruendo"
+    }
+  ],
+  "Pikipek": [
+    {
+      "level": 105,
+      "move_es": "Plumerazo"
+    },
+    {
+      "level": 119,
+      "move_es": "Envíte Ígneo"
+    }
+  ],
+  "Trumbeak": [
+    {
+      "level": 105,
+      "move_es": "Plumerazo"
+    },
+    {
+      "level": 119,
+      "move_es": "Envíte Ígneo"
+    }
+  ],
+  "Toucannon": [
+    {
+      "level": 105,
+      "move_es": "Plumerazo"
+    },
+    {
+      "level": 119,
+      "move_es": "Envíte Ígneo"
+    }
+  ],
+  "Yungoos": [
+    {
+      "level": 110,
+      "move_es": "Psicocolmillo"
+    },
+    {
+      "level": 125,
+      "move_es": "Colmillo Veneno"
+    }
+  ],
+  "Gumshoos": [
+    {
+      "level": 110,
+      "move_es": "Psicocolmillo"
+    },
+    {
+      "level": 125,
+      "move_es": "Colmillo Veneno"
+    }
+  ],
+  "Grubbin": [
+    {
+      "level": 105,
+      "move_es": "Pikatormenta"
+    },
+    {
+      "level": 120,
+      "move_es": "A defender"
+    }
+  ],
+  "Charjabug": [
+    {
+      "level": 105,
+      "move_es": "Pikatormenta"
+    },
+    {
+      "level": 120,
+      "move_es": "A defender"
+    }
+  ],
+  "Vikavolt": [
+    {
+      "level": 105,
+      "move_es": "Pikatormenta"
+    },
+    {
+      "level": 120,
+      "move_es": "A defender"
+    }
+  ],
+  "Crabrawler": [
+    {
+      "level": 104,
+      "move_es": "Machada"
+    },
+    {
+      "level": 119,
+      "move_es": "Chuzos"
+    }
+  ],
+  "Crabominable": [
+    {
+      "level": 104,
+      "move_es": "Machada"
+    },
+    {
+      "level": 119,
+      "move_es": "Chuzos"
+    }
+  ],
+  "Oricorio": [
+    {
+      "level": 115,
+      "move_es": "Danza Aleteo"
+    },
+    {
+      "level": 125,
+      "move_es": "Danza Llama"
+    }
+  ],
+  "Cutiefly": [
+    {
+      "level": 109,
+      "move_es": "Fuerza lunar"
+    },
+    {
+      "level": 118,
+      "move_es": "Luz lunar"
+    }
+  ],
+  "Ribombee": [
+    {
+      "level": 109,
+      "move_es": "Fuerza lunar"
+    },
+    {
+      "level": 118,
+      "move_es": "Luz lunar"
+    }
+  ],
+  "Rockruff, Lycanroc": [
+    {
+      "level": 110,
+      "move_es": "Golpe bajo (lyc. nocturno)"
+    },
+    {
+      "level": 110,
+      "move_es": "Vel. extrema (lyc. diurno)"
+    },
+    {
+      "level": 110,
+      "move_es": "Enfado (lyc. crepuscular)"
+    }
+  ],
+  "Wishiwashi": [
+    {
+      "level": 110,
+      "move_es": "Hidrocañon"
+    },
+    {
+      "level": 125,
+      "move_es": "Hidroariete"
+    }
+  ],
+  "Mareanie": [
+    {
+      "level": 105,
+      "move_es": "Infortunio"
+    },
+    {
+      "level": 120,
+      "move_es": "Viraje"
+    }
+  ],
+  "Toxapex": [
+    {
+      "level": 105,
+      "move_es": "Infortunio"
+    },
+    {
+      "level": 120,
+      "move_es": "Viraje"
+    }
+  ],
+  "Mudbray": [
+    {
+      "level": 104,
+      "move_es": "Colmillo Fuego/Rayo/Hielo"
+    },
+    {
+      "level": 115,
+      "move_es": "Plancha Corporal"
+    }
+  ],
+  "Mudsdale": [
+    {
+      "level": 104,
+      "move_es": "Colmillo Fuego/Rayo/Hielo"
+    },
+    {
+      "level": 115,
+      "move_es": "Plancha Corporal"
+    }
+  ],
+  "Dewpider": [
+    {
+      "level": 119,
+      "move_es": "Escaramuza"
+    },
+    {
+      "level": 125,
+      "move_es": "Aqua Jet"
+    }
+  ],
+  "Araquanid": [
+    {
+      "level": 119,
+      "move_es": "Escaramuza"
+    },
+    {
+      "level": 125,
+      "move_es": "Aqua Jet"
+    }
+  ],
+  "Fomantis": [
+    {
+      "level": 115,
+      "move_es": "A Bocajarro"
+    },
+    {
+      "level": 120,
+      "move_es": "Lluevehojas"
+    }
+  ],
+  "Lurantis": [
+    {
+      "level": 115,
+      "move_es": "A Bocajarro"
+    },
+    {
+      "level": 120,
+      "move_es": "Lluevehojas"
+    }
+  ],
+  "Morelull": [
+    {
+      "level": 109,
+      "move_es": "Leafitobombas"
+    },
+    {
+      "level": 115,
+      "move_es": "Encanto"
+    }
+  ],
+  "Shiinotic": [
+    {
+      "level": 109,
+      "move_es": "Leafitobombas"
+    },
+    {
+      "level": 115,
+      "move_es": "Encanto"
+    }
+  ],
+  "Salandit": [
+    {
+      "level": 112,
+      "move_es": "Onda Tóxica"
+    },
+    {
+      "level": 120,
+      "move_es": "Infierno"
+    }
+  ],
+  "Salazzle": [
+    {
+      "level": 112,
+      "move_es": "Onda Tóxica"
+    },
+    {
+      "level": 120,
+      "move_es": "Infierno"
+    }
+  ],
+  "Stufful": [
+    {
+      "level": 110,
+      "move_es": "Puño Mareo"
+    },
+    {
+      "level": 125,
+      "move_es": "A bocajarro"
+    }
+  ],
+  "Bewear": [
+    {
+      "level": 110,
+      "move_es": "Puño Mareo"
+    },
+    {
+      "level": 125,
+      "move_es": "A bocajarro"
+    }
+  ],
+  "Bounsweet": [
+    {
+      "level": 105,
+      "move_es": "Patada Ignea"
+    },
+    {
+      "level": 115,
+      "move_es": "Espora"
+    },
+    {
+      "level": 125,
+      "move_es": "Triple Axel"
+    }
+  ],
+  "Steenee": [
+    {
+      "level": 105,
+      "move_es": "Patada Ignea"
+    },
+    {
+      "level": 115,
+      "move_es": "Espora"
+    },
+    {
+      "level": 125,
+      "move_es": "Triple Axel"
+    }
+  ],
+  "Tsareena": [
+    {
+      "level": 105,
+      "move_es": "Patada Ignea"
+    },
+    {
+      "level": 115,
+      "move_es": "Espora"
+    },
+    {
+      "level": 125,
+      "move_es": "Triple Axel"
+    }
+  ],
+  "Comfey": [
+    {
+      "level": 110,
+      "move_es": "Arraigo"
+    },
+    {
+      "level": 119,
+      "move_es": "Beso Drenaje"
+    }
+  ],
+  "Oranguru": [
+    {
+      "level": 109,
+      "move_es": "Recuperación"
+    },
+    {
+      "level": 123,
+      "move_es": "Estruendo"
+    }
+  ],
+  "Passimian": [
+    {
+      "level": 109,
+      "move_es": "Balón Ígneo"
+    },
+    {
+      "level": 123,
+      "move_es": "Patada Salto Alta"
+    }
+  ],
+  "Wimpod": [
+    {
+      "level": 112,
+      "move_es": "Bunker"
+    },
+    {
+      "level": 119,
+      "move_es": "Plancha corporal"
+    }
+  ],
+  "Golisopod": [
+    {
+      "level": 112,
+      "move_es": "Bunker"
+    },
+    {
+      "level": 119,
+      "move_es": "Plancha corporal"
+    }
+  ],
+  "Sandygast": [
+    {
+      "level": 109,
+      "move_es": "Poltergeist"
+    },
+    {
+      "level": 117,
+      "move_es": "Joya de Luz"
+    }
+  ],
+  "Palossand": [
+    {
+      "level": 109,
+      "move_es": "Poltergeist"
+    },
+    {
+      "level": 117,
+      "move_es": "Joya de Luz"
+    }
+  ],
+  "Pyukumuku": [
+    {
+      "level": 106,
+      "move_es": "Última Palabra"
+    },
+    {
+      "level": 119,
+      "move_es": "Mismo destino"
+    }
+  ],
+  "Type: Null": [
+    {
+      "level": 109,
+      "move_es": "Danza espada"
+    },
+    {
+      "level": 120,
+      "move_es": "Velocidad Extrema"
+    }
+  ],
+  "Silvally": [
+    {
+      "level": 109,
+      "move_es": "Danza espada"
+    },
+    {
+      "level": 120,
+      "move_es": "Velocidad Extrema"
+    }
+  ],
+  "Minior": [
+    {
+      "level": 104,
+      "move_es": "Aire Afilado"
+    },
+    {
+      "level": 119,
+      "move_es": "Roca Veloz"
+    }
+  ],
+  "Komala": [
+    {
+      "level": 104,
+      "move_es": "Golpe Cuerpo"
+    },
+    {
+      "level": 112,
+      "move_es": "Doble-Filo"
+    },
+    {
+      "level": 117,
+      "move_es": "Tambor"
+    }
+  ],
+  "Turtonator": [
+    {
+      "level": 108,
+      "move_es": "Fuego Fatuo"
+    },
+    {
+      "level": 120,
+      "move_es": "Estallido"
+    }
+  ],
+  "Togedemaru": [
+    {
+      "level": 110,
+      "move_es": "Agilidad"
+    },
+    {
+      "level": 122,
+      "move_es": "Electropico"
+    }
+  ],
+  "Mimikyu": [
+    {
+      "level": 112,
+      "move_es": "Tambor"
+    },
+    {
+      "level": 120,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "Bruxish": [
+    {
+      "level": 105,
+      "move_es": "Branquibocado"
+    },
+    {
+      "level": 115,
+      "move_es": "Colmillo Hielo"
+    }
+  ],
+  "Drampa": [
+    {
+      "level": 108,
+      "move_es": "Fragor Escamas"
+    },
+    {
+      "level": 119,
+      "move_es": "Estruendo"
+    },
+    {
+      "level": 125,
+      "move_es": "Cometa Draco"
+    }
+  ],
+  "Dhelmise": [
+    {
+      "level": 114,
+      "move_es": "Mazazo"
+    },
+    {
+      "level": 125,
+      "move_es": "Robasombra"
+    }
+  ],
+  "Jangmo": [
+    {
+      "level": 112,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 124,
+      "move_es": "Sable Místico"
+    }
+  ],
+  "Hakamo": [
+    {
+      "level": 112,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 124,
+      "move_es": "Sable Místico"
+    }
+  ],
+  "Kommo": [
+    {
+      "level": 112,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 124,
+      "move_es": "Sable Místico"
+    }
+  ],
+  "Tapu Koko": [
+    {
+      "level": 110,
+      "move_es": "Electropico"
+    },
+    {
+      "level": 120,
+      "move_es": "Placaje Electrico"
+    }
+  ],
+  "Tapu Lele": [
+    {
+      "level": 110,
+      "move_es": "Onda Mental"
+    },
+    {
+      "level": 120,
+      "move_es": "Psicoataque"
+    }
+  ],
+  "Tapu Bulu": [
+    {
+      "level": 110,
+      "move_es": "Fitoimpulso"
+    },
+    {
+      "level": 120,
+      "move_es": "Leafitobombas"
+    }
+  ],
+  "Tapu Fini": [
+    {
+      "level": 110,
+      "move_es": "Vapodrenaje"
+    },
+    {
+      "level": 120,
+      "move_es": "Luz Lunar"
+    }
+  ],
+  "1 Cosmog": [
+    {
+      "level": 111,
+      "move_es": "Poder Reserva"
+    }
+  ],
+  "Cosmoem": [
+    {
+      "level": 111,
+      "move_es": "Poder Reserva"
+    }
+  ],
+  "2 Solgaleo": [
+    {
+      "level": 111,
+      "move_es": "Poder Reserva"
+    },
+    {
+      "level": 120,
+      "move_es": "Psicocolmillo"
+    }
+  ],
+  "3 Lunala": [
+    {
+      "level": 111,
+      "move_es": "Poder Reserva"
+    },
+    {
+      "level": 120,
+      "move_es": "Onda Mental"
+    }
+  ],
+  "Nihilego": [
+    {
+      "level": 105,
+      "move_es": "Bunker"
+    },
+    {
+      "level": 115,
+      "move_es": "Gigadrenado"
+    }
+  ],
+  "Buzzwole": [
+    {
+      "level": 109,
+      "move_es": "Tajo Cruzado"
+    }
+  ],
+  "Pheromosa": [
+    {
+      "level": 109,
+      "move_es": "Tajo Cruzado"
+    }
+  ],
+  "Xurkitree": [
+    {
+      "level": 117,
+      "move_es": "Sofoco"
+    }
+  ],
+  "Celesteela": [
+    {
+      "level": 106,
+      "move_es": "Sofoco"
+    },
+    {
+      "level": 119,
+      "move_es": "Recuperación"
+    }
+  ],
+  "Kartana": [
+    {
+      "level": 113,
+      "move_es": "Tajo Supremo"
+    }
+  ],
+  "Guzzlord": [
+    {
+      "level": 113,
+      "move_es": "Danza Dragón"
+    },
+    {
+      "level": 119,
+      "move_es": "Dracoenergia"
+    }
+  ],
+  "Necrozma": [
+    {
+      "level": 120,
+      "move_es": "Psicoataque"
+    }
+  ],
+  "Magearna": [
+    {
+      "level": 111,
+      "move_es": "Recuperación"
+    }
+  ],
+  "Marshadow": [
+    {
+      "level": 115,
+      "move_es": "Ultrapuño"
+    }
+  ],
+  "Poipole": [
+    {
+      "level": 113,
+      "move_es": "Tierra viva"
+    }
+  ],
+  "Naganadel": [
+    {
+      "level": 113,
+      "move_es": "Tierra viva"
+    }
+  ],
+  "Stakataka": [
+    {
+      "level": 107,
+      "move_es": "Plancha Corporal"
+    },
+    {
+      "level": 123,
+      "move_es": "Explosión"
+    }
+  ],
+  "Blacephalon": [
+    {
+      "level": 113,
+      "move_es": "Rayo Umbrio"
+    }
+  ],
+  "Zeraora": [
+    {
+      "level": 124,
+      "move_es": "Puño Hielo"
+    }
+  ],
+  "Meltan": [
+    {
+      "level": 125,
+      "move_es": "Puño Meteoro"
+    }
+  ],
+  "Melmetal": [
+    {
+      "level": 125,
+      "move_es": "Puño Meteoro"
+    }
+  ],
+  "Grookey": [
+    {
+      "level": 103,
+      "move_es": "Golpe Bajo"
+    },
+    {
+      "level": 108,
+      "move_es": "Leafitobombas"
+    },
+    {
+      "level": 119,
+      "move_es": "Martillo Hielo"
+    }
+  ],
+  "Thwackey": [
+    {
+      "level": 103,
+      "move_es": "Golpe Bajo"
+    },
+    {
+      "level": 108,
+      "move_es": "Leafitobombas"
+    },
+    {
+      "level": 119,
+      "move_es": "Martillo Hielo"
+    }
+  ],
+  "Rillaboom": [
+    {
+      "level": 103,
+      "move_es": "Golpe Bajo"
+    },
+    {
+      "level": 108,
+      "move_es": "Leafitobombas"
+    },
+    {
+      "level": 119,
+      "move_es": "Martillo Hielo"
+    }
+  ],
+  "Scorbunny": [
+    {
+      "level": 103,
+      "move_es": "Patada Tropical"
+    },
+    {
+      "level": 108,
+      "move_es": "Fuerza Equina"
+    },
+    {
+      "level": 119,
+      "move_es": "Triple Axel"
+    }
+  ],
+  "Raboot": [
+    {
+      "level": 103,
+      "move_es": "Patada Tropical"
+    },
+    {
+      "level": 108,
+      "move_es": "Fuerza Equina"
+    },
+    {
+      "level": 119,
+      "move_es": "Triple Axel"
+    }
+  ],
+  "Cinderace": [
+    {
+      "level": 103,
+      "move_es": "Patada Tropical"
+    },
+    {
+      "level": 108,
+      "move_es": "Fuerza Equina"
+    },
+    {
+      "level": 119,
+      "move_es": "Triple Axel"
+    }
+  ],
+  "Sobble": [
+    {
+      "level": 103,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 108,
+      "move_es": "Vapodrenaje"
+    },
+    {
+      "level": 119,
+      "move_es": "Puas"
+    }
+  ],
+  "Drizzile": [
+    {
+      "level": 103,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 108,
+      "move_es": "Vapodrenaje"
+    },
+    {
+      "level": 119,
+      "move_es": "Puas"
+    }
+  ],
+  "Inteleon": [
+    {
+      "level": 103,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 108,
+      "move_es": "Vapodrenaje"
+    },
+    {
+      "level": 119,
+      "move_es": "Puas"
+    }
+  ],
+  "Skwovet": [
+    {
+      "level": 117,
+      "move_es": "Reciclaje"
+    },
+    {
+      "level": 124,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "Greedent": [
+    {
+      "level": 117,
+      "move_es": "Reciclaje"
+    },
+    {
+      "level": 124,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "Rookidee": [
+    {
+      "level": 112,
+      "move_es": "Pico Cañon"
+    }
+  ],
+  "Corvisquire": [
+    {
+      "level": 112,
+      "move_es": "Pico Cañon"
+    }
+  ],
+  "Corviknight": [
+    {
+      "level": 112,
+      "move_es": "Pico Cañon"
+    }
+  ],
+  "Blipbug": [
+    {
+      "level": 101,
+      "move_es": "Auxilio"
+    },
+    {
+      "level": 121,
+      "move_es": "Psicoataque"
+    }
+  ],
+  "Dottler": [
+    {
+      "level": 101,
+      "move_es": "Auxilio"
+    },
+    {
+      "level": 121,
+      "move_es": "Psicoataque"
+    }
+  ],
+  "Orbeetle": [
+    {
+      "level": 101,
+      "move_es": "Auxilio"
+    },
+    {
+      "level": 121,
+      "move_es": "Psicoataque"
+    }
+  ],
+  "Nickit": [
+    {
+      "level": 103,
+      "move_es": "Onda Ignea"
+    },
+    {
+      "level": 111,
+      "move_es": "Energibola"
+    },
+    {
+      "level": 123,
+      "move_es": "Disparo Certero"
+    }
+  ],
+  "Thievul": [
+    {
+      "level": 103,
+      "move_es": "Onda Ignea"
+    },
+    {
+      "level": 111,
+      "move_es": "Energibola"
+    },
+    {
+      "level": 123,
+      "move_es": "Disparo Certero"
+    }
+  ],
+  "Gossifleur": [
+    {
+      "level": 113,
+      "move_es": "Tierra Viva"
+    },
+    {
+      "level": 124,
+      "move_es": "Fulgor Semilla"
+    }
+  ],
+  "Eldegoss": [
+    {
+      "level": 113,
+      "move_es": "Tierra Viva"
+    },
+    {
+      "level": 124,
+      "move_es": "Fulgor Semilla"
+    }
+  ],
+  "Wooloo": [
+    {
+      "level": 105,
+      "move_es": "Asta Drenaje"
+    },
+    {
+      "level": 112,
+      "move_es": "Envite Igneo"
+    },
+    {
+      "level": 117,
+      "move_es": "Fuerza Equina"
+    },
+    {
+      "level": 123,
+      "move_es": "A Bocajarro"
+    }
+  ],
+  "Dubwool": [
+    {
+      "level": 105,
+      "move_es": "Asta Drenaje"
+    },
+    {
+      "level": 112,
+      "move_es": "Envite Igneo"
+    },
+    {
+      "level": 117,
+      "move_es": "Fuerza Equina"
+    },
+    {
+      "level": 123,
+      "move_es": "A Bocajarro"
+    }
+  ],
+  "Chewtle": [
+    {
+      "level": 107,
+      "move_es": "Branquibocado"
+    },
+    {
+      "level": 113,
+      "move_es": "Roca Veloz"
+    }
+  ],
+  "Drednaw": [
+    {
+      "level": 107,
+      "move_es": "Branquibocado"
+    },
+    {
+      "level": 113,
+      "move_es": "Roca Veloz"
+    }
+  ],
+  "Yamper": [
+    {
+      "level": 104,
+      "move_es": "Presa Maxilar"
+    },
+    {
+      "level": 118,
+      "move_es": "Colmillo Hielo"
+    },
+    {
+      "level": 125,
+      "move_es": "Electrojaula"
+    }
+  ],
+  "Boltund": [
+    {
+      "level": 104,
+      "move_es": "Presa Maxilar"
+    },
+    {
+      "level": 118,
+      "move_es": "Colmillo Hielo"
+    },
+    {
+      "level": 125,
+      "move_es": "Electrojaula"
+    }
+  ],
+  "Rolycoly": [
+    {
+      "level": 115,
+      "move_es": "Flambestida"
+    }
+  ],
+  "Carkol": [
+    {
+      "level": 115,
+      "move_es": "Flambestida"
+    }
+  ],
+  "Coalossal": [
+    {
+      "level": 115,
+      "move_es": "Flambestida"
+    }
+  ],
+  "Applin": [
+    {
+      "level": 114,
+      "move_es": "Maquinación"
+    }
+  ],
+  "Flapple / Appletun": [
+    {
+      "level": 114,
+      "move_es": "Maquinación"
+    }
+  ],
+  "Silicobra": [
+    {
+      "level": 108,
+      "move_es": "Tóxico"
+    },
+    {
+      "level": 122,
+      "move_es": "Giro Rápido"
+    }
+  ],
+  "Sandaconda": [
+    {
+      "level": 108,
+      "move_es": "Tóxico"
+    },
+    {
+      "level": 122,
+      "move_es": "Giro Rápido"
+    }
+  ],
+  "Arrokuda": [
+    {
+      "level": 125,
+      "move_es": "Branquibocado"
+    }
+  ],
+  "Barraskewda": [
+    {
+      "level": 125,
+      "move_es": "Branquibocado"
+    }
+  ],
+  "Toxel": [
+    {
+      "level": 103,
+      "move_es": "Hierba Lazo"
+    },
+    {
+      "level": 112,
+      "move_es": "Sofoco"
+    },
+    {
+      "level": 124,
+      "move_es": "Última Palabra"
+    }
+  ],
+  "Toxtricity": [
+    {
+      "level": 103,
+      "move_es": "Hierba Lazo"
+    },
+    {
+      "level": 112,
+      "move_es": "Sofoco"
+    },
+    {
+      "level": 124,
+      "move_es": "Última Palabra"
+    }
+  ],
+  "Sizzlipede": [
+    {
+      "level": 112,
+      "move_es": "Giro Rápido"
+    },
+    {
+      "level": 121,
+      "move_es": "Flambestida"
+    }
+  ],
+  "Centiskorch": [
+    {
+      "level": 112,
+      "move_es": "Giro Rápido"
+    },
+    {
+      "level": 121,
+      "move_es": "Flambestida"
+    }
+  ],
+  "Clobbopus": [
+    {
+      "level": 110,
+      "move_es": "Ultrapuño"
+    },
+    {
+      "level": 115,
+      "move_es": "Aqua Jet"
+    },
+    {
+      "level": 120,
+      "move_es": "Llave Corsé"
+    }
+  ],
+  "Grapploct": [
+    {
+      "level": 110,
+      "move_es": "Ultrapuño"
+    },
+    {
+      "level": 115,
+      "move_es": "Aqua Jet"
+    },
+    {
+      "level": 120,
+      "move_es": "Llave Corsé"
+    }
+  ],
+  "Sinistea": [
+    {
+      "level": 102,
+      "move_es": "Esfera Aural"
+    },
+    {
+      "level": 123,
+      "move_es": "Escaldar"
+    }
+  ],
+  "Polteageist": [
+    {
+      "level": 102,
+      "move_es": "Esfera Aural"
+    },
+    {
+      "level": 123,
+      "move_es": "Escaldar"
+    }
+  ],
+  "Hatenna": [
+    {
+      "level": 112,
+      "move_es": "Recuperación"
+    },
+    {
+      "level": 125,
+      "move_es": "Psicoataque"
+    }
+  ],
+  "Hattrem": [
+    {
+      "level": 112,
+      "move_es": "Recuperación"
+    },
+    {
+      "level": 125,
+      "move_es": "Psicoataque"
+    }
+  ],
+  "Hatterene": [
+    {
+      "level": 112,
+      "move_es": "Recuperación"
+    },
+    {
+      "level": 125,
+      "move_es": "Psicoataque"
+    }
+  ],
+  "Impidimp": [
+    {
+      "level": 101,
+      "move_es": "Chulería"
+    },
+    {
+      "level": 113,
+      "move_es": "A Bocajarro"
+    },
+    {
+      "level": 124,
+      "move_es": "Mismodestino"
+    }
+  ],
+  "Morgrem": [
+    {
+      "level": 101,
+      "move_es": "Chulería"
+    },
+    {
+      "level": 113,
+      "move_es": "A Bocajarro"
+    },
+    {
+      "level": 124,
+      "move_es": "Mismodestino"
+    }
+  ],
+  "Grimmsnarl": [
+    {
+      "level": 101,
+      "move_es": "Chulería"
+    },
+    {
+      "level": 113,
+      "move_es": "A Bocajarro"
+    },
+    {
+      "level": 124,
+      "move_es": "Mismodestino"
+    }
+  ],
+  "Milcery": [
+    {
+      "level": 113,
+      "move_es": "Esfera Aural"
+    },
+    {
+      "level": 124,
+      "move_es": "Sofoco"
+    }
+  ],
+  "Alcremie": [
+    {
+      "level": 113,
+      "move_es": "Esfera Aural"
+    },
+    {
+      "level": 124,
+      "move_es": "Sofoco"
+    }
+  ],
+  "Cufant": [
+    {
+      "level": 103,
+      "move_es": "Pulimento"
+    },
+    {
+      "level": 114,
+      "move_es": "Envite Igneo"
+    }
+  ],
+  "Copperajah": [
+    {
+      "level": 103,
+      "move_es": "Pulimento"
+    },
+    {
+      "level": 114,
+      "move_es": "Envite Igneo"
+    }
+  ],
+  "Dreepy": [
+    {
+      "level": 113,
+      "move_es": "Poltergeist"
+    },
+    {
+      "level": 121,
+      "move_es": "Ascenso Draco"
+    }
+  ],
+  "Drakloak": [
+    {
+      "level": 113,
+      "move_es": "Poltergeist"
+    },
+    {
+      "level": 121,
+      "move_es": "Ascenso Draco"
+    }
+  ],
+  "Dragapult": [
+    {
+      "level": 113,
+      "move_es": "Poltergeist"
+    },
+    {
+      "level": 121,
+      "move_es": "Ascenso Draco"
+    }
+  ],
+  "Dracozolt": [
+    {
+      "level": 111,
+      "move_es": "Colmillo Hielo"
+    }
+  ],
+  "Arctozolt": [
+    {
+      "level": 111,
+      "move_es": "Terremoto"
+    }
+  ],
+  "Dracovish": [
+    {
+      "level": 111,
+      "move_es": "Colmillo Fuego"
+    }
+  ],
+  "Arctovish": [
+    {
+      "level": 111,
+      "move_es": "Rompecoraza"
+    }
+  ],
+  "Cramorant": [
+    {
+      "level": 113,
+      "move_es": "Poltergeist"
+    },
+    {
+      "level": 121,
+      "move_es": "Ascenso Draco"
+    }
+  ],
+  "Falinks": [
+    {
+      "level": 113,
+      "move_es": "Poltergeist"
+    },
+    {
+      "level": 121,
+      "move_es": "Ascenso Draco"
+    }
+  ],
+  "Pincurchin": [
+    {
+      "level": 103,
+      "move_es": "Hierba Lazo"
+    },
+    {
+      "level": 111,
+      "move_es": "Hidrobomba"
+    },
+    {
+      "level": 125,
+      "move_es": "Onda Certera"
+    }
+  ],
+  "Stonjourner": [
+    {
+      "level": 102,
+      "move_es": "Fuerza Bruta"
+    },
+    {
+      "level": 108,
+      "move_es": "Refuerzo"
+    },
+    {
+      "level": 117,
+      "move_es": "Puas"
+    },
+    {
+      "level": 124,
+      "move_es": "Mazazo"
+    }
+  ],
+  "Eiscue": [
+    {
+      "level": 104,
+      "move_es": "Aqua Jet"
+    },
+    {
+      "level": 115,
+      "move_es": "Canto Helado"
+    },
+    {
+      "level": 125,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "Indeedee": [
+    {
+      "level": 113,
+      "move_es": "Esfera Aural"
+    }
+  ],
+  "Morpeko": [
+    {
+      "level": 104,
+      "move_es": "Danza Espada"
+    },
+    {
+      "level": 119,
+      "move_es": "Patada Baja"
+    }
+  ],
+  "Duraludon**": [
+    {
+      "level": 102,
+      "move_es": "Onda Ígnea"
+    },
+    {
+      "level": 112,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 121,
+      "move_es": "Recuperación"
+    },
+    {
+      "level": 125,
+      "move_es": "Esfera Aural"
+    }
+  ],
+  "**Archaludon": [
+    {
+      "level": 102,
+      "move_es": "Onda Ígnea"
+    },
+    {
+      "level": 112,
+      "move_es": "Maquinación"
+    },
+    {
+      "level": 121,
+      "move_es": "Recuperación"
+    },
+    {
+      "level": 125,
+      "move_es": "Esfera Aural"
+    }
+  ],
+  "Zacian": [
+    {
+      "level": 120,
+      "move_es": "Hoja Aguda {Referencia a Quagsire ;) }"
+    }
+  ],
+  "Zamazenta": [
+    {
+      "level": 120,
+      "move_es": "Plancha Corporal"
+    }
+  ],
+  "Eternatus": [
+    {
+      "level": 125,
+      "move_es": "Maquinación"
+    }
+  ],
+  "Kubfu": [
+    {
+      "level": 115,
+      "move_es": "Danza Espada"
+    }
+  ],
+  "Urshifu": [
+    {
+      "level": 115,
+      "move_es": "Danza Espada"
+    }
+  ],
+  "Zarude": [
+    {
+      "level": 107,
+      "move_es": "Látigo Igneo"
+    },
+    {
+      "level": 117,
+      "move_es": "Golpe Bajo"
+    }
+  ],
+  "Regieleki": [
+    {
+      "level": 110,
+      "move_es": "Rafaga"
+    },
+    {
+      "level": 120,
+      "move_es": "Sofoco"
+    }
+  ],
+  "Regidrago": [
+    {
+      "level": 110,
+      "move_es": "CuerpoPesado"
+    },
+    {
+      "level": 120,
+      "move_es": "Sofoco"
+    }
+  ],
+  "Glastrier": [
+    {
+      "level": 114,
+      "move_es": "Agilidad"
+    },
+    {
+      "level": 125,
+      "move_es": "Rayo Gélido"
+    }
+  ],
+  "Spectrier": [
+    {
+      "level": 114,
+      "move_es": "Esfera Aural"
+    },
+    {
+      "level": 125,
+      "move_es": "Rayo Umbrio"
+    }
+  ],
+  "Calyrex": [
+    {
+      "level": 111,
+      "move_es": "Fulgor Semilla"
+    }
+  ]
+}

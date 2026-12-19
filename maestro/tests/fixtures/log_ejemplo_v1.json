@@ -1,0 +1,136 @@
+{
+ "spec": {
+  "battle_id": "f",
+  "difficulty": "normal",
+  "seed": 16,
+  "user_team": [
+   {
+    "species": "Blastoise",
+    "level": 100,
+    "ability": "Torrente",
+    "nature": "Osada",
+    "moves": [
+     "Hidropulso",
+     "Rayo hielo",
+     "Surf",
+     "Cabezazo"
+    ],
+    "evs": {
+     "hp": 252,
+     "spa": 252
+    },
+    "ivs": {}
+   },
+   {
+    "species": "Garchomp",
+    "level": 100,
+    "ability": "Piel Tosca",
+    "nature": "Firme",
+    "moves": [
+     "Terremoto",
+     "Garra dragón",
+     "Guillotina",
+     "Roca afilada"
+    ],
+    "evs": {
+     "atk": 252,
+     "spe": 252
+    },
+    "ivs": {}
+   }
+  ],
+  "enemy_team": [
+   {
+    "species": "Garchomp",
+    "level": 100,
+    "ability": "Piel Tosca",
+    "nature": "Firme",
+    "moves": [
+     "Terremoto",
+     "Garra dragón",
+     "Guillotina",
+     "Roca afilada"
+    ],
+    "evs": {
+     "atk": 252,
+     "spe": 252
+    },
+    "ivs": {}
+   },
+   {
+    "species": "Blastoise",
+    "level": 100,
+    "ability": "Torrente",
+    "nature": "Osada",
+    "moves": [
+     "Hidropulso",
+     "Rayo hielo",
+     "Surf",
+     "Cabezazo"
+    ],
+    "evs": {
+     "hp": 252,
+     "spa": 252
+    },
+    "ivs": {}
+   }
+  ]
+ },
+ "actions": [
+  {
+   "turn": 1,
+   "user": {
+    "kind": "move",
+    "name": "Surf"
+   },
+   "enemy": {
+    "kind": "move",
+    "name": "Guillotina"
+   }
+  },
+  {
+   "turn": 2,
+   "user": {
+    "kind": "move",
+    "name": "Cabezazo"
+   },
+   "enemy": {
+    "kind": "move",
+    "name": "Guillotina"
+   }
+  },
+  {
+   "turn": 3,
+   "user": {
+    "kind": "move",
+    "name": "Cabezazo"
+   },
+   "enemy": {
+    "kind": "move",
+    "name": "Guillotina"
+   }
+  },
+  {
+   "turn": 4,
+   "user": {
+    "kind": "switch",
+    "index": 1
+   },
+   "enemy": {
+    "kind": "move",
+    "name": "Guillotina"
+   }
+  },
+  {
+   "turn": 5,
+   "user": {
+    "kind": "move",
+    "name": "Roca Afilada"
+   },
+   "enemy": {
+    "kind": "move",
+    "name": "Garra Dragón"
+   }
+  }
+ ]
+}

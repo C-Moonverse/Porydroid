@@ -1,0 +1,5223 @@
+{
+  "schema_version": "1.0",
+  "game": "TRE",
+  "season": 1,
+  "region": "Kanto",
+  "difficulty_filter": [
+    "hard"
+  ],
+  "notes": [
+    "Solo se incluyen equipos identificados explícitamente bajo el encabezado DIFÍCIL.",
+    "Los datos de Pokémon se conservan tal como aparecen en los archivos fuente.",
+    "Los EVs se conservan como texto para respetar abreviaturas y distribuciones especiales."
+  ],
+  "battles": [
+    {
+      "id": "kanto-s1-main-001",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "ISLA INTA",
+      "trainer": "CONSUL",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Meowth",
+          "level": 11,
+          "item": "No item",
+          "nature": "Seria",
+          "ability": "Recogida",
+          "moves": [
+            "Sorpresa",
+            "arañazo",
+            "pistola agua"
+          ],
+          "ivs": "4/31",
+          "evs": "16 por cada stat"
+        },
+        {
+          "name": "Wooper",
+          "level": 11,
+          "item": "No item",
+          "nature": "Seria",
+          "ability": "Humedad",
+          "moves": [
+            "Pistola agua",
+            "bostezo",
+            "bofetón lodo",
+            "tumba rocas"
+          ],
+          "ivs": "4/31",
+          "evs": "16 por cada stat"
+        },
+        {
+          "name": "Hoppip",
+          "level": 11,
+          "item": "No item",
+          "nature": "Seria",
+          "ability": "Clorofila",
+          "moves": [
+            "Absorber",
+            "síntesis",
+            "destello"
+          ],
+          "ivs": "4/31",
+          "evs": "16 por cada stat"
+        },
+        {
+          "name": "Mareep",
+          "level": 11,
+          "item": "Baya Zidra",
+          "nature": "Modesta",
+          "ability": "Peluche",
+          "moves": [
+            "Impactrueno",
+            "onda trueno",
+            "golpe cabeza",
+            "abrecaminos"
+          ],
+          "ivs": "16/31",
+          "evs": "16 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-002",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "VÍA SUBTERRÁNEA - CIUDAD CARMÍN",
+      "trainer": "RIVAL ANDRA (2do encuentro)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Tentacool",
+          "level": 14,
+          "item": "B.Aranja",
+          "nature": "Seria",
+          "ability": "Lodo Líquido",
+          "moves": [
+            "Pistola agua",
+            "supersónico",
+            "repetición",
+            "ácido"
+          ],
+          "ivs": "5/31",
+          "evs": "20 por cada stat"
+        },
+        {
+          "name": "Teddiursa",
+          "level": 13,
+          "item": "B.Aranja",
+          "nature": "Seria",
+          "ability": "Recogida",
+          "moves": [
+            "Derribo",
+            "garra metal",
+            "ojitos tiernos"
+          ],
+          "ivs": "5/31",
+          "evs": "20 por cada stat"
+        },
+        {
+          "name": "Zubat Inicial",
+          "level": 15,
+          "item": "B.Zidra",
+          "nature": "Firme",
+          "ability": "Foco Interno",
+          "moves": [
+            "Absorber",
+            "mordisco",
+            "ataque ala",
+            "at.rápido"
+          ],
+          "ivs": "5/31",
+          "evs": "20 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-003",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "MT.MOON - MISION FÓSILES",
+      "trainer": "ALTO RANGO FRANK (1er encuentro)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Rattata",
+          "level": 15,
+          "item": "Banda Focus",
+          "nature": "Seria",
+          "ability": "Entusiasmo",
+          "moves": [
+            "Placaje",
+            "persecución",
+            "at.rápido",
+            "mordisco"
+          ],
+          "ivs": "6/31",
+          "evs": "24 por cada stat"
+        },
+        {
+          "name": "Ekans",
+          "level": 16,
+          "item": "B.Zidra",
+          "nature": "Seria",
+          "ability": "Intimidación",
+          "moves": [
+            "Colmillo veneno",
+            "golpe bajo",
+            "deslumbrar",
+            "mordisco"
+          ],
+          "ivs": "6/31",
+          "evs": "24 por cada stat"
+        },
+        {
+          "name": "Nidorino",
+          "level": 16,
+          "item": "B.Zidra",
+          "nature": "Seria",
+          "ability": "Punto Tóxico",
+          "moves": [
+            "Colmillo veneno",
+            "derribo",
+            "onda voltio",
+            "hidropulso"
+          ],
+          "ivs": "6/31",
+          "evs": "24 por cada stat"
+        },
+        {
+          "name": "Raticate",
+          "level": 17,
+          "item": "B.Ziuela",
+          "nature": "Alegre",
+          "ability": "Agallas",
+          "moves": [
+            "Hiper colmillo",
+            "mordisco",
+            "at.rápido",
+            "golpe roca"
+          ],
+          "ivs": "17/31",
+          "evs": "24 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-004",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "CASA DE BILL - MISIÓN PATENTE TELETRANSPORTE",
+      "trainer": "COLECCIONISTA BILL (1er encuentro)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Kabuto",
+          "level": 17,
+          "item": "Baya Tamar",
+          "nature": "Seria",
+          "ability": "Arm.Frágil",
+          "moves": [
+            "Desarme",
+            "gigadrenado",
+            "tumba rocas",
+            "acua jet"
+          ],
+          "ivs": "8/31",
+          "evs": "28 por cada stat"
+        },
+        {
+          "name": "Eevee",
+          "level": 17,
+          "item": "B.Ziuela",
+          "nature": "Seria",
+          "ability": "Adaptable",
+          "moves": [
+            "Placaje",
+            "ataque rápido",
+            "mordisco",
+            "bostezo"
+          ],
+          "ivs": "8/31",
+          "evs": "28 por cada stat"
+        },
+        {
+          "name": "Clefairy",
+          "level": 18,
+          "item": "B.Zidra",
+          "nature": "Seria",
+          "ability": "Muro mágico",
+          "moves": [
+            "Reflejo",
+            "luz lunar",
+            "golpe cabeza",
+            "voz cautivadora"
+          ],
+          "ivs": "8/31",
+          "evs": "28 por cada stat"
+        },
+        {
+          "name": "Dratini",
+          "level": 18,
+          "item": "Colmillodragón",
+          "nature": "Seria",
+          "ability": "Multiescamas",
+          "moves": [
+            "Hidropulso",
+            "onda trueno",
+            "furia dragón",
+            "onda voltio"
+          ],
+          "ivs": "8/31",
+          "evs": "28 por cada stat"
+        },
+        {
+          "name": "Porygon",
+          "level": 19,
+          "item": "Mineral Evol",
+          "nature": "Modesta",
+          "ability": "Descarga",
+          "moves": [
+            "Psicorrayo",
+            "onda voltio",
+            "doble rayo",
+            "rapidez"
+          ],
+          "ivs": "18/31",
+          "evs": "28 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-005",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "SS.ANNE - MISIÓN FRASCO CAPITÁN BARCO",
+      "trainer": "AZUL (1er encuentro)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Pidgeotto",
+          "level": 19,
+          "item": "Cinta Fuerte",
+          "nature": "Seria",
+          "ability": "Garra Dura",
+          "moves": [
+            "Ida y vuelta",
+            "ataque ala",
+            "at.rápido",
+            "ala de acero"
+          ],
+          "ivs": "8/31",
+          "evs": "28 por cada stat"
+        },
+        {
+          "name": "Raticate",
+          "level": 16,
+          "item": "P.Seda",
+          "nature": "Seria",
+          "ability": "Agallas",
+          "moves": [
+            "Hypercolmillo",
+            "garra metal",
+            "persecución",
+            "at.rápido"
+          ],
+          "ivs": "8/31",
+          "evs": "28 por cada stat"
+        },
+        {
+          "name": "Growlithe",
+          "level": 17,
+          "item": "Baya Pasio",
+          "nature": "Seria",
+          "ability": "Intimidación",
+          "moves": [
+            "Rueda fuego",
+            "mordisco",
+            "doble patada",
+            "giro fuego"
+          ],
+          "ivs": "8/31",
+          "evs": "28 por cada stat"
+        },
+        {
+          "name": "Kadabra",
+          "level": 18,
+          "item": "Cuch.Torcida",
+          "nature": "Seria",
+          "ability": "Sincronización",
+          "moves": [
+            "Reflejo",
+            "psicorrayo",
+            "kinético",
+            "recuperación"
+          ],
+          "ivs": "8/31",
+          "evs": "28 por cada stat"
+        },
+        {
+          "name": "Eeve Starter",
+          "level": 19,
+          "item": "B.Ziuela",
+          "nature": "Seria",
+          "ability": "Adaptable",
+          "moves": [
+            "Deseo",
+            "mordisco",
+            "ataque rápido",
+            "bostezo"
+          ],
+          "ivs": "8/31",
+          "evs": "28 por cada stat"
+        },
+        {
+          "name": "Wartortle",
+          "level": 20,
+          "item": "B.Zidra",
+          "nature": "Osada",
+          "ability": "Torrente",
+          "moves": [
+            "Hidropulso",
+            "mordisco",
+            "puño hielo",
+            "cabezazo"
+          ],
+          "ivs": "20/31",
+          "evs": "28 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-006",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "SS.ANNE - MISIÓN FRASCO CAPITÁN BARCO",
+      "trainer": "CAPITÁN EDWARD (1er encuentro)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Pupitar",
+          "level": 21,
+          "item": "Roca Suave",
+          "nature": "Seria",
+          "ability": "Chorro Arena",
+          "moves": [
+            "Magnitud",
+            "avalancha",
+            "trampa rocas",
+            "mordisco"
+          ],
+          "ivs": "9/31",
+          "evs": "32 por cada stat"
+        },
+        {
+          "name": "Seadra",
+          "level": 20,
+          "item": "B.Ziuela",
+          "nature": "Seria",
+          "ability": "Punto Tóxico",
+          "moves": [
+            "Dragoaliento",
+            "rayo aurora",
+            "hidropulso",
+            "niebla clara"
+          ],
+          "ivs": "9/31",
+          "evs": "32 por cada stat"
+        },
+        {
+          "name": "Vibrava",
+          "level": 20,
+          "item": "Banda Focus",
+          "nature": "Seria",
+          "ability": "Levitación",
+          "moves": [
+            "Triturar",
+            "picadura",
+            "terratemblor",
+            "tumba rocas"
+          ],
+          "ivs": "9/31",
+          "evs": "32 por cada stat"
+        },
+        {
+          "name": "Shelgon",
+          "level": 21,
+          "item": "Restos",
+          "nature": "Seria",
+          "ability": "Funda",
+          "moves": [
+            "Furia dragón",
+            "protección",
+            "tóxico",
+            "colmillo ígneo"
+          ],
+          "ivs": "9/31",
+          "evs": "32 por cada stat"
+        },
+        {
+          "name": "Crawdaunt",
+          "level": 22,
+          "item": "B.Zidra",
+          "nature": "Osada",
+          "ability": "Corte Fuerte",
+          "moves": [
+            "Corte",
+            "desarme",
+            "aqua yet",
+            "poder pasado"
+          ],
+          "ivs": "21/31",
+          "evs": "32 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-007",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "RUTA 10",
+      "trainer": "ANDRA (3er encuentro)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Tentacruel",
+          "level": 25,
+          "item": "Lodo Negro",
+          "nature": "Seria",
+          "ability": "Lodo Líquido",
+          "moves": [
+            "Hidropulso",
+            "acua aro",
+            "ácido",
+            "púas tóxicas"
+          ],
+          "ivs": "9/31",
+          "evs": "32 por cada stat"
+        },
+        {
+          "name": "Teddiursa",
+          "level": 24,
+          "item": "P.Seda",
+          "nature": "Seria",
+          "ability": "Recogida",
+          "moves": [
+            "Cuchillada",
+            "garra metal",
+            "vendetta",
+            "ojitos tiernos"
+          ],
+          "ivs": "9/31",
+          "evs": "32 por cada stat"
+        },
+        {
+          "name": "Electabuzz",
+          "level": 23,
+          "item": "Imán",
+          "nature": "Seria",
+          "ability": "El.Estática",
+          "moves": [
+            "Onda trueno",
+            "at.rápido",
+            "onda voltio",
+            "patada baja"
+          ],
+          "ivs": "9/31",
+          "evs": "32 por cada stat"
+        },
+        {
+          "name": "Golbat",
+          "level": 26,
+          "item": "B.Zidra",
+          "nature": "Firme",
+          "ability": "Foco Interno",
+          "moves": [
+            "Golpe aéreo",
+            "rayo confuso",
+            "megaagotar",
+            "colm.veneno"
+          ],
+          "ivs": "21/31",
+          "evs": "32 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-008",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "TÚNEL ROCA - MISIÓN KANGASKHAN PERDIDO",
+      "trainer": "CIENTÍFICO MIGUEL (2do encuentro)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Kabuto",
+          "level": 28,
+          "item": "Banda Focus",
+          "nature": "Seria",
+          "ability": "Arm.Frágil",
+          "moves": [
+            "Trampa rocas",
+            "avalancha",
+            "aqua jet",
+            "desarme"
+          ],
+          "ivs": "9/31",
+          "evs": "28 por cada stat"
+        },
+        {
+          "name": "Electrode",
+          "level": 30,
+          "item": "Refleluz",
+          "nature": "Seria",
+          "ability": "Detonación",
+          "moves": [
+            "Reflejo",
+            "mov.sísmico",
+            "onda voltio",
+            "pantalla luz"
+          ],
+          "ivs": "9/31",
+          "evs": "28 por cada stat"
+        },
+        {
+          "name": "Kangaskhan",
+          "level": 29,
+          "item": "Gema Normal",
+          "nature": "Seria",
+          "ability": "Intrépido",
+          "moves": [
+            "Garra brutal",
+            "demolición",
+            "sorpresa",
+            "golpe bajo"
+          ],
+          "ivs": "9/31",
+          "evs": "28 por cada stat"
+        },
+        {
+          "name": "Lickitung",
+          "level": 29,
+          "item": "Mineral Evolutivo",
+          "nature": "Seria",
+          "ability": "Ritmo Propio",
+          "moves": [
+            "Desarme",
+            "pisotón",
+            "amnesia",
+            "maldición"
+          ],
+          "ivs": "9/31",
+          "evs": "28 por cada stat"
+        },
+        {
+          "name": "Muk",
+          "level": 31,
+          "item": "Lodo Negro",
+          "nature": "Agitada",
+          "ability": "Toque Tóxico",
+          "moves": [
+            "Sombra vil",
+            "puño drenaje",
+            "golpe cuerpo",
+            "maldición"
+          ],
+          "ivs": "9/31",
+          "evs": "28 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-009",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "TORRE POKÉMON - MISIÓN FUJI Y PROTÓN",
+      "trainer": "CRIAPOKÉMON FUJI",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Haunter",
+          "level": 30,
+          "item": "Mineral Evolutivo",
+          "nature": "Seria",
+          "ability": "Levitación",
+          "moves": [
+            "Bola sombra",
+            "psíquico",
+            "niebla clara",
+            "hipnosis"
+          ],
+          "ivs": "10/31",
+          "evs": "36 por cada stat"
+        },
+        {
+          "name": "Kadabra",
+          "level": 31,
+          "item": "Banda Focus",
+          "nature": "Seria",
+          "ability": "Muro Mágico",
+          "moves": [
+            "Psicorrayo",
+            "onda voltio",
+            "reflejo",
+            "bola sombra"
+          ],
+          "ivs": "10/31",
+          "evs": "36 por cada stat"
+        },
+        {
+          "name": "Raichu",
+          "level": 32,
+          "item": "Refleluz",
+          "nature": "Seria",
+          "ability": "El.Estática",
+          "moves": [
+            "Onda voltio",
+            "sorpresa",
+            "surf",
+            "pantalla luz"
+          ],
+          "ivs": "10/31",
+          "evs": "36 por cada stat"
+        },
+        {
+          "name": "Hypno",
+          "level": 32,
+          "item": "Telescopio",
+          "nature": "Seria",
+          "ability": "Insomnio",
+          "moves": [
+            "Hipnosis",
+            "puño hielo",
+            "puño fuego",
+            "psicorrayo"
+          ],
+          "ivs": "10/31",
+          "evs": "36 por cada stat"
+        },
+        {
+          "name": "Marowak",
+          "level": 33,
+          "item": "Hueso Grueso",
+          "nature": "Firme",
+          "ability": "Armadura Batalla",
+          "moves": [
+            "Huesomerang",
+            "avalancha",
+            "puño sombra",
+            "golpe"
+          ],
+          "ivs": "22/31",
+          "evs": "36 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-010",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "TORRE POKÉMON - MISIÓN FUJI Y PROTÓN",
+      "trainer": "CULTISTA 'M'",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Misdreavus",
+          "level": 32,
+          "item": "Tabla Terror",
+          "nature": "Modesta",
+          "ability": "Levitación",
+          "moves": [
+            "Brillo mágico",
+            "bola sombra",
+            "viento aciago",
+            "hipnosis"
+          ],
+          "ivs": "23/31",
+          "evs": "40 por cada stat"
+        },
+        {
+          "name": "Xatu",
+          "level": 33,
+          "item": "Refleluz",
+          "nature": "Modesta",
+          "ability": "Espejomágico",
+          "moves": [
+            "Pantalla luz",
+            "tajo aéreo",
+            "respiro",
+            "reflejo"
+          ],
+          "ivs": "23/31",
+          "evs": "40 por cada stat"
+        },
+        {
+          "name": "Dusclops",
+          "level": 34,
+          "item": "Mineral Evolutivo",
+          "nature": "Firme",
+          "ability": "Presión",
+          "moves": [
+            "Poltergeist",
+            "divide dolor",
+            "fuego fatuo",
+            "puño drenaje"
+          ],
+          "ivs": "23/31",
+          "evs": "6 Ps, 252 Def, 252 Def.esp"
+        },
+        {
+          "name": "Lucario",
+          "level": 34,
+          "item": "Restos",
+          "nature": "Osada",
+          "ability": "Foco Interno",
+          "moves": [
+            "Esfera aural",
+            "velocidad extrema",
+            "psíquico",
+            "foco resplandor"
+          ],
+          "ivs": "23/31",
+          "evs": "44 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-011",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "TORRE POKÉMON - MISIÓN FUJI Y PROTÓN",
+      "trainer": "MAROGHOST",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Maroghost",
+          "level": 37,
+          "item": "Semilla Bruma",
+          "nature": "Firme",
+          "ability": "Sombratrampa",
+          "moves": [
+            "Hueso sombrío",
+            "sombra vil",
+            "represalia",
+            "huesomerang"
+          ],
+          "ivs": "31/31",
+          "evs": "40 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-012",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "TORRE POKÉMON - MISIÓN FUJI Y PROTÓN",
+      "trainer": "EJECUTIVO ROCKET FRANK",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Gligar",
+          "level": 31,
+          "item": "Mineral Evolutivo",
+          "nature": "Seria",
+          "ability": "Cortefuerte",
+          "moves": [
+            "Trampa rocas",
+            "guillotina",
+            "respiro",
+            "ala bis"
+          ],
+          "ivs": "11/31",
+          "evs": "32 por cada stat"
+        },
+        {
+          "name": "Raticate",
+          "level": 33,
+          "item": "Lupa",
+          "nature": "Seria",
+          "ability": "Entusiasmo",
+          "moves": [
+            "Hipercolmillo",
+            "golpe bajo",
+            "triturar",
+            "at.rápido"
+          ],
+          "ivs": "11/31",
+          "evs": "32 por cada stat"
+        },
+        {
+          "name": "Arbok",
+          "level": 33,
+          "item": "Lodo Negro",
+          "nature": "Seria",
+          "ability": "Intimidación",
+          "moves": [
+            "Colm.Veneno",
+            "golpe bajo",
+            "deslumbrar",
+            "colmillo hielo"
+          ],
+          "ivs": "11/31",
+          "evs": "32 por cada stat"
+        },
+        {
+          "name": "Kabutops",
+          "level": 34,
+          "item": "Banda focus",
+          "nature": "Firme",
+          "ability": "Arm.Frágil",
+          "moves": [
+            "Avalancha",
+            "acua jet",
+            "desarme",
+            "hidroariete"
+          ],
+          "ivs": "11/31",
+          "evs": "32 por cada stat"
+        },
+        {
+          "name": "Nidoking",
+          "level": 34,
+          "item": "B.Zidra",
+          "nature": "Seria",
+          "ability": "Potencia Bruta",
+          "moves": [
+            "Perforador",
+            "residuos",
+            "hidropulso",
+            "rayo"
+          ],
+          "ivs": "23/31",
+          "evs": "32 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-013",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "TORRE POKÉMON - MISIÓN FUJI Y PROTÓN",
+      "trainer": "ANDRA (4to encuentro)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Electivire",
+          "level": 35,
+          "item": "Imán",
+          "nature": "Seria",
+          "ability": "Electromotor",
+          "moves": [
+            "Puño trueno",
+            "puño hielo",
+            "puño fuego",
+            "demolición"
+          ],
+          "ivs": "11/31",
+          "evs": "40 por cada stat"
+        },
+        {
+          "name": "Tentacruel",
+          "level": 34,
+          "item": "Lodo Negro",
+          "nature": "Seria",
+          "ability": "Lodo Líquido",
+          "moves": [
+            "Hidropulso",
+            "puya nociva",
+            "desarme",
+            "rayo hielo"
+          ],
+          "ivs": "11/31",
+          "evs": "40 por cada stat"
+        },
+        {
+          "name": "Ursaring",
+          "level": 34,
+          "item": "P.Seda",
+          "nature": "Seria",
+          "ability": "Agallas",
+          "moves": [
+            "Cuchillada",
+            "puño hielo",
+            "machada",
+            "carantoña"
+          ],
+          "ivs": "11/31",
+          "evs": "40 por cada stat"
+        },
+        {
+          "name": "Golbat",
+          "level": 35,
+          "item": "Mineral Evolutivo",
+          "nature": "Firme",
+          "ability": "Foco Interno",
+          "moves": [
+            "Vuelo",
+            "ala de acero",
+            "colm.veneno",
+            "chupavidas"
+          ],
+          "ivs": "23/31",
+          "evs": "40 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-014",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "MUSEO PLATEADA - CAMINO A MISIÓN PUEBLO PALETA",
+      "trainer": "CIENTÍFICO MIGUEL (3er encuentro)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Weezing",
+          "level": 34,
+          "item": "Lodo Negro",
+          "nature": "Seria",
+          "ability": "Levitación",
+          "moves": [
+            "Bomba ácida",
+            "lanzallamas",
+            "divide dolor",
+            "fuego fatuo"
+          ],
+          "ivs": "11/31",
+          "evs": "40 por cada stat"
+        },
+        {
+          "name": "Yanma",
+          "level": 33,
+          "item": "Banda Focus",
+          "nature": "Seria",
+          "ability": "Impulso",
+          "moves": [
+            "Chupavidas",
+            "protección",
+            "gigadrenado",
+            "viento aciago"
+          ],
+          "ivs": "11/31",
+          "evs": "40 por cada stat"
+        },
+        {
+          "name": "Ditto",
+          "level": 34,
+          "item": "Pañuelo Elegido",
+          "nature": "Seria",
+          "ability": "Impostor",
+          "moves": [
+            "Transformación"
+          ],
+          "ivs": "11/31",
+          "evs": "40 por cada stat"
+        },
+        {
+          "name": "Magneton",
+          "level": 35,
+          "item": "Refleluz",
+          "nature": "Seria",
+          "ability": "Robustez",
+          "moves": [
+            "Onda voltio",
+            "foco resplandor",
+            "onda trueno",
+            "pantalla luz"
+          ],
+          "ivs": "11/31",
+          "evs": "40 por cada stat"
+        },
+        {
+          "name": "Omastar",
+          "level": 36,
+          "item": "Chal.Asalto",
+          "nature": "Modesta",
+          "ability": "Caparazón",
+          "moves": [
+            "Rayo hielo",
+            "hidropulso",
+            "poder pasado",
+            "tierra viva"
+          ],
+          "ivs": "11/31",
+          "evs": "40 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-015",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "LABORATORIO OAK",
+      "trainer": "DALIA (1er encuentro)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Mr.Mime",
+          "level": 35,
+          "item": "Refleluz",
+          "nature": "Seria",
+          "ability": "Filtro",
+          "moves": [
+            "Psicorrayo",
+            "pantalla luz",
+            "reflejo",
+            "onda certera"
+          ],
+          "ivs": "12/31",
+          "evs": "44 por cada stat"
+        },
+        {
+          "name": "Flareon",
+          "level": 36,
+          "item": "Hierba Blanca",
+          "nature": "Seria",
+          "ability": "Agallas",
+          "moves": [
+            "Flarembestida",
+            "fuerza",
+            "fuerza bruta",
+            "triturar"
+          ],
+          "ivs": "12/31",
+          "evs": "44 por cada stat"
+        },
+        {
+          "name": "Chansey",
+          "level": 36,
+          "item": "Mineral Evolutivo",
+          "nature": "Seria",
+          "ability": "Dicha",
+          "moves": [
+            "Mov.sísmico",
+            "bola sombra",
+            "amortiguador",
+            "rizo defensa"
+          ],
+          "ivs": "12/31",
+          "evs": "44 por cada stat"
+        },
+        {
+          "name": "Raichu",
+          "level": 37,
+          "item": "Gema Normal",
+          "nature": "Miedosa",
+          "ability": "El.Estática",
+          "moves": [
+            "Rayo",
+            "surf",
+            "sorpresa",
+            "cola férrea"
+          ],
+          "ivs": "24/31",
+          "evs": "44 por cada stat"
+        },
+        {
+          "name": "Lickilicky",
+          "level": 37,
+          "item": "Restos",
+          "nature": "Seria",
+          "ability": "Despiste",
+          "moves": [
+            "Latigazo",
+            "desarme",
+            "golpe cuerpo",
+            "fuerza"
+          ],
+          "ivs": "24/31",
+          "evs": "44 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-016",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "RUTA 13 - MISIÓN ARTICUNO",
+      "trainer": "AZUL (2do encuentro)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Rhyhorn",
+          "level": 36,
+          "item": "Banda Focus",
+          "nature": "Seria",
+          "ability": "Cabeza Roca",
+          "moves": [
+            "Trampa rocas",
+            "perforador",
+            "pedrada",
+            "taladradora"
+          ],
+          "ivs": "14/31",
+          "evs": "56 por cada stat"
+        },
+        {
+          "name": "Pidgeot",
+          "level": 36,
+          "item": "Cinta Fuerte",
+          "nature": "Seria",
+          "ability": "Garra Dura",
+          "moves": [
+            "Vuelo",
+            "onda ígnea",
+            "ala de acero",
+            "at.rápido"
+          ],
+          "ivs": "14/31",
+          "evs": "56 por cada stat"
+        },
+        {
+          "name": "Eevee Starter",
+          "level": 37,
+          "item": "Piedra Pómez",
+          "nature": "Seria",
+          "ability": "Adaptable",
+          "moves": [
+            "Retroceso",
+            "umbreozona",
+            "espeaura",
+            "vapodrenaje"
+          ],
+          "ivs": "14/31",
+          "evs": "56 por cada stat"
+        },
+        {
+          "name": "Alakazam",
+          "level": 35,
+          "item": "Refleluz",
+          "nature": "Seria",
+          "ability": "Muro Mágico",
+          "moves": [
+            "Psicorrayo",
+            "onda voltio",
+            "bola sombra",
+            "reflejo"
+          ],
+          "ivs": "14/31",
+          "evs": "56 por cada stat"
+        },
+        {
+          "name": "Growlithe",
+          "level": 37,
+          "item": "Min.Evol",
+          "nature": "Seria",
+          "ability": "Intimidación",
+          "moves": [
+            "Triturar",
+            "enfado",
+            "rueda fuego",
+            "represalia"
+          ],
+          "ivs": "12/31",
+          "evs": "44 por cada stat"
+        },
+        {
+          "name": "Blastoise",
+          "level": 38,
+          "item": "Chal.Asalto",
+          "nature": "Osada",
+          "ability": "Torrente",
+          "moves": [
+            "Surf",
+            "rayo hielo",
+            "cabezazo",
+            "esfera aural"
+          ],
+          "ivs": "26/31",
+          "evs": "56 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-017",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "RUTA 16 - MISIÓN ARTICUNO",
+      "trainer": "BRUNO (1er encuentro)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Steelix",
+          "level": 42,
+          "item": "Rev.Metálico",
+          "nature": "Firme",
+          "ability": "Robustez",
+          "moves": [
+            "Cabezahierro",
+            "terremoto",
+            "roca afilada",
+            "trampa rocas"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Def.Esp"
+        },
+        {
+          "name": "Hitmonlee",
+          "level": 41,
+          "item": "Gema Normal",
+          "nature": "Firme",
+          "ability": "Liviano",
+          "moves": [
+            "A bocajarro",
+            "avalancha",
+            "desarme",
+            "sorpresa"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Vel, 252 At, 6 Def.Esp"
+        },
+        {
+          "name": "Poliwrath",
+          "level": 43,
+          "item": "Chal.Asalto",
+          "nature": "Firme",
+          "ability": "Abs.Agua",
+          "moves": [
+            "Puño drenaje",
+            "cascada",
+            "terremoto",
+            "avalancha"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Def, 252 At, 6 Def.Esp"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-018",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "ISLAS ESPUMA - MISIÓN ARTICUNO",
+      "trainer": "ARTICUNO",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Articuno",
+          "level": 50,
+          "item": "B.Ziuela",
+          "nature": "Osada",
+          "ability": "Escama de Hielo",
+          "moves": [
+            "Aerochorro",
+            "ventisca",
+            "respiro",
+            "paisaje nevado"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 84 en el resto"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-019",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "CENTRAL ENERGÍA - MISIÓN ZAPDOS",
+      "trainer": "ZAPDOS",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Zapdos",
+          "level": 50,
+          "item": "B.Ziuela",
+          "nature": "Modesta",
+          "ability": "Alas Vendaval",
+          "moves": [
+            "Aerochorro",
+            "rayo",
+            "onda ígnea",
+            "viento aciago"
+          ],
+          "ivs": "31/31",
+          "evs": "84 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-020",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "CENTRAL ENERGÍA - MISIÓN ZAPDOS",
+      "trainer": "SURGE (1er encuentro)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Pikachu",
+          "level": 38,
+          "item": "Gema Normal",
+          "nature": "Seria",
+          "ability": "El.Estática",
+          "moves": [
+            "Fake out",
+            "onda voltio",
+            "vel.extrema",
+            "surf"
+          ],
+          "ivs": "14/31",
+          "evs": "52 por cada stat"
+        },
+        {
+          "name": "Electrode",
+          "level": 39,
+          "item": "Imán",
+          "nature": "Seria",
+          "ability": "El.Estática",
+          "moves": [
+            "Onda voltio",
+            "mov.sísmico",
+            "levitón",
+            "onda anómala"
+          ],
+          "ivs": "14/31",
+          "evs": "52 por cada stat"
+        },
+        {
+          "name": "Electabuzz",
+          "level": 40,
+          "item": "Cinta Fuerte",
+          "nature": "Seria",
+          "ability": "El.Estática",
+          "moves": [
+            "Puño trueno",
+            "puño hielo",
+            "puño fuego",
+            "tajo cruzado"
+          ],
+          "ivs": "14/31",
+          "evs": "52 por cada stat"
+        },
+        {
+          "name": "Raichu",
+          "level": 40,
+          "item": "Vidasfera",
+          "nature": "Seria",
+          "ability": "El.Estática",
+          "moves": [
+            "Onda voltio",
+            "golpe cuerpo",
+            "demolición",
+            "sorpresa"
+          ],
+          "ivs": "14/31",
+          "evs": "52 por cada stat"
+        },
+        {
+          "name": "Jolteon",
+          "level": 41,
+          "item": "B.Zidra",
+          "nature": "Miedosa",
+          "ability": "Abs.Eléct",
+          "moves": [
+            "Onda voltio",
+            "bola sombra",
+            "deseo",
+            "rapidez"
+          ],
+          "ivs": "26/31",
+          "evs": "52 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-021",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "CIUDAD AZAFRÁN - MISIÓN SILPH SA",
+      "trainer": "ANDRA (5to encuentro)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Electivire",
+          "level": 43,
+          "item": "B.Zidra",
+          "nature": "Seria",
+          "ability": "Puño Férreo",
+          "moves": [
+            "Puño trueno",
+            "puño fuego",
+            "puño hielo",
+            "tajo cruzado"
+          ],
+          "ivs": "15/31",
+          "evs": "60 por cada stat"
+        },
+        {
+          "name": "Tentacruel",
+          "level": 41,
+          "item": "Lodo negro",
+          "nature": "Seria",
+          "ability": "Lodo Líquido",
+          "moves": [
+            "Escaldar",
+            "barrera",
+            "puya nociva",
+            "desarme"
+          ],
+          "ivs": "15/31",
+          "evs": "60 por cada stat"
+        },
+        {
+          "name": "Sneasel",
+          "level": 41,
+          "item": "Banda Focus",
+          "nature": "Seria",
+          "ability": "Foco Interno",
+          "moves": [
+            "Puño hielo",
+            "desarme",
+            "sorpresa",
+            "canto helado"
+          ],
+          "ivs": "15/31",
+          "evs": "60 por cada stat"
+        },
+        {
+          "name": "Ursaring",
+          "level": 42,
+          "item": "Llamasfera",
+          "nature": "Seria",
+          "ability": "Agallas",
+          "moves": [
+            "Imagen",
+            "terremoto",
+            "abrecaminos",
+            "puño fuego"
+          ],
+          "ivs": "15/31",
+          "evs": "60 por cada stat"
+        },
+        {
+          "name": "Golbat",
+          "level": 43,
+          "item": "Min.Evol",
+          "nature": "Firme",
+          "ability": "Allanamiento",
+          "moves": [
+            "Vuelo",
+            "respiro",
+            "chupavidas",
+            "veneno x"
+          ],
+          "ivs": "27/31",
+          "evs": "60 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-022",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "CIUDAD AZAFRÁN - MISIÓN SILPH SA",
+      "trainer": "PRESIDENTE SILPH (1er encuentro)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Dodrio",
+          "level": 44,
+          "item": "Pañuelo Elegido",
+          "nature": "Seria",
+          "ability": "Madrugar",
+          "moves": [
+            "Pico taladro",
+            "desarme",
+            "pataleta",
+            "ida y vuelta"
+          ],
+          "ivs": "17/31",
+          "evs": "68 por cada stat"
+        },
+        {
+          "name": "Rapidash",
+          "level": 45,
+          "item": "Vidasfera",
+          "nature": "Seria",
+          "ability": "Cuerpo Llama",
+          "moves": [
+            "Taladradora",
+            "voltio cruel",
+            "llamarada",
+            "perforador"
+          ],
+          "ivs": "17/31",
+          "evs": "68 por cada stat"
+        },
+        {
+          "name": "Rhydon",
+          "level": 46,
+          "item": "Banda focus",
+          "nature": "Seria",
+          "ability": "Cabeza Roca",
+          "moves": [
+            "Terremoto",
+            "perforador",
+            "pedrada",
+            "romperrocas"
+          ],
+          "ivs": "15/31",
+          "evs": "56 por cada stat"
+        },
+        {
+          "name": "Snorlax",
+          "level": 47,
+          "item": "Hierba Única",
+          "nature": "Firme",
+          "ability": "Sebo",
+          "moves": [
+            "Cabezazo",
+            "descanso",
+            "sonámbulo",
+            "cuerpo pesado"
+          ],
+          "ivs": "29/31",
+          "evs": "188 Ps, 128 Def, 192 Def.Esp"
+        },
+        {
+          "name": "Venusaur",
+          "level": 47,
+          "item": "Lodo Negro",
+          "nature": "Modesta",
+          "ability": "Sebo",
+          "moves": [
+            "Bomba lodo",
+            "planta feroz",
+            "síntesis",
+            "poder oculto (fuego)"
+          ],
+          "ivs": "31/31",
+          "evs": "68 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-023",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "CIUDAD AZAFRÁN - MISIÓN SILPH SA",
+      "trainer": "COLECCIONISTA BILL (2do encuentro)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Aerodactyl",
+          "level": 44,
+          "item": "Banda focus",
+          "nature": "Firme",
+          "ability": "Presión",
+          "moves": [
+            "Avalancha",
+            "trampa rocas",
+            "vuelo",
+            "terremoto"
+          ],
+          "ivs": "16/31",
+          "evs": "64 por cada stat"
+        },
+        {
+          "name": "Dragonair",
+          "level": 42,
+          "item": "Min.Evol",
+          "nature": "Seria",
+          "ability": "Multiescamas",
+          "moves": [
+            "Carga dragón",
+            "reflejo",
+            "pantalla luz",
+            "llamarada"
+          ],
+          "ivs": "16/31",
+          "evs": "64 por cada stat"
+        },
+        {
+          "name": "Clefable",
+          "level": 43,
+          "item": "Vidasfera",
+          "nature": "Seria",
+          "ability": "Muro Mágico",
+          "moves": [
+            "Fuerza lunar",
+            "lanzallamas",
+            "rayo hielo",
+            "rayo"
+          ],
+          "ivs": "16/31",
+          "evs": "64 por cada stat"
+        },
+        {
+          "name": "Kangaskhan",
+          "level": 43,
+          "item": "Chal.Asalto",
+          "nature": "Seria",
+          "ability": "Intrépido",
+          "moves": [
+            "Sorpresa",
+            "doble filo",
+            "golpe bajo",
+            "terremoto"
+          ],
+          "ivs": "16/31",
+          "evs": "64 por cada stat"
+        },
+        {
+          "name": "Vaporeon",
+          "level": 44,
+          "item": "Gema Agua",
+          "nature": "Seria",
+          "ability": "Abs.Agua",
+          "moves": [
+            "Hidrobomba",
+            "rayo hielo",
+            "bola sombra",
+            "bostezo"
+          ],
+          "ivs": "16/31",
+          "evs": "64 por cada stat"
+        },
+        {
+          "name": "Porygon2",
+          "level": 45,
+          "item": "Min.Evol",
+          "nature": "Osada",
+          "ability": "Descarga",
+          "moves": [
+            "Tri ataque",
+            "chispazo",
+            "psíquico",
+            "recuperación"
+          ],
+          "ivs": "28/31",
+          "evs": "64 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-024",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "CIUDAD AZAFRÁN - MISIÓN SILPH SA",
+      "trainer": "BILL/MIGUEL COMBATE DOBLE",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Magneton",
+          "level": 42,
+          "item": "Min.Evol",
+          "nature": "Seria",
+          "ability": "Robustez",
+          "moves": [
+            "Rayo",
+            "reflejo",
+            "pantalla luz",
+            "foco resplandor"
+          ],
+          "ivs": "15/31",
+          "evs": "60 por cada stat"
+        },
+        {
+          "name": "Vaporeon",
+          "level": 43,
+          "item": "Restos",
+          "nature": "Osada",
+          "ability": "Absorber Agua",
+          "moves": [
+            "Surf",
+            "bola sombra",
+            "bostezo",
+            "protección"
+          ],
+          "ivs": "16/31",
+          "evs": "64 por cada stat"
+        },
+        {
+          "name": "Yanmega",
+          "level": 43,
+          "item": "Gema Volador",
+          "nature": "Osada",
+          "ability": "Impulso",
+          "moves": [
+            "Zumbido",
+            "protección",
+            "tajo aéreo",
+            "poder pasado"
+          ],
+          "ivs": "15/31",
+          "evs": "60 por cada stat"
+        },
+        {
+          "name": "Aerodactyl",
+          "level": 44,
+          "item": "Gema Volador",
+          "nature": "Seria",
+          "ability": "Presión",
+          "moves": [
+            "Avalancha",
+            "triturar",
+            "acróbata",
+            "terremoto"
+          ],
+          "ivs": "16/31",
+          "evs": "64 por cada stat"
+        },
+        {
+          "name": "Dudunsparce",
+          "level": 44,
+          "item": "Restos",
+          "nature": "Plácida",
+          "ability": "Dicha",
+          "moves": [
+            "Hipertaladro",
+            "rayo hielo",
+            "deslumbrar",
+            "respiro"
+          ],
+          "ivs": "27/31",
+          "evs": "252 Ps, 128 Def, 128 Def.Esp"
+        },
+        {
+          "name": "Porygon2",
+          "level": 45,
+          "item": "Min.Evol",
+          "nature": "Osada",
+          "ability": "Descarga",
+          "moves": [
+            "Tri ataque",
+            "chispazo",
+            "psíquico",
+            "recuperación"
+          ],
+          "ivs": "28/31",
+          "evs": "64 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-025",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON",
+      "trainer": "BROCK",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Onix",
+          "level": 45,
+          "item": "Min.Evol",
+          "nature": "Seria",
+          "ability": "Robustez",
+          "moves": [
+            "Tumba rocas",
+            "trampa rocas",
+            "terratemblor",
+            "cola dragón"
+          ],
+          "ivs": "17/31",
+          "evs": "72 por cada stat"
+        },
+        {
+          "name": "Sudowoodo",
+          "level": 45,
+          "item": "Chaleco Asalto",
+          "nature": "Seria",
+          "ability": "Robustez",
+          "moves": [
+            "Roca Afilada",
+            "abrecaminos",
+            "golpe bajo",
+            "patada baja"
+          ],
+          "ivs": "17/31",
+          "evs": "72 por cada stat"
+        },
+        {
+          "name": "Kabutops",
+          "level": 46,
+          "item": "Banda focus",
+          "nature": "Firme",
+          "ability": "Arm.Frágil",
+          "moves": [
+            "Avalancha",
+            "cascada",
+            "chupavidas",
+            "aqua jet"
+          ],
+          "ivs": "17/31",
+          "evs": "72 por cada stat"
+        },
+        {
+          "name": "Omastar",
+          "level": 46,
+          "item": "Hierba Única",
+          "nature": "Modesta",
+          "ability": "Arm.Frágil",
+          "moves": [
+            "Surf",
+            "poder pasado",
+            "rayo hielo",
+            "rayo meteoro"
+          ],
+          "ivs": "17/31",
+          "evs": "72 por cada stat"
+        },
+        {
+          "name": "Golem",
+          "level": 47,
+          "item": "Seguro Debilidad",
+          "nature": "Firme",
+          "ability": "Robustez",
+          "moves": [
+            "Avalancha",
+            "terremoto",
+            "golpe calor",
+            "golpe bajo"
+          ],
+          "ivs": "29/31",
+          "evs": "72 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-026",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON",
+      "trainer": "MISTY",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Politoed",
+          "level": 45,
+          "item": "Roca Lluvia",
+          "nature": "Seria",
+          "ability": "Llovizna",
+          "moves": [
+            "Viraje",
+            "hipnosis",
+            "descanso",
+            "sonámbulo"
+          ],
+          "ivs": "17/31",
+          "evs": "72 por cada stat"
+        },
+        {
+          "name": "Seaking",
+          "level": 45,
+          "item": "Piedra Pómez",
+          "nature": "Seria",
+          "ability": "Nado Rápido",
+          "moves": [
+            "Viraje",
+            "desarme",
+            "megacuerno",
+            "perforador"
+          ],
+          "ivs": "17/31",
+          "evs": "72 por cada stat"
+        },
+        {
+          "name": "Golduck",
+          "level": 46,
+          "item": "C.Xperto",
+          "nature": "Seria",
+          "ability": "Nado Rápido",
+          "moves": [
+            "Surf",
+            "psíquico",
+            "rayo hielo",
+            "onda certera"
+          ],
+          "ivs": "17/31",
+          "evs": "72 por cada stat"
+        },
+        {
+          "name": "Kingler",
+          "level": 46,
+          "item": "Chal.Asalto",
+          "nature": "Cauta",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Avalancha",
+            "martillazo",
+            "machada",
+            "guillotina"
+          ],
+          "ivs": "17/31",
+          "evs": "72 por cada stat"
+        },
+        {
+          "name": "Gyarados",
+          "level": 46,
+          "item": "Restos",
+          "nature": "Firme",
+          "ability": "Intimidación",
+          "moves": [
+            "Onda trueno",
+            "furia dragón",
+            "cascada",
+            "bote"
+          ],
+          "ivs": "17/31",
+          "evs": "72 por cada stat"
+        },
+        {
+          "name": "Starmie",
+          "level": 47,
+          "item": "Vidasfera",
+          "nature": "Miedosa",
+          "ability": "Iluminación",
+          "moves": [
+            "Psíquico",
+            "hydrobomba",
+            "rayo",
+            "recuperación"
+          ],
+          "ivs": "29/31",
+          "evs": "72 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-027",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON",
+      "trainer": "SURGE",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Ampharos",
+          "level": 47,
+          "item": "Cubresuelos",
+          "nature": "Osada",
+          "ability": "Electrogénesis",
+          "moves": [
+            "Voltiocambio",
+            "pulso dragón",
+            "descanso",
+            "sonámbulo"
+          ],
+          "ivs": "17/31",
+          "evs": "72 por cada stat"
+        },
+        {
+          "name": "Magneton",
+          "level": 46,
+          "item": "Min.Evol",
+          "nature": "Seria",
+          "ability": "Robustez",
+          "moves": [
+            "Electrotela",
+            "foco resplandor",
+            "voltiocambio",
+            "rayo"
+          ],
+          "ivs": "17/31",
+          "evs": "72 por cada stat"
+        },
+        {
+          "name": "Lanturn",
+          "level": 45,
+          "item": "Restos",
+          "nature": "Seria",
+          "ability": "Ab.Eléctr",
+          "moves": [
+            "Surf",
+            "rayo hielo",
+            "voltiocambio",
+            "rayo"
+          ],
+          "ivs": "17/31",
+          "evs": "72 por cada stat"
+        },
+        {
+          "name": "Electivire",
+          "level": 46,
+          "item": "C.Xperto",
+          "nature": "Alegre",
+          "ability": "Puño Férreo",
+          "moves": [
+            "Puño trueno",
+            "puño drenaje",
+            "puño hielo",
+            "puño fuego"
+          ],
+          "ivs": "17/31",
+          "evs": "72 por cada stat"
+        },
+        {
+          "name": "Raichu",
+          "level": 46,
+          "item": "Gema Normal",
+          "nature": "Seria",
+          "ability": "El.Estático",
+          "moves": [
+            "Sorpresa",
+            "rayo",
+            "vel.extrema",
+            "surf"
+          ],
+          "ivs": "17/31",
+          "evs": "72 por cada stat"
+        },
+        {
+          "name": "Jolteon",
+          "level": 47,
+          "item": "Vidasfera",
+          "nature": "Miedosa",
+          "ability": "Abs.Eléctrico",
+          "moves": [
+            "Rayo",
+            "bola sombra",
+            "vozarrón",
+            "poder oculto (fuego)"
+          ],
+          "ivs": "31/31",
+          "evs": "72 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-028",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON",
+      "trainer": "ERIKA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Tangrowth",
+          "level": 47,
+          "item": "Chal.Asalto",
+          "nature": "Seria",
+          "ability": "Sebo",
+          "moves": [
+            "Bomba lodo",
+            "desarme",
+            "gigadrenado",
+            "machada"
+          ],
+          "ivs": "17/31",
+          "evs": "72 por cada stat"
+        },
+        {
+          "name": "Bellossom",
+          "level": 46,
+          "item": "Roca Calor",
+          "nature": "Miedosa",
+          "ability": "Ef.Espora",
+          "moves": [
+            "Día soleado",
+            "rayo solar",
+            "absorbefuerza",
+            "meteorobola"
+          ],
+          "ivs": "15/31",
+          "evs": "60 por cada stat"
+        },
+        {
+          "name": "Jumpluff",
+          "level": 46,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Allanamiento",
+          "moves": [
+            "Gigadrenado",
+            "absorbefuerza",
+            "rayo solar",
+            "meteorobola"
+          ],
+          "ivs": "17/31",
+          "evs": "252 Def, 252 Vel, 6 At.Esp"
+        },
+        {
+          "name": "Exeggutor",
+          "level": 47,
+          "item": "Vidasfera",
+          "nature": "Miedosa",
+          "ability": "Clorofila",
+          "moves": [
+            "Psíquico",
+            "gigadrenado",
+            "poder pasado",
+            "rayo solar"
+          ],
+          "ivs": "17/31",
+          "evs": "72 por cada stat"
+        },
+        {
+          "name": "Victreebel",
+          "level": 47,
+          "item": "Banda Focus",
+          "nature": "Miedosa",
+          "ability": "Clorofila",
+          "moves": [
+            "Puya nociva",
+            "hoja aguda",
+            "meteorobola",
+            "cuchilla solar"
+          ],
+          "ivs": "17/31",
+          "evs": "72 por cada stat"
+        },
+        {
+          "name": "Vileplume",
+          "level": 48,
+          "item": "Chal.Asalto",
+          "nature": "Osada",
+          "ability": "Ef.Espora",
+          "moves": [
+            "Gigadrenado",
+            "bomba lodo",
+            "meteorobola",
+            "rayo solar"
+          ],
+          "ivs": "27/31",
+          "evs": "72 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-029",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON",
+      "trainer": "KOGA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Forretress",
+          "level": 46,
+          "item": "Restos",
+          "nature": "Seria",
+          "ability": "Robustez",
+          "moves": [
+            "Púas",
+            "trampa rocas",
+            "voltiocambio",
+            "plancha corporal"
+          ],
+          "ivs": "18/31",
+          "evs": "76 por cada stat"
+        },
+        {
+          "name": "Gliscor",
+          "level": 47,
+          "item": "Toxisfera",
+          "nature": "Seria",
+          "ability": "Antídoto",
+          "moves": [
+            "Imagen",
+            "terremoto",
+            "tóxico",
+            "protección"
+          ],
+          "ivs": "18/31",
+          "evs": "76 por cada stat"
+        },
+        {
+          "name": "Beedrill",
+          "level": 47,
+          "item": "Pañuelo Elegido",
+          "nature": "Alegre",
+          "ability": "Adaptable",
+          "moves": [
+            "Ida y vuelta",
+            "taladradora",
+            "puya nociva",
+            "desarme"
+          ],
+          "ivs": "18/31",
+          "evs": "252 At, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Muk",
+          "level": 48,
+          "item": "Lodo negro",
+          "nature": "Seria",
+          "ability": "Toque Tóxico",
+          "moves": [
+            "Lanza mugre",
+            "puño sombra",
+            "puño drenaje",
+            "maldición"
+          ],
+          "ivs": "18/31",
+          "evs": "76 por cada stat"
+        },
+        {
+          "name": "Tentacruel",
+          "level": 48,
+          "item": "Restos",
+          "nature": "Agitada",
+          "ability": "Lodo Líquido",
+          "moves": [
+            "Viraje",
+            "púas tóxicas",
+            "desarme",
+            "escaldar"
+          ],
+          "ivs": "18/31",
+          "evs": "252 Ps, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Weezing",
+          "level": 49,
+          "item": "Chal.Asalto",
+          "nature": "Osada",
+          "ability": "Levitación",
+          "moves": [
+            "Llamarada",
+            "bomba lodo",
+            "rayo",
+            "bola sombra"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Def.Esp, 6 Def"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-030",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON",
+      "trainer": "SABRINA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Unown",
+          "level": 49,
+          "item": "Cubresuelos",
+          "nature": "Osada",
+          "ability": "Psicogénesis",
+          "moves": [
+            "Vasta fuerza",
+            "teletransporte",
+            "poder pasado",
+            "esfera aural"
+          ],
+          "ivs": "19/31",
+          "evs": "64 por cada stat"
+        },
+        {
+          "name": "Mr.Mime",
+          "level": 48,
+          "item": "Refleluz",
+          "nature": "Seria",
+          "ability": "Filtro",
+          "moves": [
+            "Psíquico",
+            "reflejo",
+            "brillo mágico",
+            "pantalla luz"
+          ],
+          "ivs": "19/31",
+          "evs": "64 por cada stat"
+        },
+        {
+          "name": "Espeon",
+          "level": 48,
+          "item": "Vidasfera",
+          "nature": "Modesta",
+          "ability": "Espejomágico",
+          "moves": [
+            "Psíquico",
+            "brillo mágico",
+            "bola sombra",
+            "hierba lazo"
+          ],
+          "ivs": "19/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Slowking",
+          "level": 49,
+          "item": "Restos",
+          "nature": "Osada",
+          "ability": "Regeneración",
+          "moves": [
+            "Relajo",
+            "escaldar",
+            "teletransporte",
+            "premonición"
+          ],
+          "ivs": "19/31",
+          "evs": "252 Ps, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Exeggutor",
+          "level": 49,
+          "item": "Pañuelo Elegido",
+          "nature": "Miedosa",
+          "ability": "Clorofila",
+          "moves": [
+            "Lluevehojas",
+            "gigadrenado",
+            "poder pasado",
+            "psíquico"
+          ],
+          "ivs": "19/31",
+          "evs": "64 por cada stat"
+        },
+        {
+          "name": "Abra",
+          "level": 50,
+          "item": "Super Mineral",
+          "nature": "Miedosa",
+          "ability": "Muro Mágico",
+          "moves": [
+            "Psicocarga",
+            "brillo mágico",
+            "bola sombra",
+            "hierba lazo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 64 en el resto"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-031",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON",
+      "trainer": "Blaine",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Ninetales",
+          "level": 48,
+          "item": "Roca Calor",
+          "nature": "Seria",
+          "ability": "Sequía",
+          "moves": [
+            "Fuego fatuo",
+            "paranormal",
+            "rayo solar",
+            "llamarada"
+          ],
+          "ivs": "19/31",
+          "evs": "76 por cada stat"
+        },
+        {
+          "name": "Magcargo",
+          "level": 48,
+          "item": "Hierb.Blanca",
+          "nature": "Miedosa",
+          "ability": "Roca Sólida",
+          "moves": [
+            "Recuperación",
+            "llamarada",
+            "poder pasado",
+            "rompecoraza"
+          ],
+          "ivs": "19/31",
+          "evs": "76 por cada stat"
+        },
+        {
+          "name": "Rapidash",
+          "level": 49,
+          "item": "Vidasfera",
+          "nature": "Alegre",
+          "ability": "Cuerpo Llama",
+          "moves": [
+            "Envite ígneo",
+            "megacuerno",
+            "perforador",
+            "fuerza equina"
+          ],
+          "ivs": "19/31",
+          "evs": "76 por cada stat"
+        },
+        {
+          "name": "Typhlosion",
+          "level": 50,
+          "item": "Pañuelo Elegido",
+          "nature": "Modesta",
+          "ability": "Mar Llamas",
+          "moves": [
+            "Estallido",
+            "llamarada",
+            "onda certera",
+            "arenas ardientes"
+          ],
+          "ivs": "19/31",
+          "evs": "76 por cada stat"
+        },
+        {
+          "name": "Magmortar",
+          "level": 50,
+          "item": "Cinta Xperto",
+          "nature": "Modesta",
+          "ability": "Mega Disparador",
+          "moves": [
+            "Llamarada",
+            "pulso umbrío",
+            "rayo",
+            "esfera aural"
+          ],
+          "ivs": "19/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Arcanine",
+          "level": 51,
+          "item": "Camp.Concha",
+          "nature": "Firme",
+          "ability": "Intimidación",
+          "moves": [
+            "Envite ígneo",
+            "vel.extrema",
+            "a bocajarro",
+            "abrecaminos"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 128 Def.Esp, 128 Vel"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-032",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON",
+      "trainer": "EJECUTIVO ROCKET PROTÓN",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Qwilfish",
+          "level": 49,
+          "item": "Banda focus",
+          "nature": "Seria",
+          "ability": "Intimidación",
+          "moves": [
+            "Púas",
+            "púas tóxicas",
+            "viraje",
+            "puya nociva"
+          ],
+          "ivs": "19/31",
+          "evs": "76 por cada stat"
+        },
+        {
+          "name": "Crobat",
+          "level": 51,
+          "item": "Vidasfera",
+          "nature": "Alegre",
+          "ability": "Allanamiento",
+          "moves": [
+            "Vuelo",
+            "ida y vuelta",
+            "veneno x",
+            "respiro"
+          ],
+          "ivs": "19/31",
+          "evs": "252 At, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Slowbro",
+          "level": 50,
+          "item": "Casco Dentado",
+          "nature": "Osada",
+          "ability": "Despiste",
+          "moves": [
+            "Psicocarga",
+            "escaldar",
+            "relajo",
+            "amnesia"
+          ],
+          "ivs": "19/31",
+          "evs": "252 Ps, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Muk",
+          "level": 51,
+          "item": "Lodo negro",
+          "nature": "Seria",
+          "ability": "Toque Tóxico",
+          "moves": [
+            "Lanza mugre",
+            "puño drenaje",
+            "puño sombra",
+            "maldición"
+          ],
+          "ivs": "19/31",
+          "evs": "76 por cada stat"
+        },
+        {
+          "name": "Noctowl",
+          "level": 51,
+          "item": "Telescopio",
+          "nature": "Seria",
+          "ability": "Cromolente",
+          "moves": [
+            "Vendaval",
+            "onda ígnea",
+            "hipnosis",
+            "respiro"
+          ],
+          "ivs": "19/31",
+          "evs": "76 por cada stat"
+        },
+        {
+          "name": "Umbreon",
+          "level": 52,
+          "item": "Restos",
+          "nature": "Cauta",
+          "ability": "Sincronización",
+          "moves": [
+            "Triturar",
+            "bostezo",
+            "maldición",
+            "descanso"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-033",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON",
+      "trainer": "ADMINISTRADOR ROCKET PETREL",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Cloyster",
+          "level": 51,
+          "item": "Banda Focus",
+          "nature": "Seria",
+          "ability": "Encadenado",
+          "moves": [
+            "Púas",
+            "pedrada",
+            "carámbano",
+            "rompecoraza"
+          ],
+          "ivs": "20/31",
+          "evs": "80 por cada stat"
+        },
+        {
+          "name": "Granbull",
+          "level": 50,
+          "item": "Chal.Asalto",
+          "nature": "Seria",
+          "ability": "Intimidación",
+          "moves": [
+            "Triturar",
+            "carantoña",
+            "puño drenaje",
+            "terremoto"
+          ],
+          "ivs": "20/31",
+          "evs": "80 por cada stat"
+        },
+        {
+          "name": "Pinsir",
+          "level": 52,
+          "item": "Pañuelo Elegido",
+          "nature": "Alegre",
+          "ability": "Autoestima",
+          "moves": [
+            "Terremoto",
+            "avalancha",
+            "a bocajarro",
+            "chupavidas"
+          ],
+          "ivs": "20/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Primeape",
+          "level": 51,
+          "item": "Chal.Asalto",
+          "nature": "Agitada",
+          "ability": "Competitivo",
+          "moves": [
+            "Puño drenaje",
+            "avalancha",
+            "desarme",
+            "terremoto"
+          ],
+          "ivs": "20/31",
+          "evs": "80 por cada stat"
+        },
+        {
+          "name": "Octillery",
+          "level": 51,
+          "item": "Vidasfera",
+          "nature": "Seria",
+          "ability": "Mega Disparador",
+          "moves": [
+            "Pulpocañón",
+            "llamarada",
+            "pulso umbrío",
+            "foco resplandor"
+          ],
+          "ivs": "20/31",
+          "evs": "80 por cada stat"
+        },
+        {
+          "name": "Weezing",
+          "level": 53,
+          "item": "Casco Dentado",
+          "nature": "Cauta",
+          "ability": "Levitación",
+          "moves": [
+            "Bomba lodo",
+            "fuego fatuo",
+            "llamarada",
+            "divide dolor"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 Def.Esp"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-034",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON",
+      "trainer": "ADMINISTRADOR JEFE ROCKET ATLAS",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Skarmory",
+          "level": 52,
+          "item": "Casc.Dentado",
+          "nature": "Cauta",
+          "ability": "Robustez",
+          "moves": [
+            "Plancha corporal",
+            "respiro",
+            "trampa rocas",
+            "defensa férrea"
+          ],
+          "ivs": "21/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        },
+        {
+          "name": "Scizor",
+          "level": 53,
+          "item": "Rev.Metálico",
+          "nature": "Seria",
+          "ability": "Experto",
+          "moves": [
+            "Ida y vuelta",
+            "fuerza bruta",
+            "respiro",
+            "puño bala"
+          ],
+          "ivs": "21/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 At"
+        },
+        {
+          "name": "Tyranitar",
+          "level": 55,
+          "item": "Piedra Pómez",
+          "nature": "Alegre",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Triturar",
+            "terremoto",
+            "roca afilada",
+            "golpe aéreo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Donphan",
+          "level": 52,
+          "item": "Gema Normal",
+          "nature": "Firme",
+          "ability": "Robustez",
+          "moves": [
+            "Fisura",
+            "desarme",
+            "giro rápido",
+            "canto helado"
+          ],
+          "ivs": "21/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Houndoom",
+          "level": 54,
+          "item": "G.Elegidas",
+          "nature": "Ingenua",
+          "ability": "Entusiasmo",
+          "moves": [
+            "Colmillo trueno",
+            "golpe bajo",
+            "látigo ígneo",
+            "sofoco"
+          ],
+          "ivs": "21/31",
+          "evs": "252 Vel, 128 At, 128 At.Esp"
+        },
+        {
+          "name": "Feraligatr",
+          "level": 55,
+          "item": "Vidasfera",
+          "nature": "Alegre",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Danza dragón",
+            "triturar",
+            "puño hielo",
+            "cascada"
+          ],
+          "ivs": "31/31",
+          "evs": "6 Ps, 252 At, 252 Vel"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-035",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "MISIÓN COMITÉ LIGA POKÉMON",
+      "trainer": "MIEMBRO COMITÉ 1",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Charizard",
+          "level": 54,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Mar Llamas",
+          "moves": [
+            "Anillo ígneo",
+            "tajo aéreo",
+            "pulso dragón",
+            "onda certera"
+          ],
+          "ivs": "21/31",
+          "evs": "84 por cada stat"
+        },
+        {
+          "name": "Blastoise",
+          "level": 54,
+          "item": "Restos",
+          "nature": "Plácida",
+          "ability": "Torrente",
+          "moves": [
+            "Hidrocañón",
+            "esfera aural",
+            "sorpresa",
+            "viraje"
+          ],
+          "ivs": "21/31",
+          "evs": "84 por cada stat"
+        },
+        {
+          "name": "Venusaur",
+          "level": 54,
+          "item": "Baya Kouba",
+          "nature": "Seria",
+          "ability": "Espesura",
+          "moves": [
+            "Planta feroz",
+            "fuerza",
+            "terremoto",
+            "puya nociva"
+          ],
+          "ivs": "21/31",
+          "evs": "84 por cada stat"
+        },
+        {
+          "name": "Snorlax",
+          "level": 55,
+          "item": "Restos",
+          "nature": "Firme",
+          "ability": "Sebo",
+          "moves": [
+            "Bostezo",
+            "doble filo",
+            "terremoto",
+            "lariat oscuro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Def"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-036",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "MISIÓN COMITÉ LIGA POKÉMON",
+      "trainer": "MIEMBRO COMITÉ 2",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Golem",
+          "level": 54,
+          "item": "Baya Chiri",
+          "nature": "Firme",
+          "ability": "Robustez",
+          "moves": [
+            "Terremoto",
+            "pedrada",
+            "explosión",
+            "trampa rocas"
+          ],
+          "ivs": "21/31",
+          "evs": "84 por cada stat"
+        },
+        {
+          "name": "Starmie",
+          "level": 54,
+          "item": "Hierba Única",
+          "nature": "Miedosa",
+          "ability": "Iluminación",
+          "moves": [
+            "Hidrobomba",
+            "rayo hielo",
+            "psíquico",
+            "rayo meteoro"
+          ],
+          "ivs": "21/31",
+          "evs": "84 por cada stat"
+        },
+        {
+          "name": "Jolteon",
+          "level": 54,
+          "item": "Globo Helio",
+          "nature": "Modesta",
+          "ability": "Absorber Eléctrico",
+          "moves": [
+            "Rayo",
+            "bola sombra",
+            "poder oculto (planta)",
+            "vozarrón"
+          ],
+          "ivs": "31/31",
+          "evs": "84 por cada stat"
+        },
+        {
+          "name": "Snorlax",
+          "level": 55,
+          "item": "B.Ziuela",
+          "nature": "Firme",
+          "ability": "Sebo",
+          "moves": [
+            "Maldición",
+            "golpe cuerpo",
+            "terremoto",
+            "descanso"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Def"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-037",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "MISIÓN COMITÉ LIGA POKÉMON",
+      "trainer": "POKÉLOTODO",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Miltank",
+          "level": 55,
+          "item": "Baya Pomaro",
+          "nature": "Osada",
+          "ability": "Intrépido",
+          "moves": [
+            "Trampa rocas",
+            "batido",
+            "tóxico",
+            "plancha corporal"
+          ],
+          "ivs": "23/31",
+          "evs": "252 Def, 252 Def.Esp, 6 Ps"
+        },
+        {
+          "name": "Butterfree",
+          "level": 54,
+          "item": "Banda Focus",
+          "nature": "Modesta",
+          "ability": "Muro Mágico",
+          "moves": [
+            "Danza aleteo",
+            "zumbido",
+            "psíquico",
+            "gigadrenado"
+          ],
+          "ivs": "23/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Hitmontop",
+          "level": 53,
+          "item": "Chaleco Asalto",
+          "nature": "Firme",
+          "ability": "Experto",
+          "moves": [
+            "Giro rápido",
+            "ultrapuño",
+            "golpe bajo",
+            "triple axel"
+          ],
+          "ivs": "23/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 At"
+        },
+        {
+          "name": "Mamoswine",
+          "level": 56,
+          "item": "Piedra Pómez",
+          "nature": "Alegre",
+          "ability": "Sebo",
+          "moves": [
+            "Terremoto",
+            "chuzos",
+            "roca afilada",
+            "canto helado"
+          ],
+          "ivs": "23/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Flareon",
+          "level": 55,
+          "item": "Pañuelo Elegido",
+          "nature": "Miedosa",
+          "ability": "Absorber Fuego",
+          "moves": [
+            "Flarembestida"
+          ],
+          "ivs": "23/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Blissey",
+          "level": 57,
+          "item": "Piedra Oval",
+          "nature": "Osada",
+          "ability": "Normalidad",
+          "moves": [
+            "Triataque",
+            "lanzallamas",
+            "amortiguador",
+            "campana cura"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Def, 6 Def.Esp"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-038",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "MISIÓN COMITÉ LIGA POKÉMON",
+      "trainer": "MIEMBRO COMITÉ 3",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Alakazam",
+          "level": 53,
+          "item": "Banda Focus",
+          "nature": "Modesta",
+          "ability": "Muro Mágico",
+          "moves": [
+            "Psíquico",
+            "bola sombra",
+            "brillo mágico",
+            "reflejo"
+          ],
+          "ivs": "24/31",
+          "evs": "252 At.Esp, 252 Vel"
+        },
+        {
+          "name": "Arcanine",
+          "level": 54,
+          "item": "Botas Gruesas",
+          "nature": "Firme",
+          "ability": "Intimidación",
+          "moves": [
+            "Envite ígneo",
+            "vel.extrema",
+            "sol matinal",
+            "fuego fatuo"
+          ],
+          "ivs": "24/31",
+          "evs": "252 Ps, 252 Vel, 6 At"
+        },
+        {
+          "name": "Rhyperior",
+          "level": 55,
+          "item": "Chaleco Asalto",
+          "nature": "Cauta",
+          "ability": "Roca Sólida",
+          "moves": [
+            "Terremoto",
+            "fuerza",
+            "machada",
+            "romperrocas"
+          ],
+          "ivs": "24/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 At"
+        },
+        {
+          "name": "Lapras",
+          "level": 55,
+          "item": "Llamasfera",
+          "nature": "Osada",
+          "ability": "Caparazón",
+          "moves": [
+            "Descanso",
+            "sonámbulo",
+            "liofilización",
+            "amnesia"
+          ],
+          "ivs": "24/31",
+          "evs": "252 Ps, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Machamp",
+          "level": 55,
+          "item": "Llamasfera",
+          "nature": "Firme",
+          "ability": "Agallas",
+          "moves": [
+            "Puño bala",
+            "a bocajarro",
+            "desarme",
+            "imagen"
+          ],
+          "ivs": "24/31",
+          "evs": "252 At, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Snorlax",
+          "level": 56,
+          "item": "Baya Higog",
+          "nature": "Cauta",
+          "ability": "Gula",
+          "moves": [
+            "Maldición",
+            "reciclar",
+            "imagen",
+            "puño fuego"
+          ],
+          "ivs": "31/31",
+          "evs": "188 Ps, 176 Def, 144 Def.Esp"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-039",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "MISIÓN COMITÉ LIGA POKÉMON",
+      "trainer": "ADMINISTRADOR ROCKET FRANK",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Kabutops",
+          "level": 55,
+          "item": "Banda Focus",
+          "nature": "Alegre",
+          "ability": "Armadura Frágil",
+          "moves": [
+            "Hidroariete",
+            "roca afilada",
+            "acua jet",
+            "trampa rocas"
+          ],
+          "ivs": "24/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Drapion",
+          "level": 56,
+          "item": "Chaleco Asalto",
+          "nature": "Firme",
+          "ability": "Armadura Batalla",
+          "moves": [
+            "Puya nociva",
+            "terremoto",
+            "guillotina",
+            "chupavidas"
+          ],
+          "ivs": "24/31",
+          "evs": "252 At, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Purugly",
+          "level": 55,
+          "item": "Vidasfera",
+          "nature": "Alegre",
+          "ability": "Sebo",
+          "moves": [
+            "Sorpresa",
+            "frustración",
+            "ida y vuelta",
+            "golpe bajo"
+          ],
+          "ivs": "24/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Nidoking",
+          "level": 56,
+          "item": "Pañuelo Elegido",
+          "nature": "Modesta",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Onda tóxica",
+            "tierra viva",
+            "rayo hielo",
+            "lanzallamas"
+          ],
+          "ivs": "24/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Torterra",
+          "level": 57,
+          "item": "Restos",
+          "nature": "Firme",
+          "ability": "Caparazón",
+          "moves": [
+            "Mazazo",
+            "recogearena",
+            "roca afilada",
+            "terremoto"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Def"
+        },
+        {
+          "name": "Garchomp",
+          "level": 58,
+          "item": "Piedra Pómez",
+          "nature": "Alegre",
+          "ability": "Piel Tosca",
+          "moves": [
+            "Guillotina",
+            "terremoto",
+            "garra dragón",
+            "roca afilada"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-040",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "MISIÓN COMITÉ LIGA POKÉMON",
+      "trainer": "MAGNEMITE CIENTÍFICO COMITÉ",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Magnemite",
+          "level": 58,
+          "item": "Super Mineral",
+          "nature": "Miedosa",
+          "ability": "Robustez",
+          "moves": [
+            "Foco resplandor",
+            "rayo",
+            "onda vacío",
+            "poder oculto (fuego)"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 80 en el resto"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-041",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "MISIÓN COMITÉ LIGA POKÉMON",
+      "trainer": "CIENTÍFICO COMITÉ",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Muk Alola",
+          "level": 56,
+          "item": "Baya Higog",
+          "nature": "Cauta",
+          "ability": "Gulo",
+          "moves": [
+            "Reciclar",
+            "maldición",
+            "puño drenaje",
+            "puya nociva"
+          ],
+          "ivs": "24/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 At"
+        },
+        {
+          "name": "Rotom Ventilador",
+          "level": 57,
+          "item": "P.Elegido",
+          "nature": "Modesta",
+          "ability": "Energía Eólica",
+          "moves": [
+            "Tajo aéreo",
+            "voltiocambio",
+            "pirotecnia",
+            "rayo"
+          ],
+          "ivs": "24/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Def.Esp"
+        },
+        {
+          "name": "Slowking Galar",
+          "level": 55,
+          "item": "Roca del Rey",
+          "nature": "Osada",
+          "ability": "Ritmo Propio",
+          "moves": [
+            "Bomba lodo",
+            "hidrobomba",
+            "relajo",
+            "lanzallamas"
+          ],
+          "ivs": "24/31",
+          "evs": "252 Ps, 252 At.Esp, 6 Def"
+        },
+        {
+          "name": "Excadrill",
+          "level": 56,
+          "item": "Piedra Pómez",
+          "nature": "Firme",
+          "ability": "Rompemoldes",
+          "moves": [
+            "Terremoto",
+            "cabezahierro",
+            "giro rápido",
+            "roca afilada"
+          ],
+          "ivs": "24/31",
+          "evs": "252 At, 252 Vel, 6 Def.Esp"
+        },
+        {
+          "name": "Dragalge",
+          "level": 58,
+          "item": "Lodo Negro",
+          "nature": "Serena",
+          "ability": "Adaptable",
+          "moves": [
+            "Onda tóxica",
+            "onda certera",
+            "cometa draco",
+            "hidrobomba"
+          ],
+          "ivs": "24/31",
+          "evs": "252 Ps, 128 Def, 128 Def.Esp"
+        },
+        {
+          "name": "Greninja",
+          "level": 58,
+          "item": "Vidasfera",
+          "nature": "Afable",
+          "ability": "Mutatipo",
+          "moves": [
+            "Shuriken de agua",
+            "lanza mugre",
+            "paranormal",
+            "rayo hielo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Def.Esp"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-042",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "MISIÓN COMITÉ LIGA POKÉMON",
+      "trainer": "DIRECTOR CG LIGA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Magnezone",
+          "level": 57,
+          "item": "Semilla Electro",
+          "nature": "Modesta",
+          "ability": "Robustez",
+          "moves": [
+            "Foco resplandor",
+            "rayo",
+            "plancha corporal",
+            "cambio marcha"
+          ],
+          "ivs": "25/31",
+          "evs": "252 Ps, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Moltres",
+          "level": 59,
+          "item": "Botas Gruesas",
+          "nature": "Osada",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Aerochorro",
+            "respiro",
+            "llama final",
+            "ida y vuelta"
+          ],
+          "ivs": "25/31",
+          "evs": "252 Ps, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Politoed",
+          "level": 56,
+          "item": "Roca del Rey",
+          "nature": "Osada",
+          "ability": "Llovizna",
+          "moves": [
+            "Hidrobomba",
+            "estruendo",
+            "onda vacío",
+            "teletransporte"
+          ],
+          "ivs": "25/31",
+          "evs": "252 Ps, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Tangrowth",
+          "level": 57,
+          "item": "Bola Férrea",
+          "nature": "Plácida",
+          "ability": "Sebo",
+          "moves": [
+            "Planta feroz",
+            "poder pasado",
+            "fisura",
+            "leafitobombas"
+          ],
+          "ivs": "25/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        },
+        {
+          "name": "Porygon-Z",
+          "level": 58,
+          "item": "Pañuelo Elegido",
+          "nature": "Modesta",
+          "ability": "Adaptable",
+          "moves": [
+            "Triataque",
+            "pulso umbrío",
+            "trueno",
+            "cabeza sorpresa"
+          ],
+          "ivs": "23/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Def.Esp"
+        },
+        {
+          "name": "Melmetal",
+          "level": 60,
+          "item": "Chaleco Asalto",
+          "nature": "Cauta",
+          "ability": "Puño Férreo",
+          "moves": [
+            "Ferropuño doble",
+            "terremoto",
+            "puños plasma",
+            "puño bala"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Def.Esp, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-043",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "MISIÓN COMITÉ LIGA POKÉMON",
+      "trainer": "AZUL",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Pidgeot",
+          "level": 57,
+          "item": "Hierb.Única",
+          "nature": "Firme",
+          "ability": "Garra Duro",
+          "moves": [
+            "Ataque aéreo",
+            "a bocajarro",
+            "ida y vuelta",
+            "vuelo"
+          ],
+          "ivs": "21/31",
+          "evs": "84 por cada stat"
+        },
+        {
+          "name": "Alakazam",
+          "level": 58,
+          "item": "Refleluz",
+          "nature": "Seria",
+          "ability": "Muro Mágico",
+          "moves": [
+            "Psíquico",
+            "brillo mágico",
+            "reflejo",
+            "pantalla luz"
+          ],
+          "ivs": "21/31",
+          "evs": "84 por cada stat"
+        },
+        {
+          "name": "Jolteon Starter",
+          "level": 58,
+          "item": "Vidasfera",
+          "nature": "Modesta",
+          "ability": "Abs.Eléc",
+          "moves": [
+            "Relámpago súbito",
+            "joltioparálisis",
+            "vapodrenaje",
+            "umbreozona"
+          ],
+          "ivs": "21/31",
+          "evs": "128 por cada stat, 84 At"
+        },
+        {
+          "name": "Heracross",
+          "level": 58,
+          "item": "Banda Focus",
+          "nature": "Alegre",
+          "ability": "Autoestima",
+          "moves": [
+            "Roca afilada",
+            "terremoto",
+            "megacuerno",
+            "abrecamino"
+          ],
+          "ivs": "21/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Arcanine",
+          "level": 58,
+          "item": "Piedra Pómez",
+          "nature": "Seria",
+          "ability": "Intimidación",
+          "moves": [
+            "Vel.extrema",
+            "envite ígneo",
+            "voltio cruel",
+            "a bocajarro"
+          ],
+          "ivs": "21/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Blastoise",
+          "level": 59,
+          "item": "Chal.Asalto",
+          "nature": "Osada",
+          "ability": "Torrente",
+          "moves": [
+            "Hidrocañón",
+            "pulso umbrío",
+            "rayo hielo",
+            "plancha corporal"
+          ],
+          "ivs": "31/31",
+          "evs": "128 Ps, 252 Def, 128 At.esp"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-044",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "MISIÓN COMITÉ LIGA POKÉMON",
+      "trainer": "RIVAL ANDRA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Weavile",
+          "level": 60,
+          "item": "Banda Focus",
+          "nature": "Firme",
+          "ability": "Foco Interno",
+          "moves": [
+            "Desarme",
+            "triple Axel",
+            "patada baja",
+            "sorpresa"
+          ],
+          "ivs": "22/31",
+          "evs": "252 At, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Electivire",
+          "level": 59,
+          "item": "Electrizador",
+          "nature": "Alegre",
+          "ability": "Puño Férreo",
+          "moves": [
+            "Puño trueno",
+            "puño drenaje",
+            "puño hielo",
+            "puño fuego"
+          ],
+          "ivs": "22/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Ursaring",
+          "level": 59,
+          "item": "Llamasfera",
+          "nature": "Alegre",
+          "ability": "Agallas",
+          "moves": [
+            "Imagen",
+            "abrecaminos",
+            "cabezazo zen",
+            "a bocajarro"
+          ],
+          "ivs": "22/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Tentacruel",
+          "level": 59,
+          "item": "Lodo negro",
+          "nature": "Osada",
+          "ability": "Lodo Líquido",
+          "moves": [
+            "Escaldar",
+            "viraje",
+            "bomba lodo",
+            "desarme"
+          ],
+          "ivs": "22/31",
+          "evs": "252 Ps, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Heracross",
+          "level": 60,
+          "item": "Pañuelo Elegido",
+          "nature": "Firme",
+          "ability": "Autoestima",
+          "moves": [
+            "Megacuerno",
+            "roca afilada",
+            "terremoto",
+            "a bocajarro"
+          ],
+          "ivs": "22/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Crobat",
+          "level": 57,
+          "item": "Chal.Asalto",
+          "nature": "Firme",
+          "ability": "Foco Interno",
+          "moves": [
+            "Ala bis",
+            "espada santa",
+            "veneno x",
+            "chupavidas"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Def, 6 Def.Esp"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-045",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "MISIÓN COMITÉ LIGA POKÉMON",
+      "trainer": "ALTO MANDO LORELEI",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Glaceon",
+          "level": 58,
+          "item": "Roca helada",
+          "nature": "Modesta",
+          "ability": "Nevada",
+          "moves": [
+            "Rayo hielo",
+            "liofilización",
+            "bola sombra",
+            "bola neblina"
+          ],
+          "ivs": "23/31",
+          "evs": "252 Ps, 252 At.Esp, 6 Def.Esp"
+        },
+        {
+          "name": "Cloyster",
+          "level": 57,
+          "item": "Banda focus",
+          "nature": "Alegre",
+          "ability": "Encadenado",
+          "moves": [
+            "Rompecoraza",
+            "canto helado",
+            "pedrada",
+            "carámbano"
+          ],
+          "ivs": "23/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Slowbro",
+          "level": 58,
+          "item": "Chaleco Asalto",
+          "nature": "Osada",
+          "ability": "Despiste",
+          "moves": [
+            "Ventisca",
+            "escaldar",
+            "psicocarga",
+            "plancha corporal"
+          ],
+          "ivs": "23/31",
+          "evs": "252 Def, 252 At.Esp, 6 Def.Esp"
+        },
+        {
+          "name": "Jynx",
+          "level": 60,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Espejomágico",
+          "moves": [
+            "Ventisca",
+            "psíquico",
+            "beso amoroso",
+            "bola sombra"
+          ],
+          "ivs": "23/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Mamoswine",
+          "level": 60,
+          "item": "Tabla Helada",
+          "nature": "Firme",
+          "ability": "Sebo",
+          "moves": [
+            "Terremoto",
+            "chuzos",
+            "trampa rocas",
+            "canto helado"
+          ],
+          "ivs": "23/31",
+          "evs": "252 Ps, 252 At, 6 Vel"
+        },
+        {
+          "name": "Lapras",
+          "level": 60,
+          "item": "Restos",
+          "nature": "Osada",
+          "ability": "Caparazón",
+          "moves": [
+            "Buceo",
+            "rayo",
+            "ventisca",
+            "gota vital"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 128 Def, 128 Sp.Def"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-046",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "MISIÓN COMITÉ LIGA POKÉMON",
+      "trainer": "ALTO MANDO BRUNO",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Steelix",
+          "level": 59,
+          "item": "Bola férrea",
+          "nature": "Grosera",
+          "ability": "Robustez",
+          "moves": [
+            "Terremoto",
+            "cola dragón",
+            "giro bola",
+            "trampa rocas"
+          ],
+          "ivs": "23/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        },
+        {
+          "name": "Hitmonchan",
+          "level": 58,
+          "item": "Guantes Boxeo",
+          "nature": "Agitada",
+          "ability": "Puño Férreo",
+          "moves": [
+            "Puño drenaje",
+            "ultrapuño",
+            "puño bala",
+            "puño trueno"
+          ],
+          "ivs": "23/31",
+          "evs": "80 por cada stat"
+        },
+        {
+          "name": "Hitmonlee",
+          "level": 58,
+          "item": "Gema normal",
+          "nature": "Agitada",
+          "ability": "Liviano",
+          "moves": [
+            "Sorpresa",
+            "a bocajarro",
+            "desarme",
+            "avalancha"
+          ],
+          "ivs": "23/31",
+          "evs": "80 por cada stat"
+        },
+        {
+          "name": "Rhyperior",
+          "level": 61,
+          "item": "Protector",
+          "nature": "Firme",
+          "ability": "Roca Sólida",
+          "moves": [
+            "Terremoto",
+            "roca afilada",
+            "pulimento",
+            "golpe calor"
+          ],
+          "ivs": "23/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Poliwrath",
+          "level": 60,
+          "item": "Cinta Elegida",
+          "nature": "Firme",
+          "ability": "Humedad",
+          "moves": [
+            "Puño drenaje",
+            "viraje",
+            "avalancha",
+            "puya nociva"
+          ],
+          "ivs": "23/31",
+          "evs": "252 At, 128 Def, 128 Def.Esp"
+        },
+        {
+          "name": "Machamp",
+          "level": 61,
+          "item": "Chal.Asalto",
+          "nature": "Firme",
+          "ability": "Indefenso",
+          "moves": [
+            "Puñodinámico",
+            "puño fuego",
+            "roca afilada",
+            "puño bala"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Vel"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-047",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "MISIÓN COMITÉ LIGA POKÉMON",
+      "trainer": "ALTO MANDO AGATHA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Gengar",
+          "level": 59,
+          "item": "Banda Focus",
+          "nature": "Miedosa",
+          "ability": "Levitación",
+          "moves": [
+            "Bola sombra",
+            "rayo",
+            "bomba lodo",
+            "hipnosis"
+          ],
+          "ivs": "23/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Crobat",
+          "level": 61,
+          "item": "Vidasfera",
+          "nature": "Alegre",
+          "ability": "Allanamiento",
+          "moves": [
+            "Ida y vuelta",
+            "pájaro osado",
+            "veneno x",
+            "respiro"
+          ],
+          "ivs": "23/31",
+          "evs": "252 At, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Misdreavus",
+          "level": 60,
+          "item": "Bola Férrea",
+          "nature": "Osada",
+          "ability": "Levitación",
+          "moves": [
+            "Bola sombra",
+            "absorbefuerza",
+            "paz mental",
+            "llama embrujada"
+          ],
+          "ivs": "23/31",
+          "evs": "252 Ps, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Arbok",
+          "level": 60,
+          "item": "Baya cardo",
+          "nature": "Firme",
+          "ability": "Intimidación",
+          "moves": [
+            "Terremoto",
+            "golpe bajo",
+            "enrosque",
+            "lanza mugre"
+          ],
+          "ivs": "23/31",
+          "evs": "252 At, 252 Def.Esp, 6 Vel"
+        },
+        {
+          "name": "Honchkrow",
+          "level": 60,
+          "item": "Pañuelo Elegido",
+          "nature": "Alegre",
+          "ability": "Autoestima",
+          "moves": [
+            "Vuelo",
+            "tajo umbrío",
+            "fuerza bruta",
+            "ida y vuelta"
+          ],
+          "ivs": "23/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Gengar",
+          "level": 62,
+          "item": "Piedra Pómez",
+          "nature": "Modesta",
+          "ability": "Levitación",
+          "moves": [
+            "Bola sombra",
+            "rayo",
+            "bomba lodo",
+            "psíquico"
+          ],
+          "ivs": "31/31",
+          "evs": "6 Ps, 252 At.esp, 252 Vel"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-048",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "MISIÓN COMITÉ LIGA POKÉMON",
+      "trainer": "ALTO MANDO LANCE (1er encuentro)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Gyarados",
+          "level": 59,
+          "item": "Escama Roja",
+          "nature": "Alegre",
+          "ability": "Intimidación",
+          "moves": [
+            "Aqua cola",
+            "terremoto",
+            "danza dragón",
+            "furia dragón"
+          ],
+          "ivs": "23/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Salamence",
+          "level": 62,
+          "item": "Casco Dentado",
+          "nature": "Firme",
+          "ability": "Intimidación",
+          "moves": [
+            "Vuelo",
+            "respiro",
+            "danza dragón",
+            "alivio"
+          ],
+          "ivs": "23/31",
+          "evs": "252 Ps, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Kingdra",
+          "level": 60,
+          "item": "Escamadragón",
+          "nature": "Modesta",
+          "ability": "Adaptable",
+          "moves": [
+            "Cometa draco",
+            "hidrobomba",
+            "viraje",
+            "pulso dragón"
+          ],
+          "ivs": "23/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Aerodactyl",
+          "level": 61,
+          "item": "Vidasfera",
+          "nature": "Firme",
+          "ability": "Presión",
+          "moves": [
+            "Ala bis",
+            "terremoto",
+            "avalancha",
+            "colm.fuego"
+          ],
+          "ivs": "23/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Charizard",
+          "level": 62,
+          "item": "Botas Gruesas",
+          "nature": "Modesta",
+          "ability": "Mar Llamas",
+          "moves": [
+            "Anillo ígneo",
+            "pulso dragón",
+            "tajo aéreo",
+            "poder pasado"
+          ],
+          "ivs": "23/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Dragonite",
+          "level": 63,
+          "item": "B.Ziuela",
+          "nature": "Firme",
+          "ability": "Multiescamas",
+          "moves": [
+            "Enfado",
+            "ala bis",
+            "velocidad extrema",
+            "terremoto"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Vel"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-049",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "MISIÓN COMITÉ LIGA POKÉMON",
+      "trainer": "CAMPEÓN ROJO",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Pikachu Starter",
+          "level": 67,
+          "item": "Bolaluminosa",
+          "nature": "Alegre",
+          "ability": "Piel Eléctrica",
+          "moves": [
+            "Carantoña",
+            "sorpresa",
+            "plancha voladora",
+            "vel.extrema"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Espeon",
+          "level": 65,
+          "item": "Piedra Pómez",
+          "nature": "Modesta",
+          "ability": "Espejomágico",
+          "moves": [
+            "Psíquico",
+            "sol matinal",
+            "reflejo",
+            "brillo mágico"
+          ],
+          "ivs": "25/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Zapdos",
+          "level": 66,
+          "item": "Bola Férrea",
+          "nature": "Osada",
+          "ability": "Alas Vendaval",
+          "moves": [
+            "Aerochorro",
+            "respiro",
+            "onda ígnea",
+            "voltiocambio"
+          ],
+          "ivs": "25/31",
+          "evs": "252 Ps, 252 Def, 6 Vel"
+        },
+        {
+          "name": "Articuno",
+          "level": 66,
+          "item": "Roca Helada",
+          "nature": "Serena",
+          "ability": "Nevada",
+          "moves": [
+            "Velo aurora",
+            "respiro",
+            "ventisca",
+            "ida y vuelta"
+          ],
+          "ivs": "25/31",
+          "evs": "252 Ps, 128 Def, 128 Def.Esp"
+        },
+        {
+          "name": "Moltres",
+          "level": 66,
+          "item": "Botas Gruesas",
+          "nature": "Miedosa",
+          "ability": "Sequía",
+          "moves": [
+            "Meteorobola",
+            "rayo solar",
+            "aerochorro",
+            "sol matinal"
+          ],
+          "ivs": "25/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Charizard",
+          "level": 67,
+          "item": "Charizardita X",
+          "nature": "Firme",
+          "ability": "Garra Dura",
+          "moves": [
+            "Danza dragón",
+            "puño fuego",
+            "garra dragón",
+            "respiro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-main-050",
+      "season": 1,
+      "region": "Kanto",
+      "category": "main_story",
+      "location": "MISIÓN COMITÉ LIGA POKÉMON",
+      "trainer": "EMPERADOR LANCE",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Dragonite",
+          "level": 67,
+          "item": "B.Ziuela",
+          "nature": "Cauta",
+          "ability": "Multiescamas",
+          "moves": [
+            "Danza dragón",
+            "barrera",
+            "respiro",
+            "ala bis"
+          ],
+          "ivs": "25/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        },
+        {
+          "name": "Dragonite",
+          "level": 68,
+          "item": "Dado Trucado",
+          "nature": "Alegre",
+          "ability": "Multiescamas",
+          "moves": [
+            "Ráfaga escamas",
+            "terremoto",
+            "puño trueno",
+            "vel.extrema"
+          ],
+          "ivs": "25/31",
+          "evs": "252 At, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Entei",
+          "level": 69,
+          "item": "Botas Gruesas",
+          "nature": "Firme",
+          "ability": "Cabeza Roca",
+          "moves": [
+            "Envite ígneo",
+            "vel.extrema",
+            "reflejo",
+            "roca afilada"
+          ],
+          "ivs": "25/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Raikou",
+          "level": 69,
+          "item": "Vidasfera",
+          "nature": "Miedosa",
+          "ability": "Potencia Bruta",
+          "moves": [
+            "Rayo",
+            "esfera aural",
+            "paranormal",
+            "bola sombra"
+          ],
+          "ivs": "25/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Suicune",
+          "level": 69,
+          "item": "Restos",
+          "nature": "Osada",
+          "ability": "Muro Mágico",
+          "moves": [
+            "Escaldar",
+            "paz mental",
+            "descanso",
+            "sonámbulo"
+          ],
+          "ivs": "25/31",
+          "evs": "252 Ps, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Dragonite",
+          "level": 70,
+          "item": "Dragonitita",
+          "nature": "Audaz",
+          "ability": "Alas Vendaval",
+          "moves": [
+            "Ala bis",
+            "pulso dragón",
+            "respiro",
+            "surf"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 128 Ps, 128 At.Esp"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-side-001",
+      "season": 1,
+      "region": "Kanto",
+      "category": "side_mission",
+      "location": null,
+      "trainer": "PRESIDENTE CLUB FANS",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Dewgong",
+          "level": 25,
+          "item": "Restos",
+          "nature": "Seria",
+          "ability": "Escama de Hielo",
+          "moves": [
+            "Acua aro",
+            "acua jet",
+            "golpe cabeza",
+            "canto helado"
+          ],
+          "ivs": "8/31",
+          "evs": "28 por cada stat"
+        },
+        {
+          "name": "Fearow",
+          "level": 25,
+          "item": "B.Zidra",
+          "nature": "Seria",
+          "ability": "Adaptable",
+          "moves": [
+            "Imagen",
+            "ataque ala",
+            "ala de acero",
+            "taladradora"
+          ],
+          "ivs": "8/31",
+          "evs": "28 por cada stat"
+        },
+        {
+          "name": "Rapidash",
+          "level": 25,
+          "item": "Cinta Fuerte",
+          "nature": "Seria",
+          "ability": "Cuerpo Llama",
+          "moves": [
+            "Pisotón",
+            "doble patada",
+            "nitrocarga",
+            "fuego fatuo"
+          ],
+          "ivs": "8/31",
+          "evs": "28 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-side-002",
+      "season": 1,
+      "region": "Kanto",
+      "category": "side_mission",
+      "location": null,
+      "trainer": "DOMADOR TIENDA BICIS",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Arbok",
+          "level": 24,
+          "item": "Lodo Negro",
+          "nature": "Seria",
+          "ability": "Intimidación",
+          "moves": [
+            "Deslumbrar",
+            "colm.rayo",
+            "colm.veneno",
+            "excavar"
+          ],
+          "ivs": "8/31",
+          "evs": "28 por cada stat"
+        },
+        {
+          "name": "Persian",
+          "level": 25,
+          "item": "No item",
+          "nature": "Seria",
+          "ability": "Experto",
+          "moves": [
+            "Sorpresa",
+            "golpes furia",
+            "viento hielo",
+            "alarido"
+          ],
+          "ivs": "8/31",
+          "evs": "28 por cada stat"
+        },
+        {
+          "name": "Hitmonchan",
+          "level": 26,
+          "item": "Cinta Fuerte",
+          "nature": "Seria",
+          "ability": "Puño Férreo",
+          "moves": [
+            "Ultrapuño",
+            "puño hielo",
+            "puño fuego",
+            "ultrapuño"
+          ],
+          "ivs": "6/31",
+          "evs": "20 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-side-003",
+      "season": 1,
+      "region": "Kanto",
+      "category": "side_mission",
+      "location": null,
+      "trainer": "DOMADOR MACUTO",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Raticate",
+          "level": 26,
+          "item": "B.Zidra",
+          "nature": "Seria",
+          "ability": "Agallas",
+          "moves": [
+            "Rueda fuego",
+            "hipercolmillo",
+            "ataque rápido",
+            "triturar"
+          ],
+          "ivs": "9/31",
+          "evs": "32 por cada stat"
+        },
+        {
+          "name": "Sandslash",
+          "level": 27,
+          "item": "Chaleco Asalto",
+          "nature": "Seria",
+          "ability": "Garra Dura",
+          "moves": [
+            "Garra brutal",
+            "puya nociva",
+            "giro rápido",
+            "magnitud"
+          ],
+          "ivs": "9/31",
+          "evs": "32 por cada stat"
+        },
+        {
+          "name": "Arbok",
+          "level": 27,
+          "item": "Lodo Negro",
+          "nature": "Seria",
+          "ability": "Intimidación",
+          "moves": [
+            "Colm.Veneno",
+            "deslumbrar",
+            "gigadrenado",
+            "colm.rayo"
+          ],
+          "ivs": "9/31",
+          "evs": "32 por cada stat"
+        },
+        {
+          "name": "Kingler",
+          "level": 28,
+          "item": "B.Zidra",
+          "nature": "Seria",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Garra metal",
+            "hidropulso",
+            "poder pasado",
+            "desarme"
+          ],
+          "ivs": "9/31",
+          "evs": "32 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-side-004",
+      "season": 1,
+      "region": "Kanto",
+      "category": "side_mission",
+      "location": null,
+      "trainer": "MOTORISTA FLORÍN",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Ariados",
+          "level": 33,
+          "item": "Banda focus",
+          "nature": "Seria",
+          "ability": "Adaptable",
+          "moves": [
+            "Telaraña",
+            "golpe bajo",
+            "megacuerno",
+            "púas tóxicas"
+          ],
+          "ivs": "12/31",
+          "evs": "44 por cada stat"
+        },
+        {
+          "name": "Croconaw",
+          "level": 34,
+          "item": "Min.Evol",
+          "nature": "Seria",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Triturar",
+            "acua jet",
+            "puño hielo",
+            "cascada"
+          ],
+          "ivs": "12/31",
+          "evs": "44 por cada stat"
+        },
+        {
+          "name": "Sudowoodo",
+          "level": 34,
+          "item": "Chal.Asalto",
+          "nature": "Seria",
+          "ability": "Robustez",
+          "moves": [
+            "Roca afilada",
+            "patada baja",
+            "golpe bajo",
+            "plancha corporal"
+          ],
+          "ivs": "12/31",
+          "evs": "44 por cada stat"
+        },
+        {
+          "name": "Houndoom",
+          "level": 35,
+          "item": "B.Zidra",
+          "nature": "Miedosa",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Pirotecnia",
+            "bola sombra",
+            "bomba lodo",
+            "triturar"
+          ],
+          "ivs": "24/31",
+          "evs": "44 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-side-005",
+      "season": 1,
+      "region": "Kanto",
+      "category": "side_mission",
+      "location": null,
+      "trainer": "GURÚ PESCADOR FUCSIA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Poliwhirl",
+          "level": 35,
+          "item": "Lupa",
+          "nature": "Seria",
+          "ability": "Abs.Agua",
+          "moves": [
+            "Surf",
+            "demolición",
+            "golpe cuerpo",
+            "hipnosis"
+          ],
+          "ivs": "11/31",
+          "evs": "48 por cada stat"
+        },
+        {
+          "name": "Seaking",
+          "level": 36,
+          "item": "Agua Mística",
+          "nature": "Seria",
+          "ability": "Pararrayos",
+          "moves": [
+            "Cascada",
+            "megacuerno",
+            "taladradora",
+            "bote"
+          ],
+          "ivs": "11/31",
+          "evs": "48 por cada stat"
+        },
+        {
+          "name": "Kingdra",
+          "level": 38,
+          "item": "B.Zidra",
+          "nature": "Seria",
+          "ability": "Nado Rápido",
+          "moves": [
+            "Hidropulso",
+            "pulso dragón",
+            "bostezo",
+            "rayo aurora"
+          ],
+          "ivs": "11/31",
+          "evs": "48 por cada stat"
+        },
+        {
+          "name": "Gyarados",
+          "level": 36,
+          "item": "B.Ziuela",
+          "nature": "Seria",
+          "ability": "Intimidación",
+          "moves": [
+            "Furia dragón",
+            "golpe",
+            "descanso",
+            "sonámbulo"
+          ],
+          "ivs": "11/31",
+          "evs": "48 por cada stat"
+        },
+        {
+          "name": "Gyarados",
+          "level": 37,
+          "item": "Restos",
+          "nature": "Seria",
+          "ability": "Intimidación",
+          "moves": [
+            "Onda trueno",
+            "bote",
+            "buceo",
+            "colm.hielo"
+          ],
+          "ivs": "11/31",
+          "evs": "48 por cada stat"
+        },
+        {
+          "name": "Gyarados",
+          "level": 38,
+          "item": "Chal.Asalto",
+          "nature": "Alegre",
+          "ability": "Intimidación",
+          "moves": [
+            "Cascada",
+            "terremoto",
+            "golpe",
+            "furia dragón"
+          ],
+          "ivs": "11/31",
+          "evs": "48 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-side-006",
+      "season": 1,
+      "region": "Kanto",
+      "category": "side_mission",
+      "location": null,
+      "trainer": "GUARDA SAFARI SLOWPOKE",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Shellder",
+          "level": 37,
+          "item": "Min.Evol",
+          "nature": "Seria",
+          "ability": "Encadenado",
+          "moves": [
+            "Carámbano",
+            "hidropulso",
+            "pedrada",
+            "púas"
+          ],
+          "ivs": "14/31",
+          "evs": "60 por cada stat"
+        },
+        {
+          "name": "Slowpoke",
+          "level": 37,
+          "item": "Min.Evol",
+          "nature": "Seria",
+          "ability": "Despiste",
+          "moves": [
+            "Psíquico",
+            "surf",
+            "rayo hielo",
+            "bostezo"
+          ],
+          "ivs": "14/31",
+          "evs": "60 por cada stat"
+        },
+        {
+          "name": "Gastly",
+          "level": 37,
+          "item": "Super Mineral",
+          "nature": "Seria",
+          "ability": "Levitación",
+          "moves": [
+            "Bola sombra",
+            "bomba lodo",
+            "rayo",
+            "hipnosis"
+          ],
+          "ivs": "14/31",
+          "evs": "60 por cada stat"
+        },
+        {
+          "name": "Cloyster",
+          "level": 38,
+          "item": "Banda focus",
+          "nature": "Seria",
+          "ability": "Encadenado",
+          "moves": [
+            "Surf",
+            "carámbano",
+            "pedrada",
+            "púas"
+          ],
+          "ivs": "14/31",
+          "evs": "60 por cada stat"
+        },
+        {
+          "name": "Slowbro",
+          "level": 38,
+          "item": "Casco Dentado",
+          "nature": "Seria",
+          "ability": "Despiste",
+          "moves": [
+            "Escaldar",
+            "relajo",
+            "psíquico",
+            "amnesia"
+          ],
+          "ivs": "14/31",
+          "evs": "60 por cada stat"
+        },
+        {
+          "name": "Slowking",
+          "level": 39,
+          "item": "Chal.Asalto",
+          "nature": "Serena",
+          "ability": "Despiste",
+          "moves": [
+            "Psíquico",
+            "rayo hielo",
+            "escaldar",
+            "lanzallamas"
+          ],
+          "ivs": "14/31",
+          "evs": "60 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-side-007",
+      "season": 1,
+      "region": "Kanto",
+      "category": "side_mission",
+      "location": null,
+      "trainer": "SABIO THOMAS",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Sunflora",
+          "level": 40,
+          "item": "Chal.Asalto",
+          "nature": "Seria",
+          "ability": "Abs.Fuego",
+          "moves": [
+            "Gigadrenado",
+            "bomba lodo",
+            "tierra viva",
+            "danza llama"
+          ],
+          "ivs": "18/31",
+          "evs": "64 por cada stat"
+        },
+        {
+          "name": "Xatu",
+          "level": 41,
+          "item": "Cuchara Torc.",
+          "nature": "Modesta",
+          "ability": "Espejomágico",
+          "moves": [
+            "Psíquico",
+            "tajo aéreo",
+            "bola sombra",
+            "respiro"
+          ],
+          "ivs": "18/31",
+          "evs": "64 por cada stat"
+        },
+        {
+          "name": "Togekiss",
+          "level": 43,
+          "item": "Restos",
+          "nature": "Osada",
+          "ability": "Dicha",
+          "moves": [
+            "Onda trueno",
+            "tajo aéreo",
+            "campana cura",
+            "respiro"
+          ],
+          "ivs": "18/31",
+          "evs": "64 por cada stat"
+        },
+        {
+          "name": "Kabutops",
+          "level": 42,
+          "item": "Pañuelo Elegido",
+          "nature": "Alegre",
+          "ability": "Arm.Batalla",
+          "moves": [
+            "Avalancha",
+            "chupavidas",
+            "hidroariete",
+            "viraje"
+          ],
+          "ivs": "18/31",
+          "evs": "64 por cada stat"
+        },
+        {
+          "name": "Mantine",
+          "level": 42,
+          "item": "Botas Gruesas",
+          "nature": "Osada",
+          "ability": "Abs.Agua",
+          "moves": [
+            "Respiro",
+            "vendaval",
+            "tajo aéreo",
+            "tóxico"
+          ],
+          "ivs": "18/31",
+          "evs": "64 por cada stat"
+        },
+        {
+          "name": "Ampharos",
+          "level": 43,
+          "item": "Restos",
+          "nature": "Modesta",
+          "ability": "Electrogénesis",
+          "moves": [
+            "Rayo",
+            "pulso dragón",
+            "onda certera",
+            "agilidad"
+          ],
+          "ivs": "18/31",
+          "evs": "64 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-side-008",
+      "season": 1,
+      "region": "Kanto",
+      "category": "side_mission",
+      "location": null,
+      "trainer": "POKEMANÍACO MATÍAS",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Lickilicky",
+          "level": 43,
+          "item": "Restos",
+          "nature": "Seria",
+          "ability": "Despiste",
+          "moves": [
+            "Golpe cuerpo",
+            "desarme",
+            "lanzallamas",
+            "deseo"
+          ],
+          "ivs": "16/31",
+          "evs": "60 por cada stat"
+        },
+        {
+          "name": "Marowak",
+          "level": 42,
+          "item": "Hueso Grueso",
+          "nature": "Seria",
+          "ability": "Arm.Batalla",
+          "moves": [
+            "Huesomerang",
+            "desarme",
+            "puño fuego",
+            "puño sombra"
+          ],
+          "ivs": "16/31",
+          "evs": "60 por cada stat"
+        },
+        {
+          "name": "Kangaskhan",
+          "level": 43,
+          "item": "Gema Normal",
+          "nature": "Seria",
+          "ability": "Intrépido",
+          "moves": [
+            "Sorpresa",
+            "puño drenaje",
+            "golpe bajo",
+            "golpe cuerpo"
+          ],
+          "ivs": "16/31",
+          "evs": "60 por cada stat"
+        },
+        {
+          "name": "Flareon",
+          "level": 44,
+          "item": "Hierb.Blanca",
+          "nature": "Seria",
+          "ability": "Abs.Fuego",
+          "moves": [
+            "Sofoco",
+            "cola férrea",
+            "golpe cuerpo",
+            "fuerza bruta"
+          ],
+          "ivs": "16/31",
+          "evs": "60 por cada stat"
+        },
+        {
+          "name": "Vaporeon",
+          "level": 44,
+          "item": "Restos",
+          "nature": "Seria",
+          "ability": "Abs.Agua",
+          "moves": [
+            "Escaldar",
+            "rayo hielo",
+            "bola sombra",
+            "arm.ácida"
+          ],
+          "ivs": "16/31",
+          "evs": "60 por cada stat"
+        },
+        {
+          "name": "Jolteon",
+          "level": 44,
+          "item": "Vidasfera",
+          "nature": "Miedosa",
+          "ability": "Abs.Eléc",
+          "moves": [
+            "Rayo",
+            "bola sombra",
+            "vozarrón",
+            "doble rayo"
+          ],
+          "ivs": "16/31",
+          "evs": "60 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-side-009",
+      "season": 1,
+      "region": "Kanto",
+      "category": "side_mission",
+      "location": null,
+      "trainer": "PRIMER ESTAFADOR",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Charizard",
+          "level": 42,
+          "item": "B.Zidra",
+          "nature": "Seria",
+          "ability": "Mar Llamas",
+          "moves": [
+            "Lanzallamas",
+            "tajo aéreo",
+            "puño trueno",
+            "garra dragón"
+          ],
+          "ivs": "12/31",
+          "evs": "44 por cada stat"
+        },
+        {
+          "name": "Raticate",
+          "level": 40,
+          "item": "Pañ.Seda",
+          "nature": "Seria",
+          "ability": "Agallas",
+          "moves": [
+            "Hipercolmillo",
+            "golpe bajo",
+            "cola férrea",
+            "ida y vuelta"
+          ],
+          "ivs": "12/31",
+          "evs": "44 por cada stat"
+        },
+        {
+          "name": "Hitmonlee",
+          "level": 41,
+          "item": "Banda Focus",
+          "nature": "Seria",
+          "ability": "Liviano",
+          "moves": [
+            "Sorpresa",
+            "patada salto",
+            "desarme",
+            "avalancha"
+          ],
+          "ivs": "12/31",
+          "evs": "44 por cada stat"
+        },
+        {
+          "name": "Magmar",
+          "level": 41,
+          "item": "C.Xperto",
+          "nature": "Seria",
+          "ability": "Cuerpo Llama",
+          "moves": [
+            "Psíquico",
+            "bomba lodo",
+            "rayo",
+            "lanzallamas"
+          ],
+          "ivs": "12/31",
+          "evs": "44 por cada stat"
+        },
+        {
+          "name": "Scyther",
+          "level": 42,
+          "item": "Mineral Evol",
+          "nature": "Firme",
+          "ability": "Experto",
+          "moves": [
+            "Ataque ala",
+            "picadura",
+            "ala de acero",
+            "respiro"
+          ],
+          "ivs": "12/31",
+          "evs": "44 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-side-010",
+      "season": 1,
+      "region": "Kanto",
+      "category": "side_mission",
+      "location": null,
+      "trainer": "SEGUNDO ESTAFADOR",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Ninetales",
+          "level": 40,
+          "item": "Banda focus",
+          "nature": "Seria",
+          "ability": "Sequia",
+          "moves": [
+            "Lanzallamas",
+            "paranormal",
+            "rayo solar",
+            "fuego fatuo"
+          ],
+          "ivs": "15/31",
+          "evs": "54 por cada stat"
+        },
+        {
+          "name": "Raticate",
+          "level": 41,
+          "item": "Vidasfera",
+          "nature": "Seria",
+          "ability": "Agallas",
+          "moves": [
+            "Hipercolmillo",
+            "golpe bajo",
+            "ventisca",
+            "trueno"
+          ],
+          "ivs": "15/31",
+          "evs": "54 por cada stat"
+        },
+        {
+          "name": "Electabuzz",
+          "level": 42,
+          "item": "Mineral Evol",
+          "nature": "Seria",
+          "ability": "Puño Férreo",
+          "moves": [
+            "Puño trueno",
+            "puño hielo",
+            "puño fuego",
+            "puño drenaje"
+          ],
+          "ivs": "15/31",
+          "evs": "54 por cada stat"
+        },
+        {
+          "name": "Hitmonchan",
+          "level": 42,
+          "item": "Guantes Boxeo",
+          "nature": "Seria",
+          "ability": "Puño Férreo",
+          "moves": [
+            "Puño drenaje",
+            "ultrapuño",
+            "puño trueno",
+            "puño hielo"
+          ],
+          "ivs": "15/31",
+          "evs": "54 por cada stat"
+        },
+        {
+          "name": "Tauros",
+          "level": 43,
+          "item": "Chal.Asalto",
+          "nature": "Seria",
+          "ability": "Intimidación",
+          "moves": [
+            "Avalancha",
+            "golpe cuerpo",
+            "cabezazo zen",
+            "vendetta"
+          ],
+          "ivs": "15/31",
+          "evs": "54 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "kanto-s1-side-011",
+      "season": 1,
+      "region": "Kanto",
+      "category": "side_mission",
+      "location": null,
+      "trainer": "TERCER ESTAFADOR",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Arbok",
+          "level": 41,
+          "item": "Chal.Asalto",
+          "nature": "Seria",
+          "ability": "Intimidación",
+          "moves": [
+            "Triturar",
+            "cola veneno",
+            "colm.rayo",
+            "terremoto"
+          ],
+          "ivs": "17/31",
+          "evs": "64 por cada stat"
+        },
+        {
+          "name": "Tangrowth",
+          "level": 44,
+          "item": "Casco Dentado",
+          "nature": "Seria",
+          "ability": "Sebo",
+          "moves": [
+            "Síntesis",
+            "desarme",
+            "gigadrenado",
+            "somnífero"
+          ],
+          "ivs": "17/31",
+          "evs": "64 por cada stat"
+        },
+        {
+          "name": "Dodrio",
+          "level": 42,
+          "item": "Vidasfera",
+          "nature": "Seria",
+          "ability": "Madrugar",
+          "moves": [
+            "Pico taladro",
+            "pataleta",
+            "desarme",
+            "patada s.alta"
+          ],
+          "ivs": "17/31",
+          "evs": "64 por cada stat"
+        },
+        {
+          "name": "Rapidash",
+          "level": 43,
+          "item": "Piedra Pómez",
+          "nature": "Seria",
+          "ability": "Cuerpo Llama",
+          "moves": [
+            "Envite ígneo",
+            "fuerza equina",
+            "megacuerno",
+            "voltio cruel"
+          ],
+          "ivs": "17/31",
+          "evs": "64 por cada stat"
+        },
+        {
+          "name": "Jynx",
+          "level": 43,
+          "item": "Lupa",
+          "nature": "Seria",
+          "ability": "Despiste",
+          "moves": [
+            "Psíquico",
+            "beso amoroso",
+            "rayo hielo",
+            "beso drenaje"
+          ],
+          "ivs": "17/31",
+          "evs": "64 por cada stat"
+        },
+        {
+          "name": "Gyarados",
+          "level": 44,
+          "item": "Pañuelo Elegido",
+          "nature": "Seria",
+          "ability": "Autoestima",
+          "moves": [
+            "Enfado",
+            "cascada",
+            "terremoto",
+            "viraje"
+          ],
+          "ivs": "17/31",
+          "evs": "64 por cada stat"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4563 @@
+{
+  "schema_version": "1.0",
+  "game": "Pokémon TRE",
+  "season": 3,
+  "region": "Johto",
+  "difficulty_filter": "hard",
+  "notes": [
+    "Incluye exclusivamente los equipos de los bloques DIFÍCIL/DIFICIL de los archivos fuente.",
+    "Los equipos FÁCIL/FACIL fueron omitidos.",
+    "Los nombres y valores se conservaron según aparecen en los archivos fuente; no se completaron datos por inferencia.",
+    "item: null representa únicamente el texto fuente 'No item'.",
+    "IVs y EVs se conservaron como texto para evitar reinterpretar sus formatos."
+  ],
+  "battles": [
+    {
+      "id": "johto-s3-main-001",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "CIUDAD MALVA",
+      "trainer": "MAESTRO TORRE BELLSPROUT",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Victreebel",
+          "level": 77,
+          "item": "Banda Focus",
+          "nature": "Firme",
+          "ability": "Clorofila",
+          "moves": [
+            "Puya nociva",
+            "latigazo",
+            "chupavidas",
+            "golpe bajo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 ps"
+        },
+        {
+          "name": "Noctowl",
+          "level": 80,
+          "item": "Mineral Evolutivo",
+          "nature": "Osada",
+          "ability": "Cromolente",
+          "moves": [
+            "Reflejo",
+            "vendaval",
+            "respiro",
+            "paz mental"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 128 Def, 128 Def.Esp"
+        },
+        {
+          "name": "Gengar",
+          "level": 78,
+          "item": "Vidasfera",
+          "nature": "Miedosa",
+          "ability": "Levitación",
+          "moves": [
+            "Bola sombra",
+            "bomba lodo",
+            "rayo",
+            "hipnosis"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Espeon",
+          "level": 78,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Espejomágico",
+          "moves": [
+            "Psicocarga",
+            "brillo mágico",
+            "ll.embrujada",
+            "esfera aural"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Togekiss",
+          "level": 79,
+          "item": "Restos",
+          "nature": "Modesta",
+          "ability": "Dicha",
+          "moves": [
+            "Onda trueno",
+            "tajo aéreo",
+            "lanzallamas",
+            "esfera aural"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At.Esp, 6 Vel"
+        },
+        {
+          "name": "Bellsprout",
+          "level": 80,
+          "item": "Super Mineral",
+          "nature": "Firme",
+          "ability": "Clorofila",
+          "moves": [
+            "Latigazo",
+            "absorbefuerza",
+            "puya nociva",
+            "golpe bajo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 en todos los stats"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-002",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "CIUDAD MALVA",
+      "trainer": "LÍDER MALVA PEGASO",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Landorus Therian",
+          "level": 81,
+          "item": "Banda Focus",
+          "nature": "Firme",
+          "ability": "Intimidación",
+          "moves": [
+            "Ida y vuelta",
+            "terremoto",
+            "trampa rocas",
+            "roca afilada"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Enamorus",
+          "level": 79,
+          "item": "Piedra Pómez",
+          "nature": "Modesta",
+          "ability": "Respondón",
+          "moves": [
+            "Fuerza lunar",
+            "tierra viva",
+            "llama embrujada",
+            "hierba lazo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Pidgeot",
+          "level": 80,
+          "item": "Pidgeotita",
+          "nature": "Miedosa",
+          "ability": "Indefenso",
+          "moves": [
+            "Vendaval",
+            "onda ígnea",
+            "simún de arena",
+            "ciclón primavera"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, (8 en el resto)"
+        },
+        {
+          "name": "Thundurus-T",
+          "level": 80,
+          "item": "Vidasfera",
+          "nature": "Miedosa",
+          "ability": "Abs.Eléc",
+          "moves": [
+            "Electormenta",
+            "psíquico",
+            "pulso umbrío",
+            "hierba lazo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Tornadus-T",
+          "level": 81,
+          "item": "Casco Dentado",
+          "nature": "Osada",
+          "ability": "Regeneración",
+          "moves": [
+            "Vendaval gélido",
+            "onda ígnea",
+            "respiro",
+            "juego sucio"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Def, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Rapidash-&",
+          "level": 82,
+          "item": "Botas Gruesas",
+          "nature": "Alegre",
+          "ability": "Pelaje Recio",
+          "moves": [
+            "Asta drenaje",
+            "patada relámpago",
+            "ala bis",
+            "envite ígneo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel (15 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-003",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "CUEVA UNIÓN",
+      "trainer": "PROFESOR ELM",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Magnezone",
+          "level": 80,
+          "item": "Refleluz",
+          "nature": "Modesta",
+          "ability": "Robustez",
+          "moves": [
+            "Rayo",
+            "foco resplandor",
+            "pantalla luz",
+            "reflejo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Vel, 252 At.Esp, 6 Ps"
+        },
+        {
+          "name": "Meganium",
+          "level": 79,
+          "item": "Semilla Hierba",
+          "nature": "Modesta",
+          "ability": "Herbogénesis",
+          "moves": [
+            "Drenadoras",
+            "gigadrenado",
+            "terremoto",
+            "beso drenaje"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 128 Def, 128 Def.Esp"
+        },
+        {
+          "name": "Feraligatr",
+          "level": 79,
+          "item": "Vidasfera",
+          "nature": "Alegre",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Danza dragón",
+            "puño hielo",
+            "triturar",
+            "hidroariete"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Typhlosion",
+          "level": 79,
+          "item": "Pañuelo Elegido",
+          "nature": "Miedosa",
+          "ability": "Mar Llamas",
+          "moves": [
+            "Anillo ígneo",
+            "onda certera",
+            "tierra viva",
+            "llama final"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Vel, 252 At.Esp, 6 Ps"
+        },
+        {
+          "name": "Tyranitar",
+          "level": 81,
+          "item": "Tyranitarita",
+          "nature": "Firme",
+          "ability": "Chorro Arena/Roca Sólida",
+          "moves": [
+            "Triturar",
+            "avalancha",
+            "danza dragón",
+            "cabezahierro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Electrode-Y",
+          "level": 81,
+          "item": "Hierba Única",
+          "nature": "Modesta",
+          "ability": "Transistor",
+          "moves": [
+            "Rayo",
+            "foco resplandor",
+            "levitón",
+            "rayo meteoro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.esp, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-004",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "POZO SLOWPOKE",
+      "trainer": "POKEMANÍACO LOUIS",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Slowbro",
+          "level": 77,
+          "item": "Roca del Rey",
+          "nature": "Osada",
+          "ability": "Despiste",
+          "moves": [
+            "Escaldar",
+            "psíquico",
+            "bostezo",
+            "relajo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At.Esp (128 en el resto)"
+        },
+        {
+          "name": "Cloyster",
+          "level": 78,
+          "item": "Hierba Blanca",
+          "nature": "Cauta",
+          "ability": "Encadenado",
+          "moves": [
+            "Carámbano",
+            "pedrada",
+            "canto helado",
+            "rompecoraza"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp (128 en el resto)"
+        },
+        {
+          "name": "Slowbro",
+          "level": 79,
+          "item": "Mineral Evolutivo",
+          "nature": "Osada",
+          "ability": "Despiste",
+          "moves": [
+            "Relajo",
+            "psíquico",
+            "escaldar",
+            "juego sucio"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def (128 en el resto)"
+        },
+        {
+          "name": "Slowking",
+          "level": 79,
+          "item": "Chaleco Asalto",
+          "nature": "Osada",
+          "ability": "Despiste",
+          "moves": [
+            "Psíquico",
+            "onda certera",
+            "escaldar",
+            "lanzallamas"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At.Esp (128 en el resto)"
+        },
+        {
+          "name": "Taaban",
+          "level": 80,
+          "item": "Restos",
+          "nature": "Cauta",
+          "ability": "Encadenado",
+          "moves": [
+            "Pedrada",
+            "sonámbulo",
+            "descanso",
+            "maldición"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp (128 en el resto)"
+        },
+        {
+          "name": "Slowbro",
+          "level": 80,
+          "item": "Slowbronita",
+          "nature": "Modesta",
+          "ability": "Caparazón",
+          "moves": [
+            "Hidrobomba",
+            "relajo",
+            "llamarada",
+            "psicocarga"
+          ],
+          "ivs": "31/31",
+          "evs": "252 en todos los stats"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-005",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "PUEBLO AZALEA",
+      "trainer": "LÍDER GIMNASIO AZALEA CÉSAR",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Kleavor",
+          "level": 81,
+          "item": "Banda focus",
+          "nature": "Alegre",
+          "ability": "Cortante",
+          "moves": [
+            "Hachazo pétreo",
+            "tijera X",
+            "a bocajarro",
+            "abrecaminos"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Vikabolt",
+          "level": 81,
+          "item": "Chaleco Asalto",
+          "nature": "Modesta",
+          "ability": "Levitación",
+          "moves": [
+            "Chispazo",
+            "voltiocambio",
+            "gigadrenado",
+            "zumbido"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Def, 252 At.Esp, 6 Def.Esp"
+        },
+        {
+          "name": "Scizor",
+          "level": 82,
+          "item": "Rev.Metálico",
+          "nature": "Firme",
+          "ability": "Experto",
+          "moves": [
+            "Puño bala",
+            "respiro",
+            "ida y vuelta",
+            "fuerza bruta"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Def.Esp"
+        },
+        {
+          "name": "Pheromosa",
+          "level": 82,
+          "item": "Pañuelo Elegido",
+          "nature": "Firme",
+          "ability": "Regia Presencia",
+          "moves": [
+            "Ida y vuelta",
+            "a bocajarro",
+            "triple axel",
+            "puya nociva"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Pinsir",
+          "level": 83,
+          "item": "Pinsirita",
+          "nature": "Firme",
+          "ability": "Piel Celeste",
+          "moves": [
+            "Golpe",
+            "terremoto",
+            "ataque rápido",
+            "a bocajarro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel (15 en el resto)"
+        },
+        {
+          "name": "Butterfree-&",
+          "level": 84,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Adaptable",
+          "moves": [
+            "Psíquico",
+            "zumbido",
+            "onda ígnea",
+            "gigadrenado"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel (30 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-006",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "CIUDAD TRIGAL",
+      "trainer": "LÍDER GIMNASIO TRIGAL VALERIA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Ting Lu",
+          "level": 82,
+          "item": "Restos",
+          "nature": "Firme",
+          "ability": "Caldero Debacle",
+          "moves": [
+            "Terremoto",
+            "trampa rocas",
+            "púas",
+            "remolino"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        },
+        {
+          "name": "Hydreigon",
+          "level": 83,
+          "item": "Pañuelo Elegido",
+          "nature": "Miedosa",
+          "ability": "Mega Disparador",
+          "moves": [
+            "Pulso umbrío",
+            "lanzallamas",
+            "foco resplandor",
+            "pulso dragón"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Moltres Galar",
+          "level": 84,
+          "item": "Restos",
+          "nature": "Osada",
+          "ability": "Cólera",
+          "moves": [
+            "Furia candente",
+            "ala mortífera",
+            "respiro",
+            "poder pasado"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 128 Def, 128 Def.Esp"
+        },
+        {
+          "name": "Absol",
+          "level": 85,
+          "item": "Absolita",
+          "nature": "Alegre",
+          "ability": "Espejomágico",
+          "moves": [
+            "Golpe bajo",
+            "roca afilada",
+            "a bocajarro",
+            "carantoña"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel (23 en el resto)"
+        },
+        {
+          "name": "Urshifu",
+          "level": 84,
+          "item": "Chal.Asalto",
+          "nature": "Cauta",
+          "ability": "Puño Invisible",
+          "moves": [
+            "Puño drenaje",
+            "golpe bajo",
+            "ida y vuelta",
+            "golpe oscuro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 At"
+        },
+        {
+          "name": "Kingdra-&",
+          "level": 86,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Respondón",
+          "moves": [
+            "Pulso umbrío",
+            "cometa draco",
+            "frío polar",
+            "onda tóxica"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel (45 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-007",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "CIUDAD IRIS",
+      "trainer": "CHICA KIMONO 1",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Magmar",
+          "level": 80,
+          "item": "Mineral Evolutivo",
+          "nature": "Seria",
+          "ability": "Absorber Fuego",
+          "moves": [
+            "Lanzallamas",
+            "onda certera",
+            "psíquico",
+            "rayo"
+          ],
+          "ivs": "31/31",
+          "evs": "84 en todos los stats"
+        },
+        {
+          "name": "Ninetales",
+          "level": 81,
+          "item": "Banda Focus",
+          "nature": "Seria",
+          "ability": "Sequía",
+          "moves": [
+            "Lanzallamas",
+            "paranormal",
+            "fuego fatuo",
+            "energibola"
+          ],
+          "ivs": "31/31",
+          "evs": "84 en todos los stats"
+        },
+        {
+          "name": "Flareon",
+          "level": 82,
+          "item": "P.Elegido",
+          "nature": "Firme",
+          "ability": "Absorber Fuego",
+          "moves": [
+            "Envite ígneo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-008",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "CIUDAD IRIS",
+      "trainer": "CHICA KIMONO 2",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Girafarig",
+          "level": 80,
+          "item": "Mineral Evolutivo",
+          "nature": "Seria",
+          "ability": "Foco Interno",
+          "moves": [
+            "Psíquico",
+            "vozarrón",
+            "bola sombra",
+            "hierba lazo"
+          ],
+          "ivs": "31/31",
+          "evs": "84 en todos los stats"
+        },
+        {
+          "name": "Xatu",
+          "level": 81,
+          "item": "Chal.Asalto",
+          "nature": "Seria",
+          "ability": "Espejomágico",
+          "moves": [
+            "Psíquico",
+            "tajo aéreo",
+            "bola sombra",
+            "onda ígnea"
+          ],
+          "ivs": "31/31",
+          "evs": "84 en todos los stats"
+        },
+        {
+          "name": "Espeon",
+          "level": 80,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Espejomágico",
+          "moves": [
+            "Psíquico",
+            "brillo mágico",
+            "hierba lazo",
+            "bola sombra"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-009",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "CIUDAD IRIS",
+      "trainer": "CHICA KIMONO 3",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Sneasel",
+          "level": 80,
+          "item": "Vidasfera",
+          "nature": "Seria",
+          "ability": "Foco Interno",
+          "moves": [
+            "Puño hielo",
+            "sorpresa",
+            "desarme",
+            "demolición"
+          ],
+          "ivs": "31/31",
+          "evs": "84 en todos los stats"
+        },
+        {
+          "name": "Honchkrow",
+          "level": 81,
+          "item": "Chal.Asalto",
+          "nature": "Seria",
+          "ability": "Afortunado",
+          "moves": [
+            "Pico taladro",
+            "golpe bajo",
+            "onda ígnea",
+            "fuerza bruta"
+          ],
+          "ivs": "31/31",
+          "evs": "84 en todos los stats"
+        },
+        {
+          "name": "Umbreon",
+          "level": 82,
+          "item": "Restos",
+          "nature": "Osada",
+          "ability": "Sincronización",
+          "moves": [
+            "Pulso umbrío",
+            "bostezo",
+            "luz lunar",
+            "esfera aural"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-010",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "CIUDAD IRIS",
+      "trainer": "CHICA KIMONO 4",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Golduck",
+          "level": 80,
+          "item": "Vidasfera",
+          "nature": "Seria",
+          "ability": "Aclimatación",
+          "moves": [
+            "Surf",
+            "rayo hielo",
+            "psíquico",
+            "bostezo"
+          ],
+          "ivs": "31/31",
+          "evs": "84 en todos los stats"
+        },
+        {
+          "name": "Politoed",
+          "level": 81,
+          "item": "G.Elegidas",
+          "nature": "Seria",
+          "ability": "Llovizna",
+          "moves": [
+            "Hidrobomba",
+            "psíquico"
+          ],
+          "ivs": "31/31",
+          "evs": "84 en todos los stats"
+        },
+        {
+          "name": "Vaporeon",
+          "level": 82,
+          "item": "Chal.Asalto",
+          "nature": "Osada",
+          "ability": "Abs.Agua",
+          "moves": [
+            "Escaldar",
+            "rayo hielo",
+            "bola sombra",
+            "hidrobomba"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-011",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "CIUDAD IRIS",
+      "trainer": "CHICA KIMONO 5",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Electabuzz",
+          "level": 80,
+          "item": "Vidasfera",
+          "nature": "Seria",
+          "ability": "El.Estática",
+          "moves": [
+            "Rayo",
+            "tajo cruzado",
+            "psíquico",
+            "reflejo"
+          ],
+          "ivs": "31/31",
+          "evs": "84 en todos los stats"
+        },
+        {
+          "name": "Raichu",
+          "level": 81,
+          "item": "Pañuelo Elegido",
+          "nature": "Seria",
+          "ability": "El.Estática",
+          "moves": [
+            "Hierba lazo",
+            "rayo",
+            "surf",
+            "onda certera"
+          ],
+          "ivs": "31/31",
+          "evs": "84 en todos los stats"
+        },
+        {
+          "name": "Jolteon",
+          "level": 82,
+          "item": "Piedra Pómez",
+          "nature": "Modesta",
+          "ability": "Abs.El",
+          "moves": [
+            "Rayo",
+            "bola sombra",
+            "vozarrón",
+            "doble rayo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-012",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "CIUDAD IRIS - TORRE QUEMADA",
+      "trainer": "VIAJERO ZEUS",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Groudon",
+          "level": 86,
+          "item": "Restos",
+          "nature": "Firme",
+          "ability": "Sequía",
+          "moves": [
+            "Filo del abismo",
+            "trampa rocas",
+            "cola dragón",
+            "onda trueno"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Def.Esp, 6 Ps"
+        },
+        {
+          "name": "Silvally",
+          "level": 84,
+          "item": "Chal.Asalto",
+          "nature": "Firme",
+          "ability": "Sistema Alfa",
+          "moves": [
+            "Multiataque",
+            "ida y vuelta",
+            "nitrocarga",
+            "triturar"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Vel"
+        },
+        {
+          "name": "Shaymin Cielo",
+          "level": 85,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Dicha",
+          "moves": [
+            "Tajo aéreo",
+            "fogonazo",
+            "tierra viva",
+            "síntesis"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Floette-E",
+          "level": 83,
+          "item": "Floetita",
+          "nature": "Miedosa",
+          "ability": "Muro Mágico",
+          "moves": [
+            "Luz aniquiladora",
+            "esfera aural",
+            "psíquico",
+            "ll.embrujada"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Kyogre",
+          "level": 85,
+          "item": "Pañuelo Elegido",
+          "nature": "Osada",
+          "ability": "Llovizna",
+          "moves": [
+            "Pulso primigenio",
+            "trueno",
+            "rayo hielo",
+            "salpicar"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Rayquaza-M",
+          "level": 86,
+          "item": "Hierb.Blanca",
+          "nature": "Alegre",
+          "ability": "Ráfaga Delta",
+          "moves": [
+            "Ascenso draco",
+            "cometa draco",
+            "vel.extrema",
+            "v de fuego"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-013",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "CIUDAD OLIVO - FARO",
+      "trainer": "FARERO KEPLER",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Ampharos",
+          "level": 83,
+          "item": "Refleluz",
+          "nature": "Osada",
+          "ability": "Electrogénesis",
+          "moves": [
+            "Rayo",
+            "reflejo",
+            "onda certera",
+            "pantalla luz"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At.Esp, 6 Vel"
+        },
+        {
+          "name": "Lanturn",
+          "level": 84,
+          "item": "Roca Lluvia",
+          "nature": "Osada",
+          "ability": "Abs.Eléc",
+          "moves": [
+            "Trueno",
+            "surf",
+            "rayo hielo",
+            "danza lluvia"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 128 Def, 128 Def.Esp"
+        },
+        {
+          "name": "Noctowl",
+          "level": 84,
+          "item": "Pluma Bella",
+          "nature": "Miedosa",
+          "ability": "Cromolente",
+          "moves": [
+            "Psíquico",
+            "vendaval",
+            "bola sombra",
+            "fuerza lunar"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Kingdra",
+          "level": 85,
+          "item": "Escamadragón",
+          "nature": "Modesta",
+          "ability": "Adaptable",
+          "moves": [
+            "Fragor escamas",
+            "surf",
+            "hidrobomba",
+            "rayo hielo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Dragonite",
+          "level": 85,
+          "item": "Chal.Asalto",
+          "nature": "Modesta",
+          "ability": "Multiescamas",
+          "moves": [
+            "Rayo",
+            "vendaval",
+            "pulso dragón",
+            "surf"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Ampharos",
+          "level": 86,
+          "item": "Ampharosita",
+          "nature": "Miedosa",
+          "ability": "Electrogénesis/Peluche",
+          "moves": [
+            "Agilidad",
+            "destello",
+            "onda certera",
+            "pulso dragón"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel (20 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-014",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "CIUDAD OLIVO - GIMNASIO",
+      "trainer": "LIDER GIMNASIO OLIVO CROM",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Cobalion",
+          "level": 86,
+          "item": "Banda Focus",
+          "nature": "Osada",
+          "ability": "Justiciero",
+          "moves": [
+            "Trampa rocas",
+            "plancha corporal",
+            "voltiocambio",
+            "onda trueno"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Def, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Archaludon",
+          "level": 86,
+          "item": "Hierba Única",
+          "nature": "Modesta",
+          "ability": "Firmeza",
+          "moves": [
+            "Electrorrayo",
+            "plancha corporal",
+            "metaláser",
+            "cometa draco"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Vel"
+        },
+        {
+          "name": "Melmetal",
+          "level": 85,
+          "item": "Guantes de Boxeo",
+          "nature": "Firme",
+          "ability": "Robustez",
+          "moves": [
+            "Ferropuño doble",
+            "puño trueno",
+            "terremoto",
+            "puño bala"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Empoleon",
+          "level": 85,
+          "item": "Chal.Asalto",
+          "nature": "Modesta",
+          "ability": "Escudo Recio",
+          "moves": [
+            "Hidrocañón",
+            "foco resplandor",
+            "rayo hielo",
+            "hierba lazo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Ps, 6 Def.Esp"
+        },
+        {
+          "name": "Scizor",
+          "level": 87,
+          "item": "Scizorita",
+          "nature": "Firme",
+          "ability": "Experto",
+          "moves": [
+            "Puño bala",
+            "ida y vuelta",
+            "respiro",
+            "fuerza bruta"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp (30 en el resto)"
+        },
+        {
+          "name": "Skarmory-&",
+          "level": 88,
+          "item": "Restos",
+          "nature": "Firme",
+          "ability": "Pararrayos",
+          "moves": [
+            "Pájaro osado",
+            "plancha corporal",
+            "embate supremo",
+            "respiro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At (60 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-015",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "CIUDAD OLIVO - BARCO",
+      "trainer": "CAPITÁN BARCO",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Crawdaunt",
+          "level": 86,
+          "item": "Banda focus",
+          "nature": "Firme",
+          "ability": "Adaptable",
+          "moves": [
+            "Martillazo",
+            "desarme",
+            "aqua jet",
+            "viraje"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Milotic",
+          "level": 87,
+          "item": "Escama Bella",
+          "nature": "Modesta",
+          "ability": "Tenacidad",
+          "moves": [
+            "Hidrobomba",
+            "rayo hielo",
+            "fuerza lunar",
+            "recuperación"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 128 Def, 128 At.Esp"
+        },
+        {
+          "name": "Salamence",
+          "level": 87,
+          "item": "P.Elegido",
+          "nature": "Alegre",
+          "ability": "Autoestima",
+          "moves": [
+            "Ala bis",
+            "enfado",
+            "cola férrea",
+            "terremoto"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Kommo-o",
+          "level": 87,
+          "item": "Espray Bucal",
+          "nature": "Miedosa",
+          "ability": "Funda",
+          "moves": [
+            "Estruendo",
+            "estruendo escama",
+            "fragor escamas",
+            "lanzallamas"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Def.Esp"
+        },
+        {
+          "name": "Tyranitar",
+          "level": 87,
+          "item": "Cola Plúmbea",
+          "nature": "Firme",
+          "ability": "Chorro Arena",
+          "moves": [
+            "Roca afilada",
+            "triturar",
+            "golpe aéreo",
+            "terremoto"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Ps, 6 Def.Esp"
+        },
+        {
+          "name": "Flygon",
+          "level": 88,
+          "item": "Flygonita",
+          "nature": "Miedosa",
+          "ability": "Piel Celeste",
+          "moves": [
+            "Zumbido",
+            "estruendo",
+            "llamarada",
+            "danza aleteo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel (30 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-016",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "CIUDAD ORQUÍDEA - GIMNASIO",
+      "trainer": "LÍDER ORQUÍDEA ANÍBAL",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Keldeo",
+          "level": 89,
+          "item": "Pañuelo Elegido",
+          "nature": "Modesta",
+          "ability": "Rompemoldes",
+          "moves": [
+            "Hidrobomba",
+            "sable místico",
+            "escaldar",
+            "tajo aéreo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Vel"
+        },
+        {
+          "name": "Annihilape",
+          "level": 87,
+          "item": "Baya Atania",
+          "nature": "Cauta",
+          "ability": "Tenacidad",
+          "moves": [
+            "Corpulencia",
+            "descanso",
+            "puño furia",
+            "puño drenaje"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        },
+        {
+          "name": "Zapdos Galar",
+          "level": 88,
+          "item": "Piedra Pómez",
+          "nature": "Alegre",
+          "ability": "Tenacidad",
+          "moves": [
+            "Pájaro osado",
+            "ida y vuelta",
+            "a bocajarro",
+            "velocidad extrema"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Terrakion",
+          "level": 88,
+          "item": "Casco Dentado",
+          "nature": "Agitada",
+          "ability": "Piel Tosca",
+          "moves": [
+            "Avalancha",
+            "pulimento",
+            "espadasanta",
+            "cabezazo zen"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 Vel"
+        },
+        {
+          "name": "Gallade",
+          "level": 89,
+          "item": "Galladita",
+          "nature": "Firme",
+          "ability": "Cortante",
+          "moves": [
+            "Espadasanta",
+            "hoja aguda",
+            "psicocorte",
+            "tajo umbrío"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel (38 en el resto)"
+        },
+        {
+          "name": "Poliwrath-&",
+          "level": 90,
+          "item": "Chal.Asalto",
+          "nature": "Agitada",
+          "ability": "Puño Férreo",
+          "moves": [
+            "Puño drenaje",
+            "puño hielo",
+            "puño bala",
+            "azote torrencial"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Def (75 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-017",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "CIUDAD TRIGAL - REUNIÓN TORRE RADIO",
+      "trainer": "EJECUTIVO ROCKET PROTÓN",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Overqwil",
+          "level": 86,
+          "item": "Restos",
+          "nature": "Osada",
+          "ability": "Intimidación",
+          "moves": [
+            "Púas",
+            "golpe bajo",
+            "lanza mugre",
+            "barrera espinosa"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 At"
+        },
+        {
+          "name": "Umbreon",
+          "level": 86,
+          "item": "Restos",
+          "nature": "Serena",
+          "ability": "Sincronización",
+          "moves": [
+            "Umbreozona",
+            "masa cósmica",
+            "poder reserva",
+            "descanso"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        },
+        {
+          "name": "Slowking",
+          "level": 85,
+          "item": "Roca del rey",
+          "nature": "Osada",
+          "ability": "Despiste",
+          "moves": [
+            "Psicocarga",
+            "escaldar",
+            "llamarada",
+            "rayo hielo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Arcanine",
+          "level": 87,
+          "item": "Casco Dentado",
+          "nature": "Agitada",
+          "ability": "Intimidación",
+          "moves": [
+            "Sol matinal",
+            "fuego fatuo",
+            "vel.extrema",
+            "envite ígneo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 At"
+        },
+        {
+          "name": "Silvally Acero",
+          "level": 88,
+          "item": "Disco Acero",
+          "nature": "Alegre",
+          "ability": "Sistema Alfa",
+          "moves": [
+            "Multiataque",
+            "nitrocarga",
+            "triturar",
+            "ida y vuelta"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Manectric",
+          "level": 89,
+          "item": "Manectita",
+          "nature": "Modesta",
+          "ability": "Intimidación",
+          "moves": [
+            "Rayo",
+            "lanzallamas",
+            "contoneo",
+            "vozarrón"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel (15 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-018",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "MONTE PLATEADO - RUTA 28",
+      "trainer": "RIVAL ANDRA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Weavile",
+          "level": 89,
+          "item": "Garra Afilada",
+          "nature": "Firme",
+          "ability": "Foco Interno",
+          "moves": [
+            "Sorpresa",
+            "triple Axel",
+            "desarme",
+            "canto helado"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Trxatu",
+          "level": 90,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Coránima",
+          "moves": [
+            "Aerochorro",
+            "ala aural",
+            "onda ígnea",
+            "psicoataque"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Volcarona",
+          "level": 90,
+          "item": "Pañuelo Elegido",
+          "nature": "Miedosa",
+          "ability": "Muro Mágico",
+          "moves": [
+            "Danza llama",
+            "zumbido",
+            "poder pasado",
+            "gigadrenado"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Def.Esp"
+        },
+        {
+          "name": "Milotic",
+          "level": 91,
+          "item": "Miloticita",
+          "nature": "Osada",
+          "ability": "Tenacidad/Aura Feérica",
+          "moves": [
+            "Fuerza lunar",
+            "surf",
+            "rayo hielo",
+            "recuperación"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def (45 en el resto)"
+        },
+        {
+          "name": "Electivire-X",
+          "level": 91,
+          "item": "Tabla Trueno",
+          "nature": "Firme",
+          "ability": "Piel Eléctrica",
+          "moves": [
+            "Ataque rápido",
+            "a bocajarro",
+            "golpe cuerpo",
+            "corpulencia"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Crobat-&",
+          "level": 92,
+          "item": "Chal.Asalto",
+          "nature": "Firme",
+          "ability": "Levitación",
+          "moves": [
+            "Lanza mugre",
+            "vuelo",
+            "chupavidas",
+            "embate supremo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel (90 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-019",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "MONTE PLATEADO - INTERIOR CUEVA",
+      "trainer": "ENTRENADOR ROJO",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Pikachu Starter",
+          "level": 88,
+          "item": "Bolaluminosa",
+          "nature": "Alegre",
+          "ability": "Piel Eléctrica",
+          "moves": [
+            "Sorpresa",
+            "carantoña",
+            "plancha voladora",
+            "vel.extrema"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Espeon",
+          "level": 86,
+          "item": "Piedra Pómez",
+          "nature": "Modesta",
+          "ability": "Espejomágico",
+          "moves": [
+            "Psíquico",
+            "brillo mágico",
+            "reflejo",
+            "sol matinal"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Zapdos",
+          "level": 87,
+          "item": "Bola Férrea",
+          "nature": "Modesta",
+          "ability": "Alas Vendaval",
+          "moves": [
+            "Aerochorro",
+            "respiro",
+            "onda ígnea",
+            "voltiocambio"
+          ],
+          "ivs": "31/31",
+          "evs": "252 PS, 252 Def, 6 Vel"
+        },
+        {
+          "name": "Articuno",
+          "level": 87,
+          "item": "Roca Helada",
+          "nature": "Serena",
+          "ability": "Nevada",
+          "moves": [
+            "Velo aurora",
+            "respiro",
+            "ventisca",
+            "ida y vuelta"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 128 Def, 128 Def.Esp"
+        },
+        {
+          "name": "Moltres",
+          "level": 87,
+          "item": "Botas Gruesas",
+          "nature": "Miedosa",
+          "ability": "Sequía",
+          "moves": [
+            "Meteorobola",
+            "aerochorro",
+            "sol matinal",
+            "rayo solar"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Charizard",
+          "level": 88,
+          "item": "Charizardita X",
+          "nature": "Firme",
+          "ability": "Garra Dura",
+          "moves": [
+            "Danza dragón",
+            "garra dragón",
+            "puño fuego",
+            "respiro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-020",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "CIUDAD IRIS - TORRE CAMPANA",
+      "trainer": "EX ALTO MANDO AGATHA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Chandelure",
+          "level": 89,
+          "item": "Casco Dentado",
+          "nature": "Osada",
+          "ability": "Sombratrampa",
+          "moves": [
+            "Bola sombra",
+            "absorbefuerza",
+            "lanzallamas",
+            "paz mental"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 At.Esp"
+        },
+        {
+          "name": "Mismagius",
+          "level": 88,
+          "item": "Pañuelo Elegido",
+          "nature": "Modesta",
+          "ability": "Levitación",
+          "moves": [
+            "Rayo umbrío",
+            "ll.embrujada",
+            "psíquico",
+            "energibola"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Crobat",
+          "level": 88,
+          "item": "Piedra Pómez",
+          "nature": "Alegre",
+          "ability": "Allanamiento",
+          "moves": [
+            "Pájaro osado",
+            "respiro",
+            "veneno x",
+            "superdiente"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Vel, 6 At"
+        },
+        {
+          "name": "Polteageist",
+          "level": 89,
+          "item": "Hierba Blanca",
+          "nature": "Osada",
+          "ability": "Arm.Frágil",
+          "moves": [
+            "Rompecoraza",
+            "bola sombra",
+            "absorbefuerza",
+            "poder reserva"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 128 Def, 128 Def.Esp"
+        },
+        {
+          "name": "Honchkrow",
+          "level": 89,
+          "item": "Cinta Elegida",
+          "nature": "Alegre",
+          "ability": "Afortunado",
+          "moves": [
+            "Tajo umbrío",
+            "golpe bajo",
+            "resarcimiento",
+            "ala bis"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Gengar",
+          "level": 90,
+          "item": "Gengarita",
+          "nature": "Modesta",
+          "ability": "Sombratrampa",
+          "moves": [
+            "Bola sombra",
+            "bomba lodo",
+            "rayo",
+            "brillo mágico"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel (45 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-021",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "CIUDAD IRIS - TORRE CAMPANA",
+      "trainer": "LÍDER IRIS JADEN",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Articuno Galar",
+          "level": 90,
+          "item": "Restos",
+          "nature": "Miedosa",
+          "ability": "Tenacidad",
+          "moves": [
+            "Vendaval",
+            "mirada heladora",
+            "respiro",
+            "ll.embrujada"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Ps, 6 Vel"
+        },
+        {
+          "name": "Alakazam",
+          "level": 92,
+          "item": "Alakazita",
+          "nature": "Miedosa",
+          "ability": "Muro Mágico/Rastro",
+          "moves": [
+            "Psíquico",
+            "bola sombra",
+            "reflejo",
+            "brillo mágico"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel (35 en el resto)"
+        },
+        {
+          "name": "Dragapult",
+          "level": 91,
+          "item": "Hierb.Blanca",
+          "nature": "Modesta",
+          "ability": "Allanamiento",
+          "moves": [
+            "Bola sombra",
+            "rayo",
+            "cometa draco",
+            "llamarada"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Zoroark Hisui",
+          "level": 90,
+          "item": "Banda focus",
+          "nature": "Modesta",
+          "ability": "Ilusión",
+          "moves": [
+            "Bomba lodo",
+            "umbreozona",
+            "lanzallamas",
+            "cambio de cancha"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Marshadow",
+          "level": 92,
+          "item": "Piedra Pómez",
+          "nature": "Alegre",
+          "ability": "Experto",
+          "moves": [
+            "Robasombra",
+            "patada baja",
+            "tumba rocas",
+            "sombra vil"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Def.Esp"
+        },
+        {
+          "name": "Eevee-&",
+          "level": 93,
+          "item": "B.Ziuela",
+          "nature": "Modesta",
+          "ability": "Mutatipo",
+          "moves": [
+            "Estruendo",
+            "llamarada",
+            "rayo umbrío",
+            "onda vacío"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel (105 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-022",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "CIUDAD IRIS - TORRE CAMPANA",
+      "trainer": "VIAJERO ZEUS",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Groudon",
+          "level": 90,
+          "item": "Restos",
+          "nature": "Cauta",
+          "ability": "Sequía",
+          "moves": [
+            "Filo del abismo",
+            "trampa rocas",
+            "cola dragón",
+            "onda trueno"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 At"
+        },
+        {
+          "name": "Lugia",
+          "level": 89,
+          "item": "Ala Plateada",
+          "nature": "Modesta",
+          "ability": "Multiescamas",
+          "moves": [
+            "Aerochorro",
+            "tierra viva",
+            "psicoataque",
+            "respiro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Reshiram",
+          "level": 91,
+          "item": "Chaleco Asalto",
+          "nature": "Osada",
+          "ability": "Iluminación",
+          "moves": [
+            "Fuego azul",
+            "plancha corporal",
+            "pulso dragón",
+            "ala aural"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 Vel"
+        },
+        {
+          "name": "Zekrom",
+          "level": 91,
+          "item": "Piedra Pómez",
+          "nature": "Firme",
+          "ability": "Terravoltaje",
+          "moves": [
+            "Cabezahierro",
+            "voltiocambio",
+            "garra dragón",
+            "at.fulgor"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Kyogre",
+          "level": 90,
+          "item": "Pañuelo Elegido",
+          "nature": "Miedosa",
+          "ability": "Llovizna",
+          "moves": [
+            "Trueno",
+            "rayo hielo",
+            "pulso primigenio",
+            "salpicar"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Rayquaza",
+          "level": 92,
+          "item": "Vidasfera",
+          "nature": "Alegre",
+          "ability": "Ráfaga Delta",
+          "moves": [
+            "Ascenso draco",
+            "v de fuego",
+            "cometa draco",
+            "vel.extrema"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-023",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "PUEBLO CAOBA",
+      "trainer": "BASE CAOBA - COMBATE TRIPLE (1er adversario)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Shiftry",
+          "level": 80,
+          "item": "Vidasfera",
+          "nature": "Firme",
+          "ability": "Surcavientos",
+          "moves": [
+            "Hoja aguda",
+            "tijera x",
+            "desarme",
+            "avalancha"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Breloom",
+          "level": 81,
+          "item": "P.Elegido",
+          "nature": "Alegre",
+          "ability": "Antídoto",
+          "moves": [
+            "Recurrente",
+            "ultrapuño",
+            "patada baja",
+            "tumba rocas"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Gallade",
+          "level": 81,
+          "item": "Chal.Asalto",
+          "nature": "Firme",
+          "ability": "Cortante",
+          "moves": [
+            "Puño drenaje",
+            "psico corte",
+            "hoja aguda",
+            "sombra vil"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Def, 6 Ps"
+        },
+        {
+          "name": "Nidoking",
+          "level": 82,
+          "item": "Vidasfera",
+          "nature": "Modesta",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Bomba lodo",
+            "tierra viva",
+            "lanzallamas",
+            "rayo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Crobat",
+          "level": 82,
+          "item": "Lodo Negro",
+          "nature": "Alegre",
+          "ability": "Allanamiento",
+          "moves": [
+            "Chupavidas",
+            "vuelo",
+            "veneno x",
+            "respiro"
+          ],
+          "ivs": "31/31",
+          "evs": "EVs: 252 Ps, 252 Vel, 6 At"
+        },
+        {
+          "name": "Beedrill",
+          "level": 83,
+          "item": "Beedrilita",
+          "nature": "Firme",
+          "ability": "Adaptable",
+          "moves": [
+            "Ida y vuelta",
+            "taladradora",
+            "puya nociva",
+            "desarme"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-024",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "PUEBLO CAOBA",
+      "trainer": "BASE CAOBA - COMBATE TRIPLE (2do adversario)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Hitmonlee",
+          "level": 81,
+          "item": "Vidasfera",
+          "nature": "Alegre",
+          "ability": "Audaz",
+          "moves": [
+            "Patada S.Alta",
+            "sorpresa",
+            "puño bala",
+            "desarme"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Rhydon",
+          "level": 82,
+          "item": "Min.Evol",
+          "nature": "Cauta",
+          "ability": "Cabeza Roca",
+          "moves": [
+            "Terremoto",
+            "machada",
+            "roca afilada",
+            "megacuerno"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        },
+        {
+          "name": "Tauros",
+          "level": 83,
+          "item": "Vidasfera",
+          "nature": "Alegre",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Golpe cuerpo",
+            "cabezahierro",
+            "cabezazo zen",
+            "avalancha"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Weezing",
+          "level": 82,
+          "item": "Lodo negro",
+          "nature": "Osada",
+          "ability": "Levitación",
+          "moves": [
+            "Fuego fatuo",
+            "divide dolor",
+            "bomba lodo",
+            "lanzallamas"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 At.Esp"
+        },
+        {
+          "name": "Ursaring",
+          "level": 83,
+          "item": "Llamasfera",
+          "nature": "Firme",
+          "ability": "Agallas",
+          "moves": [
+            "Imagen",
+            "a bocajarro",
+            "garra umbría",
+            "terremoto"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Def"
+        },
+        {
+          "name": "Houndoom",
+          "level": 84,
+          "item": "Houndoomita",
+          "nature": "Osada",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Pulso umbrío",
+            "bomba lodo",
+            "lanzallamas",
+            "sofoco"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-025",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "PUEBLO CAOBA",
+      "trainer": "BASE CAOBA - COMBATE TRIPLE (3er adversario)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Kangaskhan",
+          "level": 83,
+          "item": "Restos",
+          "nature": "Firme",
+          "ability": "Intrépido",
+          "moves": [
+            "Doble filo",
+            "sorpresa",
+            "puño drenaje",
+            "golpe bajo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Def"
+        },
+        {
+          "name": "Jolteon",
+          "level": 84,
+          "item": "Vidasfera",
+          "nature": "Modesta",
+          "ability": "Abs.Eléc",
+          "moves": [
+            "Rayo",
+            "bola sombra",
+            "vozarrón",
+            "voltiocambio"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Alakazam",
+          "level": 84,
+          "item": "Cuchara.Tor",
+          "nature": "Miedosa",
+          "ability": "Muro Mágico",
+          "moves": [
+            "Psíquico",
+            "esfera aural",
+            "brillo mágico",
+            "bola sombra"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Tangrowth",
+          "level": 85,
+          "item": "Chal.Asalto",
+          "nature": "Osada",
+          "ability": "Sebo",
+          "moves": [
+            "Gigadrenado",
+            "poder pasado",
+            "bomba lodo",
+            "desarme"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        },
+        {
+          "name": "Charizard",
+          "level": 85,
+          "item": "Hierb.Blanca",
+          "nature": "Miedosa",
+          "ability": "Mar Llamas",
+          "moves": [
+            "Sofoco",
+            "pulso dragón",
+            "tajo aéreo",
+            "llamarada"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Gyarados",
+          "level": 86,
+          "item": "Gyaradosita",
+          "nature": "Alegre",
+          "ability": "Intimidación/Rompemoldes",
+          "moves": [
+            "Terremoto",
+            "cascada",
+            "triturar",
+            "colmillo hielo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-026",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "PUEBLO CAOBA - GIMNASIO",
+      "trainer": "LÍDER CAOBA FREDO",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Ninetales Alola",
+          "level": 91,
+          "item": "Refleluz",
+          "nature": "Miedosa",
+          "ability": "Nevada",
+          "moves": [
+            "Liofilización",
+            "velo aurora",
+            "hipnosis",
+            "granizo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Vel, 6 Def.Esp"
+        },
+        {
+          "name": "Starmie",
+          "level": 93,
+          "item": "Starmietita",
+          "nature": "Modesta",
+          "ability": "Piel Helada",
+          "moves": [
+            "Escaldar",
+            "rayo",
+            "triataque",
+            "resplandor"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel (60 en el resto)"
+        },
+        {
+          "name": "Baxcalibur",
+          "level": 92,
+          "item": "Dado Trucado",
+          "nature": "Firme",
+          "ability": "Termoconversión",
+          "moves": [
+            "Terremoto",
+            "carámbano",
+            "ráfaga escamas",
+            "asalto espadón"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Darmanitan-G-Zen",
+          "level": 92,
+          "item": "Botas Gruesas",
+          "nature": "Alegre",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Chuzos",
+            "envite ígneo",
+            "cabezazo zen",
+            "ida y vuelta"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Articuno-P",
+          "level": 94,
+          "item": "Restos",
+          "nature": "Osada",
+          "ability": "Nevada",
+          "moves": [
+            "Hidrobomba",
+            "ventisca",
+            "aerochorro",
+            "respiro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 At.Esp"
+        },
+        {
+          "name": "Mamoswine-&",
+          "level": 95,
+          "item": "P.Elegido",
+          "nature": "Alegre",
+          "ability": "Piel Helada",
+          "moves": [
+            "Ariete"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel (120 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-027",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "RUTA 44",
+      "trainer": "CAMPEÓN TESELIA MIRTO",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Ting Lu",
+          "level": 95,
+          "item": "Restos",
+          "nature": "Cauta",
+          "ability": "Justiciero",
+          "moves": [
+            "Terremoto",
+            "trampa rocas",
+            "púas",
+            "remolino"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        },
+        {
+          "name": "Regieleki",
+          "level": 93,
+          "item": "Refleluz",
+          "nature": "Modesta",
+          "ability": "Transistor",
+          "moves": [
+            "Reflejo",
+            "pantalla luz",
+            "voltiocambio",
+            "rayo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Trxatu",
+          "level": 94,
+          "item": "Pañuelo Elegido",
+          "nature": "Modesta",
+          "ability": "Espejomágico",
+          "moves": [
+            "Psíquico",
+            "aerochorro",
+            "onda ígnea",
+            "esfera aural"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Urshifu-R",
+          "level": 93,
+          "item": "Cinta Elegida",
+          "nature": "Firme",
+          "ability": "Puño Invisible",
+          "moves": [
+            "Ida y vuelta",
+            "a bocajarro",
+            "puya nociva",
+            "azote torrencial"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Noivern",
+          "level": 95,
+          "item": "Noivernita",
+          "nature": "Miedosa",
+          "ability": "Indefenso",
+          "moves": [
+            "Pulso dragón",
+            "vendaval",
+            "infierno",
+            "onda certera"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel (68 en el resto)"
+        },
+        {
+          "name": "Volcarona-&",
+          "level": 96,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Muro mágico",
+          "moves": [
+            "Danza llama",
+            "gigadrenado",
+            "zumbido",
+            "poder pasado"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel (135 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-028",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "CULTO PUEBLO LAVANDA",
+      "trainer": "LÍDER SECTA LAIREB",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Mew",
+          "level": 95,
+          "item": "Semilla Bruma",
+          "nature": "Osada",
+          "ability": "Muro Mágico",
+          "moves": [
+            "Psíquico",
+            "recuperación",
+            "plancha corporal",
+            "barrera"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Def, 6 Ps"
+        },
+        {
+          "name": "Stakataka",
+          "level": 94,
+          "item": "Bola Férrea",
+          "nature": "Grosera",
+          "ability": "Roca Sólida",
+          "moves": [
+            "Trampa rocas",
+            "giro bola",
+            "plancha corporal",
+            "roca afilada"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 At"
+        },
+        {
+          "name": "Delphox",
+          "level": 96,
+          "item": "P.Elegido",
+          "nature": "Miedosa",
+          "ability": "Muro Mágico/Levitación",
+          "moves": [
+            "Psicocarga",
+            "bomba ígnea",
+            "llama protectora",
+            "brillo mágico"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Hydreigon",
+          "level": 94,
+          "item": "Pañuelo Elegido",
+          "nature": "Miedosa",
+          "ability": "Mega Disparador",
+          "moves": [
+            "Pulso dragón",
+            "pulso umbrío",
+            "esfera aural",
+            "foco resplandor"
+          ],
+          "ivs": "31/31",
+          "evs": "EVs: 252 Vel, 252 At.Esp, 6 Ps"
+        },
+        {
+          "name": "Darkrai",
+          "level": 97,
+          "item": "Piedra Pómez",
+          "nature": "Modesta",
+          "ability": "Mal Sueño",
+          "moves": [
+            "Corte vacío",
+            "pulso umbrío",
+            "brecha negra",
+            "bomba lodo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Yveltal",
+          "level": 98,
+          "item": "Chal.Asalto",
+          "nature": "Modesta",
+          "ability": "Aura Oscura",
+          "moves": [
+            "Umbreozona",
+            "ala mortífera",
+            "golpe bajo",
+            "onda ígnea"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 128 Def, 128 Def.Esp"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-029",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "CIUDAD ENDRINO - GUARIDA DRAGÓN",
+      "trainer": "LÍDER ENDRINO M.DRAGÓN",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Regidrago",
+          "level": 95,
+          "item": "Banda focus",
+          "nature": "Alegre",
+          "ability": "Mand.Dragón",
+          "moves": [
+            "Enfado",
+            "explosión",
+            "machada",
+            "ráfaga escamas"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Dragonite",
+          "level": 97,
+          "item": "Dragonitita",
+          "nature": "Modesta",
+          "ability": "Alas Vendaval",
+          "moves": [
+            "Aerochorro",
+            "respiro",
+            "pulso dragón",
+            "llamarada"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Ps (75 en el resto)"
+        },
+        {
+          "name": "Moltres-P",
+          "level": 97,
+          "item": "Botas Gruesas",
+          "nature": "Modesta",
+          "ability": "Multiescamas",
+          "moves": [
+            "Pulso dragón",
+            "fuego azul",
+            "simún de arena",
+            "respiro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Dragapult",
+          "level": 95,
+          "item": "Piedra Pómez",
+          "nature": "Firme",
+          "ability": "Cuerpo Puro",
+          "moves": [
+            "Golpe umbrío",
+            "dracoflechas",
+            "ida y vuelta",
+            "reflejo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Kyurem",
+          "level": 96,
+          "item": "Dado Trucado",
+          "nature": "Alegre",
+          "ability": "Nevada",
+          "moves": [
+            "Carámbano",
+            "ráfaga escamas",
+            "respiro",
+            "fisura"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Dragonite-&",
+          "level": 98,
+          "item": "Baya Kebia",
+          "nature": "Osada",
+          "ability": "Indefenso",
+          "moves": [
+            "Electrocañón",
+            "ciclón primavera",
+            "llamarada",
+            "ventisca"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel (150 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-030",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "RUINAS ALFA - CÁMARAS SELLADAS",
+      "trainer": "GUARDIÁN 1",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Kabutops",
+          "level": 95,
+          "item": "B.Ziuela",
+          "nature": "Alegre",
+          "ability": "Arm.Batalla",
+          "moves": [
+            "Avalancha",
+            "tijera x",
+            "cascada",
+            "aqua jet"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Unown",
+          "level": 95,
+          "item": "Bola Férrea",
+          "nature": "Osada",
+          "ability": "Muro Mágico",
+          "moves": [
+            "Psicoataque",
+            "recuperación",
+            "masa cósmica",
+            "poder reserva"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Ps, 6 Def"
+        },
+        {
+          "name": "Kabutops-S",
+          "level": 95,
+          "item": "Baya Dillo",
+          "nature": "Alegre",
+          "ability": "Sombratrampa",
+          "moves": [
+            "Roca afilada",
+            "tajo cruzado",
+            "hueso sombrío",
+            "veneno x"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-031",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "RUINAS ALFA - CÁMARAS SELLADAS",
+      "trainer": "GUARDIÁN 2",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Aerodactyl",
+          "level": 95,
+          "item": "B.Ziuela",
+          "nature": "Alegre",
+          "ability": "Presion",
+          "moves": [
+            "Avalancha",
+            "ala bis",
+            "aqua cola",
+            "terremoto"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Unown",
+          "level": 95,
+          "item": "Gema Psíquico",
+          "nature": "Modesta",
+          "ability": "Robustez",
+          "moves": [
+            "Psicoataque",
+            "esfera aural",
+            "poder pasado",
+            "sentencia"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Aerodactyl-S",
+          "level": 95,
+          "item": "Baya Dillo",
+          "nature": "Alegre",
+          "ability": "Sombratrampa",
+          "moves": [
+            "Avalancha",
+            "ala bis",
+            "hueso sombrío",
+            "terremoto"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-032",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "RUINAS ALFA - CÁMARAS SELLADAS",
+      "trainer": "GUARDIÁN 3",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Marowak",
+          "level": 95,
+          "item": "Hueso Grueso",
+          "nature": "Firme",
+          "ability": "Arm.Batalla",
+          "moves": [
+            "Huesomerang",
+            "desarme",
+            "poltergeist",
+            "avalancha"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 128 Ps, 128 Def.Esp"
+        },
+        {
+          "name": "Unown",
+          "level": 95,
+          "item": "Tabla Mental",
+          "nature": "Modesta",
+          "ability": "Muro Mágico",
+          "moves": [
+            "Onda Mental",
+            "esfera aural",
+            "poder pasado",
+            "sentencia"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Ps, 6 Def"
+        },
+        {
+          "name": "Maroghost",
+          "level": 95,
+          "item": "B.Zidra",
+          "nature": "Firme",
+          "ability": "Puño Férreo",
+          "moves": [
+            "Huesomerang",
+            "hueso sombrío",
+            "puño hielo",
+            "sombra vil"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 128 Ps, 128 Def.Esp"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-033",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "RUINAS ALFA - CÁMARAS SELLADAS",
+      "trainer": "GUARDIÁN 4",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Gengar",
+          "level": 95,
+          "item": "B.Ziuela",
+          "nature": "Modesta",
+          "ability": "Levitación",
+          "moves": [
+            "Bola sombra",
+            "rayo",
+            "bomba lodo",
+            "onda certera"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Def, 252 Vel, 6 Def.Esp"
+        },
+        {
+          "name": "Unown",
+          "level": 95,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Robustez",
+          "moves": [
+            "Onda Mental",
+            "esfera aural",
+            "poder pasado",
+            "sentencia"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Ghost",
+          "level": 95,
+          "item": "Baya Dillo",
+          "nature": "Modesta",
+          "ability": "Intimidación",
+          "moves": [
+            "Rayo umbrío",
+            "vozarrón",
+            "psíquico",
+            "esfera aural"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-034",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "RUINAS ALFA - CÁMARAS SELLADAS",
+      "trainer": "GUARDIÁN 5",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Xatu",
+          "level": 95,
+          "item": "Baya Gualot",
+          "nature": "Miedosa",
+          "ability": "Espejomágico",
+          "moves": [
+            "Psíquico",
+            "onda ígnea",
+            "tajo aéreo",
+            "brillo mágico"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 At.Esp"
+        },
+        {
+          "name": "Unown",
+          "level": 95,
+          "item": "Semilla Psique",
+          "nature": "Osada",
+          "ability": "Psicogénesis",
+          "moves": [
+            "Vastafuerza",
+            "recuperación",
+            "esfera aural",
+            "sentencia"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Trxatu",
+          "level": 95,
+          "item": "Tabla Cielo",
+          "nature": "Miedosa",
+          "ability": "Coránima",
+          "moves": [
+            "Aerochorro",
+            "vastafuerza",
+            "onda ígnea",
+            "gigadrenado"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Vel, 6 Def"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-035",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "RUINAS ALFA - CÁMARAS SELLADAS",
+      "trainer": "UNOWN AÚREO",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Aerodactyl-S",
+          "level": 96,
+          "item": "Tabla Terror",
+          "nature": "Alegre",
+          "ability": "Rompemoldes",
+          "moves": [
+            "Trampa rocas",
+            "roca afilada",
+            "hueso sombrío",
+            "terremoto"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Vel, 6 Def.Esp"
+        },
+        {
+          "name": "Maroghost",
+          "level": 96,
+          "item": "Cola Plúmbea",
+          "nature": "Firme",
+          "ability": "Puño Invisible",
+          "moves": [
+            "Huesomerang",
+            "hueso sombrío",
+            "puño hielo",
+            "sombra vil"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Ps, 6 Def.Esp"
+        },
+        {
+          "name": "Trxatu",
+          "level": 96,
+          "item": "Tabla Cielo",
+          "nature": "Miedosa",
+          "ability": "Coránima",
+          "moves": [
+            "Aerochorro",
+            "psicoataque",
+            "ll.embrujada",
+            "gigadrenado"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 At.Esp"
+        },
+        {
+          "name": "Kabutops-S",
+          "level": 96,
+          "item": "Baya Dillo",
+          "nature": "Alegre",
+          "ability": "Cortante",
+          "moves": [
+            "Veneno X",
+            "tajo cruzado",
+            "hueso sombrío",
+            "filo potente"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Ghost",
+          "level": 96,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Coránima",
+          "moves": [
+            "Rayo umbrío",
+            "rayo",
+            "vozarrón",
+            "esfera aural"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Unown Aúreo",
+          "level": 97,
+          "item": "Tabla Mental",
+          "nature": "Osada",
+          "ability": "Cuerpo Aúreo",
+          "moves": [
+            "Onda mental",
+            "recuperación",
+            "esfera aural",
+            "ll.embrujada"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Def, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-036",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "RUINAS ALFA - CÁMARAS SELLADAS",
+      "trainer": "HO-OH PRIMIGENIO",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Aerodactyl-S",
+          "level": 97,
+          "item": "Baya Ziuela",
+          "nature": "Alegre",
+          "ability": "Sombratrampa",
+          "moves": [
+            "Roca afilada",
+            "terremoto",
+            "hueso sombrío",
+            "ala bis"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Flamariete",
+          "level": 98,
+          "item": "Energía Potenciadora",
+          "nature": "Alegre",
+          "ability": "Paleosíntesis",
+          "moves": [
+            "Llama protectora",
+            "enfado",
+            "erupción de ira",
+            "roca afilada"
+          ],
+          "ivs": "31/31",
+          "evs": "88 Ps, 168 At, 252 Vel"
+        },
+        {
+          "name": "Dialga-O",
+          "level": 98,
+          "item": "Tabla Draco",
+          "nature": "Miedosa",
+          "ability": "Alma Acerada",
+          "moves": [
+            "Distorsión",
+            "metaláser",
+            "llamarada",
+            "tierra viva"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Ho-oh-P",
+          "level": 99,
+          "item": "Ala Arcoiris",
+          "nature": "Miedosa",
+          "ability": "Cuerpo Aúreo",
+          "moves": [
+            "Fuego Azul",
+            "fuerza lunar",
+            "gigadrenado",
+            "poder pasado"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-037",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "RUINAS ALFA - CÁMARAS SELLADAS",
+      "trainer": "LUGIA PRIMIGENIO",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Kabutops-S",
+          "level": 97,
+          "item": "Baya Ziuela",
+          "nature": "Alegre",
+          "ability": "Cortante",
+          "moves": [
+            "Filo potente",
+            "tajo cruzado",
+            "hueso sombrío",
+            "sombra vil"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Def.Esp"
+        },
+        {
+          "name": "Ondulagua",
+          "level": 98,
+          "item": "Energía Potenciadora",
+          "nature": "Miedosa",
+          "ability": "Paleosíntesis",
+          "moves": [
+            "Hidrovapor",
+            "cometa draco",
+            "lanzallamas",
+            "viraje"
+          ],
+          "ivs": "31/31",
+          "evs": "244 At, 252 Vel, 12 Ps"
+        },
+        {
+          "name": "Palkia-O",
+          "level": 98,
+          "item": "Tabla Draco",
+          "nature": "Miedosa",
+          "ability": "Armadura Prisma",
+          "moves": [
+            "Corte vacío",
+            "hidrobomba",
+            "esfera aural",
+            "tierra viva"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Lugia-P",
+          "level": 99,
+          "item": "Ala Plateada",
+          "nature": "Osada",
+          "ability": "Escama de Hielo",
+          "moves": [
+            "Aerochorro",
+            "pulso primigenio",
+            "ala aural",
+            "esfera aural"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Def, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-038",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "RUINAS ALFA - CÁMARAS SELLADAS",
+      "trainer": "ZEUS RUINAS ALFA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Groudon-P",
+          "level": 97,
+          "item": "Orbe Rojo",
+          "nature": "Cauta",
+          "ability": "Tierra del Ocaso",
+          "moves": [
+            "Filo del abismo",
+            "trampa rocas",
+            "onda trueno",
+            "cola dragón"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Vel"
+        },
+        {
+          "name": "Arceus",
+          "level": 96,
+          "item": "B.Ziuela",
+          "nature": "Firme",
+          "ability": "Mutatipo",
+          "moves": [
+            "Vel.Extrema",
+            "terremoto",
+            "danza espada",
+            "garra umbría"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Def"
+        },
+        {
+          "name": "Floette-E",
+          "level": 95,
+          "item": "Floetita",
+          "nature": "Miedosa",
+          "ability": "Muro Mágico/Aura Feérica",
+          "moves": [
+            "Luz aniquiladora",
+            "llama embrujada",
+            "esfera aural",
+            "bola neblina"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Kyogre-P",
+          "level": 97,
+          "item": "Orbe Azul",
+          "nature": "Activa",
+          "ability": "Mar del Arbor",
+          "moves": [
+            "Pulso primigenio",
+            "frío polar",
+            "trueno",
+            "fisura"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Vel, 252 At.Esp, 6 Ps"
+        },
+        {
+          "name": "Rayquaza-M",
+          "level": 98,
+          "item": "Vidasfera",
+          "nature": "Huraña",
+          "ability": "Ráfaga Delta",
+          "moves": [
+            "Ascenso draco",
+            "cometa draco",
+            "v de fuego",
+            "vel.extrema"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 At.Esp"
+        },
+        {
+          "name": "Kyurem-P",
+          "level": 99,
+          "item": "Piedra Pómez",
+          "nature": "Ingenua",
+          "ability": "Indefenso",
+          "moves": [
+            "Llama gélida",
+            "llama azul",
+            "cometa draco",
+            "at.fulgor"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Vel, 128 At, 128 At.Esp"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-039",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "RUINAS ALFA - CÁMARAS SELLADAS",
+      "trainer": "REY UNOWN",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Ghost",
+          "level": 97,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Intimidación",
+          "moves": [
+            "Rayo umbrío",
+            "vozarrón",
+            "brecha negra",
+            "esfera aural"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Electrofuria",
+          "level": 98,
+          "item": "Energia Potenciadora",
+          "nature": "Modesta",
+          "ability": "Paleosíntesis",
+          "moves": [
+            "Relampago súbito",
+            "pulso dragón",
+            "rayo",
+            "poder pasado"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Ps, 6 Def"
+        },
+        {
+          "name": "Giratina-O",
+          "level": 98,
+          "item": "Griseosfera",
+          "nature": "Firme",
+          "ability": "Guardia Espectro",
+          "moves": [
+            "Golpe umbrío",
+            "cometa draco",
+            "fuego fatuo",
+            "sombra vil"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        },
+        {
+          "name": "Rey Unown",
+          "level": 99,
+          "item": "Tabla Oscura",
+          "nature": "Firme",
+          "ability": "Aura Oscura",
+          "moves": [
+            "Golpe oscuro",
+            "garra nociva",
+            "martillazo",
+            "martillo hielo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-main-040",
+      "season": 3,
+      "region": "Johto",
+      "category": "historia_principal",
+      "location": "RUINAS ALFA - CÁMARAS SELLADAS",
+      "trainer": "DIOS LAIREB",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Arceus-P",
+          "level": 100,
+          "item": "Baya Ziuela",
+          "nature": "Modesta",
+          "ability": "Mutatipo",
+          "moves": [
+            "Danza triunfal",
+            "vel.extrema",
+            "espada santa",
+            "asta drenaje"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 64 en el resto"
+        },
+        {
+          "name": "Dragón-O",
+          "level": 100,
+          "item": "Piedra Pómez",
+          "nature": "Ingenua",
+          "ability": "Indefenso",
+          "moves": [
+            "Carga dragón",
+            "fuego azul",
+            "cola férrea",
+            "at.fulgor"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 64 en el resto"
+        },
+        {
+          "name": "Missingno",
+          "level": 101,
+          "item": "Vidasfera",
+          "nature": "Osada",
+          "ability": "Muro Mágico",
+          "moves": [
+            "Luz Aniquiladora",
+            "rayo umbrío",
+            "absorbefuerza",
+            "plegaria vital"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 64 en el resto"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-side-001",
+      "season": 3,
+      "region": "Johto",
+      "category": "mision_secundaria",
+      "location": "CIUDAD IRIS - ESTUDIO RUINAS ALFA",
+      "trainer": "CIENTÍFICO LABORATORIO IRIS",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Bastiodon",
+          "level": 78,
+          "item": "Restos",
+          "nature": "Firme",
+          "ability": "Robustez",
+          "moves": [
+            "Trampa rocas",
+            "cuerpo pesado",
+            "plancha corporal",
+            "rugido"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 At"
+        },
+        {
+          "name": "Dracovish",
+          "level": 79,
+          "item": "Chal.Asalto",
+          "nature": "Firme",
+          "ability": "Mand.Fuerte",
+          "moves": [
+            "Branquibocado",
+            "triturar",
+            "psicocolmillos",
+            "furia dragón"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Tyrantrum",
+          "level": 81,
+          "item": "P.Elegido",
+          "nature": "Alegre",
+          "ability": "Cabeza Roca",
+          "moves": [
+            "Testarazo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Rampardos",
+          "level": 80,
+          "item": "Banda focus",
+          "nature": "Firme",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Avalancha",
+            "pulimento",
+            "cabezahierro",
+            "puño fuego"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Archeops",
+          "level": 82,
+          "item": "Gema Volador",
+          "nature": "Alegre",
+          "ability": "Flaqueza",
+          "moves": [
+            "Acróbata",
+            "roca afilada",
+            "terremoto",
+            "llamarada"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Aerodactyl",
+          "level": 82,
+          "item": "Aerodactylita",
+          "nature": "Alegre",
+          "ability": "Garra Dura",
+          "moves": [
+            "Ala bis",
+            "roca afilada",
+            "colm.fuego",
+            "terremoto"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-side-002",
+      "season": 3,
+      "region": "Johto",
+      "category": "mision_secundaria",
+      "location": "CRIAPOKEMON TAUROS/MILTANK RUTA 34",
+      "trainer": "PRIMER CRIAPOKÉMON",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Miltank",
+          "level": 79,
+          "item": "Banda Focus",
+          "nature": "Seria",
+          "ability": "Intrépido",
+          "moves": [
+            "Trampa rocas",
+            "tóxico",
+            "mov.sísmico",
+            "batido"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Vel, 252 Ps, 6 Def"
+        },
+        {
+          "name": "Miltank",
+          "level": 79,
+          "item": "Vidasfera",
+          "nature": "Firme",
+          "ability": "Intrépido",
+          "moves": [
+            "Terremoto",
+            "golpe cuerpo",
+            "puño fuego",
+            "abrecaminos"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Bouffalant",
+          "level": 79,
+          "item": "Restos",
+          "nature": "Firme",
+          "ability": "Audaz",
+          "moves": [
+            "Ariete",
+            "tóxico",
+            "terremoto",
+            "golpe mordaza"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Def"
+        },
+        {
+          "name": "Miltank",
+          "level": 79,
+          "item": "Casco Dentado",
+          "nature": "Seria",
+          "ability": "Intrépido",
+          "moves": [
+            "Batido",
+            "maldición",
+            "golpe cuerpo",
+            "cabezazo zen"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 At"
+        },
+        {
+          "name": "Miltank",
+          "level": 79,
+          "item": "Chal.Asalto",
+          "nature": "Seria",
+          "ability": "Sebo",
+          "moves": [
+            "Terremoto",
+            "cabezazo zen",
+            "puño fuego",
+            "golpe cuerpo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 At"
+        },
+        {
+          "name": "Tauros",
+          "level": 80,
+          "item": "Pañuelo Elegido",
+          "nature": "Alegre",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Treparrocas",
+            "erupción de ira",
+            "cabezazo zen",
+            "cabezahierro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-side-003",
+      "season": 3,
+      "region": "Johto",
+      "category": "mision_secundaria",
+      "location": "CRIAPOKEMON TAUROS/MILTANK RUTA 34",
+      "trainer": "SEGUNDO CRIAPOKEMON",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Tauros",
+          "level": 79,
+          "item": "Banda Focus",
+          "nature": "Alegre",
+          "ability": "Intimidación",
+          "moves": [
+            "Golpe",
+            "erupción de ira",
+            "abrecaminos",
+            "a bocajarro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Tauros",
+          "level": 79,
+          "item": "Chal.Asalto",
+          "nature": "Firme",
+          "ability": "Intimidación",
+          "moves": [
+            "Terremoto",
+            "golpe cuerpo",
+            "cabezazo zen",
+            "persecución"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Bouffalant",
+          "level": 79,
+          "item": "Piedra Pómez",
+          "nature": "Firme",
+          "ability": "Audaz",
+          "moves": [
+            "Ariete",
+            "megacuerno",
+            "terremoto",
+            "abrecaminos"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Vel, 252 At, 6 Def"
+        },
+        {
+          "name": "Tauros",
+          "level": 79,
+          "item": "B.Ziuela",
+          "nature": "Seria",
+          "ability": "Intimidación",
+          "moves": [
+            "Descanso",
+            "maldición",
+            "golpe cuerpo",
+            "avalancha"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 At"
+        },
+        {
+          "name": "Tauros",
+          "level": 79,
+          "item": "Vidasfera",
+          "nature": "Alegre",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Cabezazo zen",
+            "cabezahierro",
+            "golpe cuerpo",
+            "avalancha"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Miltank",
+          "level": 80,
+          "item": "Pañuelo Elegido",
+          "nature": "Alegre",
+          "ability": "Intrépido",
+          "moves": [
+            "Ariete"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-side-004",
+      "season": 3,
+      "region": "Johto",
+      "category": "mision_secundaria",
+      "location": "SECUNDARIA BAR OLIVO - SUBTERRÁNEOS TRIGAL",
+      "trainer": "CABALLERO DUEÑO POKETRÁFICO TRIGAL",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Aggron",
+          "level": 82,
+          "item": "C.Elegida",
+          "nature": "Firme",
+          "ability": "Robustez",
+          "moves": [
+            "Cuerpopesado",
+            "testarazo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Def.Esp"
+        },
+        {
+          "name": "Infernare",
+          "level": 83,
+          "item": "Piedra Pómez",
+          "nature": "Alegre",
+          "ability": "Mar Llamas",
+          "moves": [
+            "A bocajarro",
+            "envite ígneo",
+            "roca afilada",
+            "ida y vuelta"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Def.Esp"
+        },
+        {
+          "name": "Roserade",
+          "level": 84,
+          "item": "Banda Focus",
+          "nature": "Modesta",
+          "ability": "Experto",
+          "moves": [
+            "Lluevehojas",
+            "paranormal",
+            "bomba lodo",
+            "poder oculto (fuego)"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Aerodactyl",
+          "level": 85,
+          "item": "Gema Volador",
+          "nature": "Firme",
+          "ability": "Presion",
+          "moves": [
+            "Acróbata",
+            "avalancha",
+            "terremoto",
+            "colm.fuego"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Hydreigon",
+          "level": 86,
+          "item": "Pañuelo Elegido",
+          "nature": "Modesta",
+          "ability": "M-Disparador",
+          "moves": [
+            "Pulso umbrío",
+            "pulso dragón",
+            "foco resplandor",
+            "llamarada"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Garchomp",
+          "level": 87,
+          "item": "Garchompita",
+          "nature": "Firme",
+          "ability": "Cortante",
+          "moves": [
+            "Terremoto",
+            "roca afilada",
+            "golpe bis",
+            "tajo umbrío"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-side-005",
+      "season": 3,
+      "region": "Johto",
+      "category": "mision_secundaria",
+      "location": "SECUNDARIA ESTAFADORES KANTO - ALMACÉN MAR ESTE C.OLIVO",
+      "trainer": "PRIMER ESTAFADOR",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Granbull",
+          "level": 80,
+          "item": "Chal.Asalto",
+          "nature": "Seria",
+          "ability": "Intimidación",
+          "moves": [
+            "Carantoña",
+            "triturar",
+            "a bocajarro",
+            "terremoto"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Def"
+        },
+        {
+          "name": "Hitmonchan",
+          "level": 81,
+          "item": "Banda focus",
+          "nature": "Firme",
+          "ability": "Puño Férreo",
+          "moves": [
+            "Puño drenaje",
+            "ultrapuño",
+            "puño fuego",
+            "puño hielo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Ninetales",
+          "level": 82,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Sequía",
+          "moves": [
+            "Lanzallamas",
+            "rayo solar",
+            "bola sombra",
+            "paranormal"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Electivire",
+          "level": 83,
+          "item": "Electrizador",
+          "nature": "Seria",
+          "ability": "Puño Férreo",
+          "moves": [
+            "Tajo cruzado",
+            "puño fuego",
+            "terremoto",
+            "puño trueno"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Tauros",
+          "level": 83,
+          "item": "Casco Dentado",
+          "nature": "Firme",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Golpe cuerpo",
+            "cabezahierro",
+            "cabezazo zen",
+            "avalancha"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 Vel"
+        },
+        {
+          "name": "Scrafty",
+          "level": 84,
+          "item": "Scraftinita",
+          "nature": "Alegre",
+          "ability": "Intimidación",
+          "moves": [
+            "Danza dragón",
+            "puño drenaje",
+            "desarme",
+            "testarazo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-side-006",
+      "season": 3,
+      "region": "Johto",
+      "category": "mision_secundaria",
+      "location": "SECUNDARIA ESTAFADORES KANTO - ALMACÉN MAR ESTE C.OLIVO",
+      "trainer": "SEGUNDO ESTAFADOR",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Ambipom",
+          "level": 81,
+          "item": "Vidasfera",
+          "nature": "Alegre",
+          "ability": "Experto",
+          "moves": [
+            "Sorpresa",
+            "pedrada",
+            "doble golpe",
+            "recurrente"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Hitmonlee",
+          "level": 82,
+          "item": "Gema normal",
+          "nature": "Firme",
+          "ability": "Liviano",
+          "moves": [
+            "Desarme",
+            "sorpresa",
+            "a bocajarro",
+            "puño bala"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Scizor",
+          "level": 83,
+          "item": "Rev.Metálico",
+          "nature": "Firme",
+          "ability": "Experto",
+          "moves": [
+            "Ida y vuelta",
+            "puño bala",
+            "respiro",
+            "fuerza bruta"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Def.Esp, 6 Ps"
+        },
+        {
+          "name": "Meganium",
+          "level": 84,
+          "item": "Chal.Asalto",
+          "nature": "Osada",
+          "ability": "Herbogénesis",
+          "moves": [
+            "Gigadrenado",
+            "poder pasado",
+            "fuerza lunar",
+            "tierra viva"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 At.Esp"
+        },
+        {
+          "name": "Magmortar",
+          "level": 84,
+          "item": "Banda focus",
+          "nature": "Modesta",
+          "ability": "M-Disparador",
+          "moves": [
+            "Llamarada",
+            "esfera aural",
+            "rayo",
+            "pulso umbrío"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Barbaracle",
+          "level": 85,
+          "item": "Barbaracita",
+          "nature": "Firme",
+          "ability": "Garra Dura",
+          "moves": [
+            "Fuerza bruta",
+            "martillazo",
+            "roca veloz",
+            "escaramuza"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Vel, 252 At, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-side-007",
+      "season": 3,
+      "region": "Johto",
+      "category": "mision_secundaria",
+      "location": "SECUNDARIA ESTAFADORES KANTO - ALMACÉN MAR ESTE C.OLIVO",
+      "trainer": "TERCER ESTAFADOR",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Weavile",
+          "level": 85,
+          "item": "Gema Normal",
+          "nature": "Firme",
+          "ability": "Foco interno",
+          "moves": [
+            "Sorpresa",
+            "desarme",
+            "triple axel",
+            "patada baja"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Lickilicky",
+          "level": 85,
+          "item": "Restos",
+          "nature": "Seria",
+          "ability": "Despiste",
+          "moves": [
+            "Terremoto",
+            "doble filo",
+            "desarme",
+            "cabezazo zen"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Def"
+        },
+        {
+          "name": "Tangrowth",
+          "level": 85,
+          "item": "Chal.Asalto",
+          "nature": "Seria",
+          "ability": "Sebo",
+          "moves": [
+            "Gigadrenado",
+            "onda certera",
+            "poder pasado",
+            "bomba lodo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        },
+        {
+          "name": "Magnezone",
+          "level": 85,
+          "item": "Refleluz",
+          "nature": "Modesta",
+          "ability": "Robustez",
+          "moves": [
+            "Rayo",
+            "reflejo",
+            "pantalla luz",
+            "foco resplandor"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At.Esp, 6 Def"
+        },
+        {
+          "name": "Gyarados",
+          "level": 85,
+          "item": "Piedra Pómez",
+          "nature": "Firme",
+          "ability": "Autoestima",
+          "moves": [
+            "Cascada",
+            "ráfaga escamas",
+            "terremoto",
+            "latigazo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Pyroar",
+          "level": 86,
+          "item": "Pyroarite",
+          "nature": "Miedosa",
+          "ability": "Intimidación/Pot.Bruta",
+          "moves": [
+            "Vozarrón",
+            "llamarada",
+            "arenas ardientes",
+            "relajo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Vel, 252 At.Esp, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-side-008",
+      "season": 3,
+      "region": "Johto",
+      "category": "mision_secundaria",
+      "location": "CORRIENTES AL OESTE DE CIUDAD CEREZO",
+      "trainer": "DISCÍPULO PEGASO",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Skarmory",
+          "level": 85,
+          "item": "Restos",
+          "nature": "Cauta",
+          "ability": "Robustez",
+          "moves": [
+            "Trampa rocas",
+            "púas",
+            "pájaro osado",
+            "cabezahierro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 128 At, 128 Def.Esp"
+        },
+        {
+          "name": "Swellow",
+          "level": 86,
+          "item": "Llamasfera",
+          "nature": "Firme",
+          "ability": "Agallas",
+          "moves": [
+            "Imagen",
+            "vuelo",
+            "taladradora",
+            "velocidad extrema"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Staraptor",
+          "level": 86,
+          "item": "Pluma Bella",
+          "nature": "Alegre",
+          "ability": "Audaz",
+          "moves": [
+            "Pájaro osado",
+            "a bocajarro",
+            "ida y vuelta",
+            "patada ígnea"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Vel, 252 At, 6 Ps"
+        },
+        {
+          "name": "Togekiss",
+          "level": 87,
+          "item": "Restos",
+          "nature": "Osada",
+          "ability": "Dicha",
+          "moves": [
+            "Aerochorro",
+            "onda trueno",
+            "fuerza lunar",
+            "lanzallamas"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At.Esp, 6 Vel"
+        },
+        {
+          "name": "Dragonite",
+          "level": 87,
+          "item": "Restos",
+          "nature": "Agitada",
+          "ability": "Multiescamas",
+          "moves": [
+            "Danza dragón",
+            "respiro",
+            "ala bis",
+            "sustituto"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 128 Def, 128 Def.Esp"
+        },
+        {
+          "name": "Pidgeot",
+          "level": 90,
+          "item": "Pidgeotita",
+          "nature": "Miedosa",
+          "ability": "Indefenso",
+          "moves": [
+            "Vendaval",
+            "simún de arena",
+            "onda ígnea",
+            "respiro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 en todos los stats"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-side-009",
+      "season": 3,
+      "region": "Johto",
+      "category": "mision_secundaria",
+      "location": "CORRIENTES AL OESTE DE CIUDAD CEREZO",
+      "trainer": "SRA.AROMA SHAKURA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Furret",
+          "level": 87,
+          "item": "Dado Trucado",
+          "nature": "Alegre",
+          "ability": "Pelaje Recio",
+          "moves": [
+            "Vel.extrema",
+            "proliferación",
+            "a bocajarro",
+            "envite acuático"
+          ],
+          "ivs": "31/31",
+          "evs": "252 en todos los stats"
+        },
+        {
+          "name": "Ledian",
+          "level": 88,
+          "item": "Piedra Pómez",
+          "nature": "Firme",
+          "ability": "Energía Pura",
+          "moves": [
+            "Plancha corporal",
+            "puño jet",
+            "ultrapuño",
+            "danza victoria"
+          ],
+          "ivs": "31/31",
+          "evs": "252 en todos los stats"
+        },
+        {
+          "name": "Corsola",
+          "level": 88,
+          "item": "Mineral Evol",
+          "nature": "Osada",
+          "ability": "Roca Sólida",
+          "moves": [
+            "Trampa rocas",
+            "poder pasado",
+            "escaldar",
+            "absorbefuerza"
+          ],
+          "ivs": "31/31",
+          "evs": "252 en todos los stats"
+        },
+        {
+          "name": "Sunflora",
+          "level": 89,
+          "item": "Bola Férrea",
+          "nature": "Serena",
+          "ability": "Adaptable",
+          "moves": [
+            "Gigadrenado",
+            "danza llama",
+            "tierra viva",
+            "danza aleteo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 en todos los stats"
+        },
+        {
+          "name": "Bellossom",
+          "level": 88,
+          "item": "Vidasfera",
+          "nature": "Modesta",
+          "ability": "Primer Auxilio",
+          "moves": [
+            "Gigadrenado",
+            "bomba lodo",
+            "absorbefuerza",
+            "fuerza lunar"
+          ],
+          "ivs": "31/31",
+          "evs": "252 en todos los stats"
+        },
+        {
+          "name": "Meganium",
+          "level": 90,
+          "item": "Meganiumita",
+          "nature": "Modesta",
+          "ability": "Herbogénesis/Mega Sol",
+          "moves": [
+            "Rayo solar",
+            "fuerza lunar",
+            "rayo solar",
+            "síntesis"
+          ],
+          "ivs": "31/31",
+          "evs": "252 en todos los stats"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-side-010",
+      "season": 3,
+      "region": "Johto",
+      "category": "mision_secundaria",
+      "location": "PUEBLO PRIMAVERA - LABORATORIO ELM",
+      "trainer": "PROFESOR ELM",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Feraligatr",
+          "level": 87,
+          "item": "Vidasfera",
+          "nature": "Firme",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Triturar",
+            "puño hielo",
+            "cabezazo zen",
+            "cascada"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Nidoqueen-Y",
+          "level": 88,
+          "item": "Chal.Asalto",
+          "nature": "Modesta",
+          "ability": "Pel.Recio",
+          "moves": [
+            "Tierra viva",
+            "lanzallamas",
+            "rayo",
+            "bomba lodo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        },
+        {
+          "name": "Raikou",
+          "level": 88,
+          "item": "Vidasfera",
+          "nature": "Miedosa",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Rayo",
+            "escaldar",
+            "paranormal",
+            "esfera aural"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Porygon3",
+          "level": 88,
+          "item": "Piedra Pómez",
+          "nature": "Modesta",
+          "ability": "Adaptable",
+          "moves": [
+            "Triataque",
+            "rayo umbrío",
+            "esfera aural",
+            "corte vacío"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Tyranitar",
+          "level": 89,
+          "item": "Tyranitarita",
+          "nature": "Agitada",
+          "ability": "Torm.Arena/Roca Sólida",
+          "moves": [
+            "Triturar",
+            "danza dragón",
+            "avalancha",
+            "recogearena"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Def, 128 Ps, 128 Def.Esp"
+        },
+        {
+          "name": "Electrode-Y",
+          "level": 90,
+          "item": "Hierba Única",
+          "nature": "Modesta",
+          "ability": "Transistor",
+          "moves": [
+            "Rayo",
+            "rayo meteoro",
+            "foco resplandor",
+            "onda mental"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "johto-s3-side-011",
+      "season": 3,
+      "region": "Johto",
+      "category": "mision_secundaria",
+      "location": "SECUNDARIA CARBÓN AZALEA - ANCIANOS PUEBLO CAOBA",
+      "trainer": "EMPRESARIO CARBÓN AZALEA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Ninetales",
+          "level": 89,
+          "item": "Roca Calor",
+          "nature": "Miedosa",
+          "ability": "Sequía",
+          "moves": [
+            "Llamarada",
+            "rayo solar",
+            "rayo umbrío",
+            "reflejo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Magmortar",
+          "level": 90,
+          "item": "Magmatizador",
+          "nature": "Miedosa",
+          "ability": "Mega Disparador",
+          "moves": [
+            "Llamarada",
+            "esfera aural",
+            "pulso umbrío",
+            "rayo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Sirfetch'd",
+          "level": 90,
+          "item": "C.Elegida",
+          "nature": "Firme",
+          "ability": "Intrépido",
+          "moves": [
+            "A bocajarro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Def"
+        },
+        {
+          "name": "Rotom Horno",
+          "level": 91,
+          "item": "Refleluz",
+          "nature": "Miedosa",
+          "ability": "Levitación",
+          "moves": [
+            "Sofoco",
+            "voltiocambio",
+            "pantalla luz",
+            "reflejo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Kommo-O",
+          "level": 92,
+          "item": "Banda focus",
+          "nature": "Firme",
+          "ability": "Funda",
+          "moves": [
+            "Roca afilada",
+            "puya nociva",
+            "enfado",
+            "a bocajarro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Camerupt",
+          "level": 93,
+          "item": "Cameruptita",
+          "nature": "Modesta",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Llamarada",
+            "tierra viva",
+            "recogearena",
+            "llama protectora"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At.Esp (60 en el resto)"
+        }
+      ]
+    }
+  ]
+}

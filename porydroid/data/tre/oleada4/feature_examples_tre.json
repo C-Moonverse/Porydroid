@@ -1,0 +1,1118 @@
+{
+  "high_threat_examples": [
+    {
+      "species_id": 65,
+      "species_name": "Alakazam",
+      "usage_count": 30,
+      "regions": [
+        "archi7",
+        "archi7-sec",
+        "dlc",
+        "hoenn-sec",
+        "johto",
+        "kanto"
+      ],
+      "max_level": 116,
+      "coverage": {
+        "species_id": 65,
+        "name": "Alakazam",
+        "species_types": [
+          "Psíquico"
+        ],
+        "coverage_types": [
+          "Dragón",
+          "Fantasma",
+          "Fuego",
+          "Hada",
+          "Hielo",
+          "Normal",
+          "Planta",
+          "Psíquico",
+          "Roca",
+          "Siniestro",
+          "Tierra",
+          "Veneno"
+        ],
+        "coverage_count": 12
+      }
+    },
+    {
+      "species_id": 59,
+      "species_name": "Arcanine",
+      "usage_count": 26,
+      "regions": [
+        "archi7",
+        "dlc",
+        "hoenn",
+        "johto",
+        "kanto"
+      ],
+      "max_level": 108,
+      "coverage": {
+        "species_id": 59,
+        "name": "Arcanine",
+        "species_types": [
+          "Fuego"
+        ],
+        "coverage_types": [
+          "Acero",
+          "Agua",
+          "Dragón",
+          "Fantasma",
+          "Fuego",
+          "Hada",
+          "Hielo",
+          "Normal",
+          "Planta",
+          "Psíquico",
+          "Roca",
+          "Tierra"
+        ],
+        "coverage_count": 12
+      }
+    },
+    {
+      "species_id": 110,
+      "species_name": "Weezing",
+      "usage_count": 26,
+      "regions": [
+        "archi7-sec",
+        "dlc",
+        "hoenn-sec",
+        "johto",
+        "kanto"
+      ],
+      "max_level": 106,
+      "coverage": {
+        "species_id": 110,
+        "name": "Weezing",
+        "species_types": [
+          "Veneno"
+        ],
+        "coverage_types": [
+          "Dragón",
+          "Eléctrico",
+          "Fantasma",
+          "Fuego",
+          "Hada",
+          "Hielo",
+          "Lucha",
+          "Normal",
+          "Planta",
+          "Psíquico",
+          "Tierra",
+          "Veneno"
+        ],
+        "coverage_count": 12
+      }
+    },
+    {
+      "species_id": 130,
+      "species_name": "Gyarados",
+      "usage_count": 25,
+      "regions": [
+        "archi7",
+        "hoenn-sec",
+        "johto",
+        "johto-sec",
+        "kanto",
+        "kanto-sec"
+      ],
+      "max_level": 115,
+      "coverage": {
+        "species_id": 130,
+        "name": "Gyarados",
+        "species_types": [
+          "Agua",
+          "Dragón"
+        ],
+        "coverage_types": [
+          "Acero",
+          "Agua",
+          "Bicho",
+          "Dragón",
+          "Eléctrico",
+          "Fantasma",
+          "Fuego",
+          "Hada",
+          "Hielo",
+          "Normal",
+          "Planta",
+          "Psíquico",
+          "Roca",
+          "Siniestro",
+          "Tierra",
+          "Veneno"
+        ],
+        "coverage_count": 16
+      }
+    },
+    {
+      "species_id": 150,
+      "species_name": "Mewtwo",
+      "usage_count": 25,
+      "regions": [
+        "archi7",
+        "dlc",
+        "hoenn"
+      ],
+      "max_level": 129,
+      "coverage": {
+        "species_id": 150,
+        "name": "Mewtwo",
+        "species_types": [
+          "Psíquico"
+        ],
+        "coverage_types": [
+          "Agua",
+          "Bicho",
+          "Dragón",
+          "Eléctrico",
+          "Fantasma",
+          "Fuego",
+          "Hada",
+          "Hielo",
+          "Normal",
+          "Planta",
+          "Psíquico",
+          "Roca",
+          "Siniestro",
+          "Tierra",
+          "Veneno"
+        ],
+        "coverage_count": 15
+      }
+    },
+    {
+      "species_id": 149,
+      "species_name": "Dragonite",
+      "usage_count": 24,
+      "regions": [
+        "archi7",
+        "dlc",
+        "hoenn",
+        "johto",
+        "johto-sec",
+        "kanto"
+      ],
+      "max_level": 112,
+      "coverage": {
+        "species_id": 149,
+        "name": "Dragonite",
+        "species_types": [
+          "Dragón",
+          "Volador"
+        ],
+        "coverage_types": [
+          "Acero",
+          "Agua",
+          "Bicho",
+          "Dragón",
+          "Fantasma",
+          "Fuego",
+          "Hada",
+          "Hielo",
+          "Lucha",
+          "Normal",
+          "Planta",
+          "Psíquico",
+          "Roca",
+          "Siniestro",
+          "Tierra",
+          "Veneno",
+          "Volador"
+        ],
+        "coverage_count": 17
+      }
+    },
+    {
+      "species_id": 169,
+      "species_name": "Crobat",
+      "usage_count": 24,
+      "regions": [
+        "archi7",
+        "dlc",
+        "hoenn-sec",
+        "johto",
+        "kanto"
+      ],
+      "max_level": 107,
+      "coverage": {
+        "species_id": 169,
+        "name": "Crobat",
+        "species_types": [
+          "Veneno",
+          "Volador"
+        ],
+        "coverage_types": [
+          "Acero",
+          "Agua",
+          "Dragón",
+          "Eléctrico",
+          "Fuego",
+          "Hada",
+          "Lucha",
+          "Normal",
+          "Planta",
+          "Psíquico",
+          "Roca",
+          "Tierra",
+          "Veneno",
+          "Volador"
+        ],
+        "coverage_count": 14
+      }
+    },
+    {
+      "species_id": 373,
+      "species_name": "Salamence",
+      "usage_count": 24,
+      "regions": [
+        "archi7",
+        "hoenn",
+        "hoenn-sec",
+        "johto"
+      ],
+      "max_level": 124,
+      "coverage": {
+        "species_id": 373,
+        "name": "Salamence",
+        "species_types": [
+          "Dragón",
+          "Volador"
+        ],
+        "coverage_types": [
+          "Acero",
+          "Agua",
+          "Bicho",
+          "Dragón",
+          "Fantasma",
+          "Fuego",
+          "Hada",
+          "Hielo",
+          "Lucha",
+          "Normal",
+          "Planta",
+          "Psíquico",
+          "Tierra",
+          "Veneno",
+          "Volador"
+        ],
+        "coverage_count": 15
+      }
+    },
+    {
+      "species_id": 376,
+      "species_name": "Metagross",
+      "usage_count": 23,
+      "regions": [
+        "archi7",
+        "archi7-sec",
+        "dlc",
+        "hoenn",
+        "hoenn-sec"
+      ],
+      "max_level": 124,
+      "coverage": {
+        "species_id": 376,
+        "name": "Metagross",
+        "species_types": [
+          "Acero",
+          "Psíquico"
+        ],
+        "coverage_types": [
+          "Acero",
+          "Agua",
+          "Bicho",
+          "Dragón",
+          "Eléctrico",
+          "Fantasma",
+          "Fuego",
+          "Hada",
+          "Hielo",
+          "Lucha",
+          "Normal",
+          "Planta",
+          "Psíquico",
+          "Roca",
+          "Siniestro",
+          "Tierra",
+          "Veneno"
+        ],
+        "coverage_count": 17
+      }
+    },
+    {
+      "species_id": 26,
+      "species_name": "Raichu",
+      "usage_count": 22,
+      "regions": [
+        "dlc",
+        "hoenn",
+        "johto",
+        "kanto",
+        "kanto-sec"
+      ],
+      "max_level": 109,
+      "coverage": {
+        "species_id": 26,
+        "name": "Raichu",
+        "species_types": [
+          "Eléctrico"
+        ],
+        "coverage_types": [
+          "Agua",
+          "Bicho",
+          "Dragón",
+          "Eléctrico",
+          "Fantasma",
+          "Fuego",
+          "Hada",
+          "Hielo",
+          "Normal",
+          "Planta",
+          "Roca",
+          "Tierra"
+        ],
+        "coverage_count": 12
+      }
+    },
+    {
+      "species_id": 135,
+      "species_name": "Jolteon",
+      "usage_count": 22,
+      "regions": [
+        "archi7",
+        "johto",
+        "kanto",
+        "kanto-sec"
+      ],
+      "max_level": 104,
+      "coverage": {
+        "species_id": 135,
+        "name": "Jolteon",
+        "species_types": [
+          "Eléctrico"
+        ],
+        "coverage_types": [
+          "Dragón",
+          "Eléctrico",
+          "Fantasma",
+          "Fuego",
+          "Hada",
+          "Hielo",
+          "Lucha",
+          "Normal",
+          "Planta",
+          "Tierra",
+          "Veneno"
+        ],
+        "coverage_count": 11
+      }
+    },
+    {
+      "species_id": 142,
+      "species_name": "Aerodactyl",
+      "usage_count": 22,
+      "regions": [
+        "archi7",
+        "johto",
+        "johto-sec",
+        "kanto"
+      ],
+      "max_level": 104,
+      "coverage": {
+        "species_id": 142,
+        "name": "Aerodactyl",
+        "species_types": [
+          "Roca",
+          "Volador"
+        ],
+        "coverage_types": [
+          "Acero",
+          "Agua",
+          "Dragón",
+          "Fantasma",
+          "Fuego",
+          "Hada",
+          "Hielo",
+          "Normal",
+          "Planta",
+          "Psíquico",
+          "Roca",
+          "Siniestro",
+          "Tierra",
+          "Veneno",
+          "Volador"
+        ],
+        "coverage_count": 15
+      }
+    },
+    {
+      "species_id": 6,
+      "species_name": "Charizard",
+      "usage_count": 21,
+      "regions": [
+        "archi7",
+        "hoenn-sec",
+        "johto",
+        "kanto"
+      ],
+      "max_level": 118,
+      "coverage": {
+        "species_id": 6,
+        "name": "Charizard",
+        "species_types": [
+          "Fuego",
+          "Volador"
+        ],
+        "coverage_types": [
+          "Acero",
+          "Agua",
+          "Fantasma",
+          "Fuego",
+          "Hada",
+          "Hielo",
+          "Lucha",
+          "Normal",
+          "Planta",
+          "Psíquico",
+          "Roca",
+          "Tierra",
+          "Veneno",
+          "Volador"
+        ],
+        "coverage_count": 14
+      }
+    },
+    {
+      "species_id": 128,
+      "species_name": "Tauros",
+      "usage_count": 21,
+      "regions": [
+        "johto",
+        "johto-sec",
+        "kanto",
+        "kanto-sec"
+      ],
+      "max_level": 83,
+      "coverage": {
+        "species_id": 128,
+        "name": "Tauros",
+        "species_types": [
+          "Normal"
+        ],
+        "coverage_types": [
+          "Agua",
+          "Bicho",
+          "Dragón",
+          "Fantasma",
+          "Fuego",
+          "Hada",
+          "Hielo",
+          "Lucha",
+          "Normal",
+          "Planta",
+          "Psíquico",
+          "Roca",
+          "Siniestro",
+          "Tierra"
+        ],
+        "coverage_count": 14
+      }
+    },
+    {
+      "species_id": 248,
+      "species_name": "Tyranitar",
+      "usage_count": 21,
+      "regions": [
+        "archi7",
+        "dlc",
+        "hoenn",
+        "johto",
+        "johto-sec"
+      ],
+      "max_level": 123,
+      "coverage": {
+        "species_id": 248,
+        "name": "Tyranitar",
+        "species_types": [
+          "Roca",
+          "Siniestro"
+        ],
+        "coverage_types": [
+          "Acero",
+          "Agua",
+          "Bicho",
+          "Eléctrico",
+          "Fantasma",
+          "Fuego",
+          "Hada",
+          "Hielo",
+          "Lucha",
+          "Normal",
+          "Planta",
+          "Psíquico",
+          "Roca",
+          "Siniestro",
+          "Tierra",
+          "Veneno"
+        ],
+        "coverage_count": 16
+      }
+    }
+  ],
+  "coverage_examples": [
+    {
+      "species_id": 35,
+      "name": "Clefairy",
+      "species_types": [
+        "Hada"
+      ],
+      "coverage_types": [
+        "Acero",
+        "Agua",
+        "Bicho",
+        "Dragón",
+        "Eléctrico",
+        "Fantasma",
+        "Fuego",
+        "Hada",
+        "Hielo",
+        "Lucha",
+        "Normal",
+        "Planta",
+        "Psíquico",
+        "Roca",
+        "Siniestro",
+        "Tierra",
+        "Veneno"
+      ],
+      "coverage_count": 17
+    },
+    {
+      "species_id": 36,
+      "name": "Clefable",
+      "species_types": [
+        "Hada"
+      ],
+      "coverage_types": [
+        "Acero",
+        "Agua",
+        "Bicho",
+        "Dragón",
+        "Eléctrico",
+        "Fantasma",
+        "Fuego",
+        "Hada",
+        "Hielo",
+        "Lucha",
+        "Normal",
+        "Planta",
+        "Psíquico",
+        "Roca",
+        "Siniestro",
+        "Tierra",
+        "Veneno"
+      ],
+      "coverage_count": 17
+    },
+    {
+      "species_id": 79,
+      "name": "Slowpoke",
+      "species_types": [
+        "Agua",
+        "Psíquico"
+      ],
+      "coverage_types": [
+        "Acero",
+        "Agua",
+        "Bicho",
+        "Dragón",
+        "Eléctrico",
+        "Fantasma",
+        "Fuego",
+        "Hada",
+        "Hielo",
+        "Lucha",
+        "Normal",
+        "Planta",
+        "Psíquico",
+        "Roca",
+        "Siniestro",
+        "Tierra",
+        "Veneno"
+      ],
+      "coverage_count": 17
+    },
+    {
+      "species_id": 80,
+      "name": "Slowbro",
+      "species_types": [
+        "Agua",
+        "Psíquico"
+      ],
+      "coverage_types": [
+        "Acero",
+        "Agua",
+        "Bicho",
+        "Dragón",
+        "Eléctrico",
+        "Fantasma",
+        "Fuego",
+        "Hada",
+        "Hielo",
+        "Lucha",
+        "Normal",
+        "Planta",
+        "Psíquico",
+        "Roca",
+        "Siniestro",
+        "Tierra",
+        "Veneno"
+      ],
+      "coverage_count": 17
+    },
+    {
+      "species_id": 115,
+      "name": "Kangaskhan",
+      "species_types": [
+        "Normal"
+      ],
+      "coverage_types": [
+        "Acero",
+        "Agua",
+        "Bicho",
+        "Dragón",
+        "Eléctrico",
+        "Fantasma",
+        "Fuego",
+        "Hada",
+        "Hielo",
+        "Lucha",
+        "Normal",
+        "Planta",
+        "Psíquico",
+        "Roca",
+        "Siniestro",
+        "Tierra",
+        "Veneno"
+      ],
+      "coverage_count": 17
+    },
+    {
+      "species_id": 149,
+      "name": "Dragonite",
+      "species_types": [
+        "Dragón",
+        "Volador"
+      ],
+      "coverage_types": [
+        "Acero",
+        "Agua",
+        "Bicho",
+        "Dragón",
+        "Fantasma",
+        "Fuego",
+        "Hada",
+        "Hielo",
+        "Lucha",
+        "Normal",
+        "Planta",
+        "Psíquico",
+        "Roca",
+        "Siniestro",
+        "Tierra",
+        "Veneno",
+        "Volador"
+      ],
+      "coverage_count": 17
+    },
+    {
+      "species_id": 151,
+      "name": "Mew",
+      "species_types": [
+        "Psíquico"
+      ],
+      "coverage_types": [
+        "Acero",
+        "Agua",
+        "Bicho",
+        "Dragón",
+        "Eléctrico",
+        "Fantasma",
+        "Fuego",
+        "Hada",
+        "Hielo",
+        "Lucha",
+        "Normal",
+        "Planta",
+        "Psíquico",
+        "Roca",
+        "Siniestro",
+        "Tierra",
+        "Veneno"
+      ],
+      "coverage_count": 17
+    },
+    {
+      "species_id": 173,
+      "name": "Cleffa",
+      "species_types": [
+        "Hada"
+      ],
+      "coverage_types": [
+        "Acero",
+        "Agua",
+        "Bicho",
+        "Dragón",
+        "Eléctrico",
+        "Fantasma",
+        "Fuego",
+        "Hada",
+        "Hielo",
+        "Lucha",
+        "Normal",
+        "Planta",
+        "Psíquico",
+        "Roca",
+        "Siniestro",
+        "Tierra",
+        "Veneno"
+      ],
+      "coverage_count": 17
+    },
+    {
+      "species_id": 190,
+      "name": "Aipom",
+      "species_types": [
+        "Normal"
+      ],
+      "coverage_types": [
+        "Acero",
+        "Agua",
+        "Bicho",
+        "Dragón",
+        "Eléctrico",
+        "Fantasma",
+        "Fuego",
+        "Hada",
+        "Hielo",
+        "Lucha",
+        "Normal",
+        "Planta",
+        "Psíquico",
+        "Roca",
+        "Siniestro",
+        "Tierra",
+        "Veneno"
+      ],
+      "coverage_count": 17
+    },
+    {
+      "species_id": 199,
+      "name": "Slowking",
+      "species_types": [
+        "Agua",
+        "Psíquico"
+      ],
+      "coverage_types": [
+        "Acero",
+        "Agua",
+        "Bicho",
+        "Dragón",
+        "Eléctrico",
+        "Fantasma",
+        "Fuego",
+        "Hada",
+        "Hielo",
+        "Lucha",
+        "Normal",
+        "Planta",
+        "Psíquico",
+        "Roca",
+        "Siniestro",
+        "Tierra",
+        "Veneno"
+      ],
+      "coverage_count": 17
+    },
+    {
+      "species_id": 206,
+      "name": "Dunsparce",
+      "species_types": [
+        "Normal"
+      ],
+      "coverage_types": [
+        "Acero",
+        "Agua",
+        "Bicho",
+        "Dragón",
+        "Eléctrico",
+        "Fantasma",
+        "Fuego",
+        "Hada",
+        "Hielo",
+        "Lucha",
+        "Normal",
+        "Planta",
+        "Psíquico",
+        "Roca",
+        "Siniestro",
+        "Tierra",
+        "Veneno"
+      ],
+      "coverage_count": 17
+    },
+    {
+      "species_id": 207,
+      "name": "Gligar",
+      "species_types": [
+        "Tierra",
+        "Volador"
+      ],
+      "coverage_types": [
+        "Acero",
+        "Agua",
+        "Bicho",
+        "Dragón",
+        "Eléctrico",
+        "Fantasma",
+        "Fuego",
+        "Hada",
+        "Hielo",
+        "Lucha",
+        "Normal",
+        "Planta",
+        "Psíquico",
+        "Siniestro",
+        "Tierra",
+        "Veneno",
+        "Volador"
+      ],
+      "coverage_count": 17
+    },
+    {
+      "species_id": 209,
+      "name": "Snubbull",
+      "species_types": [
+        "Hada"
+      ],
+      "coverage_types": [
+        "Acero",
+        "Agua",
+        "Bicho",
+        "Dragón",
+        "Eléctrico",
+        "Fantasma",
+        "Fuego",
+        "Hada",
+        "Hielo",
+        "Lucha",
+        "Normal",
+        "Planta",
+        "Psíquico",
+        "Roca",
+        "Siniestro",
+        "Tierra",
+        "Veneno"
+      ],
+      "coverage_count": 17
+    },
+    {
+      "species_id": 210,
+      "name": "Granbull",
+      "species_types": [
+        "Hada"
+      ],
+      "coverage_types": [
+        "Acero",
+        "Agua",
+        "Bicho",
+        "Dragón",
+        "Eléctrico",
+        "Fantasma",
+        "Fuego",
+        "Hada",
+        "Hielo",
+        "Lucha",
+        "Normal",
+        "Planta",
+        "Psíquico",
+        "Roca",
+        "Siniestro",
+        "Tierra",
+        "Veneno"
+      ],
+      "coverage_count": 17
+    },
+    {
+      "species_id": 223,
+      "name": "Remoraid",
+      "species_types": [
+        "Agua"
+      ],
+      "coverage_types": [
+        "Acero",
+        "Agua",
+        "Bicho",
+        "Dragón",
+        "Eléctrico",
+        "Fantasma",
+        "Fuego",
+        "Hada",
+        "Hielo",
+        "Lucha",
+        "Normal",
+        "Planta",
+        "Psíquico",
+        "Roca",
+        "Siniestro",
+        "Tierra",
+        "Veneno"
+      ],
+      "coverage_count": 17
+    },
+    {
+      "species_id": 224,
+      "name": "Octillery",
+      "species_types": [
+        "Agua"
+      ],
+      "coverage_types": [
+        "Acero",
+        "Agua",
+        "Bicho",
+        "Dragón",
+        "Eléctrico",
+        "Fantasma",
+        "Fuego",
+        "Hada",
+        "Hielo",
+        "Lucha",
+        "Normal",
+        "Planta",
+        "Psíquico",
+        "Roca",
+        "Siniestro",
+        "Tierra",
+        "Veneno"
+      ],
+      "coverage_count": 17
+    },
+    {
+      "species_id": 287,
+      "name": "Slakoth",
+      "species_types": [
+        "Normal"
+      ],
+      "coverage_types": [
+        "Acero",
+        "Agua",
+        "Bicho",
+        "Dragón",
+        "Eléctrico",
+        "Fantasma",
+        "Fuego",
+        "Hada",
+        "Hielo",
+        "Lucha",
+        "Normal",
+        "Planta",
+        "Psíquico",
+        "Roca",
+        "Siniestro",
+        "Tierra",
+        "Veneno"
+      ],
+      "coverage_count": 17
+    },
+    {
+      "species_id": 288,
+      "name": "Vigoroth",
+      "species_types": [
+        "Normal"
+      ],
+      "coverage_types": [
+        "Acero",
+        "Agua",
+        "Bicho",
+        "Dragón",
+        "Eléctrico",
+        "Fantasma",
+        "Fuego",
+        "Hada",
+        "Hielo",
+        "Lucha",
+        "Normal",
+        "Planta",
+        "Psíquico",
+        "Roca",
+        "Siniestro",
+        "Tierra",
+        "Veneno"
+      ],
+      "coverage_count": 17
+    },
+    {
+      "species_id": 289,
+      "name": "Slaking",
+      "species_types": [
+        "Normal"
+      ],
+      "coverage_types": [
+        "Acero",
+        "Agua",
+        "Bicho",
+        "Dragón",
+        "Eléctrico",
+        "Fantasma",
+        "Fuego",
+        "Hada",
+        "Hielo",
+        "Lucha",
+        "Normal",
+        "Planta",
+        "Psíquico",
+        "Roca",
+        "Siniestro",
+        "Tierra",
+        "Veneno"
+      ],
+      "coverage_count": 17
+    },
+    {
+      "species_id": 335,
+      "name": "Zangoose",
+      "species_types": [
+        "Normal"
+      ],
+      "coverage_types": [
+        "Acero",
+        "Agua",
+        "Bicho",
+        "Dragón",
+        "Eléctrico",
+        "Fantasma",
+        "Fuego",
+        "Hada",
+        "Hielo",
+        "Lucha",
+        "Normal",
+        "Planta",
+        "Psíquico",
+        "Roca",
+        "Siniestro",
+        "Tierra",
+        "Veneno"
+      ],
+      "coverage_count": 17
+    }
+  ],
+  "prompt_hints": [
+    "Usa usage_count de corpus_threats para priorizar amenazas en hard.",
+    "coverage_types = tipos que el mon puede golpear con STAB o moves dañinos de su pool.",
+    "Los sets en corpus_sets_tre.jsonl son equipos reales de la guía (difficulty f/n).",
+    "No mezclar sets de nat.r (plantillas genéricas) con sets de modos.t sin etiquetar la fuente."
+  ]
+}

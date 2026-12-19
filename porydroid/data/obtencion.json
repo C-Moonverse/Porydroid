@@ -1,0 +1,4112 @@
+{
+  "bulbasaur": {
+    "n": "BULBASAUR",
+    "num": 1,
+    "obtencion": "Robado en el Laboratorio de Oak."
+  },
+  "ivisaur": {
+    "n": "IVISAUR",
+    "num": 2,
+    "obtencion": "Evolución al nivel 16/Salvajes en zonas de hierba alrededor de las vías de tren."
+  },
+  "venusaur": {
+    "n": "VENUSAUR",
+    "num": 3,
+    "obtencion": "Evolución al nivel 32/Salvajes en zonas de hierba alrededor de las vías de tren."
+  },
+  "charmander": {
+    "n": "CHARMANDER",
+    "num": 4,
+    "obtencion": "Misión Secundaria: 1ro hablar con NPC del Centro Pkmn del MT.MOON, dejarse estafar. 2do hablar con científico que aparece en Fucsia, mirando a Lapras. 3ro derrotar a los ladrones de la Mansión Pkmn."
+  },
+  "charmeleon": {
+    "n": "CHARMELEON",
+    "num": 5,
+    "obtencion": "Evolución de Charmander al nv.16."
+  },
+  "charizard": {
+    "n": "CHARIZARD",
+    "num": 6,
+    "obtencion": "Evolución de Charmeleon al nv.36."
+  },
+  "squirtle": {
+    "n": "SQUIRTLE",
+    "num": 7,
+    "obtencion": "Misión Secundaria: 1ro hablar con Gurú Pescador de Ruta 12 (Kanto). 2do derrotar al Gurú Pescador de Fucsia y al Guarda. 3ro volver a hablar con Gurú Pescador de Ruta 12."
+  },
+  "wartortle": {
+    "n": "WARTORTLE",
+    "num": 8,
+    "obtencion": "Evolución de Squirtle al nv.16."
+  },
+  "blastoise": {
+    "n": "BLASTOISE",
+    "num": 9,
+    "obtencion": "Evolución de Wartortle al nv.36."
+  },
+  "caterpie": {
+    "n": "CATERPIE",
+    "num": 10,
+    "obtencion": "Salvaje en Bosque Verde, Ruta 24..."
+  },
+  "metapod": {
+    "n": "METAPOD",
+    "num": 11,
+    "obtencion": "Salvaje en Bosque Verde. Evolución de Caterpie al nv.7."
+  },
+  "butterfree": {
+    "n": "BUTTERFREE",
+    "num": 12,
+    "obtencion": "Evolución de Metapod al nv.10."
+  },
+  "weedle": {
+    "n": "WEEDLE",
+    "num": 13,
+    "obtencion": "Salvaje en Bosque Verde, Ruta 24..."
+  },
+  "kakuna": {
+    "n": "KAKUNA",
+    "num": 14,
+    "obtencion": "Salvaje en Bosque Verde. Evolución de Weedle al nv.7."
+  },
+  "beedrill": {
+    "n": "BEEDRILL",
+    "num": 15,
+    "obtencion": "Evolución de Kakuna al nv.10."
+  },
+  "pidgey": {
+    "n": "PIDGEY",
+    "num": 16,
+    "obtencion": "Salvaje en Rutas 1, 2 (Kanto)..."
+  },
+  "pidgeotto": {
+    "n": "PIDGEOTTO",
+    "num": 17,
+    "obtencion": "Salvaje en Bosque Baya (Sevii), Ruta 29 (Johto).../ Evolución de Pidgey al nv.18."
+  },
+  "pidgeot": {
+    "n": "PIDGEOT",
+    "num": 18,
+    "obtencion": "Salvaje en Ruta 29 (Johto).../ Evolución de Pidgeotto al nv.36."
+  },
+  "rattata": {
+    "n": "RATTATA",
+    "num": 19,
+    "obtencion": "Salvaje en Rutas 1, 2, 4 (Kanto)..."
+  },
+  "raticate": {
+    "n": "RATICATE",
+    "num": 20,
+    "obtencion": "Salvaje en Rutas 17, 18 (Kanto).../ Evolución de Rattata al nv.20."
+  },
+  "spearow": {
+    "n": "SPEAROW",
+    "num": 21,
+    "obtencion": "Salvaje en Rutas 4, 10, 17, 18 (Kanto)..."
+  },
+  "fearow": {
+    "n": "FEAROW",
+    "num": 22,
+    "obtencion": "Salvaje en Rutas 17, 18, 23 (Kanto), Camino Candente (Sevii).../Evolución de Spearow al nv.20."
+  },
+  "ekans": {
+    "n": "EKANS",
+    "num": 23,
+    "obtencion": "Salvaje en Rutas 8, 9, 11 (Kanto)..."
+  },
+  "arbok": {
+    "n": "ARBOK",
+    "num": 24,
+    "obtencion": "Salvaje en Rutas 26, 27 (Johto).../ Evolución de Ekans al nv.22."
+  },
+  "pikachu": {
+    "n": "PIKACHU",
+    "num": 25,
+    "obtencion": "Salvaje en Bosque Verde, Central Energía (Kanto)/ Ruta 35 (Johto)/ Evolución de Pichu por felicidad."
+  },
+  "raichu": {
+    "n": "RAICHU",
+    "num": 26,
+    "obtencion": "Salvaje en Vías Tren (Sur, Johto)/ Evoluciona de Pikachu usando Piedratrueno."
+  },
+  "sandshrew": {
+    "n": "SANDSHREW",
+    "num": 27,
+    "obtencion": "Salvaje en Ruta 9 (Kanto)..."
+  },
+  "sandslash": {
+    "n": "SANDSLASH",
+    "num": 28,
+    "obtencion": "Salvaje en Calle Victoria (Kanto)./ Evolución de Sandshrew al nv.22."
+  },
+  "nidoranf": {
+    "n": "NIDORAN F",
+    "num": 29,
+    "obtencion": "Salvaje en Ruta 3 y Zona Safari (Kanto)."
+  },
+  "nidorina": {
+    "n": "NIDORINA",
+    "num": 30,
+    "obtencion": "Salvaje en Zona Safari (Kanto). Evolución de Nidoran_F al nv.16."
+  },
+  "nidoqueen": {
+    "n": "NIDOQUEEN",
+    "num": 31,
+    "obtencion": "Evolución de Nidorina usando Piedra Lunar."
+  },
+  "nidoranm": {
+    "n": "NIDORAN M",
+    "num": 32,
+    "obtencion": "Salvaje en Ruta 3 y Zona Safari (Kanto)."
+  },
+  "nidorino": {
+    "n": "NIDORINO",
+    "num": 33,
+    "obtencion": "Salvaje en Zona Safari (Kanto). Evolución de Nidoran_M al nv.16."
+  },
+  "nidoking": {
+    "n": "NIDOKING",
+    "num": 34,
+    "obtencion": "Evolución de Nidorino usando Piedra Lunar."
+  },
+  "clefairy": {
+    "n": "CLEFAIRY",
+    "num": 35,
+    "obtencion": "Salvaje en Mt.Moon_3F (Kanto)."
+  },
+  "clefable": {
+    "n": "CLEFABLE",
+    "num": 36,
+    "obtencion": "Evolución de Clefairy usando Piedra Lunar."
+  },
+  "vulpix": {
+    "n": "VULPIX",
+    "num": 37,
+    "obtencion": "Salvaje en Prado (Sevii), Rutas 7, 8, Mansión Pkmn (Kanto)."
+  },
+  "ninetales": {
+    "n": "NINETALES",
+    "num": 38,
+    "obtencion": "Evolución de Vulpix usando Piedra Fuego."
+  },
+  "jigglypuff": {
+    "n": "JIGGLYPUFF",
+    "num": 39,
+    "obtencion": "Salvaje en Ruta 3 (Kanto)."
+  },
+  "wigglytuff": {
+    "n": "WIGGLYTUFF",
+    "num": 40,
+    "obtencion": "Evolución de Jigglupuff usando Piedra Lunar."
+  },
+  "zubat": {
+    "n": "ZUBAT",
+    "num": 41,
+    "obtencion": "Salvaje en Mt.moon (Kanto) y el 90% de las cuevas del juego."
+  },
+  "golbat": {
+    "n": "GOLBAT",
+    "num": 42,
+    "obtencion": "Salvaje en Calle Victoria (Kanto), Mt.silver (Johto).../ Evolución de Zubat al nv.22."
+  },
+  "oddish": {
+    "n": "ODDISH",
+    "num": 43,
+    "obtencion": "Salvaje en Rutas 5, 6, 7, 12, 13, 15, 24, 25 (Kanto)."
+  },
+  "gloom": {
+    "n": "GLOOM",
+    "num": 44,
+    "obtencion": "Salvaje en Rutas 13, 14 (Kanto)/ Bosque Baya (Sevii).../ Evolución de Gloom al nv.21."
+  },
+  "vileplume": {
+    "n": "VILEPLUME",
+    "num": 45,
+    "obtencion": "Evolución de Gloom usando Piedra Hoja."
+  },
+  "paras": {
+    "n": "PARAS",
+    "num": 46,
+    "obtencion": "Salvaje en Mt.Moon_2F y Zona Safari (Kanto)"
+  },
+  "parasect": {
+    "n": "PARASECT",
+    "num": 47,
+    "obtencion": "Salvaje en Zona Safari (Kanto)/ Evolución de Paras al nv.24."
+  },
+  "venonat": {
+    "n": "VENONAT",
+    "num": 48,
+    "obtencion": "Salvaje en Zona Safari (Kanto)/ Parque Nacional (Johto)."
+  },
+  "venomoth": {
+    "n": "VENOMOTH",
+    "num": 49,
+    "obtencion": "Salvaje en Zona Safari (Kanto)/ Parque Nacional (Johto)./ Evolución de Venonat al nv.31."
+  },
+  "diglett": {
+    "n": "DIGLETT",
+    "num": 50,
+    "obtencion": "Salvaje en Túnel Digglet (Kanto)."
+  },
+  "dugtrio": {
+    "n": "DUGTRIO",
+    "num": 51,
+    "obtencion": "Salvaje en Túnel Digglet (Kanto)/ Evolución de Diglett al nv.26."
+  },
+  "meowth": {
+    "n": "MEOWTH",
+    "num": 52,
+    "obtencion": "Salvaje en Rutas 5, 6, 7, 8 (Kanto).../ Rutas 38, 39 (Johto)."
+  },
+  "persian": {
+    "n": "PERSIAN",
+    "num": 53,
+    "obtencion": "Evolución de Meowth al nv.28."
+  },
+  "psyduck": {
+    "n": "PSYDUCK",
+    "num": 54,
+    "obtencion": "Salvaje en Islas Espuma (Kanto)/ Surf en C.Verde (Kanto)."
+  },
+  "golduck": {
+    "n": "GOLDUCK",
+    "num": 55,
+    "obtencion": "Salvaje en Islas Espuma (Kanto)/ Evolución de Psyduck al nv.33."
+  },
+  "mankey": {
+    "n": "MANKEY",
+    "num": 56,
+    "obtencion": "Salvaje en Rutas 3,4, Túnel Roca (Kanto)."
+  },
+  "primeape": {
+    "n": "PRIMEAPE",
+    "num": 57,
+    "obtencion": "Salvaje en Ruta 23, Calle Victoria (Kanto)/ Evolución de Mankey al nv.28."
+  },
+  "growlithe": {
+    "n": "GROWLITHE",
+    "num": 58,
+    "obtencion": "Salvaje en Rutas 7, 8, Mansión Pkmn (Kanto)."
+  },
+  "arcanine": {
+    "n": "ARCANINE",
+    "num": 59,
+    "obtencion": "Evolución de Growhlithe usando Piedra Fuego."
+  },
+  "poliwag": {
+    "n": "POLIWAG",
+    "num": 60,
+    "obtencion": "Caña Buena/Super Caña en C.Verde (Kanto) y C.Malva (Johto)/ Surf en C.Malva."
+  },
+  "poliwhirl": {
+    "n": "POLIWHIRL",
+    "num": 61,
+    "obtencion": "Super Caña en C.Verde (Kanto) y C.Malva (Johto)/ Surf en C.Malva/ Evolución de Poliwag al nv.25."
+  },
+  "poliwrath": {
+    "n": "POLIWRATH",
+    "num": 62,
+    "obtencion": "Evolución de Poliwhirl usando Piedra Agua."
+  },
+  "abra": {
+    "n": "ABRA",
+    "num": 63,
+    "obtencion": "Salvaje en Rutas 24 y 25 (Kanto)."
+  },
+  "kadabra": {
+    "n": "KADABRA",
+    "num": 64,
+    "obtencion": "Evolución de Abra al nv.16."
+  },
+  "alakazam": {
+    "n": "ALAKAZAM",
+    "num": 65,
+    "obtencion": "Evolución de Kadabra al nv.45."
+  },
+  "machop": {
+    "n": "MACHOP",
+    "num": 66,
+    "obtencion": "Salvaje en Túnel Roca, Calle Victoria (Kanto)/ Mt.Ascuas (Sevii)/ Mt.Mortero (Johto)."
+  },
+  "machoke": {
+    "n": "MACHOKE",
+    "num": 67,
+    "obtencion": "Salvaje en Túnel Roca, Calle Victoria (Kanto)/ Mt.Ascuas (Sevii)/ Mt.Mortero (Johto)/ Evolución de Machop al nv.28."
+  },
+  "bellsprout": {
+    "n": "BELLSPROUT",
+    "num": 69,
+    "obtencion": "Salvaje en Rutas 5, 6, 7 (Kanto)/ Encinar (Johto)."
+  },
+  "weepinbell": {
+    "n": "WEEPINBELL",
+    "num": 70,
+    "obtencion": "Salvaje en Rutas 12, 13, 14, 15 (Kanto)/ Encinar (Johto)/ Evolución de Bellsprout al nv,21."
+  },
+  "victreebel": {
+    "n": "VICTREEBEL",
+    "num": 71,
+    "obtencion": "Salvaje en Vias Tren (Este Trigal, Johto-Kanto)/ Evolución de Weepinbell usando Piedra Hoja."
+  },
+  "tentacool": {
+    "n": "TENTACOOL",
+    "num": 72,
+    "obtencion": "Salvaje usando Surf en la mayoría de mares existentes."
+  },
+  "tentacruel": {
+    "n": "TENTACRUEL",
+    "num": 73,
+    "obtencion": "Salvaje usando Surf en varios mares, con menor ratio/ Evolución de Tentacool al nv.30."
+  },
+  "geodude": {
+    "n": "GEODUDE",
+    "num": 74,
+    "obtencion": "Salvaje en el Mt.Moon, Túnel Roca (Kanto)/ Mt.Ascuas (Sevii)."
+  },
+  "graveler": {
+    "n": "GRAVELER",
+    "num": 75,
+    "obtencion": "Salvaje en Calle Victoria (Kanto)/ Mt.Mortero, Mt.Plateado (Johto)/ Evolución de Geodude al nv.25."
+  },
+  "golem": {
+    "n": "GOLEM",
+    "num": 76,
+    "obtencion": "Salvaje en Mt.Plateado, Mt.Mortero (Johto)/ Evolución de Gráveles al nv.45."
+  },
+  "ponyta": {
+    "n": "PONYTA",
+    "num": 77,
+    "obtencion": "Salvaje en Rutas 26, 27, 28 (Kanto-Johto)/ Camino Candente (Sevii)."
+  },
+  "rapidash": {
+    "n": "RAPIDASH",
+    "num": 78,
+    "obtencion": "Salvaje en Rutas 26, 27, 28 (Kanto-Johto)/ Camino Candente (Sevii)/ Evolución de Ponyta al nv.40."
+  },
+  "slowpoke": {
+    "n": "SLOWPOKE",
+    "num": 79,
+    "obtencion": "Salvaje en Ruta 25 (Surf) e Islas Espuma (Kanto)/ Pozo Slowpoke (Johto)"
+  },
+  "slowbro": {
+    "n": "SLOWBRO",
+    "num": 80,
+    "obtencion": "Salvaje en Islas Espuma (Kanto)/ Pozo Slowpoke (Johto)/ Evolución de Slowpoke al nv.37."
+  },
+  "magnemite": {
+    "n": "MAGNEMITE",
+    "num": 81,
+    "obtencion": "Salvaje en Ruta 10 y Central Energía (Kanto)."
+  },
+  "magneton": {
+    "n": "MAGNETON",
+    "num": 82,
+    "obtencion": "Salvaje en Central Energía (Kanto)/ Evolución de Magnemite al nv.30."
+  },
+  "farfetchd": {
+    "n": "FARFETCHD",
+    "num": 83,
+    "obtencion": "Salvaje en Encinar (Johto)."
+  },
+  "doduo": {
+    "n": "DODUO",
+    "num": 84,
+    "obtencion": "Salvaje en Rutas 16, 17, 18 (Kanto)/ Rutas 26, 27 (Kanto-Johto)."
+  },
+  "dodrio": {
+    "n": "DODRIO",
+    "num": 85,
+    "obtencion": "Salvaje en Rutas 26, 27, 28 (Kanto-Johto). Evolución de Doduo al nv.31."
+  },
+  "seel": {
+    "n": "SEEL",
+    "num": 86,
+    "obtencion": "Salvaje en Islas Espuma (Kanto)/ Paso Helado (Johto)/ Cueva Helada (Sevii)."
+  },
+  "dewgong": {
+    "n": "DEWGONG",
+    "num": 87,
+    "obtencion": "Salvaje en Islas Espuma (Kanto)/ Paso Helado (Johto)/ Cueva Helada (Sevii). Evolución de Seel al nv.34."
+  },
+  "grimer": {
+    "n": "GRIMER",
+    "num": 88,
+    "obtencion": "Salvaje en Mansión Canela (Kanto)."
+  },
+  "muk": {
+    "n": "MUK",
+    "num": 89,
+    "obtencion": "Evolución de Grimer al nv.38."
+  },
+  "shellder": {
+    "n": "SHELLDER",
+    "num": 90,
+    "obtencion": "Salvaje en Islas Espuma (Kanto)/ Surf y Caña vieja/buena en Pozo Slowpoke S1 (Johto)."
+  },
+  "cloyster": {
+    "n": "CLOYSTER",
+    "num": 91,
+    "obtencion": "Surf y Supercaña en Pozo Slowpoke S1 (Johto). Evolución de Shellder usando Piedra Agua."
+  },
+  "gastly": {
+    "n": "GASTLY",
+    "num": 92,
+    "obtencion": "Salvaje en Torre Pkmn, comprando el Silph Scope en Base Profunda (Kanto)/ Cueva Perdida (Sevii)."
+  },
+  "haunter": {
+    "n": "HAUNTER",
+    "num": 93,
+    "obtencion": "Salvaje en Torre Pkmn, comprando el Silph Scope en Base Profunda (Kanto)/ Evolución de Gastly al nv.25."
+  },
+  "gengar": {
+    "n": "GENGAR",
+    "num": 94,
+    "obtencion": "Salvaje en Torre Pkmn, último piso, muy bajo ratio (Kanto(/ Evolución de Haunter al nv.52."
+  },
+  "onix": {
+    "n": "ONIX",
+    "num": 95,
+    "obtencion": "Salvaje en Túnel Roca, Calle Victoria (Kanto)/ Mt.Mortero, Cueva Unión (Johto)."
+  },
+  "drowzee": {
+    "n": "DROWZEE",
+    "num": 96,
+    "obtencion": "Salvaje en Ruta 11 (Kanto)/ Bosque Baya (Sevii)."
+  },
+  "hypno": {
+    "n": "HYPNO",
+    "num": 97,
+    "obtencion": "Salvaje en Bosque Baya (Sevii). Evolución de Drowzee al nv.26."
+  },
+  "krabby": {
+    "n": "KRABBY",
+    "num": 98,
+    "obtencion": "Salvaje haciendo Surf en C.Carmín (Kanto)."
+  },
+  "kingler": {
+    "n": "KINGLER",
+    "num": 99,
+    "obtencion": "Evolución de Krabby al nv.28."
+  },
+  "voltorb": {
+    "n": "VOLTORB",
+    "num": 100,
+    "obtencion": "Salvaje en Ruta 10 y Central Energía (Kanto)."
+  },
+  "electrode": {
+    "n": "ELECTRODE",
+    "num": 101,
+    "obtencion": "Salvaje en Central Energía (Kanto)/ Evolución de Voltorb al nv.30."
+  },
+  "exeggcute": {
+    "n": "EXEGGCUTE",
+    "num": 102,
+    "obtencion": "Salvaje en Zona Safari (Kanto)."
+  },
+  "exeggutor": {
+    "n": "EXEGGUTOR",
+    "num": 103,
+    "obtencion": "Evolucion de Exeggcute usando Piedra Hoja."
+  },
+  "cubone": {
+    "n": "CUBONE",
+    "num": 104,
+    "obtencion": "Salvaje en Torre Pkmn y Calle Victoria (Kanto)."
+  },
+  "marowak": {
+    "n": "MAROWAK",
+    "num": 105,
+    "obtencion": "Salvaje en Calle Victoria (Kanto). Evolución de Cubone al nv.28."
+  },
+  "hitmonlee": {
+    "n": "HITMONLEE",
+    "num": 106,
+    "obtencion": "Misión secundaria: 1ro hablar con el Anciano del Machop en Carmín. 2do derrotar al Presidente del Club de Fans. 3ro volver a hablar con el Anciano del Machop."
+  },
+  "hitmonchan": {
+    "n": "HITMONCHAN",
+    "num": 107,
+    "obtencion": "Misión secundaria: 1ro hablar con el Motorista al norte de C.Azafrán. 2do derrotar al Anciano del P1 del Museo Plateada. 3ro volver a hablar con el Motorista al norte de C.Azafrán."
+  },
+  "lickitung": {
+    "n": "LICKITUNG",
+    "num": 108,
+    "obtencion": "Salvaje en Ruta 23 (Kanto)."
+  },
+  "koffing": {
+    "n": "KOFFING",
+    "num": 109,
+    "obtencion": "Salvaje en Mansión Pkmn (Kanto)."
+  },
+  "weezing": {
+    "n": "WEEZING",
+    "num": 110,
+    "obtencion": "Salvaje en Mansión Pkmn (Kanto). Evolución de Koffing al nv.35."
+  },
+  "rhyhorn": {
+    "n": "RHYHORN",
+    "num": 111,
+    "obtencion": "Salvaje en Zona Safari (Kanto)."
+  },
+  "rhydon": {
+    "n": "RHYDON",
+    "num": 112,
+    "obtencion": "Evolución de Rhydon al nv.42."
+  },
+  "chansey": {
+    "n": "CHANSEY",
+    "num": 113,
+    "obtencion": "Salvaje en Zona Safari (Kanto)."
+  },
+  "tangela": {
+    "n": "TANGELA",
+    "num": 114,
+    "obtencion": "Salvaje en Pueblo Paleta, sur (Kanto)/ Playa Tesoro (Sevii)."
+  },
+  "kangaskhan": {
+    "n": "KANGASKHAN",
+    "num": 115,
+    "obtencion": "Salvaje en Zona Safari (Kanto)."
+  },
+  "horsea": {
+    "n": "HORSEA",
+    "num": 116,
+    "obtencion": "Salvaje haciendo Surf en Ruta 25 (Kanto)."
+  },
+  "seadra": {
+    "n": "SEADRA",
+    "num": 117,
+    "obtencion": "Evolución de Horsea al nv.32."
+  },
+  "goldeen": {
+    "n": "GOLDEEN",
+    "num": 118,
+    "obtencion": "Salvaje usando Caña Buena en C.Verde, Zona Safari (Kanto)."
+  },
+  "seaking": {
+    "n": "SEAKING",
+    "num": 119,
+    "obtencion": "Salvaje usando Caña Buena en Zona Safari (Kanto). Evolución de Goldeen al nv.33."
+  },
+  "staryu": {
+    "n": "STARYU",
+    "num": 120,
+    "obtencion": "Salvaje haciendo Surf en Ruta 25 (Kanto)."
+  },
+  "starmie": {
+    "n": "STARMIE",
+    "num": 121,
+    "obtencion": "Evolución de Staryu usando Piedra Agua."
+  },
+  "mrmime": {
+    "n": "MR MIME",
+    "num": 122,
+    "obtencion": "Salvaje en Pueblo Paleta, sur (Kanto)."
+  },
+  "scyther": {
+    "n": "SCYTHER",
+    "num": 123,
+    "obtencion": "Salvaje en Zona Safari (Kanto)/ Parque Nacional (Johto)."
+  },
+  "jynx": {
+    "n": "JYNX",
+    "num": 124,
+    "obtencion": "Salvaje en Cueva Helada (Sevii). Evolución de Smoochum al nv.30."
+  },
+  "electabuzz": {
+    "n": "ELECTABUZZ",
+    "num": 125,
+    "obtencion": "Salvaje en Central Energía (Kanto). Evolución de Elekid al nv.30."
+  },
+  "magmar": {
+    "n": "MAGMAR",
+    "num": 126,
+    "obtencion": "Salvaje en Mansión Pkmn (Kanto)/ Mt.Ascuas (Sevii). Evolución de Magby al nv.30."
+  },
+  "pinsir": {
+    "n": "PINSIR",
+    "num": 127,
+    "obtencion": "Misión Secundaria: Derrotar a los Entrenadores Guay al extremo suroeste del Bosque Verde (Kanto)/ Salvaje en Parque Nacional (Johto)."
+  },
+  "tauros": {
+    "n": "TAUROS",
+    "num": 128,
+    "obtencion": "Salvaje en Zona Safari (Kanto)/ Ruta 38 (Johto)."
+  },
+  "magikarp": {
+    "n": "MAGIKARP",
+    "num": 129,
+    "obtencion": "Salvaje Pescando con Caña Vieja en casi cualquier lugar/ Misión secundaria: 1ro hablar con el Gurú Pescador de C.Carmín. 2do derrotar al Domador de Mansión Azulona. 3ro volver a hablar con el Gurú de C.Carmín."
+  },
+  "gyarados": {
+    "n": "GYARADOS",
+    "num": 130,
+    "obtencion": "Evolución de Magikarp al nv.20."
+  },
+  "lapras": {
+    "n": "LAPRAS",
+    "num": 131,
+    "obtencion": "Salvaje haciendo Surf en la Zona Profunda de Cueva Helada."
+  },
+  "ditto": {
+    "n": "DITTO",
+    "num": 132,
+    "obtencion": "Salvaje en Mansión Canela 4F."
+  },
+  "eevee": {
+    "n": "EEVEE",
+    "num": 133,
+    "obtencion": "Jardín de Bill (temporal)/ Misión Secundaria: 1ro hablar con el Científico que mira el cuadro de Fuji en Lab.Canela. 2do ir al subterráneo Carmín-Celeste y derrotar al Supernecio. 3ro volver a hablar con el Científico del Lab.Canela."
+  },
+  "vaporeon": {
+    "n": "VAPOREON",
+    "num": 134,
+    "obtencion": "Evolución de Eevee con Piedra Agua."
+  },
+  "jolteon": {
+    "n": "JOLTEON",
+    "num": 135,
+    "obtencion": "Evolución de Eevee con Piedra Trueno."
+  },
+  "flareon": {
+    "n": "FLAREON",
+    "num": 136,
+    "obtencion": "Evolución de Eevee con Piedra Fuego."
+  },
+  "porygon": {
+    "n": "PORYGON",
+    "num": 137,
+    "obtencion": "Regalo de Giovanni tras misión en Silph/ Compra en el Subterráneo Trigal por 250000¥."
+  },
+  "omanyte": {
+    "n": "OMANYTE",
+    "num": 138,
+    "obtencion": "Regalo de Científico tras derrotar a Miguel en el Museo Plateada."
+  },
+  "omastar": {
+    "n": "OMASTAR",
+    "num": 139,
+    "obtencion": "Evolución de Omanyte al nv.40."
+  },
+  "kabuto": {
+    "n": "KABUTO",
+    "num": 140,
+    "obtencion": "Regalo de Giovanni tras derrotar a Miguel en Túnel Roca."
+  },
+  "kabutops": {
+    "n": "KABUTOPS",
+    "num": 141,
+    "obtencion": "Evolución de Kabuto al nv.40."
+  },
+  "aerodactyl": {
+    "n": "AERODACTYL",
+    "num": 142,
+    "obtencion": "Regalo de Giovanni tras derrotar a Articuno y Zapdos."
+  },
+  "snorlax": {
+    "n": "SNORLAX",
+    "num": 143,
+    "obtencion": "Misión secundaria: 1ro hablar con NPC del Centro Pkmn del MT.MOON, dejarse estafar. 2do hablar con Científico que aparece en C.Fucsia, mirando a Lapras. 3ro derrotar a los ladrones de la Mansión Pkmn. 4to volver a hablar con Científico de C.Fucsia."
+  },
+  "articuno": {
+    "n": "ARTICUNO",
+    "num": 144,
+    "obtencion": "Regalo de Giovanni tras entrar al Hall de la Fama por 1ra vez."
+  },
+  "zapdos": {
+    "n": "ZAPDOS",
+    "num": 145,
+    "obtencion": "Regalo de Giovanni tras entrar al Hall de la Fama por 1ra vez."
+  },
+  "moltres": {
+    "n": "MOLTRES",
+    "num": 146,
+    "obtencion": "Regalo de Giovanni tras entrar al Hall de la Fama por 1ra vez."
+  },
+  "dratini": {
+    "n": "DRATINI",
+    "num": 147,
+    "obtencion": "Salvaje haciendo Surf en la primera zona de Zona Safari."
+  },
+  "dragonair": {
+    "n": "DRAGONAIR",
+    "num": 148,
+    "obtencion": "Evolución de Dratini al nv.30."
+  },
+  "dragonite": {
+    "n": "DRAGONITE",
+    "num": 149,
+    "obtencion": "Evolución de Dragonair al nv.55."
+  },
+  "mewtwo": {
+    "n": "MEWTWO",
+    "num": 150,
+    "obtencion": "Regalo de Giovanni tras Evento Torre Radio Lavanda."
+  },
+  "mew": {
+    "n": "MEW",
+    "num": 151,
+    "obtencion": "Regalo Fuji, tras cumplir su secundaria post DLC."
+  },
+  "chikorita": {
+    "n": "CHIKORITA",
+    "num": 152,
+    "obtencion": "Salvaje en zona secreta, al norte tras las corrientes de C.Cerezo (Johto)/ Zona oculta al cruzar las Cámaras Sete (Sevii)."
+  },
+  "bayleef": {
+    "n": "BAYLEEF",
+    "num": 153,
+    "obtencion": "Este vías de tren C.Trigal (Johto)/ Evolución de Chikorita al nv.16."
+  },
+  "meganium": {
+    "n": "MEGANIUM",
+    "num": 154,
+    "obtencion": "Este vías de tren C.Trigal (Johto)/ Evolución de Bayleef al nv.36."
+  },
+  "cyndaquil": {
+    "n": "CYNDAQUIL",
+    "num": 155,
+    "obtencion": "Premio en el Casino de C.Trigal (Johto)."
+  },
+  "quilava": {
+    "n": "QUILAVA",
+    "num": 156,
+    "obtencion": "Evolución de Cyndaquil al nv.16."
+  },
+  "typhlosion": {
+    "n": "TYPHLOSION",
+    "num": 157,
+    "obtencion": "Evolución de Quilava al nv.36."
+  },
+  "totodile": {
+    "n": "TOTODILE",
+    "num": 158,
+    "obtencion": "Salvaje usando Surf en el estanque al norte de C.Cerezo (Johto)."
+  },
+  "croconaw": {
+    "n": "CROCONAW",
+    "num": 159,
+    "obtencion": "Evolución de Totodile al nv.18."
+  },
+  "feraligatr": {
+    "n": "FERALIGATR",
+    "num": 160,
+    "obtencion": "Evolución de Croconaw al nv.30."
+  },
+  "sentret": {
+    "n": "SENTRET",
+    "num": 161,
+    "obtencion": "Salvaje en Prado (Sevii)/Rutas 29, 30, 31 (Johto)."
+  },
+  "furret": {
+    "n": "FURRET",
+    "num": 162,
+    "obtencion": "Salvaje en Rutas 29, 30 (Johto)/ Evolución de Sentret al nv.15."
+  },
+  "hoothoot": {
+    "n": "HOOTHOOT",
+    "num": 163,
+    "obtencion": "Rutas 32, 33, 34 (Johto)."
+  },
+  "noctowl": {
+    "n": "NOCTOWL",
+    "num": 164,
+    "obtencion": "Evolución de Hoothoot al nv.20."
+  },
+  "ledyba": {
+    "n": "LEDYBA",
+    "num": 165,
+    "obtencion": "Salvaje en Encinar (Johto)/ Bosquejo (Sevii)."
+  },
+  "ledian": {
+    "n": "LEDIAN",
+    "num": 166,
+    "obtencion": "Evolución de Ledyba al nv.18."
+  },
+  "spinarak": {
+    "n": "SPINARAK",
+    "num": 167,
+    "obtencion": "Salvaje en Encinar (Johto)/ Bosquejo (Sevii)."
+  },
+  "ariados": {
+    "n": "ARIADOS",
+    "num": 168,
+    "obtencion": "Evolución de Spinarak al nv.22."
+  },
+  "crobat": {
+    "n": "CROBAT",
+    "num": 169,
+    "obtencion": "Evolución de Golbat por felicidad."
+  },
+  "chinchou": {
+    "n": "CHINCHOU",
+    "num": 170,
+    "obtencion": "Pescando Rutas 27, 41, Ciudad Olivo, Pueblo Primavera (Johto)"
+  },
+  "lanturn": {
+    "n": "LANTURN",
+    "num": 171,
+    "obtencion": "Evolución de Chinchou al nv.27."
+  },
+  "pichu": {
+    "n": "PICHU",
+    "num": 172,
+    "obtencion": "Salvaje en Ruta 34 (Johto)."
+  },
+  "cleffa": {
+    "n": "CLEFFA",
+    "num": 173,
+    "obtencion": "Salvaje en Ruta 34 (Johto)."
+  },
+  "igglybuff": {
+    "n": "IGGLYBUFF",
+    "num": 174,
+    "obtencion": "Salvaje en Ruta 34 (Johto)."
+  },
+  "togepi": {
+    "n": "TOGEPI",
+    "num": 175,
+    "obtencion": "Regalo de Anciano en Ruta 30 (Johto)."
+  },
+  "togetic": {
+    "n": "TOGETIC",
+    "num": 176,
+    "obtencion": "Evolución de Togepi por felicidad."
+  },
+  "natu": {
+    "n": "NATU",
+    "num": 177,
+    "obtencion": "Salvaje en Ruinas Alfa (Johto)/ Ruinas Isla Exta (Sevii)."
+  },
+  "xatu": {
+    "n": "XATU",
+    "num": 178,
+    "obtencion": "Evolución de Natu al nv.25."
+  },
+  "mareep": {
+    "n": "MAREEP",
+    "num": 179,
+    "obtencion": "Salvaje en Ruta 32 (Johto)."
+  },
+  "flaaffy": {
+    "n": "FLAAFFY",
+    "num": 180,
+    "obtencion": "Salvaje en Ruta 32 (Johto)/ Evolución de Mareep al nv.15."
+  },
+  "ampharos": {
+    "n": "AMPHAROS",
+    "num": 181,
+    "obtencion": "Evolución de Flaafy al nv.30."
+  },
+  "bellossom": {
+    "n": "BELLOSSOM",
+    "num": 182,
+    "obtencion": "Evolución de Gloom con Piedra Solar."
+  },
+  "marill": {
+    "n": "MARILL",
+    "num": 183,
+    "obtencion": "Salvaje en Mt.Mortero (Johto)."
+  },
+  "azumarill": {
+    "n": "AZUMARILL",
+    "num": 184,
+    "obtencion": "Evolución de Marill al nv.18."
+  },
+  "sudowoodo": {
+    "n": "SUDOWOODO",
+    "num": 185,
+    "obtencion": "Premio en el Casino de C.Trigal (Johto)"
+  },
+  "politoed": {
+    "n": "POLITOED",
+    "num": 186,
+    "obtencion": "Salvaje con Super Caña en C.Malva/ Evolución de Poliwhirl usando Roca del Rey."
+  },
+  "hoppip": {
+    "n": "HOPPIP",
+    "num": 187,
+    "obtencion": "Salvaje en Prado (Sevii)."
+  },
+  "skiploom": {
+    "n": "SKIPLOOM",
+    "num": 188,
+    "obtencion": "Evolución de Hoppip al nv.18."
+  },
+  "jumpluff": {
+    "n": "JUMPLUFF",
+    "num": 189,
+    "obtencion": "Evolución de Skiploom al nv.27."
+  },
+  "aipom": {
+    "n": "AIPOM",
+    "num": 190,
+    "obtencion": "Salvaje en Encinar (Johto)."
+  },
+  "sunkern": {
+    "n": "SUNKERN",
+    "num": 191,
+    "obtencion": "Salvaje en Parque Nacional (Johto)."
+  },
+  "sunflora": {
+    "n": "SUNFLORA",
+    "num": 192,
+    "obtencion": "Salvaje en Parque Nacional (Johto)/ Evolución de Sunkern usando Piedra Solar."
+  },
+  "yanma": {
+    "n": "YANMA",
+    "num": 193,
+    "obtencion": "Salvaje en Encinar (Johto)."
+  },
+  "wooper": {
+    "n": "WOOPER",
+    "num": 194,
+    "obtencion": "Salvaje usando Surf en Isla Cuarta (Sevii)/ Surf en C.Malva (Johto)."
+  },
+  "quagsire": {
+    "n": "QUAGSIRE",
+    "num": 195,
+    "obtencion": "Evolución de Wooper al nv.20."
+  },
+  "espeon": {
+    "n": "ESPEON",
+    "num": 196,
+    "obtencion": "Evolución de Eevee usando Piedra Solar."
+  },
+  "umbreon": {
+    "n": "UMBREON",
+    "num": 197,
+    "obtencion": "Evolución de Eevee usando Piedra Lunar."
+  },
+  "murkrow": {
+    "n": "MURKROW",
+    "num": 198,
+    "obtencion": "Salvaje en Cueva Perdida (Johto)."
+  },
+  "slowking": {
+    "n": "SLOWKING",
+    "num": 199,
+    "obtencion": "Salvaje en Pozo Slowpoke/ Evolución de Slowpoke usando Piedra Agua."
+  },
+  "misdreavus": {
+    "n": "MISDREAVUS",
+    "num": 200,
+    "obtencion": "Salvaje en Torre Quemada (Johto)."
+  },
+  "unown": {
+    "n": "UNOWN",
+    "num": 201,
+    "obtencion": "Salvaje en Interior Ruinas Alfa (Johto)."
+  },
+  "wobbuffet": {
+    "n": "WOBBUFFET",
+    "num": 202,
+    "obtencion": "Premio en Casino C.Trigal (Johto). Zona Safari Hoenn."
+  },
+  "girafarig": {
+    "n": "GIRAFARIG",
+    "num": 203,
+    "obtencion": "Salvaje en Ruta 43 (Johto)."
+  },
+  "pineco": {
+    "n": "PINECO",
+    "num": 204,
+    "obtencion": "Salvaje en Ruta 43 (Johto)."
+  },
+  "forretress": {
+    "n": "FORRETRESS",
+    "num": 205,
+    "obtencion": "Salvaje en Ruta 43 (Johto)./ Evolución de Pineco al nv.31."
+  },
+  "dunsparce": {
+    "n": "DUNSPARCE",
+    "num": 206,
+    "obtencion": "Salvaje en Cueva Oscura (Johto)/ Cueva Isla Tera (Sevii)."
+  },
+  "gligar": {
+    "n": "GLIGAR",
+    "num": 207,
+    "obtencion": "Salvaje en Ruta 45 (Johto)."
+  },
+  "steelix": {
+    "n": "STEELIX",
+    "num": 208,
+    "obtencion": "Salvaje en Mt.Plateado/ Evolución de Onix con Cable Link."
+  },
+  "snubbull": {
+    "n": "SNUBBULL",
+    "num": 209,
+    "obtencion": "Salvaje en Ruta 38 (Johto)."
+  },
+  "granbull": {
+    "n": "GRANBULL",
+    "num": 210,
+    "obtencion": "Evolución de Snubull al nv.23."
+  },
+  "qwilfish": {
+    "n": "QWILFISH",
+    "num": 211,
+    "obtencion": "Salvaje usando Surf en Isla Inta y Aquarinto (Sevii)."
+  },
+  "scizor": {
+    "n": "SCIZOR",
+    "num": 212,
+    "obtencion": "Evolución de Scyther usando Cable Link."
+  },
+  "shuckle": {
+    "n": "SHUCKLE",
+    "num": 213,
+    "obtencion": "Salvaje en Torre Quemada, Cueva Oscura, Ruta 40 (Johto)."
+  },
+  "heracross": {
+    "n": "HERACROSS",
+    "num": 214,
+    "obtencion": "Salvaje en Bosquejo (Sevii)/ Parque Nacional (Johto)."
+  },
+  "sneasel": {
+    "n": "SNEASEL",
+    "num": 215,
+    "obtencion": "Salvaje en Cueva Helada (Sevii)/ Paso Helado (Johto)."
+  },
+  "teddiursa": {
+    "n": "TEDDIURSA",
+    "num": 216,
+    "obtencion": "Premio en Casino de C.Trigal (Johto)"
+  },
+  "ursaring": {
+    "n": "URSARING",
+    "num": 217,
+    "obtencion": "Salvaje en Ruta 28 y Mt.Plateado (Johto)/ Evolución de Teddiursa al nv.30."
+  },
+  "slugma": {
+    "n": "SLUGMA",
+    "num": 218,
+    "obtencion": "Salvaje en Mt.Ascuas."
+  },
+  "magcargo": {
+    "n": "MAGCARGO",
+    "num": 219,
+    "obtencion": "Evolución de Slugma al nv.38."
+  },
+  "swinub": {
+    "n": "SWINUB",
+    "num": 220,
+    "obtencion": "Salvaje en Cueva Helada (Sevii)/ Paso Helado (Johto)."
+  },
+  "piloswine": {
+    "n": "PILOSWINE",
+    "num": 221,
+    "obtencion": "Salvaje en Paso Helado (Johto)/ Evolución de Swinub al nv.33."
+  },
+  "corsola": {
+    "n": "CORSOLA",
+    "num": 222,
+    "obtencion": "Caña Buena en C.Cerezo/ Salvaje Rutas 19, 34, 40, C.Orquídea, Olivo (Johto)."
+  },
+  "remoraid": {
+    "n": "REMORAID",
+    "num": 223,
+    "obtencion": "Pescando en Ruta 44 (Johto)."
+  },
+  "octillery": {
+    "n": "OCTILLERY",
+    "num": 224,
+    "obtencion": "Evolución de Remoraid al nv.25."
+  },
+  "delibird": {
+    "n": "DELIBIRD",
+    "num": 225,
+    "obtencion": "Salvaje en Cueva Helada (Sevii)."
+  },
+  "mantine": {
+    "n": "MANTINE",
+    "num": 226,
+    "obtencion": "Salvaje haciendo Surf en Zona Cámaras Isla Sétima (Sevii)."
+  },
+  "skarmory": {
+    "n": "SKARMORY",
+    "num": 227,
+    "obtencion": "Salvaje en Ruta 45 (Johto)."
+  },
+  "houndour": {
+    "n": "HOUNDOUR",
+    "num": 228,
+    "obtencion": "Regalo de Atlas tras tu 1ra misión como miembro del Team Rocket."
+  },
+  "houndoom": {
+    "n": "HOUNDOOM",
+    "num": 229,
+    "obtencion": "Evolución de Houndour al nv.32."
+  },
+  "kingdra": {
+    "n": "KINGDRA",
+    "num": 230,
+    "obtencion": "Evolución de Seadra usando Cable Link."
+  },
+  "phanpy": {
+    "n": "PHANPY",
+    "num": 231,
+    "obtencion": "Salvaje en Ruta 45 (Johto)"
+  },
+  "donphan": {
+    "n": "DONPHAN",
+    "num": 232,
+    "obtencion": "Salvaje en Ruta 45 (Johto)/ Evolución de Phanpy al nv.25."
+  },
+  "porygon2": {
+    "n": "PORYGON2",
+    "num": 233,
+    "obtencion": "Evolución de Porygon usando Mejora."
+  },
+  "stantler": {
+    "n": "STANTLER",
+    "num": 234,
+    "obtencion": "Salvaje en Ruta 37, 43 (Johto)."
+  },
+  "smeargle": {
+    "n": "SMEARGLE",
+    "num": 235,
+    "obtencion": "Salvaje en Ruinas Alfa (Johto)."
+  },
+  "tyrogue": {
+    "n": "TYROGUE",
+    "num": 236,
+    "obtencion": "Salvaje en Mt.Mortero (Johto)."
+  },
+  "hitmontop": {
+    "n": "HITMONTOP",
+    "num": 237,
+    "obtencion": "Evolución de Tyrogue a partir del nv.20, teniendo este los stats de ataque y defensa similares."
+  },
+  "smoochum": {
+    "n": "SMOOCHUM",
+    "num": 238,
+    "obtencion": "Salvaje en Ruta Helada (Johto)."
+  },
+  "elekid": {
+    "n": "ELEKID",
+    "num": 239,
+    "obtencion": "Salvaje en Ruta 34 (Johto)."
+  },
+  "magby": {
+    "n": "MAGBY",
+    "num": 240,
+    "obtencion": "Salvaje en Ruta 36 (Johto)."
+  },
+  "miltank": {
+    "n": "MILTANK",
+    "num": 241,
+    "obtencion": "Salvaje en Ruta 38 (Johto)."
+  },
+  "blissey": {
+    "n": "BLISSEY",
+    "num": 242,
+    "obtencion": "Evolución de Chansey por felicidad."
+  },
+  "raikou": {
+    "n": "RAIKOU",
+    "num": 243,
+    "obtencion": "Regalo de Giovanni tras entrar al Hall de la Fama por 2da vez."
+  },
+  "entei": {
+    "n": "ENTEI",
+    "num": 244,
+    "obtencion": "Regalo de Giovanni tras entrar al Hall de la Fama por 2da vez."
+  },
+  "suicune": {
+    "n": "SUICUNE",
+    "num": 245,
+    "obtencion": "Regalo de Giovanni tras entrar al Hall de la Fama por 2da vez."
+  },
+  "larvitar": {
+    "n": "LARVITAR",
+    "num": 246,
+    "obtencion": "Salvaje en Cañón Sétano (Sevii)/ Mt.Plateado (Johto)."
+  },
+  "pupitar": {
+    "n": "PUPITAR",
+    "num": 247,
+    "obtencion": "Evolución de Larvitar al nv.30."
+  },
+  "tyranitar": {
+    "n": "TYRANITAR",
+    "num": 248,
+    "obtencion": "Evolución de Pupitar al nv.55."
+  },
+  "lugia": {
+    "n": "LUGIA",
+    "num": 249,
+    "obtencion": "Regalo de Giovanni tras entrar al Hall de la Fama por 3ra vez."
+  },
+  "hooh": {
+    "n": "HO OH",
+    "num": 250,
+    "obtencion": "Regalo de Giovanni tras entrar al Hall de la Fama por 3ra vez."
+  },
+  "treecko": {
+    "n": "TREECKO",
+    "num": 252,
+    "obtencion": "Premio Casino Malvalona."
+  },
+  "grovyle": {
+    "n": "GROVYLE",
+    "num": 253,
+    "obtencion": "Evolución de Treecko al nv.16."
+  },
+  "sceptile": {
+    "n": "SCEPTILE",
+    "num": 254,
+    "obtencion": "Evolución de Grovyle al nv.36"
+  },
+  "torchic": {
+    "n": "TORCHIC",
+    "num": 255,
+    "obtencion": "Pueblo Lavacalda, regalo de anciano en el herbolario."
+  },
+  "combusken": {
+    "n": "COMBUSKEN",
+    "num": 256,
+    "obtencion": "Evolución de Torchic al nv.16."
+  },
+  "blaziken": {
+    "n": "BLAZIKEN",
+    "num": 257,
+    "obtencion": "Evolución de Combusken al nv.36."
+  },
+  "mudkip": {
+    "n": "MUDKIP",
+    "num": 258,
+    "obtencion": "Eclosiona del Huevo que te da la anciana de Pueblo Lavacalda."
+  },
+  "marshtomp": {
+    "n": "MARSHTOMP",
+    "num": 259,
+    "obtencion": "Evolución de Mudkip al nv.16."
+  },
+  "swampert": {
+    "n": "SWAMPERT",
+    "num": 260,
+    "obtencion": "Evolución de Marshtomp al nv.36."
+  },
+  "poochyena": {
+    "n": "POOCHYENA",
+    "num": 261,
+    "obtencion": "Salvaje Rutas 116-120, entre otras (20%, Hoenn)."
+  },
+  "mightyena": {
+    "n": "MIGHTYENA",
+    "num": 262,
+    "obtencion": "Evolución de Poochyena ak nv.18."
+  },
+  "zigzagoon": {
+    "n": "ZIGZAGOON",
+    "num": 263,
+    "obtencion": "Salvaje Rutas 118-119, entre otras (20%, Hoenn)."
+  },
+  "linoone": {
+    "n": "LINOONE",
+    "num": 264,
+    "obtencion": "Evolución de Zigzagoon al nv.20."
+  },
+  "taillow": {
+    "n": "TAILLOW",
+    "num": 276,
+    "obtencion": "Salvaje en hierba alta de Ruta 104 (20%, Hoenn)."
+  },
+  "swellow": {
+    "n": "SWELLOW",
+    "num": 277,
+    "obtencion": "Evolución de Taillow al nv.22."
+  },
+  "wingull": {
+    "n": "WINGULL",
+    "num": 278,
+    "obtencion": "Salvaje haciendo surf en Ruta 104 (Hoenn, 60%). En otros muchos lugares."
+  },
+  "pelipper": {
+    "n": "PELIPPER",
+    "num": 279,
+    "obtencion": "Evolución de Wingull al nv.25."
+  },
+  "ralts": {
+    "n": "RALTS",
+    "num": 280,
+    "obtencion": "Regalo de Científico en el P1 de la Base Rocket en Johto."
+  },
+  "kirlia": {
+    "n": "KIRLIA",
+    "num": 281,
+    "obtencion": "Evolución de Ralts al nv.20."
+  },
+  "gardevoir": {
+    "n": "GARDEVOIR",
+    "num": 282,
+    "obtencion": "Evolución de Kirlia al nv.30."
+  },
+  "surskit": {
+    "n": "SURSKIT",
+    "num": 283,
+    "obtencion": "Haciendo Surf en Zona oculta, en misión secundaria que se activa al hablar con Atlas después de entrar por 1ra vez al Hall de la Fama."
+  },
+  "masquerain": {
+    "n": "MASQUERAIN",
+    "num": 284,
+    "obtencion": "Evolución de Surskit al nv.22."
+  },
+  "slakoth": {
+    "n": "SLAKOTH",
+    "num": 287,
+    "obtencion": "Regalo de Norman en su Casa de C.Olivo (Johto)/ Salvaje en Bosque Petalia."
+  },
+  "vigoroth": {
+    "n": "VIGOROTH",
+    "num": 288,
+    "obtencion": "Evolución de Slakoth al nv.18."
+  },
+  "slaking": {
+    "n": "SLAKING",
+    "num": 289,
+    "obtencion": "Evolución de Vigoroth al nv.36."
+  },
+  "makuhita": {
+    "n": "MAKUHITA",
+    "num": 296,
+    "obtencion": "Salvaje en Cueva Granito (10%, Hoenn)."
+  },
+  "hariyama": {
+    "n": "HARIYAMA",
+    "num": 297,
+    "obtencion": "Evolución de Makuhita al nv.24."
+  },
+  "azurill": {
+    "n": "AZURILL",
+    "num": 298,
+    "obtencion": "Salvaje en Ruta 104 (Hoenn)."
+  },
+  "nosepass": {
+    "n": "NOSEPASS",
+    "num": 299,
+    "obtencion": "Regalo de Montañero, dentro de la única casa que hay en Ruta 35 (Johto)."
+  },
+  "sableye": {
+    "n": "SABLEYE",
+    "num": 302,
+    "obtencion": "Salvaje en Cueva Granito, B1F y B2F (10%, Hoenn)."
+  },
+  "aron": {
+    "n": "ARON",
+    "num": 304,
+    "obtencion": "Salvaje en Cueva Granito (20%, Hoenn)."
+  },
+  "lairon": {
+    "n": "LAIRON",
+    "num": 305,
+    "obtencion": "Evolución de Aron al nv.32"
+  },
+  "aggron": {
+    "n": "AGGRON",
+    "num": 306,
+    "obtencion": "Evolución de Lairon al nv.42."
+  },
+  "meditite": {
+    "n": "MEDITITE",
+    "num": 307,
+    "obtencion": "Monte Pírico, zona exterior (20%, Hoenn)."
+  },
+  "medicham": {
+    "n": "MEDICHAM",
+    "num": 308,
+    "obtencion": "Evolución de meditite al nv.37."
+  },
+  "electrike": {
+    "n": "ELECTRIKE",
+    "num": 309,
+    "obtencion": "Regalo de un trabajador en P3 de Torre Radio Trigal (Johto)."
+  },
+  "manectric": {
+    "n": "MANECTRIC",
+    "num": 310,
+    "obtencion": "Evolución de Electrike al nv.26."
+  },
+  "plusle": {
+    "n": "PLUSLE",
+    "num": 311,
+    "obtencion": "Salvaje en hierba alta de Ruta 110 (6%, Hoenn)."
+  },
+  "minun": {
+    "n": "MINUN",
+    "num": 312,
+    "obtencion": "Salvaje en hierba alta de Ruta 110 (15%, Hoenn)."
+  },
+  "volbeat": {
+    "n": "VOLBEAT",
+    "num": 313,
+    "obtencion": "Salvaje en hierba alta de Ruta 110 (6%, Hoenn)."
+  },
+  "illumise": {
+    "n": "ILLUMISE",
+    "num": 314,
+    "obtencion": "Salvaje en hierba alta de Ruta 110 (14%, Hoenn)."
+  },
+  "roselia": {
+    "n": "ROSELIA",
+    "num": 315,
+    "obtencion": "Evolución de Budew por felicidad. Salvaje en hierba alta de Ruta 117 (20%, Hoenn)."
+  },
+  "gulpin": {
+    "n": "GULPIN",
+    "num": 316,
+    "obtencion": "Salvaje en hierba alta de Ruta 110 (20%, Hoenn)."
+  },
+  "swalot": {
+    "n": "SWALOT",
+    "num": 317,
+    "obtencion": "Evolución de Gulpin al nv.26."
+  },
+  "carvanha": {
+    "n": "CARVANHA",
+    "num": 318,
+    "obtencion": "Salvaje en el mar al sur de Isla Secunda (SURF), zona accesible después de Evento Culto Lavanda."
+  },
+  "sharpedo": {
+    "n": "SHARPEDO",
+    "num": 319,
+    "obtencion": "Evolución de Carvanha al nv.30."
+  },
+  "wailmer": {
+    "n": "WAILMER",
+    "num": 320,
+    "obtencion": "Regalo de Capitán en caseta al norte del Lago Furia (Johto)."
+  },
+  "wailord": {
+    "n": "WAILORD",
+    "num": 321,
+    "obtencion": "Evolución de Wailmer al nv.40."
+  },
+  "numel": {
+    "n": "NUMEL",
+    "num": 322,
+    "obtencion": "Salvaje en zona que abre Magno en el Mt.Ascuas, usando el Ruby y la Esfera Roja."
+  },
+  "camerupt": {
+    "n": "CAMERUPT",
+    "num": 323,
+    "obtencion": "Evolución de Numel al nv.33."
+  },
+  "torkoal": {
+    "n": "TORKOAL",
+    "num": 324,
+    "obtencion": "Salvaje en zona que abre Magno en el Mt.Ascuas, usando el Ruby y la Esfera Roja."
+  },
+  "spoink": {
+    "n": "SPOINK",
+    "num": 325,
+    "obtencion": "Salvaje en Desfiladero Mt.Cenizo (30%)."
+  },
+  "grumpig": {
+    "n": "GRUMPIG",
+    "num": 326,
+    "obtencion": "Evoluciona de Spoink al nv.32."
+  },
+  "trapinch": {
+    "n": "TRAPINCH",
+    "num": 328,
+    "obtencion": "Premio en el Subterráneo de C.Trigal (Johto). 1200 Fichas."
+  },
+  "vibrava": {
+    "n": "VIBRAVA",
+    "num": 329,
+    "obtencion": "Evolución de Trapinch al nv.35."
+  },
+  "flygon": {
+    "n": "FLYGON",
+    "num": 330,
+    "obtencion": "Evolución de Vibrava al nv.45."
+  },
+  "cacnea": {
+    "n": "CACNEA",
+    "num": 331,
+    "obtencion": "Salvaje en Ruta 111 (Hoenn, desierto)."
+  },
+  "cacturne": {
+    "n": "CACTURNE",
+    "num": 332,
+    "obtencion": "Salvaje en Ruta 111 (Hoenn, desierto). Evolución de Cacnea al nv.32."
+  },
+  "swablu": {
+    "n": "SWABLU",
+    "num": 333,
+    "obtencion": "Regalo de Chico en C.Endrino (Johto), que anda cerca del Gimnasio."
+  },
+  "altaria": {
+    "n": "ALTARIA",
+    "num": 334,
+    "obtencion": "Evolución de Swablu al nv.35."
+  },
+  "barboach": {
+    "n": "BARBOACH",
+    "num": 339,
+    "obtencion": "Usando la Caña Vieja (30%) en el Lago de Villa Éter (DLC)."
+  },
+  "whiscash": {
+    "n": "WHISCASH",
+    "num": 340,
+    "obtencion": "Usando la Caña Buena (20%) en el Lago de Villa Éter (DLC). Evoluciona de Barboach al nv.30."
+  },
+  "corphish": {
+    "n": "CORPHISH",
+    "num": 341,
+    "obtencion": "Salvaje usando Caña Vieja en Ruta 117 (Hoenn, 70%)."
+  },
+  "crawdaunt": {
+    "n": "CRAWDAUNT",
+    "num": 342,
+    "obtencion": "Salvaje usando C.Buena y Supercaña en Ruta 117 (100%). Evoluciona de Corphish al nv.30."
+  },
+  "baltoy": {
+    "n": "BALTOY",
+    "num": 343,
+    "obtencion": "Salvaje en Ruta 111 (Hoenn, desierto)."
+  },
+  "claydol": {
+    "n": "CLAYDOL",
+    "num": 344,
+    "obtencion": "Salvaje en Ruta 111 (Hoenn, desierto). Evolución de Baltoy al nv.36."
+  },
+  "lileep": {
+    "n": "LILEEP",
+    "num": 345,
+    "obtencion": "Regalo de Supernerd en el Club de Moda de Pueblo Azulina (Hoenn)"
+  },
+  "cradily": {
+    "n": "CRADILY",
+    "num": 346,
+    "obtencion": "Evoluciona de Lileep al nv.40."
+  },
+  "anorith": {
+    "n": "ANORITH",
+    "num": 347,
+    "obtencion": "Secundaria Pueblo Azulina - Playa Portual (Hoenn)."
+  },
+  "armaldo": {
+    "n": "ARMALDO",
+    "num": 348,
+    "obtencion": "Evolución de Anorith al nv.40."
+  },
+  "feebas": {
+    "n": "FEEBAS",
+    "num": 349,
+    "obtencion": "Haciendo Surf y Pescando en zona accesible tras entrar a la Cámara más grande de las Ruinas Sete."
+  },
+  "milotic": {
+    "n": "MILOTIC",
+    "num": 350,
+    "obtencion": "Evolución de Feebas al nv.54."
+  },
+  "castform": {
+    "n": "CASTFORM",
+    "num": 351,
+    "obtencion": "Regalo de uno de los científicos del instituto meteorológico (Hoenn)."
+  },
+  "kecleon": {
+    "n": "KECLEON",
+    "num": 352,
+    "obtencion": "Salvaje en Rutas 119-120 (Hoenn, 21%)."
+  },
+  "shuppet": {
+    "n": "SHUPPET",
+    "num": 353,
+    "obtencion": "Salvaje en todo el Mt.Pírico (Hoenn, 20-50%)."
+  },
+  "banette": {
+    "n": "BANETTE",
+    "num": 354,
+    "obtencion": "Salvaje en todo el MT.Pírico (10-40%). Evoluciona de Shuppet al nv.37."
+  },
+  "duskull": {
+    "n": "DUSKULL",
+    "num": 355,
+    "obtencion": "Cueva de Hypno en el Bosque Baya de Isla Tera (Secundaria Sevii)."
+  },
+  "dusclops": {
+    "n": "DUSCLOPS",
+    "num": 356,
+    "obtencion": "Evolución de Duskull al nv.37."
+  },
+  "tropius": {
+    "n": "TROPIUS",
+    "num": 357,
+    "obtencion": "Salvaje en hierba alta de Ruta 119 (Hoenn, 9%)."
+  },
+  "chimecho": {
+    "n": "CHIMECHO",
+    "num": 358,
+    "obtencion": "Salvaje en la cima exterior del Mt.Pírico (Hoenn, 2%)."
+  },
+  "absol": {
+    "n": "ABSOL",
+    "num": 359,
+    "obtencion": "Regalo de Anciano en el paso C.Iris - Ruta 38 (Johto)."
+  },
+  "wynaut": {
+    "n": "WYNAUT",
+    "num": 360,
+    "obtencion": "Zona Safari de Hoenn."
+  },
+  "snorunt": {
+    "n": "SNORUNT",
+    "num": 361,
+    "obtencion": "Sala Helada de Cueva Cardumen (Hoenn)."
+  },
+  "glalie": {
+    "n": "GLALIE",
+    "num": 362,
+    "obtencion": "Sala Helada de Cueva Cardumen (Hoenn). Evoluciona de Snorunt al nv.42."
+  },
+  "spheal": {
+    "n": "SPHEAL",
+    "num": 363,
+    "obtencion": "Salvaje en Cueva Cardumen."
+  },
+  "sealeo": {
+    "n": "SEALEO",
+    "num": 364,
+    "obtencion": "Salvaje en Cueva Cardumen. Evoluciona de Spheal al nv.32."
+  },
+  "walrein": {
+    "n": "WALREIN",
+    "num": 365,
+    "obtencion": "Salvaje en Cueva Cardumen. Evoluciona de Sealeo al nv.44."
+  },
+  "clamperl": {
+    "n": "CLAMPERL",
+    "num": 366,
+    "obtencion": "Bajo el agua en Hoenn (60%)."
+  },
+  "huntail": {
+    "n": "HUNTAIL",
+    "num": 367,
+    "obtencion": "Evoluciona de Clamperl usando la Piedra Día."
+  },
+  "gorebyss": {
+    "n": "GOREBYSS",
+    "num": 368,
+    "obtencion": "Evoluciona de Clamperl usando la Piedra Noche."
+  },
+  "relicanth": {
+    "n": "RELICANTH",
+    "num": 369,
+    "obtencion": "Bajo el agua en Hoenn (5%). Regalo tras Secundaria Museo Portual."
+  },
+  "luvdisc": {
+    "n": "LUVDISC",
+    "num": 370,
+    "obtencion": "Pescando con Super Caña en Ruta 128 de Hoenn (40%)."
+  },
+  "bagon": {
+    "n": "BAGON",
+    "num": 371,
+    "obtencion": "Premio en el Subterráneo de C.Trigal."
+  },
+  "shelgon": {
+    "n": "SHELGON",
+    "num": 372,
+    "obtencion": "Evolución de Bagon al nv.30"
+  },
+  "salamence": {
+    "n": "SALAMENCE",
+    "num": 373,
+    "obtencion": "Evolución de Shelgon al nv.50."
+  },
+  "beldum": {
+    "n": "BELDUM",
+    "num": 374,
+    "obtencion": "Premio en el Subterráneo de C.Trigal."
+  },
+  "metang": {
+    "n": "METANG",
+    "num": 375,
+    "obtencion": "Evolución de Beldum al nv.20."
+  },
+  "metagross": {
+    "n": "METAGROSS",
+    "num": 376,
+    "obtencion": "Evolución de Metang al nv.45."
+  },
+  "regirock": {
+    "n": "REGIROCK",
+    "num": 377,
+    "obtencion": "Regalo de Andra, al tener acceso a tu Despacho en Johto, tras la reunión de C.Trigal (Johto)."
+  },
+  "regice": {
+    "n": "REGICE",
+    "num": 378,
+    "obtencion": "Regalo de Andra, al tener acceso a tu Despacho en Johto, tras la reunión de C.Trigal (Johto)."
+  },
+  "registeel": {
+    "n": "REGISTEEL",
+    "num": 379,
+    "obtencion": "Regalo de Andra, al tener acceso a tu Despacho en Johto, tras la reunión de C.Trigal (Johto)."
+  },
+  "latias": {
+    "n": "LATIAS",
+    "num": 380,
+    "obtencion": "Secundaria Isla del Sur (Ticket en interior Cueva Cardumen)."
+  },
+  "latios": {
+    "n": "LATIOS",
+    "num": 381,
+    "obtencion": "Secundaria Isla del Sur (Ticket en interior Cueva Cardumen)."
+  },
+  "deoxys": {
+    "n": "DEOXYS",
+    "num": 386,
+    "obtencion": "Regalo de Giovanni, al tener acceso a tu Despacho en Johto, tras la reunión de C.Trigal (Johto)."
+  },
+  "turtwig": {
+    "n": "TURTWIG",
+    "num": 387,
+    "obtencion": "Venta en Base Rocket Johto (75000¥)."
+  },
+  "grotle": {
+    "n": "GROTLE",
+    "num": 388,
+    "obtencion": "Evolución de Turtwig al nv.18"
+  },
+  "torterra": {
+    "n": "TORTERRA",
+    "num": 389,
+    "obtencion": "Evolución de Grotle al nv.32."
+  },
+  "chimchar": {
+    "n": "CHIMCHAR",
+    "num": 390,
+    "obtencion": "Regalo de Jefe Villano, en misión secundaria de Johto. 1ro hablar con Calvo en el bar de C.Oivo. 2do Derrotar a todos en el subterráneo de C.Trigal."
+  },
+  "monferno": {
+    "n": "MONFERNO",
+    "num": 391,
+    "obtencion": "Evolución de Chinchar al nv.14."
+  },
+  "infernape": {
+    "n": "INFERNAPE",
+    "num": 392,
+    "obtencion": "Evolución de Monferno al nv.36."
+  },
+  "piplup": {
+    "n": "PIPLUP",
+    "num": 393,
+    "obtencion": "Premio tras cumplir secundaria recreativos islas."
+  },
+  "prinplup": {
+    "n": "PRINPLUP",
+    "num": 394,
+    "obtencion": "Evolución de Piplup al nv.16."
+  },
+  "empoleon": {
+    "n": "EMPOLEON",
+    "num": 395,
+    "obtencion": "Evolución de Prinlup al nv.36."
+  },
+  "starly": {
+    "n": "STARLY",
+    "num": 396,
+    "obtencion": "Regalo de Npc que aparece en la Escuela de C.Malva (Johto), después de derrotar al Líder de la ciudad."
+  },
+  "staravia": {
+    "n": "STARAVIA",
+    "num": 397,
+    "obtencion": "Evolución de Starly al nv.14."
+  },
+  "staraptor": {
+    "n": "STARAPTOR",
+    "num": 398,
+    "obtencion": "Evolución de Staravia al nv.34."
+  },
+  "shinx": {
+    "n": "SHINX",
+    "num": 403,
+    "obtencion": "Base Rocket Hoenn: S2. Regalo de Científico."
+  },
+  "luxio": {
+    "n": "LUXIO",
+    "num": 404,
+    "obtencion": "Evolución de Shinx al nv.15."
+  },
+  "luxray": {
+    "n": "LUXRAY",
+    "num": 405,
+    "obtencion": "Evolución de Luxio al nv.30."
+  },
+  "budew": {
+    "n": "BUDEW",
+    "num": 406,
+    "obtencion": "Venta en sala Ejecutivos Base Profunda (25000¥)."
+  },
+  "roserade": {
+    "n": "ROSERADE",
+    "num": 407,
+    "obtencion": "Evolución de Roselia usando Piedra Día."
+  },
+  "cranidos": {
+    "n": "CRANIDOS",
+    "num": 408,
+    "obtencion": "Premio tras cumplir misión secundaria de los Recreativos."
+  },
+  "rampardos": {
+    "n": "RAMPARDOS",
+    "num": 409,
+    "obtencion": "Evolución de Cranidos al nv.30."
+  },
+  "shieldon": {
+    "n": "SHIELDON",
+    "num": 410,
+    "obtencion": "A la venta en Sala VIP para ejecutivos de Base Profunda."
+  },
+  "bastiodon": {
+    "n": "BASTIODON",
+    "num": 411,
+    "obtencion": "Evolución de Shieldon al nv.40."
+  },
+  "burmy": {
+    "n": "BURMY",
+    "num": 412,
+    "obtencion": "Salvaje en Zona oculta, en misión secundaria que se activa al hablar con Atlas después de entrar por 1ra vez al Hall de la Fama."
+  },
+  "wormadam": {
+    "n": "WORMADAM",
+    "num": 413,
+    "obtencion": "Evolución de Burmy_F al nv.20."
+  },
+  "mothim": {
+    "n": "MOTHIM",
+    "num": 414,
+    "obtencion": "Evolución de Burmy_M al nv.20."
+  },
+  "combee": {
+    "n": "COMBEE",
+    "num": 415,
+    "obtencion": "Salvaje en Zona oculta, en misión secundaria que se activa al hablar con Atlas después de entrar por 1ra vez al Hall de la Fama."
+  },
+  "vespiquen": {
+    "n": "VESPIQUEN",
+    "num": 416,
+    "obtencion": "Evolución de Combee_F al nv.21."
+  },
+  "buizel": {
+    "n": "BUIZEL",
+    "num": 418,
+    "obtencion": "Salvaje en Cueva Tesoro (Isla Prima, Sevii). Para activar el lugar, hablar con el Caballero del Centro Pkmn de Isla Prima."
+  },
+  "floatzel": {
+    "n": "FLOATZEL",
+    "num": 419,
+    "obtencion": "Evolución de Buizel al nv.26."
+  },
+  "shellos": {
+    "n": "SHELLOS",
+    "num": 422,
+    "obtencion": "Salvaje en Cueva Tesoro (Isla Prima, Sevii). Para activar el lugar, hablar con el Caballero del Centro Pkmn de Isla Prima."
+  },
+  "gastrodon": {
+    "n": "GASTRODON",
+    "num": 423,
+    "obtencion": "Evolución de Shellos al nv.30."
+  },
+  "ambipom": {
+    "n": "AMBIPOM",
+    "num": 424,
+    "obtencion": "Evolución de Aipom subiendo un nivel con doble golpe (nv.32)."
+  },
+  "drifloon": {
+    "n": "DRIFLOON",
+    "num": 425,
+    "obtencion": "Zona de hierba antes de entrar en Cueva Hypno (Secundaria Isla Tera)."
+  },
+  "drifblim": {
+    "n": "DRIFBLIM",
+    "num": 426,
+    "obtencion": "Evolución de Drifblim al nv.28."
+  },
+  "buneary": {
+    "n": "BUNEARY",
+    "num": 427,
+    "obtencion": "Venta en sala Ejecutivos Base Profunda (14000¥)."
+  },
+  "lopunny": {
+    "n": "LOPUNNY",
+    "num": 428,
+    "obtencion": "Evolución a Lopunny por felicidad."
+  },
+  "mismagius": {
+    "n": "MISMAGIUS",
+    "num": 429,
+    "obtencion": "Evolución de Misdreavus usando Piedra Noche."
+  },
+  "honchkrow": {
+    "n": "HONCHKROW",
+    "num": 430,
+    "obtencion": "Evolución de Murkrow usando Piedra Noche."
+  },
+  "glameow": {
+    "n": "GLAMEOW",
+    "num": 431,
+    "obtencion": "Venta en Casino Malvalona."
+  },
+  "purugly": {
+    "n": "PURUGLY",
+    "num": 432,
+    "obtencion": "Evolución de Glameow al nv.38."
+  },
+  "stunky": {
+    "n": "STUNKY",
+    "num": 434,
+    "obtencion": "Venta en Casino Malvalona."
+  },
+  "skuntank": {
+    "n": "SKUNTANK",
+    "num": 435,
+    "obtencion": "Evolución de Stunky al nv.34."
+  },
+  "bronzor": {
+    "n": "BRONZOR",
+    "num": 436,
+    "obtencion": "Zona de hierba antes de entrar en Cueva Hypno (Secundaria Isla Tera)."
+  },
+  "bronzong": {
+    "n": "BRONZONG",
+    "num": 437,
+    "obtencion": "Evolución de Bronzor al nv.33."
+  },
+  "chatot": {
+    "n": "CHATOT",
+    "num": 441,
+    "obtencion": "Regalo al completar secundaria Casa Playa de C.Portual (Hoenn)."
+  },
+  "spiritomb": {
+    "n": "SPIRITOMB",
+    "num": 442,
+    "obtencion": "Salvaje en Cueva Subterranea (solo en S4) en Ruta 50 norte (accesible después 3 misiones DLC)."
+  },
+  "gible": {
+    "n": "GIBLE",
+    "num": 443,
+    "obtencion": "Venta en el P3 De la Torre Radio Lavanda (175000¥)."
+  },
+  "gabite": {
+    "n": "GABITE",
+    "num": 444,
+    "obtencion": "Evolución de Gible al nv.24."
+  },
+  "garchomp": {
+    "n": "GARCHOMP",
+    "num": 445,
+    "obtencion": "Evolución de Gabite al nv.48."
+  },
+  "riolu": {
+    "n": "RIOLU",
+    "num": 447,
+    "obtencion": "Regalo tras derrotar al Líder de C.Olivo (Johto)."
+  },
+  "lucario": {
+    "n": "LUCARIO",
+    "num": 448,
+    "obtencion": "Evolución de Riolu por felicidad."
+  },
+  "hippopotas": {
+    "n": "HIPPOPOTAS",
+    "num": 449,
+    "obtencion": "Venta en sala Ejecutivos Base Profunda (32000¥)."
+  },
+  "hippowdon": {
+    "n": "HIPPOWDON",
+    "num": 450,
+    "obtencion": "Evolución de Hippopotas al nv.34"
+  },
+  "skorupi": {
+    "n": "SKORUPI",
+    "num": 451,
+    "obtencion": "Premio tras cumplir secundaria recreativos Archi7."
+  },
+  "drapion": {
+    "n": "DRAPION",
+    "num": 452,
+    "obtencion": "Evolución de Skorupi al nv.40."
+  },
+  "croagunk": {
+    "n": "CROAGUNK",
+    "num": 453,
+    "obtencion": "A la venta en Sala VIP para ejecutivos de Base Profunda."
+  },
+  "toxicroak": {
+    "n": "TOXICROAK",
+    "num": 454,
+    "obtencion": "Evolución de Croagunk al nv.37."
+  },
+  "finneon": {
+    "n": "FINNEON",
+    "num": 456,
+    "obtencion": "Haciendo Surf en Cueva Tesoro (Isla Prima, Sevii). Para activar el lugar, hablar con el Caballero del Centro Pkmn de Isla Prima."
+  },
+  "lumineon": {
+    "n": "LUMINEON",
+    "num": 457,
+    "obtencion": "Evolución de Finneon al nv.31."
+  },
+  "mantyke": {
+    "n": "MANTYKE",
+    "num": 458,
+    "obtencion": "Haciendo Surf en Cueva Tesoro (Isla Prima, Sevii). Para activar el lugar, hablar con el Caballero del Centro Pkmn de Isla Prima."
+  },
+  "snover": {
+    "n": "SNOVER",
+    "num": 459,
+    "obtencion": "Templo Puntaneva (Sinnoh, 30%). Temporada Hoenn: Misión 5."
+  },
+  "abomasnow": {
+    "n": "ABOMASNOW",
+    "num": 460,
+    "obtencion": "Evolución de Snover al nv.40."
+  },
+  "weavile": {
+    "n": "WEAVILE",
+    "num": 461,
+    "obtencion": "Uso de Piedra Link sobre Sneasel."
+  },
+  "magnezone": {
+    "n": "MAGNEZONE",
+    "num": 462,
+    "obtencion": "Uso de Piedra Link sobre Magneton."
+  },
+  "lickilicky": {
+    "n": "LICKILICKY",
+    "num": 463,
+    "obtencion": "Uso de Piedra Link sobre Lickitung."
+  },
+  "rhyperior": {
+    "n": "RHYPERIOR",
+    "num": 464,
+    "obtencion": "Uso de Piedra Link sobre Rhydon."
+  },
+  "tangrowth": {
+    "n": "TANGROWTH",
+    "num": 465,
+    "obtencion": "Uso de Piedra Link sobre Tangela/sabiendo poder pasado."
+  },
+  "electivire": {
+    "n": "ELECTIVIRE",
+    "num": 466,
+    "obtencion": "Uso de Piedra Link sobre Electabuzz."
+  },
+  "magmortar": {
+    "n": "MAGMORTAR",
+    "num": 467,
+    "obtencion": "Uso de Piedra Link sobre Magmar."
+  },
+  "togekiss": {
+    "n": "TOGEKISS",
+    "num": 468,
+    "obtencion": "Evolución de Togetic usando Piedra Día."
+  },
+  "yanmega": {
+    "n": "YANMEGA",
+    "num": 469,
+    "obtencion": "Evolución de Yanma usando Poder Pasado."
+  },
+  "leafeon": {
+    "n": "LEAFEON",
+    "num": 470,
+    "obtencion": "Evolución de Eevee usando Piedra Hoja."
+  },
+  "glaceon": {
+    "n": "GLACEON",
+    "num": 471,
+    "obtencion": "Evolución de Eevee usando Piedra Hielo."
+  },
+  "gliscor": {
+    "n": "GLISCOR",
+    "num": 472,
+    "obtencion": "Uso de Piedra Link sobre Glider."
+  },
+  "mamoswine": {
+    "n": "MAMOSWINE",
+    "num": 473,
+    "obtencion": "Uso de Piedra Link sobre Piloswine."
+  },
+  "porygonz": {
+    "n": "PORYGON Z",
+    "num": 474,
+    "obtencion": "Evolución de Porygon2 usando Discoxtraño."
+  },
+  "gallade": {
+    "n": "GALLADE",
+    "num": 475,
+    "obtencion": "Evolución de Kirlia_M usando Piedra Alba."
+  },
+  "probopass": {
+    "n": "PROBOPASS",
+    "num": 476,
+    "obtencion": "Evolución de Nosepass al nv.49."
+  },
+  "dusknoir": {
+    "n": "DUSKNOIR",
+    "num": 477,
+    "obtencion": "Evolución de Dusclops al nv.49."
+  },
+  "froslass": {
+    "n": "FROSLASS",
+    "num": 478,
+    "obtencion": "Uso de Piedra Alba sobre Snorunt."
+  },
+  "tepig": {
+    "n": "TEPIG",
+    "num": 498,
+    "obtencion": "Obtención en misión Vías Subterráneas (DLC)."
+  },
+  "pignite": {
+    "n": "PIGNITE",
+    "num": 499,
+    "obtencion": "Evolución de Tepic al nv.17"
+  },
+  "emboar": {
+    "n": "EMBOAR",
+    "num": 500,
+    "obtencion": "Evolución de Pignite al nv.36"
+  },
+  "oshawott": {
+    "n": "OSHAWOTT",
+    "num": 501,
+    "obtencion": "Venta en Base Rocket Hoenn."
+  },
+  "dewott": {
+    "n": "DEWOTT",
+    "num": 502,
+    "obtencion": "Evolución de Oshawott al nv.17."
+  },
+  "samurott": {
+    "n": "SAMUROTT",
+    "num": 503,
+    "obtencion": "Evolución de Dewott al nv.36."
+  },
+  "lillipup": {
+    "n": "LILLIPUP",
+    "num": 506,
+    "obtencion": "Regalo de Científico en Torre Radio Trigal, P8."
+  },
+  "herdier": {
+    "n": "HERDIER",
+    "num": 507,
+    "obtencion": "Evolución de Llillipup al nv.20."
+  },
+  "stoutland": {
+    "n": "STOUTLAND",
+    "num": 508,
+    "obtencion": "Evolución de Herdier al nv.32."
+  },
+  "purrloin": {
+    "n": "PURRLOIN",
+    "num": 509,
+    "obtencion": "Premio en Casino Malvalona."
+  },
+  "liepard": {
+    "n": "LIEPARD",
+    "num": 510,
+    "obtencion": "Evolución de Purrloin al nv.20."
+  },
+  "pansage": {
+    "n": "PANSAGE",
+    "num": 511,
+    "obtencion": "Salvaje en Zona oculta, en misión secundaria que se activa al hablar con Atlas después de entrar por 1ra vez al Hall de la Fama."
+  },
+  "simisage": {
+    "n": "SIMISAGE",
+    "num": 512,
+    "obtencion": "Evolución de Pansage usando Piedra Hoja."
+  },
+  "pansear": {
+    "n": "PANSEAR",
+    "num": 513,
+    "obtencion": "Isla Exta. Salvaje (10%) en Zona oculta tras corrientes al suroeste."
+  },
+  "simisear": {
+    "n": "SIMISEAR",
+    "num": 514,
+    "obtencion": "Evolución de Pansear usando Piedra Fuego."
+  },
+  "panpour": {
+    "n": "PANPOUR",
+    "num": 515,
+    "obtencion": "Isla Exta. Salvaje (10%) en Zona oculta tras corrientes al suroeste."
+  },
+  "simipour": {
+    "n": "SIMIPOUR",
+    "num": 516,
+    "obtencion": "Evolución de Panpour usando Piedra Agua."
+  },
+  "munna": {
+    "n": "MUNNA",
+    "num": 517,
+    "obtencion": "Salvaje en Cueva Hypno (Misión secundaria Hypno, en Isla Tera, Sevii)."
+  },
+  "musharna": {
+    "n": "MUSHARNA",
+    "num": 518,
+    "obtencion": "Evolución de Munna usando Piedra Lunar."
+  },
+  "pidove": {
+    "n": "PIDOVE",
+    "num": 519,
+    "obtencion": "Isla Exta. Salvaje (10%) en Zona oculta tras corrientes al suroeste."
+  },
+  "tranquill": {
+    "n": "TRANQUILL",
+    "num": 520,
+    "obtencion": "Evoluciona de Pidove al nv.21."
+  },
+  "unfezant": {
+    "n": "UNFEZANT",
+    "num": 521,
+    "obtencion": "Evoluciona de Tranquill al nv.32."
+  },
+  "blitzle": {
+    "n": "BLITZLE",
+    "num": 522,
+    "obtencion": "Venta en Casino Malvalona."
+  },
+  "zebstrika": {
+    "n": "ZEBSTRIKA",
+    "num": 523,
+    "obtencion": "Evolución de Blitzle al nv.27."
+  },
+  "roggenrola": {
+    "n": "ROGGENROLA",
+    "num": 524,
+    "obtencion": "Usando Golpe Roca en Zona al sur de las vías de Tren."
+  },
+  "boldore": {
+    "n": "BOLDORE",
+    "num": 525,
+    "obtencion": "Usando Golpe Roca en Zona al sur de las vías de Tren. Evolución de Roggenrola al nv.25."
+  },
+  "gigalith": {
+    "n": "GIGALITH",
+    "num": 526,
+    "obtencion": "Usando Golpe Roca en Zona al sur de las vías de Tren. Evolución de Boldore al nv.49."
+  },
+  "woobat": {
+    "n": "WOOBAT",
+    "num": 527,
+    "obtencion": "Salvaje en Cueva Subterranea en Ruta 50 norte (accesible después 3 misiones DLC)."
+  },
+  "swoobat": {
+    "n": "SWOOBAT",
+    "num": 528,
+    "obtencion": "Salvaje en Cueva Subterranea en Ruta 50 norte (accesible después 3 misiones DLC)."
+  },
+  "drilbur": {
+    "n": "DRILBUR",
+    "num": 529,
+    "obtencion": "Venta en Base Rocket Hoenn (22500¥)."
+  },
+  "excadrill": {
+    "n": "EXCADRILL",
+    "num": 530,
+    "obtencion": "Evolución de Drilbur al nv.31."
+  },
+  "audino": {
+    "n": "AUDINO",
+    "num": 531,
+    "obtencion": "Isla Exta. Salvaje (2%) en Zona oculta tras corrientes al suroeste."
+  },
+  "timburr": {
+    "n": "TIMBURR",
+    "num": 532,
+    "obtencion": "Venta en Tienda de Base Johto (30000¥)."
+  },
+  "gurdurr": {
+    "n": "GURDURR",
+    "num": 533,
+    "obtencion": "Evolución de Timburr al nv.25"
+  },
+  "conkeldurr": {
+    "n": "CONKELDURR",
+    "num": 534,
+    "obtencion": "Evolución de Gurdurr con Cable Link."
+  },
+  "tympole": {
+    "n": "TYMPOLE",
+    "num": 535,
+    "obtencion": "Salvaje en Cueva Tesoro (Isla Prima, Sevii). Para activar el lugar, hablar con el Caballero del Centro Pkmn de Isla Prima."
+  },
+  "palpitoad": {
+    "n": "PALPITOAD",
+    "num": 536,
+    "obtencion": "Evolución de Tympole al nv.25."
+  },
+  "seismitoad": {
+    "n": "SEISMITOAD",
+    "num": 537,
+    "obtencion": "Evolución de Palpitoad al nv.36."
+  },
+  "throh": {
+    "n": "THROH",
+    "num": 538,
+    "obtencion": "Zona de hierba alta de Ruta 49."
+  },
+  "sawk": {
+    "n": "SAWK",
+    "num": 539,
+    "obtencion": "Zona de hierba alta de Ruta 49."
+  },
+  "sewaddle": {
+    "n": "SEWADDLE",
+    "num": 540,
+    "obtencion": "Salvaje en Zona oculta, en misión secundaria que se activa al hablar con Atlas después de entrar por 1ra vez al Hall de la Fama."
+  },
+  "swadloon": {
+    "n": "SWADLOON",
+    "num": 541,
+    "obtencion": "Evolución de Sewaddle al nv.20."
+  },
+  "leavanny": {
+    "n": "LEAVANNY",
+    "num": 542,
+    "obtencion": "Evolución de Swadloon por felicidad."
+  },
+  "venipede": {
+    "n": "VENIPEDE",
+    "num": 543,
+    "obtencion": "Isla Exta. Salvaje (30%) en Zona oculta (Golpe Roca) tras corrientes al suroeste."
+  },
+  "whirlipede": {
+    "n": "WHIRLIPEDE",
+    "num": 544,
+    "obtencion": "Evolución de Venipede al nv.22."
+  },
+  "scolipede": {
+    "n": "SCOLIPEDE",
+    "num": 545,
+    "obtencion": "Evolución de Whirlipede al nv.30."
+  },
+  "cottonee": {
+    "n": "COTTONEE",
+    "num": 546,
+    "obtencion": "Isla Exta. Salvaje (20%) en Zona oculta tras corrientes al suroeste."
+  },
+  "whimsicott": {
+    "n": "WHIMSICOTT",
+    "num": 547,
+    "obtencion": "Evolución de Cottonee usando la Piedra Solar."
+  },
+  "petilil": {
+    "n": "PETILIL",
+    "num": 548,
+    "obtencion": "Isla Exta. Salvaje (20%) en Zona oculta tras corrientes al suroeste."
+  },
+  "lilligant": {
+    "n": "LILLIGANT",
+    "num": 549,
+    "obtencion": "Evolución de Petilil usando la Piedra Solar."
+  },
+  "basculin": {
+    "n": "BASCULIN",
+    "num": 550,
+    "obtencion": "Isla Exta. Surf o Pesca (100%) en Zona oculta tras corrientes al suroeste."
+  },
+  "sandile": {
+    "n": "SANDILE",
+    "num": 551,
+    "obtencion": "Salvaje en Cueva Subterranea en Ruta 50 norte (accesible después 3 misiones DLC)."
+  },
+  "krokorok": {
+    "n": "KROKOROK",
+    "num": 552,
+    "obtencion": "Salvaje en Cueva Subterranea en Ruta 50 norte (accesible después 3 misiones DLC)."
+  },
+  "krookodile": {
+    "n": "KROOKODILE",
+    "num": 553,
+    "obtencion": "Evolución de Krokorok al nv.40."
+  },
+  "darumaka": {
+    "n": "DARUMAKA",
+    "num": 554,
+    "obtencion": "Regalo de Npc en la única casa del Mt.Plateado (Johto)."
+  },
+  "darmanitan": {
+    "n": "DARMANITAN",
+    "num": 555,
+    "obtencion": "Evolución de Darumaka al nv.35."
+  },
+  "dwebble": {
+    "n": "DWEBBLE",
+    "num": 557,
+    "obtencion": "Salvaje en Ruta 50 norte (accesible después de completar primeras 3 misiones DLC)."
+  },
+  "crustle": {
+    "n": "CRUSTLE",
+    "num": 558,
+    "obtencion": "Salvaje en Ruta 50 norte (accesible después de completar primeras 3 misiones DLC)."
+  },
+  "scraggy": {
+    "n": "SCRAGGY",
+    "num": 559,
+    "obtencion": "Salvaje en Ruta 50 norte (accesible después de completar primeras 3 misiones DLC)."
+  },
+  "scrafty": {
+    "n": "SCRAFTY",
+    "num": 560,
+    "obtencion": "Evolución de Scraggy al nv.39."
+  },
+  "sigilyph": {
+    "n": "SIGILYPH",
+    "num": 561,
+    "obtencion": "Salvaje en Ruta 50 norte (accesible después de completar primeras 3 misiones DLC)."
+  },
+  "yamask": {
+    "n": "YAMASK",
+    "num": 562,
+    "obtencion": "Salvaje en el Cementerio del Neo Pueblo Lavanda (DLC)."
+  },
+  "cofagrigus": {
+    "n": "COFAGRIGUS",
+    "num": 563,
+    "obtencion": "Evolución de Yamask al nv.34."
+  },
+  "tirtouga": {
+    "n": "TIRTOUGA",
+    "num": 564,
+    "obtencion": "Laboratorio C.IRIS en misión secundaria. La misión se activa tras hablar con NPC en la caseta de Ruinas Alfa."
+  },
+  "carracosta": {
+    "n": "CARRACOSTA",
+    "num": 565,
+    "obtencion": "Evolución de Tirtouga al nv.37."
+  },
+  "archen": {
+    "n": "ARCHEN",
+    "num": 566,
+    "obtencion": "Regalo después de cumplir misión secundaria en Laboratorio C.IRIS, volviendo a hablar con NPC ruinas."
+  },
+  "archeops": {
+    "n": "ARCHEOPS",
+    "num": 567,
+    "obtencion": "Evolución de Archen al nv.37."
+  },
+  "trubbish": {
+    "n": "TRUBBISH",
+    "num": 568,
+    "obtencion": "Venta en Casino Malvalona."
+  },
+  "garbodor": {
+    "n": "GARBODOR",
+    "num": 569,
+    "obtencion": "Evoluciona de Trubbish al nv.36"
+  },
+  "zorua": {
+    "n": "ZORUA",
+    "num": 570,
+    "obtencion": "Pueblo Lavanda, Pasadizo que conduce a la secta secreta."
+  },
+  "zoroark": {
+    "n": "ZOROARK",
+    "num": 571,
+    "obtencion": "Evolución de Zorua al nv.30."
+  },
+  "minccino": {
+    "n": "MINCCINO",
+    "num": 572,
+    "obtencion": "Venta en el S2 de la Base Rocket de Hoenn (28000¥)."
+  },
+  "cinccino": {
+    "n": "CINCCINO",
+    "num": 573,
+    "obtencion": "Evolución de Minccino usando Piedra Día."
+  },
+  "gothita": {
+    "n": "GOTHITA",
+    "num": 574,
+    "obtencion": "Salvaje en Cueva Hypno (Misión secundaria Hypno, en Isla Tera, Sevii)."
+  },
+  "gothorita": {
+    "n": "GOTHORITA",
+    "num": 575,
+    "obtencion": "Salvaje en Cueva Hypno (Misión secundaria Hypno, en Isla Tera, Sevii). Evolución de Gothita al nv.32."
+  },
+  "gothitelle": {
+    "n": "GOTHITELLE",
+    "num": 576,
+    "obtencion": "Evolución de Gothorita al nv.41."
+  },
+  "solosis": {
+    "n": "SOLOSIS",
+    "num": 577,
+    "obtencion": "Salvaje en Cueva Hypno (Misión secundaria Hypno, en Isla Tera, Sevii)."
+  },
+  "duosion": {
+    "n": "DUOSION",
+    "num": 578,
+    "obtencion": "Salvaje en Cueva Hypno (Misión secundaria Hypno, en Isla Tera, Sevii). Evolución de Solosis al nv.32."
+  },
+  "reuniclus": {
+    "n": "REUNICLUS",
+    "num": 579,
+    "obtencion": "Evolución de Duosion al nv.41."
+  },
+  "ducklett": {
+    "n": "DUCKLETT",
+    "num": 580,
+    "obtencion": "Haciendo Surf en Zona oculta, en misión secundaria que se activa al hablar con Atlas después de entrar por 1ra vez al Hall de la Fama."
+  },
+  "swanna": {
+    "n": "SWANNA",
+    "num": 581,
+    "obtencion": "Evolución de Ducklett al nv.35."
+  },
+  "deerling": {
+    "n": "DEERLING",
+    "num": 585,
+    "obtencion": "Isla Exta. Salvaje (10%) en Zona oculta tras corrientes al suroeste."
+  },
+  "sawsbuck": {
+    "n": "SAWSBUCK",
+    "num": 586,
+    "obtencion": "Evolución de Deerling al nv.34."
+  },
+  "emolga": {
+    "n": "EMOLGA",
+    "num": 587,
+    "obtencion": "Isla Exta. Salvaje (10%) en Zona oculta tras corrientes al suroeste."
+  },
+  "karrablast": {
+    "n": "KARRABLAST",
+    "num": 588,
+    "obtencion": "Isla Exta. Salvaje (4%) en Zona oculta tras corrientes al suroeste."
+  },
+  "escavalier": {
+    "n": "ESCAVALIER",
+    "num": 589,
+    "obtencion": "Evoluciona de Karrablast usando la Piedra Link."
+  },
+  "foongus": {
+    "n": "FOONGUS",
+    "num": 590,
+    "obtencion": "Isla Exta. Usando Golpe Roca (90%) en Zona oculta tras corrientes al suroeste."
+  },
+  "amoonguss": {
+    "n": "AMOONGUSS",
+    "num": 591,
+    "obtencion": "Evolución de Foongus al nv.39."
+  },
+  "frillish": {
+    "n": "FRILLISH",
+    "num": 592,
+    "obtencion": "Pescando con Caña Buena en S3 del Culto Lavanda."
+  },
+  "jellicent": {
+    "n": "JELLICENT",
+    "num": 593,
+    "obtencion": "Evolución de Frillish al nv.40."
+  },
+  "alomomola": {
+    "n": "ALOMOMOLA",
+    "num": 594,
+    "obtencion": "Haciendo surf en Ruta 47 (DLC: Misión 3)."
+  },
+  "joltik": {
+    "n": "JOLTIK",
+    "num": 595,
+    "obtencion": "Salvaje en Zona oculta, en misión secundaria que se activa al hablar con Atlas después de entrar por 1ra vez al Hall de la Fama."
+  },
+  "galvantula": {
+    "n": "GALVANTULA",
+    "num": 596,
+    "obtencion": "Evolución de Joltik al nv.36."
+  },
+  "ferroseed": {
+    "n": "FERROSEED",
+    "num": 597,
+    "obtencion": "Venta en el P3 De la Torre Radio Lavanda (60000¥)."
+  },
+  "ferrothorn": {
+    "n": "FERROTHORN",
+    "num": 598,
+    "obtencion": "Evolución de Ferroseed al nv.40."
+  },
+  "klink": {
+    "n": "KLINK",
+    "num": 599,
+    "obtencion": "Regalo de Científico en el P2 de la Base Rocket en Johto."
+  },
+  "klang": {
+    "n": "KLANG",
+    "num": 600,
+    "obtencion": "Evolución de Klink al nv.38."
+  },
+  "klinklang": {
+    "n": "KLINKLANG",
+    "num": 601,
+    "obtencion": "Evolución de Klang al nv.49."
+  },
+  "tynamo": {
+    "n": "TYNAMO",
+    "num": 602,
+    "obtencion": "Regalo de uno de los científicos del S2 de la base rocket en Hoenn."
+  },
+  "eelektrik": {
+    "n": "EELEKTRIK",
+    "num": 603,
+    "obtencion": "Evolución de Tynamo al nv.39."
+  },
+  "eelektross": {
+    "n": "EELEKTROSS",
+    "num": 604,
+    "obtencion": "Evolución de Eelektrik usando Piedratrueno."
+  },
+  "elgyem": {
+    "n": "ELGYEM",
+    "num": 605,
+    "obtencion": "Salvaje en Cueva Subterranea en Ruta 50 norte (accesible después 3 misiones DLC)."
+  },
+  "beheeyem": {
+    "n": "BEHEEYEM",
+    "num": 606,
+    "obtencion": "Salvaje en Cueva Subterranea en Ruta 50 norte (accesible después 3 misiones DLC)."
+  },
+  "litwick": {
+    "n": "LITWICK",
+    "num": 607,
+    "obtencion": "Salvaje en Cueva Hypno (Misión secundaria Hypno, en Isla Tera, Sevii)."
+  },
+  "lampent": {
+    "n": "LAMPENT",
+    "num": 608,
+    "obtencion": "Salvaje en Cueva Hypno (Misión secundaria Hypno, en Isla Tera, Sevii). Evolución de Litwik al nv.41."
+  },
+  "chandelure": {
+    "n": "CHANDELURE",
+    "num": 609,
+    "obtencion": "Evolución de Lampent usando Piedra Noche."
+  },
+  "axew": {
+    "n": "AXEW",
+    "num": 610,
+    "obtencion": "Venta en Base Rocket de Johto (140000¥)."
+  },
+  "fraxure": {
+    "n": "FRAXURE",
+    "num": 611,
+    "obtencion": "Evolución de Axew al nv.38."
+  },
+  "haxorus": {
+    "n": "HAXORUS",
+    "num": 612,
+    "obtencion": "Evolución de Fraxure al nv.48."
+  },
+  "cryogonal": {
+    "n": "CRYOGONAL",
+    "num": 615,
+    "obtencion": "Venta en Torre Radio Lavanda (105000¥)."
+  },
+  "shelmet": {
+    "n": "SHELMET",
+    "num": 616,
+    "obtencion": "Isla Exta. Salvaje (4%) en Zona oculta tras corrientes al suroeste."
+  },
+  "accelgor": {
+    "n": "ACCELGOR",
+    "num": 617,
+    "obtencion": "Evoluciona de Shelmet usando Piedra Link."
+  },
+  "mienfoo": {
+    "n": "MIENFOO",
+    "num": 619,
+    "obtencion": "Salvaje en Zona Hierba Ruta 49."
+  },
+  "mienshao": {
+    "n": "MIENSHAO",
+    "num": 620,
+    "obtencion": "Salvaje en Zona Hierba Ruta 49."
+  },
+  "golett": {
+    "n": "GOLETT",
+    "num": 622,
+    "obtencion": "Salvaje en Cámara larvesta Este Archi7."
+  },
+  "golurk": {
+    "n": "GOLURK",
+    "num": 623,
+    "obtencion": "Evolución de Golett al nv.43."
+  },
+  "pawniard": {
+    "n": "PAWNIARD",
+    "num": 624,
+    "obtencion": "Venta en la Base Rocket de Johto (65000¥)."
+  },
+  "bisharp": {
+    "n": "BISHARP",
+    "num": 625,
+    "obtencion": "Evolución de Pawniard al nv.52."
+  },
+  "bouffalant": {
+    "n": "BOUFFALANT",
+    "num": 626,
+    "obtencion": "Venta en el S2 de la Base Rocket de Hoenn (60000¥)."
+  },
+  "rufflet": {
+    "n": "RUFFLET",
+    "num": 627,
+    "obtencion": "Regalo tras derrotar al Líder de C.Malva (Johto)."
+  },
+  "braviary": {
+    "n": "BRAVIARY",
+    "num": 628,
+    "obtencion": "Evolución de Rufflet al nv.54."
+  },
+  "vullaby": {
+    "n": "VULLABY",
+    "num": 629,
+    "obtencion": "Regalo tras derrotar al Líder de C.Trigal (Johto)."
+  },
+  "mandibuzz": {
+    "n": "MANDIBUZZ",
+    "num": 630,
+    "obtencion": "Evolución de Vullaby al nv.54."
+  },
+  "heatmor": {
+    "n": "HEATMOR",
+    "num": 631,
+    "obtencion": "Salvaje en zona nueva del Mt.Ascuas, accesible en evento obligatorio."
+  },
+  "deino": {
+    "n": "DEINO",
+    "num": 633,
+    "obtencion": "Premio en Subterráneo de Trigal (6000 fichas)."
+  },
+  "zweilous": {
+    "n": "ZWEILOUS",
+    "num": 634,
+    "obtencion": "Evolución de Deino al nv.50."
+  },
+  "hydreigon": {
+    "n": "HYDREIGON",
+    "num": 635,
+    "obtencion": "Evolución de Zweilous al nv.64."
+  },
+  "larvesta": {
+    "n": "LARVESTA",
+    "num": 636,
+    "obtencion": "Poké Ball en Zona más allá de Ruinas Sete, accesible después de evento en Roca Ombligo."
+  },
+  "volcarona": {
+    "n": "VOLCARONA",
+    "num": 637,
+    "obtencion": "Evolución de Larvesta al nv.59."
+  },
+  "meloetta": {
+    "n": "MELOETTA",
+    "num": 648,
+    "obtencion": "Huevo Musa en Secundaria Ciudad Azulona (Tras acabar la T-3)."
+  },
+  "genesect": {
+    "n": "GENESECT",
+    "num": 649,
+    "obtencion": "Volcán Canela. Interior Laboratorio destruido (DLC: Misión 5)."
+  },
+  "chespin": {
+    "n": "CHESPIN",
+    "num": 650,
+    "obtencion": "Huevo Coraza en Secundaria Ciudad Azulona (Final T-1 Kanto)."
+  },
+  "quilladin": {
+    "n": "QUILLADIN",
+    "num": 651,
+    "obtencion": "Evolución de Chespin al nv.16."
+  },
+  "chesnaught": {
+    "n": "CHESNAUGHT",
+    "num": 652,
+    "obtencion": "Evolución de Quilladin al nv.36."
+  },
+  "fennekin": {
+    "n": "FENNEKIN",
+    "num": 653,
+    "obtencion": "Secundaria Bosque Baya."
+  },
+  "braixen": {
+    "n": "BRAIXEN",
+    "num": 654,
+    "obtencion": "Evolución de Fennekin al nv.16."
+  },
+  "delphox": {
+    "n": "DELPHOX",
+    "num": 655,
+    "obtencion": "Evolución de Braixen al nv.36."
+  },
+  "froakie": {
+    "n": "FROAKIE",
+    "num": 656,
+    "obtencion": "Regalo de Calvo en el Bar de C.Olivo, tras completar su misión secundaria."
+  },
+  "frogadier": {
+    "n": "FROGADIER",
+    "num": 657,
+    "obtencion": "Evolución de Froakie al nv.16."
+  },
+  "greninja": {
+    "n": "GRENINJA",
+    "num": 658,
+    "obtencion": "Evolución de Frogadier al nv.36."
+  },
+  "fletchling": {
+    "n": "FLETCHLING",
+    "num": 661,
+    "obtencion": "Venta en Base Rocket Johto (18000¥)."
+  },
+  "fletchinder": {
+    "n": "FLETCHINDER",
+    "num": 662,
+    "obtencion": "Evolución de Fletchling al nv.17."
+  },
+  "talonflame": {
+    "n": "TALONFLAME",
+    "num": 663,
+    "obtencion": "Evolución de Fletchinder al nv.35."
+  },
+  "litleo": {
+    "n": "LITLEO",
+    "num": 667,
+    "obtencion": "Edificio Ruta 52 al sureste de C.Olivo, Johto."
+  },
+  "pyroar": {
+    "n": "PYROAR",
+    "num": 668,
+    "obtencion": "Evolución de Litleo al nv.35."
+  },
+  "flabebe": {
+    "n": "FLABEBE",
+    "num": 669,
+    "obtencion": "Regalo tras derrotar al Líder de C.Iris (Johto). | Salvaje en Ruta 49 (DLC: Misión 3)."
+  },
+  "floette": {
+    "n": "FLOETTE",
+    "num": 670,
+    "obtencion": "Evolución de Flabebe al nv.19."
+  },
+  "florges": {
+    "n": "FLORGES",
+    "num": 671,
+    "obtencion": "Evolución de Floette usando Piedra Día."
+  },
+  "skiddo": {
+    "n": "SKIDDO",
+    "num": 672,
+    "obtencion": "Salvaje en hierba alta de Ruta 49."
+  },
+  "gogoat": {
+    "n": "GOGOAT",
+    "num": 673,
+    "obtencion": "Salvaje en hierba alta de Ruta 49."
+  },
+  "espurr": {
+    "n": "ESPURR",
+    "num": 677,
+    "obtencion": "Venta en el P3 De la Torre Radio Lavanda (30000¥)."
+  },
+  "meowstic": {
+    "n": "MEOWSTIC",
+    "num": 678,
+    "obtencion": "Evolución de Espurr al nv.25."
+  },
+  "honedge": {
+    "n": "HONEDGE",
+    "num": 679,
+    "obtencion": "Regalo de Npc, dado por monje dentro de Torre Campana (C.Iris, Johto)."
+  },
+  "doublade": {
+    "n": "DOUBLADE",
+    "num": 680,
+    "obtencion": "Evolución de Honedge al nv.35."
+  },
+  "aegislash": {
+    "n": "AEGISLASH",
+    "num": 681,
+    "obtencion": "Evolución de Doublade usando Piedra Noche."
+  },
+  "inkay": {
+    "n": "INKAY",
+    "num": 686,
+    "obtencion": "Regalo de motorista en la Neo Zona Safari. Secundaria de Neo Túnel Roca."
+  },
+  "malamar": {
+    "n": "MALAMAR",
+    "num": 687,
+    "obtencion": "Evolución de Inkay al nv.30"
+  },
+  "binacle": {
+    "n": "BINACLE",
+    "num": 688,
+    "obtencion": "Salvaje en Cueva Tesoro (Isla Prima, Sevii). Para activar el lugar, hablar con el Caballero del Centro Pkmn de Isla Prima."
+  },
+  "barbaracle": {
+    "n": "BARBARACLE",
+    "num": 689,
+    "obtencion": "Evolución de Binacle al nv.39."
+  },
+  "skrelp": {
+    "n": "SKRELP",
+    "num": 690,
+    "obtencion": "Salvaje en Cueva Tesoro (Isla Prima, Sevii). Para activar el lugar, hablar con el Caballero del Centro Pkmn de Isla Prima."
+  },
+  "dragalge": {
+    "n": "DRAGALGE",
+    "num": 691,
+    "obtencion": "Evolución de Skrelp al nv.48."
+  },
+  "clauncher": {
+    "n": "CLAUNCHER",
+    "num": 692,
+    "obtencion": "Salvaje en Cueva Tesoro (Isla Prima, Sevii). Para activar el lugar, hablar con el Caballero del Centro Pkmn de Isla Prima."
+  },
+  "clawitzer": {
+    "n": "CLAWITZER",
+    "num": 693,
+    "obtencion": "Evolución de Clauncher al nv.37."
+  },
+  "helioptile": {
+    "n": "HELIOPTILE",
+    "num": 694,
+    "obtencion": "Regalo de electricista en el S1 de misión secundaria en Johto, activada tras hablar con ancianos en casa al noreste de Pueblo Caoba."
+  },
+  "heliolisk": {
+    "n": "HELIOLISK",
+    "num": 695,
+    "obtencion": "Evolución de Helioptile usando Piedra Solar."
+  },
+  "tyrunt": {
+    "n": "TYRUNT",
+    "num": 696,
+    "obtencion": "Regalo de Científico en Base de Isla Inta tras derrotar a Lance."
+  },
+  "tyrantrum": {
+    "n": "TYRANTRUM",
+    "num": 697,
+    "obtencion": "Evolucion de Tyrunt al nv.39."
+  },
+  "amaura": {
+    "n": "AMAURA",
+    "num": 698,
+    "obtencion": "Huevo Aurora en Secundaria Ciudad Azulona (Final T-1 Kanto)"
+  },
+  "aurorus": {
+    "n": "AURORUS",
+    "num": 699,
+    "obtencion": "Evolución de Amaura al nv.39 por la noche."
+  },
+  "sylveon": {
+    "n": "SYLVEON",
+    "num": 700,
+    "obtencion": "Evolución de Eevee elevando un nivel con movimiento tipo hada + felicidad."
+  },
+  "dedenne": {
+    "n": "DEDENNE",
+    "num": 702,
+    "obtencion": "Salvaje en Torre Dun de Ruta 50 (una de las tres primeras secundarias del DLC)."
+  },
+  "carbink": {
+    "n": "CARBINK",
+    "num": 703,
+    "obtencion": "Salvaje en zona nueva de Cueva Punteada, accesible en evento obligatorio."
+  },
+  "goomy": {
+    "n": "GOOMY",
+    "num": 704,
+    "obtencion": "Salvaje en zona nueva de Cueva Punteada, accesible en evento obligatorio."
+  },
+  "sliggoo": {
+    "n": "SLIGGOO",
+    "num": 705,
+    "obtencion": "Salvaje en zona nueva de Cueva Punteada, accesible en evento obligatorio. Evolución de Sliggoo al nv.40."
+  },
+  "goodra": {
+    "n": "GOODRA",
+    "num": 706,
+    "obtencion": "Salvaje en zona nueva de Cueva Punteada, accesible en evento obligatorio. Evolución de Goodra al nv.50."
+  },
+  "klefki": {
+    "n": "KLEFKI",
+    "num": 707,
+    "obtencion": "Salvaje en Ruta 50 norte (zona accesible después de completar 3 primeras misiones)."
+  },
+  "phantump": {
+    "n": "PHANTUMP",
+    "num": 708,
+    "obtencion": "Salvaje en el Cementerio del Neo Pueblo Lavanda (DLC)."
+  },
+  "trevenant": {
+    "n": "TREVENANT",
+    "num": 709,
+    "obtencion": "Evolución de Phantump al nv.42."
+  },
+  "pumpkaboo": {
+    "n": "PUMPKABOO",
+    "num": 710,
+    "obtencion": "Salvaje en el Cementerio del Neo Pueblo Lavanda (DLC)."
+  },
+  "gourgeist": {
+    "n": "GOURGEIST",
+    "num": 711,
+    "obtencion": "Usando la Piedra Noche sobre Pumpkaboo."
+  },
+  "bergmite": {
+    "n": "BERGMITE",
+    "num": 712,
+    "obtencion": "Usando Golpe Roca en zona oculta. Activar misión secundaria hablando con Anciana que mira el agua en Isla Cuarta (Sevii)."
+  },
+  "avalugg": {
+    "n": "AVALUGG",
+    "num": 713,
+    "obtencion": "Evolución de Bergmite al nv.37."
+  },
+  "noibat": {
+    "n": "NOIBAT",
+    "num": 714,
+    "obtencion": "Regalo de NPC importante, tras batalla obligatoria justo después de la séptima medalla en Johto."
+  },
+  "noivern": {
+    "n": "NOIVERN",
+    "num": 715,
+    "obtencion": "Evolución de Noibat al nv.48."
+  },
+  "diancie": {
+    "n": "DIANCIE",
+    "num": 719,
+    "obtencion": "Como Poké Ball dentro del Laboratorio de la última misión de Hoenn (T-5)"
+  },
+  "rowlet": {
+    "n": "ROWLET",
+    "num": 722,
+    "obtencion": "Neo Jardín de Bill (tras II Conferencia Trigal en el DLC)."
+  },
+  "dartrix": {
+    "n": "DARTRIX",
+    "num": 723,
+    "obtencion": "Evolución de Rowlet al nv.17."
+  },
+  "decidueye": {
+    "n": "DECIDUEYE",
+    "num": 724,
+    "obtencion": "Evolucion de Dartrix al nv.34."
+  },
+  "litten": {
+    "n": "LITTEN",
+    "num": 725,
+    "obtencion": "Regalo de JEFE de misión secundaria. 1ro hablar con ancianos en casa al noreste de Pueblo Caoba. 2do volver a casa de Pueblo Azalea y realizar misión."
+  },
+  "torracat": {
+    "n": "TORRACAT",
+    "num": 726,
+    "obtencion": "Evolución de Litten al nv.17."
+  },
+  "incineroar": {
+    "n": "INCINEROAR",
+    "num": 727,
+    "obtencion": "Evolución de Torracat al nv.34."
+  },
+  "popplio": {
+    "n": "POPPLIO",
+    "num": 728,
+    "obtencion": "Venta en Base Rocket Johto (76000¥)."
+  },
+  "brionne": {
+    "n": "BRIONNE",
+    "num": 729,
+    "obtencion": "Evolución de Popplio al nv.17."
+  },
+  "primarina": {
+    "n": "PRIMARINA",
+    "num": 730,
+    "obtencion": "Evolución de Brionne al nv.34."
+  },
+  "pikipek": {
+    "n": "PIKIPEK",
+    "num": 731,
+    "obtencion": "Regalo al completar secundaria en Casa Playa de C.Portual (Hoenn)."
+  },
+  "trumbeak": {
+    "n": "TRUMBEAK",
+    "num": 732,
+    "obtencion": "Evolución de Pikipek al nv.14."
+  },
+  "toucannon": {
+    "n": "TOUCANNON",
+    "num": 733,
+    "obtencion": "Evolución de Trumbeak al nv.28."
+  },
+  "grubbin": {
+    "n": "GRUBBIN",
+    "num": 736,
+    "obtencion": "Regalo tras derrotar al Líder de P.Azalea (Johto)."
+  },
+  "charjabug": {
+    "n": "CHARJABUG",
+    "num": 737,
+    "obtencion": "Evolución de Grubbin al nv.20."
+  },
+  "vikavolt": {
+    "n": "VIKAVOLT",
+    "num": 738,
+    "obtencion": "Evolución de Charjabug usando Piedra Trueno."
+  },
+  "crabrawler": {
+    "n": "CRABRAWLER",
+    "num": 739,
+    "obtencion": "Usando Golpe Roca en zona oculta. Activar misión secundaria hablando con Anciana que mira el agua en Isla Cuarta (Sevii)."
+  },
+  "crabominable": {
+    "n": "CRABOMINABLE",
+    "num": 740,
+    "obtencion": "Evolución de Crabrawler usando Piedra Hielo."
+  },
+  "cutiefly": {
+    "n": "CUTIEFLY",
+    "num": 742,
+    "obtencion": "Salvaje en Zona oculta, en misión secundaria que se activa al hablar con Atlas después de entrar por 1ra vez al Hall de la Fama."
+  },
+  "ribombee": {
+    "n": "RIBOMBEE",
+    "num": 743,
+    "obtencion": "Evolución de Cutiefly al nv.25."
+  },
+  "rockruff": {
+    "n": "ROCKRUFF",
+    "num": 744,
+    "obtencion": "Venta en Base Rocket Hoenn (15000¥)."
+  },
+  "lycanroc": {
+    "n": "LYCANROC",
+    "num": 745,
+    "obtencion": "Evolución de Rockruf, según la piedra usada. | P.Día: Lycanroc Diurno. | P.Noche: Lycanroc Nocturno. | P.Alba: Lycanroc Crepuscular."
+  },
+  "wishiwashi": {
+    "n": "WISHIWASHI",
+    "num": 746,
+    "obtencion": "Pescando en zona oculta. Activar misión secundaria hablando con Anciana que mira el agua en Isla Cuarta (Sevii)."
+  },
+  "mareanie": {
+    "n": "MAREANIE",
+    "num": 747,
+    "obtencion": "Salvaje en Cueva Tesoro (Isla Prima, Sevii). Para activar el lugar, hablar con el Caballero del Centro Pkmn de Isla Prima."
+  },
+  "toxapex": {
+    "n": "TOXAPEX",
+    "num": 748,
+    "obtencion": "Evolución a de Mareanie al nv.38."
+  },
+  "mudbray": {
+    "n": "MUDBRAY",
+    "num": 749,
+    "obtencion": "Venta en Base Rocket Johto (32000¥)."
+  },
+  "mudsdale": {
+    "n": "MUDSDALE",
+    "num": 750,
+    "obtencion": "Evolución de Mudbray al nv.30."
+  },
+  "dewpider": {
+    "n": "DEWPIDER",
+    "num": 751,
+    "obtencion": "Haciendo Surf en Zona oculta, en misión secundaria que se activa al hablar con Atlas después de entrar por 1ra vez al Hall de la Fama."
+  },
+  "araquanid": {
+    "n": "ARAQUANID",
+    "num": 752,
+    "obtencion": "Evolución de Dewpider al nv.22."
+  },
+  "fomantis": {
+    "n": "FOMANTIS",
+    "num": 753,
+    "obtencion": "Salvaje en Hierba Alta de Ruta 49."
+  },
+  "lurantis": {
+    "n": "LURANTIS",
+    "num": 754,
+    "obtencion": "Salvaje en Hierba Alta de Ruta 49."
+  },
+  "salandit": {
+    "n": "SALANDIT",
+    "num": 757,
+    "obtencion": "Regalo Científico P7 Torre Radio Lavanda"
+  },
+  "salazzle": {
+    "n": "SALAZZLE",
+    "num": 758,
+    "obtencion": "Evolución de Salandit al nv.33."
+  },
+  "stufful": {
+    "n": "STUFFUL",
+    "num": 759,
+    "obtencion": "Regalo tras derrotar al Líder de C.Orquídea (Johto)."
+  },
+  "bewear": {
+    "n": "BEWEAR",
+    "num": 760,
+    "obtencion": "Evolución de Stufful al nv.27."
+  },
+  "bounsweet": {
+    "n": "BOUNSWEET",
+    "num": 761,
+    "obtencion": "Neo Jardín de Bill (tras II Conferencia Trigal en el DLC)."
+  },
+  "steenee": {
+    "n": "STEENEE",
+    "num": 762,
+    "obtencion": "Evolución de Bounsweet al nv.18."
+  },
+  "tsareena": {
+    "n": "TSAREENA",
+    "num": 763,
+    "obtencion": "Evolución de Steene aprendiendo Pisotón + Nivel."
+  },
+  "comfey": {
+    "n": "COMFEY",
+    "num": 764,
+    "obtencion": "Salvaje en Zona oculta, en misión secundaria que se activa al hablar con Atlas después de entrar por 1ra vez al Hall de la Fama."
+  },
+  "oranguru": {
+    "n": "ORANGURU",
+    "num": 765,
+    "obtencion": "Salvaje en Zona oculta, en misión secundaria que se activa al hablar con Atlas después de entrar por 1ra vez al Hall de la Fama."
+  },
+  "passimian": {
+    "n": "PASSIMIAN",
+    "num": 766,
+    "obtencion": "Salvaje en Zona oculta, en misión secundaria que se activa al hablar con Atlas después de entrar por 1ra vez al Hall de la Fama."
+  },
+  "wimpod": {
+    "n": "WIMPOD",
+    "num": 767,
+    "obtencion": "Regalo de Npc, en el Centro Pkmn de P.Azalea (Johto)."
+  },
+  "golisopod": {
+    "n": "GOLISOPOD",
+    "num": 768,
+    "obtencion": "Evolución de Wimpod al nv.30."
+  },
+  "pyukumuku": {
+    "n": "PYUKUMUKU",
+    "num": 771,
+    "obtencion": "Salvaje en Cueva Tesoro (Isla Prima, Sevii). Para activar el lugar, hablar con el Caballero del Centro Pkmn de Isla Prima."
+  },
+  "typenull": {
+    "n": "TYPE NULL",
+    "num": 772,
+    "obtencion": "Regalo de Giovanni tras Misión obligaría en Laboratorio Isla Canela (DLC)."
+  },
+  "silvally": {
+    "n": "SILVALLY",
+    "num": 773,
+    "obtencion": "Evolución de Type Full al nv.59."
+  },
+  "minior": {
+    "n": "MINIOR",
+    "num": 774,
+    "obtencion": "Venta en el S2 de la Base Rocket de Hoenn (90000¥)."
+  },
+  "komala": {
+    "n": "KOMALA",
+    "num": 775,
+    "obtencion": "Salvaje en Torre Dun de Ruta 50 (una de las tres primeras secundarias del DLC)."
+  },
+  "turtonator": {
+    "n": "TURTONATOR",
+    "num": 776,
+    "obtencion": "Salvaje en zona nueva del Mt.Ascuas, accesible en evento obligatorio."
+  },
+  "mimikyu": {
+    "n": "MIMIKYU",
+    "num": 778,
+    "obtencion": "Salvaje en el Cementerio del Neo Pueblo Lavanda (DLC)."
+  },
+  "drampa": {
+    "n": "DRAMPA",
+    "num": 780,
+    "obtencion": "Regalo del Monje que se halla paseando en la Guarida Dragón (C.Endrino, Johto)."
+  },
+  "jangmoo": {
+    "n": "JANGMO O",
+    "num": 782,
+    "obtencion": "Venta en Base Rocket Hoenn (168000¥)"
+  },
+  "hakamoo": {
+    "n": "HAKAMO O",
+    "num": 783,
+    "obtencion": "Evolución de Jangmo-o al nv.35."
+  },
+  "kommoo": {
+    "n": "KOMMO O",
+    "num": 784,
+    "obtencion": "Evolución de Hakamo-o al nv.45."
+  },
+  "cosmog": {
+    "n": "COSMOG",
+    "num": 789,
+    "obtencion": "Huevo Cósmico en Secundaria Ciudad Azulona (Final T-1 Kanto)"
+  },
+  "cosmoem": {
+    "n": "COSMOEM",
+    "num": 790,
+    "obtencion": "Evolución de Cosmog al nv.43"
+  },
+  "solgaleo": {
+    "n": "SOLGALEO",
+    "num": 791,
+    "obtencion": "Evolución de Cosmoem al nv.53 por el día."
+  },
+  "lunala": {
+    "n": "LUNALA",
+    "num": 792,
+    "obtencion": "Evolución de Lunala al nv.53 por la noche."
+  },
+  "nihilego": {
+    "n": "NIHILEGO",
+    "num": 793,
+    "obtencion": "Cueva Tesoro, secundaria Isla Prima."
+  },
+  "buzzwole": {
+    "n": "BUZZWOLE",
+    "num": 794,
+    "obtencion": "Neo Jardín Bill, volviendo allí durante el DLC."
+  },
+  "xurkitree": {
+    "n": "XURKITREE",
+    "num": 796,
+    "obtencion": "Después evento obligatorio Neo Central Energía (DLC). Regalo del Director."
+  },
+  "kartana": {
+    "n": "KARTANA",
+    "num": 798,
+    "obtencion": "Isla Suprema. Ticket Isla en el interior de Cueva Cardumen (Hoenn)."
+  },
+  "guzzlord": {
+    "n": "GUZZLORD",
+    "num": 799,
+    "obtencion": "Combate singular en Cueva del Tesoro: Misión secundaria Isla Prima. La misión se activa hablando con el Caballero sentado en el Centro Pkmn de Isla Prima (Sevii)."
+  },
+  "marshadow": {
+    "n": "MARSHADOW",
+    "num": 802,
+    "obtencion": "Recoger Amuleto en Cueva Hypno (Secundaria Bosque Baya) y entregarlo a Exorcista en casa oculta, mares al sur de C.Trigal."
+  },
+  "poipole": {
+    "n": "POIPOLE",
+    "num": 803,
+    "obtencion": "Regalo de NPC tras misión secundaria en DLC. 1ro ir a casa del noroeste de C.Orquídea y hablar con Npc. 2do ir al Mt.Plateado y hablar con Anciano del Centro Pkmn. 3ro volver a la casa del noroeste de C.Orquídea."
+  },
+  "naganadel": {
+    "n": "NAGANADEL",
+    "num": 804,
+    "obtencion": "Evolución de Poipole al aprender Pulso Dragón."
+  },
+  "stakataka": {
+    "n": "STAKATAKA",
+    "num": 805,
+    "obtencion": "Dentro del pasadizo que lleva al culto lavanda."
+  },
+  "blacephalon": {
+    "n": "BLACEPHALON",
+    "num": 806,
+    "obtencion": "En la Cueva de Hypno, en la zona noroeste."
+  },
+  "zeraora": {
+    "n": "ZERAORA",
+    "num": 807,
+    "obtencion": "Huevo Fulgor en Secundaria Ciudad Azulona (Tras acabar la T-4)."
+  },
+  "meltan": {
+    "n": "MELTAN",
+    "num": 808,
+    "obtencion": "Regalo en misión secundaria Faro Bill (T-4, tras misión 5 del DLC)"
+  },
+  "melmetal": {
+    "n": "MELMETAL",
+    "num": 809,
+    "obtencion": "Evolución de Meltan usando una Piedra Sagrada."
+  },
+  "grookey": {
+    "n": "GROOKEY",
+    "num": 810,
+    "obtencion": "Venta en el P3 De la Torre Radio Lavanda (80000¥)."
+  },
+  "thwackey": {
+    "n": "THWACKEY",
+    "num": 811,
+    "obtencion": "Evolución de Grookey al nv.16."
+  },
+  "rillaboom": {
+    "n": "RILLABOOM",
+    "num": 812,
+    "obtencion": "Evolución de Thwackey al nv.36."
+  },
+  "scorbunny": {
+    "n": "SCORBUNNY",
+    "num": 813,
+    "obtencion": "Huevo Líbero en Secundaria Ciudad Azulona (Tras acabar la T-2)"
+  },
+  "raboot": {
+    "n": "RABOOT",
+    "num": 814,
+    "obtencion": "Evolución de Scorbunny al nv.16."
+  },
+  "cinderace": {
+    "n": "CINDERACE",
+    "num": 815,
+    "obtencion": "Evolución de Raboot al nv.35."
+  },
+  "blipbug": {
+    "n": "BLIPBUG",
+    "num": 824,
+    "obtencion": "Salvaje en Zona oculta, en misión secundaria que se activa al hablar con Atlas después de entrar por 1ra vez al Hall de la Fama."
+  },
+  "dottler": {
+    "n": "DOTTLER",
+    "num": 825,
+    "obtencion": "Evolución de Blipbug al nv.10."
+  },
+  "orbeetle": {
+    "n": "ORBEETLE",
+    "num": 826,
+    "obtencion": "Evolución de Dottler al nv.30."
+  },
+  "wooloo": {
+    "n": "WOOLOO",
+    "num": 831,
+    "obtencion": "Venta en el P3 De la Torre Radio Lavanda (40000¥)."
+  },
+  "dubwool": {
+    "n": "DUBWOOL",
+    "num": 832,
+    "obtencion": "Evolución de Wooloo al nv.24"
+  },
+  "chewtle": {
+    "n": "CHEWTLE",
+    "num": 833,
+    "obtencion": "Salvaje en Cueva Tesoro (Isla Prima, Sevii). Para activar el lugar, hablar con el Caballero del Centro Pkmn de Isla Prima."
+  },
+  "drednaw": {
+    "n": "DREDNAW",
+    "num": 834,
+    "obtencion": "Evolución de Chewtle al nv.22."
+  },
+  "rolycoly": {
+    "n": "ROLYCOLY",
+    "num": 837,
+    "obtencion": "Salvaje usando Golpe Roca en zona nueva del Mt.Ascuas, accesible en evento obligatorio."
+  },
+  "carkol": {
+    "n": "CARKOL",
+    "num": 838,
+    "obtencion": "Evolución de Rolycoly al nv.18."
+  },
+  "coalossal": {
+    "n": "COALOSSAL",
+    "num": 839,
+    "obtencion": "Evolución de Carkol al nv.34."
+  },
+  "applin": {
+    "n": "APPLIN",
+    "num": 840,
+    "obtencion": "Huevo Manzanido en Secundaria Ciudad Azulona (Final T-1 Kanto)"
+  },
+  "flapple": {
+    "n": "FLAPPLE",
+    "num": 841,
+    "obtencion": "Usando la Manzana Ácida sobre Applin (Secundaria activada al hablar con Cazabichos de C.Plateada)."
+  },
+  "appletun": {
+    "n": "APPLETUN",
+    "num": 842,
+    "obtencion": "Usando la Manzana Dulce sobre Applin (Secundaria Atlas en Archi7, a la venta en Gym oculto)."
+  },
+  "silicobra": {
+    "n": "SILICOBRA",
+    "num": 843,
+    "obtencion": "Venta en el S2 de la Base Rocket de Hoenn (50000¥)."
+  },
+  "sandaconda": {
+    "n": "SANDACONDA",
+    "num": 844,
+    "obtencion": "Evolución de Silicobra al nv.36."
+  },
+  "cramorant": {
+    "n": "CRAMORANT",
+    "num": 845,
+    "obtencion": "Venta en el P3 De la Torre Radio Lavanda (110000¥)."
+  },
+  "arrokuda": {
+    "n": "ARROKUDA",
+    "num": 846,
+    "obtencion": "Haciendo Surf en Zona oculta, en misión secundaria que se activa al hablar con Atlas después de entrar por 1ra vez al Hall de la Fama."
+  },
+  "barraskewda": {
+    "n": "BARRASKEWDA",
+    "num": 847,
+    "obtencion": "Evolución de Arrokuda al nv.26."
+  },
+  "toxel": {
+    "n": "TOXEL",
+    "num": 848,
+    "obtencion": "Venta en el P3 De la Torre Radio Lavanda (57000¥)."
+  },
+  "toxtricity": {
+    "n": "TOXTRICITY",
+    "num": 849,
+    "obtencion": "Evolución de Toxel al nv.30."
+  },
+  "sizzlipede": {
+    "n": "SIZZLIPEDE",
+    "num": 850,
+    "obtencion": "Salvaje usando Golpe Roca en zona nueva del Mt.Ascuas, accesible en evento obligatorio."
+  },
+  "centiskorch": {
+    "n": "CENTISKORCH",
+    "num": 851,
+    "obtencion": "Salvaje usando en zona nueva del Mt.Ascuas, accesible en evento obligatorio. Evolución de Sizzlipede al nv.28."
+  },
+  "sinistea": {
+    "n": "SINISTEA",
+    "num": 854,
+    "obtencion": "Salvaje en el Cementerio del Neo Pueblo Lavanda (DLC)."
+  },
+  "polteageist": {
+    "n": "POLTEAGEIST",
+    "num": 855,
+    "obtencion": "Evolución de Sinistea usando Piedra Noche."
+  },
+  "hatenna": {
+    "n": "HATENNA",
+    "num": 856,
+    "obtencion": "Salvaje en Cueva Hypno (Misión secundaria Hypno, en Isla Tera, Sevii)."
+  },
+  "hattrem": {
+    "n": "HATTREM",
+    "num": 857,
+    "obtencion": "Salvaje en Cueva Hypno (Misión secundaria Hypno, en Isla Tera, Sevii). Evolución de Hatenna al nv.32."
+  },
+  "hatterene": {
+    "n": "HATTERENE",
+    "num": 858,
+    "obtencion": "Evolución de Hattrem al nv.42."
+  },
+  "impidimp": {
+    "n": "IMPIDIMP",
+    "num": 859,
+    "obtencion": "Salvaje en Ruta 50 norte (zona accesible después de completar 3 primeras misiones)."
+  },
+  "morgrem": {
+    "n": "MORGREM",
+    "num": 860,
+    "obtencion": "Salvaje en Ruta 50 norte (zona accesible después de completar 3 primeras misiones)."
+  },
+  "grimmsnarl": {
+    "n": "GRIMMSNARL",
+    "num": 861,
+    "obtencion": "Evolución de Morgrem al nv.42."
+  },
+  "obstagoon": {
+    "n": "OBSTAGOON",
+    "num": 862,
+    "obtencion": "Uso de Piedra Sagrada sobre Linoone, conversión en F-Galar y subir al nv.35."
+  },
+  "cursola": {
+    "n": "CURSOLA",
+    "num": 864,
+    "obtencion": "Uso de Piedra Sagrada sobre Corsola, conversión en Cursola y subir al nv.38."
+  },
+  "sirfetchd": {
+    "n": "SIRFETCHD",
+    "num": 865,
+    "obtencion": "Uso de Piedra Sagrada sobre Farfetch'D, conversión en Farfetch'D Galar y subir al nv.50."
+  },
+  "mrrime": {
+    "n": "MR RIME",
+    "num": 866,
+    "obtencion": "Uso de Piedra Sagrada sobre Mr.Mime, conversión en Mr.Mime Galar y subir al nv.42."
+  },
+  "runerigus": {
+    "n": "RUNERIGUS",
+    "num": 867,
+    "obtencion": "Salvaje en Pueblo Lavanda, pasadizo que conduce a secta secreta."
+  },
+  "milcery": {
+    "n": "MILCERY",
+    "num": 868,
+    "obtencion": "Venta en el S2 de la Base Rocket de Hoenn (35000¥)."
+  },
+  "alcremie": {
+    "n": "ALCREMIE",
+    "num": 869,
+    "obtencion": "Evolución de Milcery al nv.40."
+  },
+  "pincurchin": {
+    "n": "PINCURCHIN",
+    "num": 871,
+    "obtencion": "Venta en Base Rocket Johto (52000¥)."
+  },
+  "snom": {
+    "n": "SNOM",
+    "num": 872,
+    "obtencion": "Preevolución de Frosmoth."
+  },
+  "frosmoth": {
+    "n": "FROSMOTH",
+    "num": 873,
+    "obtencion": "Venta en Torre Radio lavanda (48000¥)."
+  },
+  "stonjourner": {
+    "n": "STONJOURNER",
+    "num": 874,
+    "obtencion": "Salvaje en Pueblo Lavanda, pasadizo que conduce a secta secreta."
+  },
+  "eiscue": {
+    "n": "EISCUE",
+    "num": 875,
+    "obtencion": "Salvaje en zona oculta. Activar misión secundaria hablando con Anciana que mira el agua en Isla Cuarta (Sevii)."
+  },
+  "indeedee": {
+    "n": "INDEEDEE",
+    "num": 876,
+    "obtencion": "Salvaje en Torre Dun de Ruta 50 (una de las tres primeras secundarias del DLC)."
+  },
+  "morpeko": {
+    "n": "MORPEKO",
+    "num": 877,
+    "obtencion": "Salvaje en Cueva Subterranea en Ruta 50 norte (accesible después 3 misiones DLC)."
+  },
+  "dracozolt": {
+    "n": "DRACOZOLT",
+    "num": 880,
+    "obtencion": "Neo Jardín de Bill (tras II Conferencia Trigal en el DLC)."
+  },
+  "arctozolt": {
+    "n": "ARCTOZOLT",
+    "num": 881,
+    "obtencion": "Faro Neo Jardín de Bill (tras II Conferencia Trigal en el DLC)."
+  },
+  "dracovish": {
+    "n": "DRACOVISH",
+    "num": 882,
+    "obtencion": "Surfeando en Neo Jardín de Bill (tras II Conferencia Trigal en el DLC)."
+  },
+  "arctovish": {
+    "n": "ARCTOVISH",
+    "num": 883,
+    "obtencion": "Pescando en Neo Jardín de Bill (tras II Conferencia Trigal en el DLC)."
+  },
+  "duraludon": {
+    "n": "DURALUDON",
+    "num": 884,
+    "obtencion": "Secundaria Pilar Recuerdo + Suroeste Isla Exta"
+  },
+  "dreepy": {
+    "n": "DREEPY",
+    "num": 885,
+    "obtencion": "Regalo tras derrotar al Líder de C.Endrino."
+  },
+  "drakloak": {
+    "n": "DRAKLOAK",
+    "num": 886,
+    "obtencion": "Evolución de Dreepy al nv.50."
+  },
+  "dragapult": {
+    "n": "DRAGAPULT",
+    "num": 887,
+    "obtencion": "Evolución de Drakloak al nv.60."
+  },
+  "regidrago": {
+    "n": "REGIDRAGO",
+    "num": 895,
+    "obtencion": "Regalo de Maestro Dragon tras completar Misión en Ruta 49 (DLC)."
+  },
+  "glastrier": {
+    "n": "GLASTRIER",
+    "num": 896,
+    "obtencion": "Capturable mediante acceso a zona oculta. Activar misión secundaria hablando con Anciana que mira el agua en Isla Cuarta (Sevii)."
+  },
+  "spectrier": {
+    "n": "SPECTRIER",
+    "num": 897,
+    "obtencion": "Uno de los cultistas del subterráneo de la secta (zona accesible después de 7ma medalla en Johto). Te lo da en forma de huevo."
+  },
+  "calyrex": {
+    "n": "CALYREX",
+    "num": 898,
+    "obtencion": "Misión secundaria Excampeona Tipo Fantasma. 1ro llegar a Bosque oculto al norte de vías de tren, y hablar con NPC casa oculta. 2do hablar con anciana en Centro Pkmn del Mt.Plateado. 3ro volver a casa oculta en el Bosque."
+  },
+  "wyrdeer": {
+    "n": "WYRDEER",
+    "num": 899,
+    "obtencion": "Evoluciona de Stantler con Piedra Sagrada."
+  },
+  "kleavor": {
+    "n": "KLEAVOR",
+    "num": 900,
+    "obtencion": "Evoluciona de Scyther con Piedra Sagrada."
+  },
+  "ursaluna": {
+    "n": "URSALUNA",
+    "num": 901,
+    "obtencion": "Evoluciona de Ursaring con Piedra Sagrada."
+  },
+  "basculegion": {
+    "n": "BASCULEGION",
+    "num": 902,
+    "obtencion": "Evoluciona de Basculin con Piedra Sagrada."
+  },
+  "sneasler": {
+    "n": "SNEASLER",
+    "num": 903,
+    "obtencion": "Evoluciona de Sneasel Hisui (que se obtiene usando P.Sagrada sobre Sneasel) con P.Link."
+  },
+  "overqwil": {
+    "n": "OVERQWIL",
+    "num": 904,
+    "obtencion": "Evoluciona de Qwilfish Hisui (P.Sagrada sobre Qwilfish) al nivel 50."
+  },
+  "smoliv": {
+    "n": "SMOLIV",
+    "num": 928,
+    "obtencion": "Neo Jardín de Bill (tras II Conferencia Trigal en el DLC)."
+  },
+  "dolliv": {
+    "n": "DOLLIV",
+    "num": 929,
+    "obtencion": "Evolución de Smoliv al nv.25."
+  },
+  "arboliva": {
+    "n": "ARBOLIVA",
+    "num": 930,
+    "obtencion": "Evolucion de Dolliv al nv.35."
+  },
+  "nacli": {
+    "n": "NACLI",
+    "num": 932,
+    "obtencion": "Interior Cueva Éter (T-4 DLC - Misión 3)."
+  },
+  "naclstack": {
+    "n": "NACLSTACK",
+    "num": 933,
+    "obtencion": "Evolución de Nacli al nv.24."
+  },
+  "garganacl": {
+    "n": "GARGANACL",
+    "num": 934,
+    "obtencion": "Evolución de Naclstack al nv.38."
+  },
+  "wattrel": {
+    "n": "WATTREL",
+    "num": 940,
+    "obtencion": "Neo Jardín de Bill (tras II Conferencia Trigal en el DLC)."
+  },
+  "kilowattrel": {
+    "n": "KILOWATTREL",
+    "num": 941,
+    "obtencion": "Evolución de Wattrel al nv.25."
+  },
+  "toedscool": {
+    "n": "TOEDSCOOL",
+    "num": 948,
+    "obtencion": "Interior Cueva Éter (T-4 DLC - Misión 3)."
+  },
+  "toedscruel": {
+    "n": "TOEDSCRUEL",
+    "num": 949,
+    "obtencion": "Interior Cueva Éter (T-4 DLC - Misión 3). Evolución de Toedscool al nv.30."
+  },
+  "klawf": {
+    "n": "KLAWF",
+    "num": 950,
+    "obtencion": "Golpe Roca en Neo Jardín de Bill (tras II Conferencia Trigal en el DLC)."
+  },
+  "wiglett": {
+    "n": "WIGLETT",
+    "num": 960,
+    "obtencion": "Surf en Neo Jardín de Bill (tras II Conferencia Trigal en el DLC)."
+  },
+  "wugtrio": {
+    "n": "WUGTRIO",
+    "num": 961,
+    "obtencion": "Evolución de Wiglett al nv.26."
+  },
+  "orthworm": {
+    "n": "ORTHWORM",
+    "num": 968,
+    "obtencion": "Interior Cueva Éter (T-4 DLC - Misión 3)."
+  },
+  "glimmet": {
+    "n": "GLIMMET",
+    "num": 969,
+    "obtencion": "Cueva Tesoro. Última sala (9%)."
+  },
+  "glimmora": {
+    "n": "GLIMMORA",
+    "num": 970,
+    "obtencion": "Evoluciona de Glimmet al nv.35."
+  },
+  "greavard": {
+    "n": "GREAVARD",
+    "num": 971,
+    "obtencion": "Interior Cueva Éter (T-4 DLC - Misión 3)."
+  },
+  "houndstone": {
+    "n": "HOUNDSTONE",
+    "num": 972,
+    "obtencion": "Evolución de Greavard al nv.30 por la noche."
+  },
+  "flamigo": {
+    "n": "FLAMIGO",
+    "num": 973,
+    "obtencion": "Surf en Neo Jardín de Bill (tras II Conferencia Trigal en el DLC)."
+  },
+  "veluza": {
+    "n": "VELUZA",
+    "num": 976,
+    "obtencion": "Usando la Caña Buena (20%) en el Lago de Villa Éter (DLC)."
+  },
+  "dondozo": {
+    "n": "DONDOZO",
+    "num": 977,
+    "obtencion": "Usando la Supercaña (5%) en el Lago de Villa Éter (DLC)."
+  },
+  "tatsugiri": {
+    "n": "TATSUGIRI",
+    "num": 978,
+    "obtencion": "Usando la Supercaña (15%) en el Lago de Villa Éter (DLC)."
+  },
+  "annihilape": {
+    "n": "ANNIHILAPE",
+    "num": 979,
+    "obtencion": "Evoluciona de Primeape con Piedra Sagrada."
+  },
+  "clodsire": {
+    "n": "CLODSIRE",
+    "num": 980,
+    "obtencion": "Usando la Surf (30%) en el Lago de Villa Éter (DLC)."
+  },
+  "farigiraf": {
+    "n": "FARIGIRAF",
+    "num": 981,
+    "obtencion": "Evoluciona de Girafarig con Piedra Sagrada."
+  },
+  "dudunsparce": {
+    "n": "DUDUNSPARCE",
+    "num": 982,
+    "obtencion": "Evoluciona de Dunsparce al aprender Hipertaladro (Nv.65)."
+  },
+  "kingambit": {
+    "n": "KINGAMBIT",
+    "num": 983,
+    "obtencion": "Evoluciona de Bisharp con Piedra Sagrada."
+  },
+  "frigibax": {
+    "n": "FRIGIBAX",
+    "num": 996,
+    "obtencion": "Regalo de Fredo tras derrotarlo (JOHTO - Medalla 7)."
+  },
+  "arctibax": {
+    "n": "ARCTIBAX",
+    "num": 997,
+    "obtencion": "Evoluciona de Frigibax al nv.35."
+  },
+  "baxcalibur": {
+    "n": "BAXCALIBUR",
+    "num": 998,
+    "obtencion": "Evoluciona de Arctibax al nv.54."
+  },
+  "gimmighoul": {
+    "n": "GIMMIGHOUL",
+    "num": 999,
+    "obtencion": "Interior Cueva Éter (T-4 DLC - Misión 3)."
+  },
+  "gholdengo": {
+    "n": "GHOLDENGO",
+    "num": 1000,
+    "obtencion": "Subiendo de nivel a Gimmighoul con 999 monedas en la mochila (se compran en B.Profunda)"
+  },
+  "dipplin": {
+    "n": "DIPPLIN",
+    "num": 1011,
+    "obtencion": "Usando en Applin la Manzana Melosa (Zona oculta tras corrientes al Oeste de C.Cerezo, Johto)."
+  },
+  "fezandipiti": {
+    "n": "FEZANDIPITI",
+    "num": 1016,
+    "obtencion": "Huevo Serendipia en Secundaria Ciudad Azulona (Final T-1 Kanto)."
+  },
+  "archaludon": {
+    "n": "ARCHALUDON",
+    "num": 1018,
+    "obtencion": "Usando Piedra Sagrada sobre Duraludon."
+  },
+  "hydrapple": {
+    "n": "HYDRAPPLE",
+    "num": 1019,
+    "obtencion": "Evoluciona de Dipplin tras subir un nivel con Bramido Dragón (nv.64)."
+  },
+  "trxatu": {
+    "n": "TRXATU",
+    "num": 1026,
+    "obtencion": "Casa secreta al oeste de ruinas sete abiertas tras combatir con Lugia."
+  },
+  "ghost": {
+    "n": "GHOST",
+    "num": 1027,
+    "obtencion": "A la venta en el último piso De la Torre Radio Lavanda (T-4 DLC)."
+  },
+  "electrodey": {
+    "n": "ELECTRODE Y",
+    "num": 1028,
+    "obtencion": "Evoluciona de Electrodo con Piedra Rocket."
+  },
+  "taurosx": {
+    "n": "TAUROS X",
+    "num": 1029,
+    "obtencion": "Evoluciona de Tauros con Piedra Rocket."
+  },
+  "porygon3": {
+    "n": "PORYGON3",
+    "num": 1030,
+    "obtencion": "Evoluciona de Porygon2 con Piedra Rocket."
+  },
+  "electivirex": {
+    "n": "ELECTIVIRE X",
+    "num": 1031,
+    "obtencion": "Evoluciona de Electivire con Piedra Rocket."
+  },
+  "magmortary": {
+    "n": "MAGMORTAR Y",
+    "num": 1032,
+    "obtencion": "Evoluciona de Magmortar con Piedra Rocket."
+  },
+  "aerodactylp": {
+    "n": "AERODACTYL-P",
+    "num": 1033,
+    "obtencion": "Evoluciona de Aerodactyl con Piedra Rocket."
+  },
+  "nidoqueeny": {
+    "n": "NIDOQUEEN Y",
+    "num": 1034,
+    "obtencion": "Evoluciona de Nidoqueen con Piedra Rocket."
+  },
+  "nidokingx": {
+    "n": "NIDOKING X",
+    "num": 1035,
+    "obtencion": "Evoluciona de Nidoking con Piedra Rocket."
+  },
+  "kurusu": {
+    "n": "KURUSU",
+    "num": 1037,
+    "obtencion": "Regalo Pescador, tras completar misión obligatoria en Lago Furia (DLC)."
+  },
+  "akua": {
+    "n": "AKUA",
+    "num": 1038,
+    "obtencion": "Evoluciona de Kurusu al nv.40."
+  },
+  "akueria": {
+    "n": "AKUERIA",
+    "num": 1039,
+    "obtencion": "Evoluciona de Akua al nv.64."
+  },
+  "boohoo": {
+    "n": "BOOHOO",
+    "num": 1040,
+    "obtencion": "Evoluciona de Noctowl con Piedra Sagrada."
+  },
+  "ikary": {
+    "n": "IKARY",
+    "num": 1040,
+    "obtencion": "Salvaje a partir del S3 del Lago Furia (5%)."
+  },
+  "purakkusu": {
+    "n": "PURAKKUSU",
+    "num": 1042,
+    "obtencion": "Evoluciona de Pinsir con Piedra Sagrada."
+  },
+  "taaban": {
+    "n": "TAABAN",
+    "num": 1043,
+    "obtencion": "Salvaje en interior Lago Furia (1%). Evoluciona de Slowbro con Piedra Sagrada."
+  },
+  "wartillery": {
+    "n": "WARTILLERY",
+    "num": 1044,
+    "obtencion": "Salvaje en interior Lago Furia. Evoluciona de Octilley con Piedra Sagrada."
+  },
+  "bomushikaa": {
+    "n": "BOMUSHIKAA",
+    "num": 1045,
+    "obtencion": "Regalo de Atlas tras completar su misión secundaria. Desbloqueable tras ingresar por primera vez al Hall de la Fama."
+  },
+  "madaamu": {
+    "n": "MADAAMU",
+    "num": 1046,
+    "obtencion": "Regalo artesanos carbón Azalea, tras completar su misión secundaria."
+  },
+  "shibirefugu": {
+    "n": "SHIBIREFUGU",
+    "num": 1047,
+    "obtencion": "Salvaje en interior Lago Furia. Evoluciona de Qwilfish con Piedra Trueno."
+  },
+  "gorochu": {
+    "n": "GOROCHU",
+    "num": 1048,
+    "obtencion": "Evoluciona de Raichu con Piedra Sagrada."
+  },
+  "yanmteura": {
+    "n": "YANMTEURA",
+    "num": 1049,
+    "obtencion": "Evoluciona de Yanmega con Piedra Sagrada."
+  },
+  "auredian": {
+    "n": "AUREDIAN",
+    "num": 1050,
+    "obtencion": "Evoluciona de Ledian con Piedra Sagrada."
+  },
+  "guardia": {
+    "n": "GUARDIA",
+    "num": 1051,
+    "obtencion": "Evoluciona de Marowak al nv.105."
+  },
+  "blessparce": {
+    "n": "BLESSPARCE",
+    "num": 1052,
+    "obtencion": "Evoluciona de Dunsparce con Piedra Sagrada."
+  },
+  "dun": {
+    "n": "DUN",
+    "num": 1053,
+    "obtencion": "Evoluciona de Blessparce subiendo un nivel en la cima del Pilar Dun (T-4 - Mision Ruta 47)."
+  },
+  "zapdosp": {
+    "n": "ZAPDOS-P",
+    "num": 1055,
+    "obtencion": "Obtenible tras misión 6 del DLC (T-4)."
+  },
+  "armaldop": {
+    "n": "ARMALDO-P",
+    "num": 1056,
+    "obtencion": "Evoluciona de Armaldo con Piedra Devon."
+  },
+  "cradilyp": {
+    "n": "CRADILY-P",
+    "num": 1057,
+    "obtencion": "Evoluciona de Cradily con Piedra Devon."
+  },
+  "relicanthp": {
+    "n": "RELICANTH-P",
+    "num": 1058,
+    "obtencion": "Evoluciona de Relicanth con Piedra Devon."
+  }
+}

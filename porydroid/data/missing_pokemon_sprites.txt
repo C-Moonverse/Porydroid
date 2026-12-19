@@ -1,0 +1,408 @@
+# Pokémon sin sprite (421 / 1371)
+Aegislash Shield	aegislash-shield
+Aerodactyl Primal	aerodactyl-primal
+Aerodactyl Skeleton	aerodactyl-skeleton
+Akua	akua
+Akueria	akueria
+Alcremie	alcremie
+Annihilape	annihilape
+Appletun	appletun
+Applin	applin
+Arboliva	arboliva
+Arceus Primal	arceus-primal
+Archaludon	archaludon
+Arctibax	arctibax
+Arctovish	arctovish
+Arctozolt	arctozolt
+Armaldo Primal	armaldo-primal
+Armarouge	armarouge
+Arrokuda	arrokuda
+Articuno Primal	articuno-primal
+Attack Deoxys	attack-deoxys
+Auredian	auredian
+Barraskewda	barraskewda
+Basculegion?	basculegion
+Baxcalibur	baxcalibur
+Bellibolt	bellibolt
+Black Kyurem	black-kyurem
+Blastoise Z	blastoise-z
+Blessparce	blessparce
+Blipbug	blipbug
+Bloodmoon Ursaluna	bloodmoon-ursaluna
+Blue Striped Basculin	blue-striped-basculin
+Boltund	boltund
+Bombirdier	bombirdier
+Bomushikaa	bomushikaa
+Boohoo	boohoo
+Brambleghast	brambleghast
+Bramblim	bramblim
+Brute Bonnet	brute-bonnet
+Calyrex	calyrex
+Capsakid	capsakid
+Carkol	carkol
+Centiskorch	centiskorch
+Ceruledge	ceruledge
+Cetitan	cetitan
+Cetoddle	cetoddle
+Charcadet	charcadet
+Chewtle	chewtle
+Chi-Yu	chi-yu
+Chien-Pao	chien-pao
+Cinderace	cinderace
+Clobbopus	clobbopus
+Clodsire	clodsire
+Coalossal	coalossal
+Complete Zygarde	complete-zygarde
+Copperajah	copperajah
+Cornerstone Ogerpon	cornerstone-ogerpon
+Corviknight	corviknight
+Corvisquire	corvisquire
+Cradily Primal	cradily-primal
+Cramorant	cramorant
+Crobat& (Andra)	crobat-andra
+Crocalor	crocalor
+Crowned Shield Zamazenta	crowned-shield-zamazenta
+Crowned Sword Zacian	crowned-sword-zacian
+Cufant	cufant
+Cursola	cursola
+Cyclizard	cyclizard
+Dachsbun	dachsbun
+Darkrai Primal	darkrai-primal
+Dawn Wings Necrozma	dawn-wings-necrozma
+Defense Deoxys	defense-deoxys
+Dialgia Primal	dialgia-primal
+Diance	diance
+Dipplin	dipplin
+Dolliv	dolliv
+Dondozo	dondozo
+Dottler	dottler
+Dracovish	dracovish
+Dracozolt	dracozolt
+Dragapult	dragapult
+Drakloak	drakloak
+Drednaw	drednaw
+Dreepy	dreepy
+Drizzile	drizzile
+Dubwool	dubwool
+Dudunsparce	dudunsparce
+Dun	dun
+Duraludon	duraludon
+Dusk Mane Necrozma	dusk-mane-necrozma
+Eevee Dragon	eevee-dragon
+Eiscue	eiscue
+Eldegoss	eldegoss
+Electivire X	electivire-x
+Electrode Y	electrode-y
+En	en
+Enamorus	enamorus
+Espathra	espathra
+Eternatus	eternatus
+Eternatus Eternamax	eternatus-eternamax
+Falinks	falinks
+Fan Rotom	fan-rotom
+Farfetch'd	farfetch-d
+Farigiraf	farigiraf
+Fezandipiti	fezandipiti
+Fidough	fidough
+Finizen	finizen
+Flamigo	flamigo
+Flapple	flapple
+Flittle	flittle
+Floette Eterna	floette-eterna
+Floragato	floragato
+Florgess	florgess
+Flutter Mane	flutter-mane
+Frigibax	frigibax
+Frosmoth	frosmoth
+Frost Rotom	frost-rotom
+Fuecoco	fuecoco
+Galarian Articuno	articuno-galar
+Galarian Darmanitan	darmanitan-galar
+Galarian Darmanitan Zen	darmanitan-zen-galar
+Galarian Darumaka	darumaka-galar
+Galarian Farfetch'd	farfetch-d-galar
+Galarian Linoone	linoone-galar
+Galarian Meowth	meowth-galar
+Galarian Moltres	moltres-galar
+Galarian Mr.Mime	mr-mime-galar
+Galarian Ponyta	ponyta-galar
+Galarian Rapidash	rapidash-galar
+Galarian Slowbro	slowbro-galar
+Galarian Slowking	slowking-galar
+Galarian Stunfisk	stunfisk-galar
+Galarian Weezing	weezing-galar
+Galarian Yamask	yamask-galar
+Galarian Zapdos	zapdos-galar
+Galarian Zigzagoon	zigzagoon-galar
+Garganacl	garganacl
+Gholdengo	gholdengo
+Ghost	ghost
+Ghost Primal	ghost-primal
+Gimmighoul	gimmighoul
+Glacial Rider Calyrex	glacial-rider-calyrex
+Glastrier	glastrier
+Glimmet	glimmet
+Glimmora	glimmora
+Golden Unown	golden-unown
+Gorochu	gorochu
+Gossifleur	gossifleur
+Gouging Fire	gouging-fire
+Grafaiai	grafaiai
+Grapploct	grapploct
+Great Tusk	great-tusk
+Greavard	greavard
+Greedent	greedent
+Grimmsnarl	grimmsnarl
+Grookey	grookey
+Guardia	guardia
+Gyarados Z	gyarados-z
+Hangry Morpeko	hangry-morpeko
+Hatenna	hatenna
+Hatterene	hatterene
+Hattrem	hattrem
+Heartflame Mask Ogerpon	heartflame-mask-ogerpon
+Heat Rotom	heat-rotom
+Hisuian Arcanine	arcanine-hisui
+Hisuian Avalugg	avalugg-hisui
+Hisuian Braviary	braviary-hisui
+Hisuian Corsola	corsola-hisui
+Hisuian Decidueye	decidueye-hisui
+Hisuian Electrode	electrode-hisui
+Hisuian Goodra	goodra-hisui
+Hisuian Growlithe	growlithe-hisui
+Hisuian Lilligant	lilligant-hisui
+Hisuian Qwilfish	qwilfish-hisui
+Hisuian Samurott	samurott-hisui
+Hisuian Sliggoo	sliggoo-hisui
+Hisuian Sneasel	sneasel-hisui
+Hisuian Typhlosion	typhlosion-hisui
+Hisuian Voltorb	voltorb-hisui
+Hisuian Zoroark	zoroark-hisui
+Hisuian Zorua	zorua-hisui
+Ho-Oh Primal	ho-oh-primal
+Houndstone	houndstone
+Hydrapple	hydrapple
+Ikary	ikary
+Impidimp	impidimp
+Indeedee?	indeedee
+Inteleon	inteleon
+Iron Boulder	iron-boulder
+Iron Bundle	iron-bundle
+Iron Crown	iron-crown
+Iron Hands	iron-hands
+Iron Jugulis	iron-jugulis
+Iron Leaves	iron-leaves
+Iron Moth	iron-moth
+Iron Thorns	iron-thorns
+Iron Treads	iron-treads
+Iron Valiant	iron-valiant
+Kabutops Primal	kabutops-primal
+Kabutops Skeleton	kabutops-skeleton
+Kilowattrel	kilowattrel
+Kingambit	kingambit
+Klawf	klawf
+Kleavor	kleavor
+Koraidon	koraidon
+Kubfu	kubfu
+Kurusu	kurusu
+Kyurem Primal	kyurem-primal
+Lechonk	lechonk
+Lokix	lokix
+Lowkey Toxtricity	lowkey-toxtricity
+Lugia Primal	lugia-primal
+Lycanroc Day	lycanroc-day
+Lycanroc Midight	lycanroc-midight
+Mabosstiff	mabosstiff
+Madaamu	madaamu
+Magmortar Y	magmortar-y
+Maroghost	maroghost
+Maschiff	maschiff
+Maushold	maushold
+Mega Absol Z	absol-z-mega
+Mega Baxcalibur	baxcalibur-mega
+Mega Duraludon	duraludon-mega
+Mega Falinks	falinks-mega
+Mega Garchomp Z	garchomp-z-mega
+Mega Glimmora	glimmora-mega
+Mega Lucario Z	lucario-z-mega
+Mega Medichan	medichan-mega
+Mega Raichu X	raichu-mega-x
+Mega Raichu Y	raichu-mega-y
+Mega Scovillain	scovillain-mega
+Mega Starmie X	starmie-mega-x
+Mega Starmie Y	starmie-mega-y
+Mega Tatsugiri	tatsugiri-mega
+Mega Toxtricity	toxtricity-mega
+Meowscarada	meowscarada
+Mewtwo Armor	mewtwo-armor
+Milcery	milcery
+Minior Core	minior-core
+Miraidon	miraidon
+Missigno	missigno
+Moltres Primal	moltres-primal
+Monkidori	monkidori
+Morgrem	morgrem
+Morpeko	morpeko
+Mow Rotom	mow-rotom
+Mr. Rime	mr-rime
+Nacli	nacli
+Naclstack	naclstack
+Nickit	nickit
+Nidogod	nidogod
+Nidoking X	nidoking-x
+Nidoqueen Y	nidoqueen-y
+Nidoran?	nidoran
+Noise Face Eiscue	noise-face-eiscue
+Nymble	nymble
+Obstagoon	obstagoon
+Ogerpon	ogerpon
+Oinkologne?	oinkologne
+Okidogi	okidogi
+Orbeetle	orbeetle
+Origin Dialga	origin-dialga
+Origin Giratina	origin-giratina
+Origin Palkia	origin-palkia
+Original Dragon	original-dragon
+Orthworm	orthworm
+Overqwil	overqwil
+Pa'u Oricorio	pa-u-oricorio
+Palafin	palafin
+Palafin Hero	palafin-hero
+Paldean Tauros Aqua	tauros-aqua-paldea
+Paldean Tauros Blaze	tauros-blaze-paldea
+Paldean Tauros Combat	tauros-combat-paldea
+Palkia Primal	palkia-primal
+Pawmi	pawmi
+Pawmo	pawmo
+Pawmot	pawmot
+Pecharunt	pecharunt
+Perrserker	perrserker
+Pincurchin	pincurchin
+Pirouette Meloetta	pirouette-meloetta
+Poltchageist	poltchageist
+Polteageist	polteageist
+Polteageist Antique	polteageist-antique
+Pom Pom Oricorio	pom-pom-oricorio
+Poplio	poplio
+Porygon-Z X	porygon-z-x
+Porygon-Z Y	porygon-z-y
+Porygon3	porygon3
+Porygon3.1	porygon3-1
+Purakkusu	purakkusu
+Quaquaval	quaquaval
+Quaxly	quaxly
+Quaxwell	quaxwell
+Raboot	raboot
+Rabsca	rabsca
+Raging Bolt	raging-bolt
+Rai	rai
+Rainy Castform	rainy-castform
+Rapid Strike Urshifu	rapid-strike-urshifu
+Regidrago	regidrago
+Regieleki	regieleki
+Regigigas Primal	regigigas-primal
+Relicanth Primal	relicanth-primal
+Rellor	rellor
+Resolute Keldeo	resolute-keldeo
+Revavroom	revavroom
+Rillaboom	rillaboom
+Roaring Moon	roaring-moon
+Rolycoly	rolycoly
+Rookidee	rookidee
+Runerigus	runerigus
+Sacred Dragon	sacred-dragon
+Sandaconda	sandaconda
+Sandy Burmy	sandy-burmy
+Sandy Shocks	sandy-shocks
+Sandy Wormadam	sandy-wormadam
+School Wishiwashi	school-wishiwashi
+Scorbunny	scorbunny
+Scovillain	scovillain
+Scream Tail	scream-tail
+Senso Oricorio	senso-oricorio
+Shadow Rider Calyrex	shadow-rider-calyrex
+Shibirefugu	shibirefugu
+Shroodle	shroodle
+Silicobra	silicobra
+Sinistcha	sinistcha
+Sinistcha Masterpiece	sinistcha-masterpiece
+Sinistea	sinistea
+Sirfetch'd	sirfetch-d
+Sizzlipede	sizzlipede
+Skeledirge	skeledirge
+Skwovet	skwovet
+Sky Shaymin	sky-shaymin
+Slither Wing	slither-wing
+Smoliv	smoliv
+Sneasler	sneasler
+Snom	snom
+Snowy Castform	snowy-castform
+Sobble	sobble
+Spectrier	spectrier
+Speed Deoxys	speed-deoxys
+Spidops	spidops
+Sprigatito	sprigatito
+Squawkabilly	squawkabilly
+Stellar Terapagos	stellar-terapagos
+Stonjourner	stonjourner
+Sui	sui
+Sunny Castform	sunny-castform
+Taaban	taaban
+Tadbulb	tadbulb
+Tandemaus	tandemaus
+Tarountula	tarountula
+Tatsugiri	tatsugiri
+Tauros X	tauros-x
+Terapagos	terapagos
+Terastal Terapagos	terastal-terapagos
+Therian Enamorus	therian-enamorus
+Therian Landorus	therian-landorus
+Therian Thundurus	therian-thundurus
+Therian Tornadus	therian-tornadus
+Thievul	thievul
+Thwackey	thwackey
+Ting-Lu	ting-lu
+Tinkatin	tinkatin
+Tinkaton	tinkaton
+Tinkatuff	tinkatuff
+Toedscool	toedscool
+Toedscruel	toedscruel
+Toxel	toxel
+Toxtricity	toxtricity
+Trash Burmy	trash-burmy
+Trash Wormadam	trash-wormadam
+Trxatu	trxatu
+Ultimate Proyect	ultimate-proyect
+Ultra Necrozma	ultra-necrozma
+Unown King	unown-king
+Ursaluna	ursaluna
+Urshifu	urshifu
+Varoom	varoom
+Veluza	veluza
+Walking Wake	walking-wake
+Walking Wave	walking-wave
+Wartillery	wartillery
+Wash Rotom	wash-rotom
+Wattrel	wattrel
+Wellspring Mask Ogerpon	wellspring-mask-ogerpon
+White Kyurem	white-kyurem
+White Striped Basculin	white-striped-basculin
+Wiglett	wiglett
+Wo-Chien	wo-chien
+Wooloo	wooloo
+Wooper Paldea	wooper-paldea
+Wrongsparce	wrongsparce
+Wugtrio	wugtrio
+Wyrdeer	wyrdeer
+XD-001	xd-001
+Xerneas activate	xerneas-activate
+Yamper	yamper
+Yanmteura	yanmteura
+Zacian	zacian
+Zamazenta	zamazenta
+Zapdos Primal	zapdos-primal
+Zapdos Z	zapdos-z
+Zarude	zarude
+Zarude Dada	zarude-dada
+Zubat (Starter)	zubat-starter
+Zygarde 50%	zygarde-50

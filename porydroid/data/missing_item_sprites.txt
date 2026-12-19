@@ -1,0 +1,111 @@
+# Objetos sin sprite (110)
+Super Mineral Evolutivo	super-mineral-evolutivo	objetos_exclusivos_pokemon_especificos
+Pluma Bella	pluma-bella	objetos_exclusivos_pokemon_especificos
+Condensador Gas	condensador-gas	objetos_exclusivos_pokemon_especificos
+Piedra Espíritu	piedra-esp-ritu	objetos_exclusivos_pokemon_especificos
+Ala Arcoíris	ala-arco-ris	objetos_exclusivos_pokemon_especificos
+Ala Plateada	ala-plateada	objetos_exclusivos_pokemon_especificos
+Escamadragón	escamadrag-n	objetos_exclusivos_pokemon_especificos
+Mejora	mejora	objetos_exclusivos_pokemon_especificos
+Electrizador	electrizador	objetos_exclusivos_pokemon_especificos
+Magmatizador	magmatizador	objetos_exclusivos_pokemon_especificos
+Discoxtraño	discoxtra-o	objetos_exclusivos_pokemon_especificos
+Telaterrible	telaterrible	objetos_exclusivos_pokemon_especificos
+Escama Bella	escama-bella	objetos_exclusivos_pokemon_especificos
+Dulce de Nata	dulce-de-nata	objetos_exclusivos_pokemon_especificos
+Saquito Fragante	saquito-fragante	objetos_exclusivos_pokemon_especificos
+Discos de Genesect	discos-de-genesect	objetos_exclusivos_pokemon_especificos
+Discos de Silvally	discos-de-silvally	objetos_exclusivos_pokemon_especificos
+Escama Marina	escama-marina	objetos_exclusivos_pokemon_especificos
+Diente Marino	diente-marino	objetos_exclusivos_pokemon_especificos
+Roca del Rey	roca-del-rey	objetos_exclusivos_pokemon_especificos
+Revestimiento Metálico	revestimiento-met-lico	objetos_exclusivos_pokemon_especificos
+Garra Afilada	garra-afilada	objetos_exclusivos_pokemon_especificos
+Colmillo Agudo	colmillo-agudo	objetos_exclusivos_pokemon_especificos
+Escama Roja	escama-roja	objetos_exclusivos_pokemon_especificos
+Rocío Bondad	roc-o-bondad	objetos_exclusivos_pokemon_especificos
+Mineral Negro	mineral-negro	objetos_exclusivos_pokemon_especificos
+Bolaluminosa	bolaluminosa	objetos_exclusivos_pokemon_especificos
+Hueso Grueso	hueso-grueso	objetos_exclusivos_pokemon_especificos
+Palo	palo	objetos_exclusivos_pokemon_especificos
+Tablas de Arceus	tablas-de-arceus	objetos_competitivos_modificados
+Gemas Elementales	gemas-elementales	objetos_competitivos_modificados
+Cola Plúmbea	cola-pl-mbea	objetos_competitivos_modificados
+Bola Férrea	bola-f-rrea	objetos_competitivos_modificados
+Piedra Pómez	piedra-p-mez	objetos_competitivos_modificados
+Metal Compuesto	metal-compuesto	objetos_competitivos_modificados
+Cinta Elegida	cinta-elegida	objetos_competitivos_estandar
+Gafas Elegidas	gafas-elegidas	objetos_competitivos_estandar
+Pañuelo Elegido	pa-uelo-elegido	objetos_competitivos_estandar
+Vidasfera	vidasfera	objetos_competitivos_estandar
+Cinta Experto	cinta-experto	objetos_competitivos_estandar
+Banda Fuerte	banda-fuerte	objetos_competitivos_estandar
+Gafas Especiales	gafas-especiales	objetos_competitivos_estandar
+Metrónomo	metr-nomo	objetos_competitivos_estandar
+Mineral Evolutivo	mineral-evolutivo	objetos_competitivos_estandar
+Chaleco Asalto	chaleco-asalto	objetos_competitivos_estandar
+Restos	restos	objetos_competitivos_estandar
+Lodo Negro	lodo-negro	objetos_competitivos_estandar
+Campana Concha	campana-concha	objetos_competitivos_estandar
+Raíz Grande	ra-z-grande	objetos_competitivos_estandar
+Banda Focus	banda-focus	objetos_competitivos_estandar
+Casco Dentado	casco-dentado	objetos_competitivos_estandar
+Botas Gruesas	botas-gruesas	objetos_competitivos_estandar
+Globo Helio	globo-helio	objetos_competitivos_estandar
+Seguro Debilidad	seguro-debilidad	objetos_competitivos_estandar
+Nerviosfera	nerviosfera	objetos_competitivos_estandar
+Spray Bucal	spray-bucal	objetos_competitivos_estandar
+Seguro Fallo	seguro-fallo	objetos_competitivos_estandar
+Llamasfera	llamasfera	objetos_competitivos_estandar
+Toxisfera	toxisfera	objetos_competitivos_estandar
+Roca Lluvia	roca-lluvia	objetos_competitivos_estandar
+Roca Calor	roca-calor	objetos_competitivos_estandar
+Roca Suave	roca-suave	objetos_competitivos_estandar
+Roca Helada	roca-helada	objetos_competitivos_estandar
+Periscopio	periscopio	objetos_competitivos_estandar
+Lupa	lupa	objetos_competitivos_estandar
+Telescopio	telescopio	objetos_competitivos_estandar
+Garra Garfio	garra-garfio	objetos_competitivos_estandar
+Banda Atadura	banda-atadura	objetos_competitivos_estandar
+Tarjeta Roja	tarjeta-roja	objetos_competitivos_estandar
+Botón Escape	bot-n-escape	objetos_competitivos_estandar
+Mochila Escape	mochila-escape	objetos_competitivos_estandar
+Blanco	blanco	objetos_competitivos_estandar
+Gafas Protectoras	gafas-protectoras	objetos_competitivos_estandar
+Cubresuelos	cubresuelos	objetos_competitivos_estandar
+Paracontacto	paracontacto	objetos_competitivos_estandar
+Paraguas Multiuso	paraguas-multiuso	objetos_competitivos_estandar
+Pañuelo Seda	pa-uelo-seda	potenciadores_tipo_20_por_ciento
+Carbón	carb-n	potenciadores_tipo_20_por_ciento
+Agua Mística	agua-m-stica	potenciadores_tipo_20_por_ciento
+Imán	im-n	potenciadores_tipo_20_por_ciento
+Semilla Milagro	semilla-milagro	potenciadores_tipo_20_por_ciento
+Antiderretir	antiderretir	potenciadores_tipo_20_por_ciento
+Cinturón Negro	cintur-n-negro	potenciadores_tipo_20_por_ciento
+Flecha Venenosa	flecha-venenosa	potenciadores_tipo_20_por_ciento
+Arena Fina	arena-fina	potenciadores_tipo_20_por_ciento
+Pico Afilado	pico-afilado	potenciadores_tipo_20_por_ciento
+Cuchara Torcida	cuchara-torcida	potenciadores_tipo_20_por_ciento
+Polvo Plata	polvo-plata	potenciadores_tipo_20_por_ciento
+Piedra Dura	piedra-dura	potenciadores_tipo_20_por_ciento
+Hechizo	hechizo	potenciadores_tipo_20_por_ciento
+Colmillodragón	colmillodrag-n	potenciadores_tipo_20_por_ciento
+Gafas de Sol	gafas-de-sol	potenciadores_tipo_20_por_ciento
+Metal Compuesto	metal-compuesto	potenciadores_tipo_20_por_ciento
+Tabla Llama	tabla-llama	tablas_arceus_30_por_ciento
+Tabla Linfa	tabla-linfa	tablas_arceus_30_por_ciento
+Tabla Trueno	tabla-trueno	tablas_arceus_30_por_ciento
+Tabla Pradal	tabla-pradal	tablas_arceus_30_por_ciento
+Tabla Helada	tabla-helada	tablas_arceus_30_por_ciento
+Tabla Fuerte	tabla-fuerte	tablas_arceus_30_por_ciento
+Tabla Tóxica	tabla-t-xica	tablas_arceus_30_por_ciento
+Tabla Terrax	tabla-terrax	tablas_arceus_30_por_ciento
+Tabla Cielo	tabla-cielo	tablas_arceus_30_por_ciento
+Tabla Mental	tabla-mental	tablas_arceus_30_por_ciento
+Tabla Bicho	tabla-bicho	tablas_arceus_30_por_ciento
+Tabla Pétrea	tabla-p-trea	tablas_arceus_30_por_ciento
+Tabla Terror	tabla-terror	tablas_arceus_30_por_ciento
+Tabla Draco	tabla-draco	tablas_arceus_30_por_ciento
+Tabla Oscura	tabla-oscura	tablas_arceus_30_por_ciento
+Tabla Acero	tabla-acero	tablas_arceus_30_por_ciento
+Tabla Duende	tabla-duende	tablas_arceus_30_por_ciento

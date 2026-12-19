@@ -1,0 +1,452 @@
+[
+  {
+    "id": "basura_1",
+    "kind": "basura",
+    "n": 1,
+    "score": 25.0,
+    "grade": "D",
+    "tone_Y": "weak",
+    "advice": true
+  },
+  {
+    "id": "basura_2",
+    "kind": "basura",
+    "n": 1,
+    "score": 26.0,
+    "grade": "D",
+    "tone_Y": "weak",
+    "advice": true
+  },
+  {
+    "id": "basura_3",
+    "kind": "basura",
+    "n": 1,
+    "score": 27.0,
+    "grade": "D",
+    "tone_Y": "weak",
+    "advice": true
+  },
+  {
+    "id": "basura_4",
+    "kind": "basura",
+    "n": 1,
+    "score": 28.0,
+    "grade": "D",
+    "tone_Y": "weak",
+    "advice": true
+  },
+  {
+    "id": "basura_5",
+    "kind": "basura",
+    "n": 1,
+    "score": 29.0,
+    "grade": "D",
+    "tone_Y": "weak",
+    "advice": true
+  },
+  {
+    "id": "basura_6",
+    "kind": "basura",
+    "n": 6,
+    "score": 30.0,
+    "grade": "D",
+    "tone_Y": "weak",
+    "advice": true
+  },
+  {
+    "id": "basura_7",
+    "kind": "basura",
+    "n": 6,
+    "score": 31.0,
+    "grade": "D",
+    "tone_Y": "weak",
+    "advice": true
+  },
+  {
+    "id": "basura_8",
+    "kind": "basura",
+    "n": 6,
+    "score": 32.0,
+    "grade": "D",
+    "tone_Y": "weak",
+    "advice": true
+  },
+  {
+    "id": "basura_9",
+    "kind": "basura",
+    "n": 6,
+    "score": 33.0,
+    "grade": "D",
+    "tone_Y": "weak",
+    "advice": true
+  },
+  {
+    "id": "basura_10",
+    "kind": "basura",
+    "n": 6,
+    "score": 34.0,
+    "grade": "D",
+    "tone_Y": "weak",
+    "advice": true
+  },
+  {
+    "id": "medio_1",
+    "kind": "mediocre",
+    "n": 3,
+    "score": 52.0,
+    "grade": "C",
+    "tone_Y": "risky",
+    "advice": false
+  },
+  {
+    "id": "medio_2",
+    "kind": "mediocre",
+    "n": 4,
+    "score": 53.0,
+    "grade": "C",
+    "tone_Y": "risky",
+    "advice": false
+  },
+  {
+    "id": "medio_3",
+    "kind": "mediocre",
+    "n": 5,
+    "score": 54.0,
+    "grade": "C",
+    "tone_Y": "risky",
+    "advice": false
+  },
+  {
+    "id": "medio_4",
+    "kind": "mediocre",
+    "n": 6,
+    "score": 55.0,
+    "grade": "C",
+    "tone_Y": "risky",
+    "advice": false
+  },
+  {
+    "id": "medio_5",
+    "kind": "mediocre",
+    "n": 3,
+    "score": 56.0,
+    "grade": "C",
+    "tone_Y": "risky",
+    "advice": false
+  },
+  {
+    "id": "medio_6",
+    "kind": "mediocre",
+    "n": 4,
+    "score": 55,
+    "grade": "C",
+    "tone_Y": "risky",
+    "advice": true
+  },
+  {
+    "id": "medio_7",
+    "kind": "mediocre",
+    "n": 5,
+    "score": 58.0,
+    "grade": "C",
+    "tone_Y": "risky",
+    "advice": true
+  },
+  {
+    "id": "medio_8",
+    "kind": "mediocre",
+    "n": 6,
+    "score": 55,
+    "grade": "C",
+    "tone_Y": "risky",
+    "advice": true
+  },
+  {
+    "id": "medio_9",
+    "kind": "mediocre",
+    "n": 3,
+    "score": 60.0,
+    "grade": "C",
+    "tone_Y": "risky",
+    "advice": true
+  },
+  {
+    "id": "medio_10",
+    "kind": "mediocre",
+    "n": 4,
+    "score": 55,
+    "grade": "C",
+    "tone_Y": "risky",
+    "advice": true
+  },
+  {
+    "id": "medio_11",
+    "kind": "mediocre",
+    "n": 5,
+    "score": 62.0,
+    "grade": "C",
+    "tone_Y": "risky",
+    "advice": true
+  },
+  {
+    "id": "medio_12",
+    "kind": "mediocre",
+    "n": 6,
+    "score": 55,
+    "grade": "C",
+    "tone_Y": "risky",
+    "advice": true
+  },
+  {
+    "id": "medio_13",
+    "kind": "mediocre",
+    "n": 3,
+    "score": 52.0,
+    "grade": "C",
+    "tone_Y": "risky",
+    "advice": true
+  },
+  {
+    "id": "medio_14",
+    "kind": "mediocre",
+    "n": 4,
+    "score": 53.0,
+    "grade": "C",
+    "tone_Y": "risky",
+    "advice": true
+  },
+  {
+    "id": "medio_15",
+    "kind": "mediocre",
+    "n": 5,
+    "score": 54.0,
+    "grade": "C",
+    "tone_Y": "risky",
+    "advice": true
+  },
+  {
+    "id": "medio_16",
+    "kind": "mediocre",
+    "n": 6,
+    "score": 55.0,
+    "grade": "C",
+    "tone_Y": "risky",
+    "advice": true
+  },
+  {
+    "id": "medio_17",
+    "kind": "mediocre",
+    "n": 3,
+    "score": 56.0,
+    "grade": "C",
+    "tone_Y": "risky",
+    "advice": true
+  },
+  {
+    "id": "medio_18",
+    "kind": "mediocre",
+    "n": 4,
+    "score": 55,
+    "grade": "C",
+    "tone_Y": "risky",
+    "advice": true
+  },
+  {
+    "id": "medio_19",
+    "kind": "mediocre",
+    "n": 5,
+    "score": 58.0,
+    "grade": "C",
+    "tone_Y": "risky",
+    "advice": true
+  },
+  {
+    "id": "medio_20",
+    "kind": "mediocre",
+    "n": 6,
+    "score": 55,
+    "grade": "C",
+    "tone_Y": "risky",
+    "advice": true
+  },
+  {
+    "id": "serio_1",
+    "kind": "serio",
+    "n": 6,
+    "score": 78.0,
+    "grade": "B",
+    "tone_Y": "solid",
+    "advice": false
+  },
+  {
+    "id": "serio_2",
+    "kind": "serio",
+    "n": 6,
+    "score": 79.0,
+    "grade": "B",
+    "tone_Y": "solid",
+    "advice": false
+  },
+  {
+    "id": "serio_3",
+    "kind": "serio",
+    "n": 6,
+    "score": 80.0,
+    "grade": "A",
+    "tone_Y": "solid",
+    "advice": false
+  },
+  {
+    "id": "serio_4",
+    "kind": "serio",
+    "n": 6,
+    "score": 81.0,
+    "grade": "A",
+    "tone_Y": "solid",
+    "advice": false
+  },
+  {
+    "id": "serio_5",
+    "kind": "serio",
+    "n": 6,
+    "score": 82.0,
+    "grade": "A",
+    "tone_Y": "solid",
+    "advice": false
+  },
+  {
+    "id": "serio_6",
+    "kind": "serio",
+    "n": 6,
+    "score": 83.0,
+    "grade": "A",
+    "tone_Y": "solid",
+    "advice": false
+  },
+  {
+    "id": "serio_7",
+    "kind": "serio",
+    "n": 6,
+    "score": 84.0,
+    "grade": "A",
+    "tone_Y": "solid",
+    "advice": false
+  },
+  {
+    "id": "serio_8",
+    "kind": "serio",
+    "n": 6,
+    "score": 85.0,
+    "grade": "A",
+    "tone_Y": "solid",
+    "advice": false
+  },
+  {
+    "id": "serio_9",
+    "kind": "serio",
+    "n": 6,
+    "score": 86.0,
+    "grade": "A",
+    "tone_Y": "strong",
+    "advice": false
+  },
+  {
+    "id": "serio_10",
+    "kind": "serio",
+    "n": 6,
+    "score": 87.0,
+    "grade": "A",
+    "tone_Y": "strong",
+    "advice": false
+  },
+  {
+    "id": "serio_11",
+    "kind": "serio",
+    "n": 6,
+    "score": 88.0,
+    "grade": "A",
+    "tone_Y": "strong",
+    "advice": false
+  },
+  {
+    "id": "serio_12",
+    "kind": "serio",
+    "n": 6,
+    "score": 89.0,
+    "grade": "A",
+    "tone_Y": "strong",
+    "advice": false
+  },
+  {
+    "id": "serio_13",
+    "kind": "serio",
+    "n": 6,
+    "score": 90.0,
+    "grade": "S",
+    "tone_Y": "strong",
+    "advice": false
+  },
+  {
+    "id": "serio_14",
+    "kind": "serio",
+    "n": 6,
+    "score": 91.0,
+    "grade": "S",
+    "tone_Y": "strong",
+    "advice": false
+  },
+  {
+    "id": "serio_15",
+    "kind": "serio",
+    "n": 6,
+    "score": 92.0,
+    "grade": "S",
+    "tone_Y": "strong",
+    "advice": false
+  },
+  {
+    "id": "serio_16",
+    "kind": "serio",
+    "n": 1,
+    "score": 78.0,
+    "grade": "B",
+    "tone_Y": "strong",
+    "advice": true
+  },
+  {
+    "id": "serio_17",
+    "kind": "serio",
+    "n": 1,
+    "score": 79.0,
+    "grade": "B",
+    "tone_Y": "strong",
+    "advice": true
+  },
+  {
+    "id": "serio_18",
+    "kind": "serio",
+    "n": 1,
+    "score": 80.0,
+    "grade": "A",
+    "tone_Y": "strong",
+    "advice": true
+  },
+  {
+    "id": "serio_19",
+    "kind": "serio",
+    "n": 1,
+    "score": 81.0,
+    "grade": "A",
+    "tone_Y": "strong",
+    "advice": true
+  },
+  {
+    "id": "serio_20",
+    "kind": "serio",
+    "n": 1,
+    "score": 82.0,
+    "grade": "A",
+    "tone_Y": "strong",
+    "advice": true
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "id": "maestro",
+  "name": "Maestro-&",
+  "version": "0.4.0",
+  "entry": "plugin.py",
+  "provides": [
+    "api:evaluate_log",
+    "api:evaluate_sandboxed",
+    "api:validar_resultado"
+  ],
+  "requires": {
+    "porybattle": ">=0.2.0"
+  },
+  "contratos": {
+    "log_format": 1
+  }
+}

@@ -1,0 +1,156 @@
+[
+  {
+    "species_or_form_id": 5,
+    "name": "Charmeleon",
+    "file": "s5_Charmeleon.png",
+    "bytes": 1164,
+    "format": "png"
+  },
+  {
+    "species_or_form_id": 47,
+    "name": "Parasect",
+    "file": "s47_Parasect.png",
+    "bytes": 1004,
+    "format": "png"
+  },
+  {
+    "species_or_form_id": 86,
+    "name": "Seel",
+    "file": "s86_Seel.png",
+    "bytes": 1009,
+    "format": "png"
+  },
+  {
+    "species_or_form_id": 102,
+    "name": "Exeggcute",
+    "file": "s102_Exeggcute.png",
+    "bytes": 1049,
+    "format": "png"
+  },
+  {
+    "species_or_form_id": 176,
+    "name": "Togetic",
+    "file": "s176_Togetic.png",
+    "bytes": 796,
+    "format": "png"
+  },
+  {
+    "species_or_form_id": 476,
+    "name": "Probopass",
+    "file": "s476_Probopass.png",
+    "bytes": 1049,
+    "format": "png"
+  },
+  {
+    "species_or_form_id": 479,
+    "name": "Rotom",
+    "file": "s479_Rotom.png",
+    "bytes": 780,
+    "format": "png"
+  },
+  {
+    "species_or_form_id": 591,
+    "name": "Amoonguss",
+    "file": "s591_Amoonguss.png",
+    "bytes": 1040,
+    "format": "png"
+  },
+  {
+    "species_or_form_id": 630,
+    "name": "Mandibuzz",
+    "file": "s630_Mandibuzz.png",
+    "bytes": 1482,
+    "format": "png"
+  },
+  {
+    "species_or_form_id": 640,
+    "name": "Virizion",
+    "file": "s640_Virizion.png",
+    "bytes": 1210,
+    "format": "png"
+  },
+  {
+    "species_or_form_id": 748,
+    "name": "Toxapex",
+    "file": "s748_Toxapex.png",
+    "bytes": 1100,
+    "format": "png"
+  },
+  {
+    "species_or_form_id": 768,
+    "name": "Golisopod",
+    "file": "s768_Golisopod.png",
+    "bytes": 1773,
+    "format": "png"
+  },
+  {
+    "species_or_form_id": 800,
+    "name": "Necrozma",
+    "file": "s800_Necrozma.png",
+    "bytes": 1209,
+    "format": "png"
+  },
+  {
+    "species_or_form_id": 858,
+    "name": "Hatterene",
+    "file": "s858_Hatterene.png",
+    "bytes": 914,
+    "format": "png"
+  },
+  {
+    "species_or_form_id": 893,
+    "name": "Zarude",
+    "file": "s893_Zarude.png",
+    "bytes": 1199,
+    "format": "png"
+  },
+  {
+    "species_or_form_id": 1051,
+    "name": "Castform (Fuego)",
+    "file": "s1051_Castform_Fuego_.png",
+    "bytes": 1068,
+    "format": "png"
+  },
+  {
+    "species_or_form_id": 1052,
+    "name": "Castform (Agua)",
+    "file": "s1052_Castform_Agua_.png",
+    "bytes": 865,
+    "format": "png"
+  },
+  {
+    "species_or_form_id": 1080,
+    "name": "Arceus (Acero)",
+    "file": "s1080_Arceus_Acero_.png",
+    "bytes": 1331,
+    "format": "png"
+  },
+  {
+    "species_or_form_id": 1176,
+    "name": "Silvally (Lucha)",
+    "file": "s1176_Silvally_Lucha_.png",
+    "bytes": 1024,
+    "format": "png"
+  },
+  {
+    "species_or_form_id": 1187,
+    "name": "Silvally (Eléctrico)",
+    "file": "s1187_Silvally_Eléctrico_.png",
+    "bytes": 1024,
+    "format": "png"
+  },
+  {
+    "species_or_form_id": 1188,
+    "name": "Silvally (Psíquico)",
+    "file": "s1188_Silvally_Psíquico_.png",
+    "bytes": 1024,
+    "format": "png"
+  },
+  {
+    "species_or_form_id": 1381,
+    "name": "Pelarena",
+    "file": "s1381_Pelarena.png",
+    "bytes": 1323,
+    "format": "png"
+  }
+]

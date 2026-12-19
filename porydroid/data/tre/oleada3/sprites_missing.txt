@@ -1,0 +1,764 @@
+# Forms likely missing in standard Porydroid packs (762 of 782 huecos)
+# Columns: species_id	form_id	form_key	name	sprite_index
+3	906	mega	Mega Venusaur	905
+3	1489	gmax	Venusaur Gigamax	1406
+6	907	mega	Mega Charizard	906
+6	908	mega	Mega Charizard	907
+6	1491	gmax	Charizard Gigamax	1408
+9	909	mega	Mega Blastoise	908
+9	1490	gmax	Blastoise Gigamax	1407
+12	1492	gmax	Butterfree Gigamax	1409
+12	1577	hack	Butterfree-&	1486
+12	1629	mega	Mega Butterfree	1538
+15	910	mega	Mega Beedrill	909
+18	911	mega	Mega Pidgeot	910
+19	956	alt	Rattata (Siniestro/Normal)	955
+20	957	reg	Raticate de Alola	956
+20	1476	reg	Raticate Dominante	956
+25	1487	alt	Compañero	24
+25	1493	gmax	Pikachu Gigamax	1410
+26	958	reg	Raichu de Alola	957
+26	1676	mega	Mega Raichu X	1577
+26	1677	mega	Mega Raichu Y	1578
+27	959	reg	Sandshrew de Alola	958
+28	960	reg	Sandslash de Alola	959
+36	1524	mega	Mega Clefable	1439
+37	961	reg	Vulpix de Alola	960
+38	962	reg	Ninetales de Alola	961
+38	1643	hack	Ninetales-&	1551
+41	1669	hack	Zubat del inicio	40
+42	1670	hack	Línea del Zubat del inicio	41
+50	963	reg	Diglett de Alola	962
+51	964	reg	Dugtrio de Alola	963
+52	965	reg	Meowth de Alola	964
+52	974	reg	Meowth de Galar	973
+52	1494	gmax	Meowth Gigamax	1411
+53	966	reg	Persian de Alola	965
+58	993	reg	Growlithe de Hisui	992
+59	994	reg	Arcanine de Hisui	993
+62	1576	hack	Poliwrath-&	1485
+65	912	mega	Mega Alakazam	911
+68	1495	gmax	Machamp Gigamax	1412
+71	1525	mega	Mega Victreebel	1440
+74	967	reg	Geodude de Alola	966
+75	968	reg	Graveler de Alola	967
+76	969	reg	Golem de Alola	968
+77	975	reg	Ponyta de Galar	974
+78	976	reg	Rapidash de Galar	975
+78	1579	hack	Rapidash-&	1488
+79	977	reg	Slowpoke de Galar	976
+80	913	mega	Mega Slowbro	912
+80	978	reg	Slowbro de Galar	977
+83	979	reg	Farfetch'd de Galar	978
+88	970	reg	Grimer de Alola	969
+89	971	reg	Muk de Alola	970
+94	914	mega	Mega Gengar	913
+94	1496	gmax	Gengar Gigamax	1413
+97	1583	hack	Hypno-&	1492
+99	1497	gmax	Kingler Gigamax	1414
+100	995	reg	Voltorb de Hisui	994
+101	996	reg	Electrode de Hisui	995
+103	972	reg	Exeggutor de Alola	971
+105	973	reg	Marowak de Alola	972
+105	1483	reg	Marowak Dominante	972
+105	1599	hack	Maroghost	1508
+110	980	reg	Weezing de Galar	979
+115	915	mega	Mega Kangaskhan	914
+121	1526	mega	Mega Starmie	1441
+121	1628	mega	Mega Starmie	1537
+122	981	reg	Mr. Mime de Galar	980
+127	916	mega	Mega Pinsir	915
+128	1402	reg	Tauros de Paldea	1375
+128	1403	reg	Tauros de Paldea	1376
+128	1404	reg	Tauros de Paldea	1377
+130	917	mega	Mega Gyarados	916
+131	1498	gmax	Lapras Gigamax	1415
+131	1587	hack	Lapras-&	1496
+133	1488	alt	Compañero	132
+133	1499	gmax	Eevee Gigamax	1416
+133	1582	hack	Eevee-&	1491
+141	1600	hack	Kabu-Skel	1509
+142	918	mega	Mega Aerodactyl	917
+142	1561	hack	Aero-skel	1476
+143	1500	gmax	Snorlax Gigamax	1417
+144	982	reg	Articuno de Galar	981
+144	1604	hack	Articuno-P	1513
+145	983	reg	Zapdos de Galar	982
+146	984	reg	Moltres de Galar	983
+146	1606	hack	Moltres-P	1515
+149	1527	mega	Mega Dragonite	1442
+149	1598	hack	Dragonite-&	1507
+150	919	mega	Mega Mewtwo	918
+150	920	mega	Mega Mewtwo	919
+150	1572	hack	Mewtwo Arm.	1481
+150	1575	hack	Ult. Project	1484
+154	1528	mega	Mega Meganium	1443
+157	997	reg	Typhlosion de Hisui	996
+160	1529	mega	Mega Feraligatr	1444
+160	1578	hack	Feraligatr-&	1487
+169	1659	hack	Crobat-&	1567
+169	1660	hack	Crobat-&	1568
+169	1671	hack	Línea del Zubat del inicio	168
+172	1023	alt	Pichu (forma alternativa)	1008
+181	921	mega	Mega Ampharos	920
+194	1405	reg	Wooper de Paldea	1378
+199	985	reg	Slowking de Galar	984
+201	1024	alt	Unown (forma alternativa)	1009
+201	1025	alt	Unown (forma alternativa)	1010
+201	1026	alt	Unown (forma alternativa)	1011
+201	1027	alt	Unown (forma alternativa)	1012
+201	1028	alt	Unown (forma alternativa)	1013
+201	1029	alt	Unown (forma alternativa)	1014
+201	1030	alt	Unown (forma alternativa)	1015
+201	1031	alt	Unown (forma alternativa)	1016
+201	1032	alt	Unown (forma alternativa)	1017
+201	1033	alt	Unown (forma alternativa)	1018
+201	1034	alt	Unown (forma alternativa)	1019
+201	1035	alt	Unown (forma alternativa)	1020
+201	1036	alt	Unown (forma alternativa)	1021
+201	1037	alt	Unown (forma alternativa)	1022
+201	1038	alt	Unown (forma alternativa)	1023
+201	1039	alt	Unown (forma alternativa)	1024
+201	1040	alt	Unown (forma alternativa)	1025
+201	1041	alt	Unown (forma alternativa)	1026
+201	1042	alt	Unown (forma alternativa)	1027
+201	1043	alt	Unown (forma alternativa)	1028
+201	1044	alt	Unown (forma alternativa)	1029
+201	1045	alt	Unown (forma alternativa)	1030
+201	1046	alt	Unown (forma alternativa)	1031
+201	1047	alt	Unown (forma alternativa)	1032
+201	1048	alt	Unown (forma alternativa)	1033
+201	1049	alt	Unown (forma alternativa)	1034
+201	1050	alt	Unown (forma alternativa)	1035
+208	922	mega	Mega Steelix	921
+211	998	reg	Qwilfish de Hisui	997
+212	923	mega	Mega Scizor	922
+214	924	mega	Mega Heracross	923
+215	999	reg	Sneasel de Hisui	998
+222	986	reg	Corsola de Galar	985
+227	1530	mega	Mega Skarmory	1445
+227	1581	hack	Skarmory-&	1490
+229	925	mega	Mega Houndoom	924
+230	1580	hack	Kingdra-&	1489
+243	1607	hack	Raikou-&	1516
+243	1620	hack	Rai	1529
+244	1608	hack	Entei-&	1517
+244	1621	hack	En	1530
+245	1609	hack	Suicune-&	1518
+245	1619	hack	Sui	1528
+248	926	mega	Mega Tyranitar	925
+249	1637	hack	Lugia-P	1545
+249	1672	hack	XD-001	1573
+250	1636	hack	Ho-oh-P	1544
+251	1638	hack	Celebi-P	1546
+254	927	mega	Mega Sceptile	926
+257	928	mega	Mega Blaziken	927
+260	929	mega	Mega Swampert	928
+263	987	reg	Zigzagoon de Galar	986
+264	988	reg	Linoone de Galar	987
+282	930	mega	Mega Gardevoir	929
+302	931	mega	Mega Sableye	930
+303	932	mega	Mega Mawile	931
+306	933	mega	Mega Aggron	932
+308	934	mega	Mega Medicham	933
+310	935	mega	Mega Manectric	934
+319	936	mega	Mega Sharpedo	935
+323	937	mega	Mega Camerupt	936
+330	1627	mega	Mega Flygon	1536
+334	938	mega	Mega Altaria	937
+350	1631	mega	Mega Milotic	1540
+350	1654	hack	Milotic-&	1562
+351	1053	alt	Castform (Hielo)	1038
+354	939	mega	Mega Banette	938
+358	1678	mega	Mega Chimecho	1579
+359	940	mega	Mega Absol	939
+359	1679	mega	Mega Absol	1580
+362	941	mega	Mega Glalie	940
+369	1653	hack	Sharkanth	1561
+373	942	mega	Mega Salamence	941
+373	1665	hack	Salamence-&	372
+376	943	mega	Mega Metagross	942
+377	1567	hack	Regirock-Z	376
+378	1568	hack	Regice-Z	377
+379	1569	hack	Registeel-Z	378
+380	944	mega	Mega Latias	943
+381	945	mega	Mega Latios	944
+382	954	mega	Kyogre Primigenio	953
+383	955	mega	Groudon Primigenio	954
+384	953	mega	Mega Rayquaza	952
+385	1639	hack	Jirachi-&	1547
+386	1054	alt	Deoxys (forma alternativa)	1039
+386	1055	alt	Deoxys (forma alternativa)	1040
+386	1056	alt	Deoxys (forma alternativa)	1041
+386	1570	hack	Deoxys (forma alternativa)	1039
+386	1571	hack	Deoxys (forma alternativa)	1041
+392	1589	hack	Infernape-&	1498
+395	1588	hack	Empoleon-&	1497
+398	1680	mega	Mega Staraptor	1581
+409	1563	hack	Rampardos-X	1478
+411	1564	hack	Bastiodon-X	1478
+412	1057	alt	Burmy (forma alternativa)	1042
+412	1058	alt	Burmy (forma alternativa)	1043
+413	1059	alt	Wormadam (Bicho/Tierra)	1044
+413	1060	alt	Wormadam (Bicho/Acero)	1045
+414	1436	alt	Mothim (forma alternativa)	413
+414	1437	alt	Mothim (forma alternativa)	413
+421	1061	alt	Cherrim (forma alternativa)	1046
+422	1062	alt	Shellos (forma alternativa)	1047
+423	1063	alt	Gastrodon (forma alternativa)	1048
+428	946	mega	Mega Lopunny	945
+445	947	mega	Mega Garchomp	946
+445	1681	mega	Mega Garchomp	1582
+448	948	mega	Mega Lucario	947
+448	1682	mega	Mega Lucario	1583
+460	949	mega	Mega Abomasnow	948
+461	1593	hack	Weavile-&	1502
+464	1586	hack	Rhyperior-&	1495
+473	1661	hack	Mamoswine-&	1569
+474	1558	hack	PorygonZ-X	1473
+474	1559	hack	PorygonZ-Y	1474
+474	1632	mega	Mega Porygon-Z	1541
+475	950	mega	Mega Gallade	949
+477	1626	mega	Mega Dusknoir	1535
+478	1531	mega	Mega Froslass	1446
+481	1590	hack	Mesprit-&	1499
+483	1069	alt	Dialga (forma alternativa)	1054
+484	1070	alt	Palkia (forma alternativa)	1055
+485	1673	mega	Mega Heatran	1574
+486	1641	hack	Regigigas-P	1549
+487	1071	alt	Giratina (forma alternativa)	1056
+491	1635	hack	Darkrai (forma alternativa)	1543
+491	1674	mega	Mega Darkrai	1575
+492	1072	alt	Shaymin (Planta/Volador)	1057
+493	1073	alt	Arceus (Lucha)	1058
+493	1074	alt	Arceus (Volador)	1059
+493	1075	alt	Arceus (Veneno)	1060
+493	1076	alt	Arceus (Tierra)	1061
+493	1077	alt	Arceus (Roca)	1062
+493	1078	alt	Arceus (Bicho)	1063
+493	1079	alt	Arceus (Fantasma)	1064
+493	1081	alt	Arceus (Fuego)	1066
+493	1082	alt	Arceus (Agua)	1067
+493	1083	alt	Arceus (Planta)	1068
+493	1084	alt	Arceus (Eléctrico)	1069
+493	1085	alt	Arceus (Psíquico)	1070
+493	1086	alt	Arceus (Hielo)	1071
+493	1087	alt	Arceus (Dragón)	1072
+493	1088	alt	Arceus (Siniestro)	1073
+493	1089	alt	Arceus (Hada)	1074
+493	1624	hack	Arceus-P	1533
+494	1640	hack	Victini-P	1548
+497	1591	hack	Serperior-&	1500
+500	1532	mega	Mega Emboar	1447
+503	1000	reg	Samurott de Hisui	999
+530	1533	mega	Mega Excadrill	1448
+531	951	mega	Mega Audino	950
+545	1534	mega	Mega Scolipede	1449
+549	1001	reg	Lilligant de Hisui	1000
+550	1090	alt	Basculin (forma alternativa)	1075
+550	1091	alt	Basculin (forma alternativa)	1076
+554	989	reg	Darumaka de Galar	988
+555	990	reg	Darmanitan de Galar	989
+555	1092	alt	Darmanitan (Fuego/Psíquico)	1077
+555	1093	reg	Darmanitan de Galar	1078
+555	1666	hack	Darmanitan (Fuego/Psíquico)	1077
+555	1697	hack	Darmanitan (Hielo/Fuego)	1078
+560	1535	mega	Mega Scrafty	1450
+562	991	reg	Yamask de Galar	990
+563	1633	mega	Mega Cofagrigus	1542
+569	1501	gmax	Garbodor Gigamax	1418
+570	1002	reg	Zorua de Hisui	1001
+571	1003	reg	Zoroark de Hisui	1002
+585	1094	alt	Deerling (forma alternativa)	1079
+585	1095	alt	Deerling (forma alternativa)	1080
+585	1096	alt	Deerling (forma alternativa)	1081
+586	1097	alt	Sawsbuck (forma alternativa)	1082
+586	1098	alt	Sawsbuck (forma alternativa)	1083
+586	1099	alt	Sawsbuck (forma alternativa)	1084
+604	1536	mega	Mega Eelektross	1451
+609	1537	mega	Mega Chandelure	1452
+612	1592	hack	Haxorus-&	1501
+618	992	reg	Stunfisk de Galar	991
+623	1683	mega	Mega Golurk	1584
+628	1004	reg	Braviary de Hisui	1003
+635	1597	hack	Hydreigon-&	1506
+637	1595	hack	Volcarona-&	1504
+641	1100	alt	Tornadus (forma alternativa)	1085
+642	1101	alt	Thundurus (forma alternativa)	1086
+645	1102	alt	Landorus (forma alternativa)	1087
+646	1104	alt	Kyurem (forma alternativa)	1089
+646	1105	alt	Kyurem (forma alternativa)	1090
+646	1642	hack	Kyurem-P	1550
+647	1106	alt	Keldeo (forma alternativa)	1091
+648	1107	alt	Meloetta (Normal/Lucha)	1092
+649	1108	alt	Genesect (forma alternativa)	1093
+649	1109	alt	Genesect (forma alternativa)	1094
+649	1110	alt	Genesect (forma alternativa)	1095
+649	1111	alt	Genesect (forma alternativa)	1096
+649	1573	hack	Genesect (forma alternativa)	1482
+649	1574	hack	Genesect (forma alternativa)	1483
+652	1538	mega	Mega Chesnaught	1453
+655	1539	mega	Mega Delphox	1454
+655	1585	hack	Delphox-&	1494
+658	1112	alt	Greninja (forma alternativa)	657
+658	1113	alt	Greninja (forma alternativa)	1097
+658	1540	mega	Mega Greninja	1455
+664	1438	alt	Scatterbug (forma alternativa)	663
+664	1439	alt	Scatterbug (forma alternativa)	663
+664	1440	alt	Scatterbug (forma alternativa)	663
+664	1441	alt	Scatterbug (forma alternativa)	663
+664	1442	alt	Scatterbug (forma alternativa)	663
+664	1443	alt	Scatterbug (forma alternativa)	663
+664	1444	alt	Scatterbug (forma alternativa)	663
+664	1445	alt	Scatterbug (forma alternativa)	663
+664	1446	alt	Scatterbug (forma alternativa)	663
+664	1447	alt	Scatterbug (forma alternativa)	663
+664	1448	alt	Scatterbug (forma alternativa)	663
+664	1449	alt	Scatterbug (forma alternativa)	663
+664	1450	alt	Scatterbug (forma alternativa)	663
+664	1451	alt	Scatterbug (forma alternativa)	663
+664	1452	alt	Scatterbug (forma alternativa)	663
+664	1453	alt	Scatterbug (forma alternativa)	663
+664	1454	alt	Scatterbug (forma alternativa)	663
+664	1455	alt	Scatterbug (forma alternativa)	663
+664	1456	alt	Scatterbug (forma alternativa)	663
+665	1457	alt	Spewpa (forma alternativa)	664
+665	1458	alt	Spewpa (forma alternativa)	664
+665	1459	alt	Spewpa (forma alternativa)	664
+665	1460	alt	Spewpa (forma alternativa)	664
+665	1461	alt	Spewpa (forma alternativa)	664
+665	1462	alt	Spewpa (forma alternativa)	664
+665	1463	alt	Spewpa (forma alternativa)	664
+665	1464	alt	Spewpa (forma alternativa)	664
+665	1465	alt	Spewpa (forma alternativa)	664
+665	1466	alt	Spewpa (forma alternativa)	664
+665	1467	alt	Spewpa (forma alternativa)	664
+665	1468	alt	Spewpa (forma alternativa)	664
+665	1469	alt	Spewpa (forma alternativa)	664
+665	1470	alt	Spewpa (forma alternativa)	664
+665	1471	alt	Spewpa (forma alternativa)	664
+665	1472	alt	Spewpa (forma alternativa)	664
+665	1473	alt	Spewpa (forma alternativa)	664
+665	1474	alt	Spewpa (forma alternativa)	664
+665	1475	alt	Spewpa (forma alternativa)	664
+666	1114	alt	Vivillon (forma alternativa)	1098
+666	1115	alt	Vivillon (forma alternativa)	1099
+666	1116	alt	Vivillon (forma alternativa)	1100
+666	1117	alt	Vivillon (forma alternativa)	1101
+666	1118	alt	Vivillon (forma alternativa)	1102
+666	1119	alt	Vivillon (forma alternativa)	1103
+666	1120	alt	Vivillon (forma alternativa)	1104
+666	1121	alt	Vivillon (forma alternativa)	1105
+666	1122	alt	Vivillon (forma alternativa)	1106
+666	1123	alt	Vivillon (forma alternativa)	1107
+666	1124	alt	Vivillon (forma alternativa)	1108
+666	1125	alt	Vivillon (forma alternativa)	1109
+666	1126	alt	Vivillon (forma alternativa)	1110
+666	1127	alt	Vivillon (forma alternativa)	1111
+666	1128	alt	Vivillon (forma alternativa)	1112
+666	1129	alt	Vivillon (forma alternativa)	1113
+666	1130	alt	Vivillon (forma alternativa)	1114
+666	1131	alt	Vivillon (forma alternativa)	1115
+666	1132	alt	Vivillon (forma alternativa)	1116
+668	1541	mega	Mega Pyroar	1456
+669	1133	alt	Flabébé (forma alternativa)	1117
+669	1134	alt	Flabébé (forma alternativa)	1118
+669	1135	alt	Flabébé (forma alternativa)	1119
+669	1136	alt	Flabébé (forma alternativa)	1120
+670	1137	alt	Floette (forma alternativa)	1121
+670	1138	alt	Floette (forma alternativa)	1122
+670	1139	alt	Floette (forma alternativa)	1123
+670	1140	alt	Floette (forma alternativa)	1124
+670	1141	alt	Floette (forma alternativa)	1125
+670	1545	mega	Mega Floette	1460
+671	1142	alt	Florges (forma alternativa)	1126
+671	1143	alt	Florges (forma alternativa)	1127
+671	1144	alt	Florges (forma alternativa)	1128
+671	1145	alt	Florges (forma alternativa)	1129
+676	1146	alt	Furfrou (forma alternativa)	1130
+676	1147	alt	Furfrou (forma alternativa)	1131
+676	1148	alt	Furfrou (forma alternativa)	1132
+676	1149	alt	Furfrou (forma alternativa)	1133
+676	1150	alt	Furfrou (forma alternativa)	1134
+676	1151	alt	Furfrou (forma alternativa)	1135
+676	1152	alt	Furfrou (forma alternativa)	1136
+676	1153	alt	Furfrou (forma alternativa)	1137
+676	1154	alt	Furfrou (forma alternativa)	1138
+678	1155	alt	Meowstic (forma alternativa)	1139
+678	1684	mega	Mega Meowstic (macho)	1585
+678	1685	mega	Mega Meowstic (hembra)	1585
+681	1156	alt	Aegislash (forma alternativa)	1140
+681	1594	hack	Aegislash-&	1503
+687	1542	mega	Mega Malamar	1457
+689	1546	mega	Mega Barbaracle	1461
+691	1543	mega	Mega Dragalge	1458
+697	1565	hack	Tyrantrum-X	1479
+701	1544	mega	Mega Hawlucha	1459
+705	1005	reg	Sliggoo de Hisui	1004
+706	1006	reg	Goodra de Hisui	1005
+706	1596	hack	Goodra-&	1505
+710	1157	alt	Pumpkaboo (forma alternativa)	1141
+710	1158	alt	Pumpkaboo (forma alternativa)	1142
+710	1159	alt	Pumpkaboo (forma alternativa)	1143
+711	1160	alt	Gourgeist (forma alternativa)	1144
+711	1161	alt	Gourgeist (forma alternativa)	1145
+711	1162	alt	Gourgeist (forma alternativa)	1146
+713	1007	reg	Avalugg de Hisui	1006
+715	1630	mega	Mega Noivern	1539
+716	1163	alt	Xerneas (forma alternativa)	1147
+718	1164	alt	Zygarde (forma alternativa)	1148
+718	1165	alt	Zygarde (forma alternativa)	1148
+718	1166	alt	Zygarde (forma alternativa)	717
+718	1167	alt	Zygarde (forma alternativa)	1149
+718	1547	mega	Mega Zygarde	1462
+719	952	mega	Mega Diancie	951
+720	1168	alt	Hoopa (Psíquico/Siniestro)	1150
+724	1008	reg	Decidueye de Hisui	1007
+735	1477	totem	Gumshoos Dominante	734
+738	1478	totem	Vikavolt Dominante	737
+740	1686	mega	Mega Crabominable	1586
+741	1169	alt	Oricorio (Eléctrico/Volador)	1151
+741	1170	alt	Oricorio (Psíquico/Volador)	1152
+741	1171	alt	Oricorio (Fantasma/Volador)	1153
+743	1484	totem	Ribombee Dominante	742
+744	1172	alt	Rockruff (forma alternativa)	743
+745	1173	alt	Lycanroc (forma alternativa)	1154
+745	1174	alt	Lycanroc (forma alternativa)	1155
+746	1175	alt	Wishiwashi (forma alternativa)	1156
+746	1667	hack	Wishiwashi (forma alternativa)	1156
+752	1485	totem	Araquanid Dominante	751
+754	1479	totem	Lurantis Dominante	753
+758	1480	totem	Salazzle Dominante	757
+773	1177	alt	Silvally (Volador)	1158
+773	1178	alt	Silvally (Veneno)	1159
+773	1179	alt	Silvally (Tierra)	1160
+773	1180	alt	Silvally (Roca)	1161
+773	1181	alt	Silvally (Bicho)	1162
+773	1182	alt	Silvally (Fantasma)	1163
+773	1183	alt	Silvally (Acero)	1164
+773	1184	alt	Silvally (Fuego)	1165
+773	1185	alt	Silvally (Agua)	1166
+773	1186	alt	Silvally (Planta)	1167
+773	1189	alt	Silvally (Hielo)	1170
+773	1190	alt	Silvally (Dragón)	1171
+773	1191	alt	Silvally (Siniestro)	1172
+773	1192	alt	Silvally (Hada)	1173
+774	1193	alt	Minior (forma alternativa)	773
+774	1194	alt	Minior (forma alternativa)	773
+774	1195	alt	Minior (forma alternativa)	773
+774	1196	alt	Minior (forma alternativa)	773
+774	1197	alt	Minior (forma alternativa)	773
+774	1198	alt	Minior (forma alternativa)	773
+774	1199	alt	Minior (forma alternativa)	1174
+774	1200	alt	Minior (forma alternativa)	1175
+774	1201	alt	Minior (forma alternativa)	1176
+774	1202	alt	Minior (forma alternativa)	1177
+774	1203	alt	Minior (forma alternativa)	1178
+774	1204	alt	Minior (forma alternativa)	1179
+774	1205	alt	Minior (forma alternativa)	1180
+777	1486	totem	Togedemaru Dominante	776
+778	1206	alt	Mimikyu (forma alternativa)	1181
+778	1481	totem	Mimikyu Dominante	777
+778	1523	totem	Mimikyu Dominante	1181
+780	1548	mega	Mega Drampa	1463
+784	1482	totem	Kommo-o Dominante	783
+801	1210	alt	Magearna (forma alternativa)	1185
+801	1688	mega	Mega Magearna	1588
+801	1689	mega	Mega Magearna (forma original)	1589
+807	1675	mega	Mega Zeraora	1576
+809	1502	gmax	Melmetal Gigamax	1419
+812	1503	gmax	Rillaboom Gigamax	1420
+815	1504	gmax	Cinderace Gigamax	1421
+818	1505	gmax	Inteleon Gigamax	1422
+823	1506	gmax	Corviknight Gigamax	1423
+826	1507	gmax	Orbeetle Gigamax	1424
+834	1508	gmax	Drednaw Gigamax	1425
+839	1509	gmax	Coalossal Gigamax	1426
+841	1510	gmax	Flapple Gigamax	1427
+842	1511	gmax	Appletun Gigamax	1428
+844	1512	gmax	Sandaconda Gigamax	1429
+845	1211	alt	Cramorant (forma alternativa)	1186
+845	1212	alt	Cramorant (forma alternativa)	1187
+849	1213	alt	Toxtricity (forma alternativa)	1188
+849	1513	gmax	Toxtricity Gigamax	1430
+849	1514	gmax	Toxtricity Gigamax	1430
+849	1644	mega	Mega Toxtricity	1552
+851	1515	gmax	Centiskorch Gigamax	1431
+854	1214	alt	Sinistea (forma alternativa)	853
+855	1215	alt	Polteageist (forma alternativa)	854
+861	1517	gmax	Grimmsnarl Gigamax	1433
+869	1216	alt	Alcremie (forma alternativa)	1189
+869	1217	alt	Alcremie (forma alternativa)	1190
+869	1218	alt	Alcremie (forma alternativa)	1191
+869	1219	alt	Alcremie (forma alternativa)	1192
+869	1220	alt	Alcremie (forma alternativa)	1193
+869	1221	alt	Alcremie (forma alternativa)	1194
+869	1222	alt	Alcremie (forma alternativa)	1195
+869	1223	alt	Alcremie (forma alternativa)	1196
+869	1235	alt	Alcremie (forma alternativa)	1208
+869	1236	alt	Alcremie (forma alternativa)	1209
+869	1237	alt	Alcremie (forma alternativa)	1210
+869	1238	alt	Alcremie (forma alternativa)	1211
+869	1239	alt	Alcremie (forma alternativa)	1212
+869	1240	alt	Alcremie (forma alternativa)	1213
+869	1241	alt	Alcremie (forma alternativa)	1214
+869	1242	alt	Alcremie (forma alternativa)	1215
+869	1243	alt	Alcremie (forma alternativa)	1216
+869	1244	alt	Alcremie (forma alternativa)	1217
+869	1245	alt	Alcremie (forma alternativa)	1218
+869	1246	alt	Alcremie (forma alternativa)	1219
+869	1247	alt	Alcremie (forma alternativa)	1220
+869	1248	alt	Alcremie (forma alternativa)	1221
+869	1249	alt	Alcremie (forma alternativa)	1222
+869	1250	alt	Alcremie (forma alternativa)	1223
+869	1251	alt	Alcremie (forma alternativa)	1224
+869	1252	alt	Alcremie (forma alternativa)	1225
+869	1253	alt	Alcremie (forma alternativa)	1226
+869	1254	alt	Alcremie (forma alternativa)	1227
+869	1255	alt	Alcremie (forma alternativa)	1228
+869	1256	alt	Alcremie (forma alternativa)	1229
+869	1257	alt	Alcremie (forma alternativa)	1230
+869	1258	alt	Alcremie (forma alternativa)	1231
+869	1259	alt	Alcremie (forma alternativa)	1232
+869	1260	alt	Alcremie (forma alternativa)	1233
+869	1261	alt	Alcremie (forma alternativa)	1234
+869	1262	alt	Alcremie (forma alternativa)	1235
+869	1263	alt	Alcremie (forma alternativa)	1236
+869	1264	alt	Alcremie (forma alternativa)	1237
+869	1265	alt	Alcremie (forma alternativa)	1238
+869	1266	alt	Alcremie (forma alternativa)	1239
+869	1267	alt	Alcremie (forma alternativa)	1240
+869	1268	alt	Alcremie (forma alternativa)	1241
+869	1269	alt	Alcremie (forma alternativa)	1242
+869	1270	alt	Alcremie (forma alternativa)	1243
+869	1271	alt	Alcremie (forma alternativa)	1244
+869	1272	alt	Alcremie (forma alternativa)	1245
+869	1273	alt	Alcremie (forma alternativa)	1246
+869	1274	alt	Alcremie (forma alternativa)	1247
+869	1275	alt	Alcremie (forma alternativa)	1248
+869	1276	alt	Alcremie (forma alternativa)	1249
+869	1277	alt	Alcremie (forma alternativa)	1250
+869	1278	alt	Alcremie (forma alternativa)	1251
+869	1279	alt	Alcremie (forma alternativa)	1252
+869	1280	alt	Alcremie (forma alternativa)	1253
+869	1281	alt	Alcremie (forma alternativa)	1254
+869	1282	alt	Alcremie (forma alternativa)	1255
+869	1283	alt	Alcremie (forma alternativa)	1256
+869	1284	alt	Alcremie (forma alternativa)	1257
+869	1285	alt	Alcremie (forma alternativa)	1258
+869	1286	alt	Alcremie (forma alternativa)	1259
+869	1287	alt	Alcremie (forma alternativa)	1260
+869	1288	alt	Alcremie (forma alternativa)	1261
+869	1518	gmax	Alcremie Gigamax	1434
+870	1549	mega	Mega Falinks	1464
+875	1224	alt	Eiscue (forma alternativa)	1197
+876	1225	alt	Indeedee (forma alternativa)	1198
+877	1226	alt	Morpeko (forma alternativa)	1199
+879	1519	gmax	Copperajah Gigamax	1435
+884	1520	gmax	Duraludon Gigamax	1436
+888	1227	alt	Zacian (Hada/Acero)	1200
+889	1228	alt	Zamazenta (Lucha/Acero)	1201
+890	1229	alt	Eternatus (forma alternativa)	1202
+892	1230	alt	Urshifu (Lucha/Agua)	1203
+892	1521	gmax	Urshifu Gigamax	1437
+892	1522	gmax	Urshifu Gigamax	1438
+898	1232	alt	Calyrex (Psíquico/Hielo)	1205
+898	1233	alt	Calyrex (Psíquico/Fantasma)	1206
+900	900	base	Kleavor	899
+901	901	base	Ursaluna	900
+901	1424	alt	Ursaluna (forma alternativa)	1395
+902	902	base	Basculegion	901
+902	1234	alt	Basculegion (forma alternativa)	1207
+903	903	base	Sneasler	902
+904	904	base	Overqwil	903
+905	905	base	Enamorus	904
+905	1103	alt	Enamorus (forma alternativa)	1088
+906	1289	base	Sprigatito	1262
+907	1290	base	Floragato	1263
+908	1291	base	Meowscarada	1264
+909	1292	base	Fuecoco	1265
+910	1293	base	Crocalor	1266
+911	1294	base	Skeledirge	1267
+912	1295	base	Quaxly	1268
+913	1296	base	Quaxwell	1269
+914	1297	base	Quaquaval	1270
+915	1298	base	Lechonk	1271
+916	1299	base	Oinkologne	1272
+916	1300	alt	Oinkologne (forma alternativa)	1273
+917	1301	base	Tarountula	1274
+918	1302	base	Spidops	1275
+919	1303	base	Nymble	1276
+920	1304	base	Lokix	1277
+921	1305	base	Pawmi	1278
+922	1306	base	Pawmo	1279
+923	1307	base	Pawmot	1280
+924	1308	base	Tandemaus	1281
+925	1309	base	Maushold	1282
+925	1310	alt	Maushold (forma alternativa)	1283
+926	1311	base	Fidough	1284
+927	1312	base	Dachsbun	1285
+928	1313	base	Smoliv	1286
+929	1314	base	Dolliv	1287
+930	1315	base	Arboliva	1288
+931	1316	base	Squawkabilly	1289
+931	1317	alt	Squawkabilly (forma alternativa)	1290
+931	1318	alt	Squawkabilly (forma alternativa)	1291
+931	1319	alt	Squawkabilly (forma alternativa)	1292
+932	1320	base	Nacli	1293
+933	1321	base	Naclstack	1294
+934	1322	base	Garganacl	1295
+935	1323	base	Charcadet	1296
+936	1324	base	Armarouge	1297
+937	1325	base	Ceruledge	1298
+938	1326	base	Tadbulb	1299
+939	1327	base	Bellibolt	1300
+940	1328	base	Wattrel	1301
+941	1329	base	Kilowattrel	1302
+942	1330	base	Maschiff	1303
+943	1331	base	Mabosstiff	1304
+944	1332	base	Shroodle	1305
+945	1333	base	Grafaiai	1306
+946	1334	base	Bramblin	1307
+947	1335	base	Brambleghast	1308
+948	1336	base	Toedscool	1309
+949	1337	base	Toedscruel	1310
+950	1338	base	Klawf	1311
+951	1339	base	Capsakid	1312
+952	1340	base	Scovillain	1313
+952	1690	mega	Mega Scovillain	1590
+953	1341	base	Rellor	1314
+954	1342	base	Rabsca	1315
+955	1343	base	Flittle	1316
+956	1344	base	Espathra	1317
+957	1345	base	Tinkatink	1318
+958	1346	base	Tinkatuff	1319
+959	1347	base	Tinkaton	1320
+960	1348	base	Wiglett	1321
+961	1349	base	Wugtrio	1322
+962	1350	base	Bombirdier	1323
+963	1351	base	Finizen	1324
+964	1352	base	Palafin	1325
+964	1353	alt	Palafin (forma alternativa)	1326
+965	1354	base	Varoom	1327
+966	1355	base	Revavroom	1328
+967	1356	base	Cyclizar	1329
+968	1357	base	Orthworm	1330
+969	1358	base	Glimmet	1331
+970	1359	base	Glimmora	1332
+970	1695	mega	Mega Glimmora	1595
+971	1360	base	Greavard	1333
+972	1361	base	Houndstone	1334
+973	1362	base	Flamigo	1335
+974	1363	base	Cetoddle	1336
+975	1364	base	Cetitan	1337
+976	1365	base	Veluza	1338
+977	1366	base	Dondozo	1339
+978	1367	base	Tatsugiri	1340
+978	1368	alt	Tatsugiri (forma alternativa)	1341
+978	1369	alt	Tatsugiri (forma alternativa)	1342
+978	1692	mega	Mega Tatsugiri	1592
+978	1693	mega	Mega Tatsugiri	1593
+978	1694	mega	Mega Tatsugiri	1594
+979	1370	base	Annihilape	1343
+980	1371	base	Clodsire	1344
+981	1372	base	Farigiraf	1345
+982	1373	base	Dudunsparce	1346
+982	1374	alt	Dudunsparce (forma alternativa)	1347
+983	1375	base	Kingambit	1348
+984	1376	base	Colmilargo	1349
+985	1377	base	Colagrito	1350
+986	1378	base	Furioseta	1351
+987	1379	base	Melenaleteo	1352
+988	1380	base	Reptalada	1353
+990	1382	base	Ferrodada	1355
+991	1383	base	Ferrosaco	1356
+992	1384	base	Ferropalmas	1357
+993	1385	base	Ferrocuello	1358
+994	1386	base	Ferropolilla	1359
+995	1387	base	Ferropúas	1360
+996	1388	base	Frigibax	1361
+997	1389	base	Arctibax	1362
+998	1390	base	Baxcalibur	1363
+998	1691	mega	Mega Baxcalibur	1591
+999	1391	base	Gimmighoul	1364
+999	1392	alt	Gimmighoul (forma alternativa)	1365
+1000	1393	base	Gholdengo	1366
+1001	1394	base	Wo-Chien	1367
+1002	1395	base	Chien-Pao	1368
+1003	1396	base	Ting-Lu	1369
+1004	1397	base	Chi-Yu	1370
+1005	1398	base	Bramaluna	1371
+1006	1399	base	Ferropaladín	1372
+1007	1400	base	Koraidon	1373
+1008	1401	base	Miraidon	1374
+1009	1406	base	Ondulagua	1379
+1010	1407	base	Ferroverdor	1380
+1011	1408	base	Dipplin	1381
+1012	1409	base	Poltchageist	1382
+1012	1410	alt	Poltchageist (forma alternativa)	1382
+1013	1411	base	Sinistcha	1383
+1013	1412	alt	Sinistcha (forma alternativa)	1383
+1014	1413	base	Okidogi	1384
+1015	1414	base	Munkidori	1385
+1016	1415	base	Fezandipiti	1386
+1017	1416	base	Ogerpon	1387
+1017	1417	alt	Ogerpon (Planta/Agua)	1388
+1017	1418	alt	Ogerpon (Planta/Fuego)	1389
+1017	1419	alt	Ogerpon (Planta/Roca)	1390
+1017	1420	alt	Ogerpon (forma alternativa)	1391
+1017	1421	alt	Ogerpon (Planta/Agua)	1392
+1017	1422	alt	Ogerpon (Planta/Fuego)	1393
+1017	1423	alt	Ogerpon (Planta/Roca)	1394
+1018	1425	base	Archaludon	1396
+1019	1426	base	Hydrapple	1397
+1020	1427	base	Flamariete	1398
+1021	1428	base	Electrofuria	1399
+1022	1429	base	Ferromole	1400
+1023	1430	base	Ferrotesta	1401
+1024	1431	base	Terapagos	1402
+1024	1432	alt	Terapagos (forma alternativa)	1403
+1024	1433	alt	Terapagos (forma alternativa)	1404
+1025	1434	base	Pecharunt	1405
+1026	1550	base	Trxatu	1465
+1027	1601	base	Ghost	1510
+1028	1551	base	Electrode-Y	1466
+1029	1552	base	Tauros-X	1467
+1030	1553	base	Porygon 3	1468
+1031	1554	base	Electivire-X	1469
+1032	1555	base	Magmortar-Y	1470
+1033	1657	base	Aerodactyl-P	1565
+1034	1556	base	Nidoqueen-Y	1471
+1035	1557	base	Nidoking-X	1472
+1036	1560	base	Nidogod	1475
+1037	1610	base	Kurusu	1519
+1038	1611	base	Akua	1520
+1039	1612	base	Akueria	1521
+1040	1613	base	Boohoo	1522
+1041	1614	base	Ikary	1523
+1042	1615	base	Purakkusu	1524
+1043	1616	base	Taaban	1525
+1044	1648	base	Wartillery	1556
+1045	1617	base	Bomushikaa	1526
+1046	1618	base	Madaamu	1527
+1047	1649	base	Qwoltfish	1557
+1048	1647	base	Gorochu	1555
+1049	1668	base	Yanmteura	1572
+1050	1696	base	Auredian	1596
+1053	1584	base	Dun	1493
+1053	1622	hack	Dun-&	1531
+1054	1646	base	Wrongsparce	1554
+1054	1663	hack	Wrongsparce (forma alternativa)	1554
+1055	1605	base	Zapdos-P	1514
+1056	1651	base	Armaldo-P	1559
+1057	1562	base	Cradily-P	1477
+1058	1652	base	Relicanth-P	1560
+1059	1655	base	Gyarados-Z	1563
+1060	1662	base	Blastoise-Z	1570
+1061	1656	base	Porygon 3.1	1564
+1062	1566	base	Zapdos-Z	1480
+0	1602	base	Unown Áureo	1511
+0	1603	base	Rey Unown	1512
+0	1623	base	O-Dragon	1532
+0	1625	base	???	1534
+0	1658	base	Ghost-P	1566
+0	1664	base	???	1571

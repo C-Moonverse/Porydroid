@@ -1,0 +1,2300 @@
+{
+  "schema_version": "1.0",
+  "game": "Pokémon TRE",
+  "season": 2,
+  "region": "Arch7 (Sevii)",
+  "difficulty_filter": "hard",
+  "notes": [
+    "Incluye exclusivamente los equipos de los bloques DIFÍCIL; se omitieron los bloques FÁCIL.",
+    "Los nombres, abreviaturas y valores se conservaron según los archivos fuente.",
+    "item: null representa explícitamente 'No item'.",
+    "IVs y EVs se conservaron como texto para evitar reinterpretar distribuciones o abreviaturas."
+  ],
+  "battles": [
+    {
+      "id": "arch7-s2-main-001",
+      "season": 2,
+      "region": "Arch7",
+      "category": "historia_principal",
+      "location": "REGRESO ISLA INTA",
+      "trainer": "AZUL",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Tyranitar",
+          "level": 66,
+          "item": "Banda Focus",
+          "nature": "Firme",
+          "ability": "Chorro Arena",
+          "moves": [
+            "Triturar",
+            "golpe aéreo",
+            "roca afilada",
+            "trampa rocas"
+          ],
+          "ivs": "26/31",
+          "evs": "252 At, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Pidgeot",
+          "level": 65,
+          "item": "Pluma Bella",
+          "nature": "Alegre",
+          "ability": "Garra Dura",
+          "moves": [
+            "Pájaro osado",
+            "a bocajarro",
+            "retroceso",
+            "ataque rápido"
+          ],
+          "ivs": "26/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Heracross",
+          "level": 65,
+          "item": "Pañuelo Elegido",
+          "nature": "Firme",
+          "ability": "Agallas",
+          "moves": [
+            "A bocajarro",
+            "megacuerno",
+            "roca afilada",
+            "terremoto"
+          ],
+          "ivs": "26/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Arcanine",
+          "level": 65,
+          "item": "Piedra Pómez",
+          "nature": "Alegre",
+          "ability": "Intimidación",
+          "moves": [
+            "Envite ígneo",
+            "vel.extrema",
+            "voltio cruel",
+            "a bocajarro"
+          ],
+          "ivs": "26/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Jolteon",
+          "level": 67,
+          "item": "Globo Helio",
+          "nature": "Modesta",
+          "ability": "Abs.Eléc",
+          "moves": [
+            "Relámpago súbito",
+            "vapodrenaje",
+            "umbreozona",
+            "joltioparálisis"
+          ],
+          "ivs": "26/31",
+          "evs": "252 Ps, 252 At.Esp, 252 Vel, 128 Def, 128 Def.Esp"
+        },
+        {
+          "name": "Blastoise",
+          "level": 67,
+          "item": "Cinta Xperto",
+          "nature": "Modesta",
+          "ability": "Megadisparador",
+          "moves": [
+            "Hidropulso",
+            "esfera aural",
+            "pulso umbrío",
+            "rompecoraza"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "arch7-s2-main-002",
+      "season": 2,
+      "region": "Arch7",
+      "category": "historia_principal",
+      "location": "EXPLORACIÓN ISLA SÉTIMA",
+      "trainer": "RIVAL ANDRA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Weavile",
+          "level": 67,
+          "item": "Banda focus",
+          "nature": "Firme",
+          "ability": "Foco Interno",
+          "moves": [
+            "Sorpresa",
+            "desarme",
+            "triple axel",
+            "patada baja"
+          ],
+          "ivs": "26/31",
+          "evs": "252 At, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Heracross",
+          "level": 66,
+          "item": "Heracronita",
+          "nature": "Firme",
+          "ability": "Encadenado",
+          "moves": [
+            "Pin misil",
+            "pedrada",
+            "empujón",
+            "recurrente"
+          ],
+          "ivs": "26/31",
+          "evs": "252 At, 252 Ps, 6 Vel"
+        },
+        {
+          "name": "Tentacruel",
+          "level": 66,
+          "item": "Lodo negro",
+          "nature": "Osada",
+          "ability": "Lodo Líquido",
+          "moves": [
+            "Púas tóxicas",
+            "viraje",
+            "bomba lodo",
+            "hidrobomba"
+          ],
+          "ivs": "26/31",
+          "evs": "252 Ps, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Electivire",
+          "level": 67,
+          "item": "Electrizador",
+          "nature": "Alegre",
+          "ability": "Puño Férreo",
+          "moves": [
+            "Puños plasma",
+            "puño fuego",
+            "puño hielo",
+            "puño drenaje"
+          ],
+          "ivs": "26/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Ursaring",
+          "level": 65,
+          "item": "Mineral Evolutivo",
+          "nature": "Cauta",
+          "ability": "Agallas",
+          "moves": [
+            "Corpulencia",
+            "descanso",
+            "sonámbulo",
+            "triturar"
+          ],
+          "ivs": "26/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        },
+        {
+          "name": "Crobat",
+          "level": 68,
+          "item": "Chal.Asalto",
+          "nature": "Firme",
+          "ability": "Allanamiento",
+          "moves": [
+            "Vuelo",
+            "chupavidas",
+            "veneno x",
+            "espadasanta"
+          ],
+          "ivs": "31/31",
+          "evs": "6 Ps, 252 At, 252 Vel"
+        }
+      ]
+    },
+    {
+      "id": "arch7-s2-main-003",
+      "season": 2,
+      "region": "Arch7",
+      "category": "historia_principal",
+      "location": "CUEVA CAMBIANTE ISLA EXTA",
+      "trainer": "VIAJERO ZEUS",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Código 0",
+          "level": 70,
+          "item": "Mineral Evolutivo",
+          "nature": "Plácida",
+          "ability": "Arm.Batalla",
+          "moves": [
+            "Golpe cuerpo",
+            "surf",
+            "lanzallamas",
+            "ida y vuelta"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 128 Def, 128 Def.Esp"
+        },
+        {
+          "name": "Aegislash",
+          "level": 71,
+          "item": "Bola Férrea",
+          "nature": "Plácida",
+          "ability": "Cambio Táctico",
+          "moves": [
+            "Escudo real",
+            "bola sombra",
+            "tóxico",
+            "giro bola"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 At.Esp"
+        },
+        {
+          "name": "Floette-E",
+          "level": 71,
+          "item": "Floetita",
+          "nature": "Miedosa",
+          "ability": "Muro Mágico",
+          "moves": [
+            "Fuerza lunar",
+            "psicocarga",
+            "gigadrenado",
+            "síntesis"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Shaymin Cielo",
+          "level": 71,
+          "item": "Piedra Pómez",
+          "nature": "Modesta",
+          "ability": "Dicha",
+          "moves": [
+            "Tajo aéreo",
+            "fogonazo",
+            "tierra viva",
+            "síntesis"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Rayquaza",
+          "level": 72,
+          "item": "Hierb.Blanca",
+          "nature": "Alegre",
+          "ability": "Bucle Aire",
+          "moves": [
+            "Ascenso draco",
+            "vel.extrema",
+            "cometa draco",
+            "v de fuego"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "arch7-s2-main-004",
+      "season": 2,
+      "region": "Arch7",
+      "category": "historia_principal",
+      "location": "MT.ASCUAS - EVENTO EQUIPO MAGMA",
+      "trainer": "ADMINISTRADOR MAGMA TATIANO",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Torkoal",
+          "level": 68,
+          "item": "Roca Calor",
+          "nature": "Osada",
+          "ability": "Sequía",
+          "moves": [
+            "Humareda",
+            "giro rápido",
+            "trampa rocas",
+            "bostezo"
+          ],
+          "ivs": "26/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        },
+        {
+          "name": "Blaziken",
+          "level": 69,
+          "item": "Vidasfera",
+          "nature": "Activa",
+          "ability": "Impulso",
+          "moves": [
+            "Onda certera",
+            "roca afilada",
+            "llamarada",
+            "protección"
+          ],
+          "ivs": "26/31",
+          "evs": "252 Vel, 128 At, 128 At.Esp"
+        },
+        {
+          "name": "Arcanine",
+          "level": 69,
+          "item": "Chal.Asalto",
+          "nature": "Firme",
+          "ability": "Intimidación",
+          "moves": [
+            "Vel.Extrema",
+            "envite ígneo",
+            "a bocajarro",
+            "abrecaminos"
+          ],
+          "ivs": "26/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Darmanitan",
+          "level": 70,
+          "item": "Piedra Pómez",
+          "nature": "Alegre",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Envite ígneo",
+            "fuerza",
+            "fuerza bruta",
+            "ida y vuelta"
+          ],
+          "ivs": "26/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Salamance",
+          "level": 70,
+          "item": "Casc.Dentado",
+          "nature": "Plácida",
+          "ability": "Intimidación",
+          "moves": [
+            "Garra dragón",
+            "vuelo",
+            "llamarada",
+            "respiro"
+          ],
+          "ivs": "26/31",
+          "evs": "252 Ps, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Camerupt",
+          "level": 71,
+          "item": "Baya Pasio",
+          "nature": "Modesta",
+          "ability": "Roca Sólida",
+          "moves": [
+            "Llamarada",
+            "tierra viva",
+            "poder pasado",
+            "amnesia"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp"
+        }
+      ]
+    },
+    {
+      "id": "arch7-s2-main-005",
+      "season": 2,
+      "region": "Arch7",
+      "category": "historia_principal",
+      "location": "MT.ASCUAS - EVENTO EQUIPO MAGMA",
+      "trainer": "LÍDER MAGMA MAGNO",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Heatran",
+          "level": 72,
+          "item": "Banda Focus",
+          "nature": "Miedosa",
+          "ability": "Absorber Fuego",
+          "moves": [
+            "Lluvia ígnea",
+            "trampa rocas",
+            "tierra viva",
+            "fuego fatuo"
+          ],
+          "ivs": "27/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Volcanion",
+          "level": 71,
+          "item": "Chaleco Asalto",
+          "nature": "Modesta",
+          "ability": "Absorber Agua",
+          "moves": [
+            "Hidrovapor",
+            "lanzallamas",
+            "plancha corporal",
+            "tierra viva"
+          ],
+          "ivs": "27/31",
+          "evs": "252 At.Esp, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Moltres",
+          "level": 71,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Sequía",
+          "moves": [
+            "Llamarada",
+            "meteorobola",
+            "aerochorro",
+            "rayo solar"
+          ],
+          "ivs": "27/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Camerupt",
+          "level": 72,
+          "item": "Cameruptita",
+          "nature": "Grosera",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Recogearena",
+            "lanzallamas",
+            "tierra viva",
+            "llama protectora"
+          ],
+          "ivs": "31/31",
+          "evs": "6 Ps, 252 Def, 252 Def.Esp"
+        },
+        {
+          "name": "Darmanitan-Zen",
+          "level": 72,
+          "item": "Botas Gruesas",
+          "nature": "Modesta",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Psíquico",
+            "lanzallamas",
+            "descanso",
+            "sonámbulo"
+          ],
+          "ivs": "27/31",
+          "evs": "252 Ps, 252 At.Esp, 6 Def.Esp"
+        },
+        {
+          "name": "Groudon",
+          "level": 73,
+          "item": "Vidasfera",
+          "nature": "Firme",
+          "ability": "Sequía",
+          "moves": [
+            "Terremoto",
+            "avalancha",
+            "golpe calor",
+            "pulimento"
+          ],
+          "ivs": "27/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "arch7-s2-main-006",
+      "season": 2,
+      "region": "Arch7",
+      "category": "historia_principal",
+      "location": "CUEVA PUNTEADA - EVENTO EQUIPO AQUA",
+      "trainer": "ALMIRANTE TOLO",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Politoed",
+          "level": 69,
+          "item": "Roca Lluvia",
+          "nature": "Osada",
+          "ability": "Llovizna",
+          "moves": [
+            "Surf",
+            "rayo hielo",
+            "viraje",
+            "psíquico"
+          ],
+          "ivs": "26/31",
+          "evs": "252 Ps, 128 Def, 128 Def.Esp"
+        },
+        {
+          "name": "Swampert",
+          "level": 70,
+          "item": "Restos",
+          "nature": "Firme",
+          "ability": "Torrente",
+          "moves": [
+            "Terremoto",
+            "cascada",
+            "puño hielo",
+            "trampa rocas"
+          ],
+          "ivs": "26/31",
+          "evs": "252 Ps, 252 At, 6 Def"
+        },
+        {
+          "name": "Gyarados",
+          "level": 70,
+          "item": "Piedra Pómez",
+          "nature": "Alegre",
+          "ability": "Intimidación",
+          "moves": [
+            "Enfado",
+            "terremoto",
+            "cascada",
+            "latigazo"
+          ],
+          "ivs": "26/31",
+          "evs": "252 At, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Wailord",
+          "level": 71,
+          "item": "B.Zidra",
+          "nature": "Cauta",
+          "ability": "Velo Agua",
+          "moves": [
+            "Maldición",
+            "descanso",
+            "sonámbulo",
+            "envite acuático"
+          ],
+          "ivs": "26/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        },
+        {
+          "name": "Salamance",
+          "level": 71,
+          "item": "Chaleco Asalto",
+          "nature": "Grosera",
+          "ability": "Intimidación",
+          "moves": [
+            "Garra dragón",
+            "vuelo",
+            "hidrobomba",
+            "terremoto"
+          ],
+          "ivs": "26/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        },
+        {
+          "name": "Sharpedo",
+          "level": 72,
+          "item": "Vidasfera",
+          "nature": "Alegre",
+          "ability": "Impulso",
+          "moves": [
+            "Triturar",
+            "colm.hielo",
+            "colm.psíquico",
+            "hidroaeriete"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "arch7-s2-main-007",
+      "season": 2,
+      "region": "Arch7",
+      "category": "historia_principal",
+      "location": "CUEVA PUNTEADA - EVENTO EQUIPO AQUA",
+      "trainer": "LÍDER AQUA AQUILES",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Palafin Héroe",
+          "level": 71,
+          "item": "Restos",
+          "nature": "Cauta",
+          "ability": "Presión",
+          "moves": [
+            "Puño Jet",
+            "viraje",
+            "puño drenaje",
+            "bote"
+          ],
+          "ivs": "27/31",
+          "evs": "252 Ps, 128 Def, 128 Def.Esp"
+        },
+        {
+          "name": "Wailord",
+          "level": 72,
+          "item": "Restos",
+          "nature": "Firme",
+          "ability": "Velo Agua",
+          "moves": [
+            "Envite acuático",
+            "arremetida",
+            "descanso",
+            "sonámbulo"
+          ],
+          "ivs": "27/31",
+          "evs": "252 Ps, 252 At, 6 Def"
+        },
+        {
+          "name": "Volcanion",
+          "level": 72,
+          "item": "Botas Gruesas",
+          "nature": "Miedosa",
+          "ability": "Absorber Agua",
+          "moves": [
+            "Meteorobola",
+            "chorro de vapor",
+            "plancha corporal",
+            "tierra viva"
+          ],
+          "ivs": "27/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Sharpedo",
+          "level": 73,
+          "item": "Sharpedonita",
+          "nature": "Alegre",
+          "ability": "Impulso/Mand.Fuerte",
+          "moves": [
+            "Triturar",
+            "Colm.hielo",
+            "hidroariete",
+            "protección"
+          ],
+          "ivs": "31/31",
+          "evs": "6 Ps, 252 At, 252 Vel"
+        },
+        {
+          "name": "Wishiwashi",
+          "level": 73,
+          "item": "Cola Plúmbea",
+          "nature": "Grosera",
+          "ability": "Intimidación",
+          "moves": [
+            "Viraje",
+            "latigazo",
+            "acua cola",
+            "terremoto"
+          ],
+          "ivs": "27/31",
+          "evs": "252 Ps, 252 At, 6 Def"
+        },
+        {
+          "name": "Kyogre",
+          "level": 74,
+          "item": "Piedra Pómez",
+          "nature": "Osada",
+          "ability": "Llovizna",
+          "moves": [
+            "Surf",
+            "trueno",
+            "rayo hielo",
+            "salpicar"
+          ],
+          "ivs": "27/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "arch7-s2-main-008",
+      "season": 2,
+      "region": "Arch7",
+      "category": "historia_principal",
+      "location": "SILPH SA - PISOS SUBTERRÁNEOS",
+      "trainer": "PRESIDENTE SILPH",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Magnezone",
+          "level": 74,
+          "item": "Refleluz",
+          "nature": "Modesta",
+          "ability": "Robustez",
+          "moves": [
+            "Voltiocambio",
+            "reflejo",
+            "pantalla luz",
+            "foco resplandor"
+          ],
+          "ivs": "28/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Snorlax",
+          "level": 74,
+          "item": "Cinta Elegida",
+          "nature": "Firme",
+          "ability": "Sebo",
+          "moves": [
+            "Golpe cuerpo",
+            "cuerpo pesado",
+            "golpe calor",
+            "lariat oscuro"
+          ],
+          "ivs": "28/31",
+          "evs": "92 por cada stat (100 At, 0 At.esp)"
+        },
+        {
+          "name": "Magmortar",
+          "level": 75,
+          "item": "Magmatizador",
+          "nature": "Modesta",
+          "ability": "Mega Disparador",
+          "moves": [
+            "Lanzallamas",
+            "rayo",
+            "esfera aural",
+            "pulso umbrío"
+          ],
+          "ivs": "28/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Rhyperior",
+          "level": 76,
+          "item": "Protector",
+          "nature": "Cauta",
+          "ability": "Roca Sólida",
+          "moves": [
+            "Terremoto",
+            "roca afilada",
+            "maldición",
+            "plancha corporal"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 At"
+        },
+        {
+          "name": "Venusaur",
+          "level": 76,
+          "item": "Venusaurita",
+          "nature": "Modesta",
+          "ability": "Sebo",
+          "moves": [
+            "Giga drenado",
+            "bomba lodo",
+            "síntesis",
+            "poder oculto (fuego)"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At.Esp, 6 Def"
+        }
+      ]
+    },
+    {
+      "id": "arch7-s2-main-009",
+      "season": 2,
+      "region": "Arch7",
+      "category": "historia_principal",
+      "location": "SILPH SA - PISOS SUBTERRÁNEOS",
+      "trainer": "CIENTÍFICO MIGUEL",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Relicanth",
+          "level": 69,
+          "item": "Restos",
+          "nature": "Firme",
+          "ability": "Robustez",
+          "moves": [
+            "Trampa rocas",
+            "hidroariete",
+            "bostezo",
+            "viraje"
+          ],
+          "ivs": "27/31",
+          "evs": "252 Ps, 252 At, 6 Vel"
+        },
+        {
+          "name": "Yanmega",
+          "level": 70,
+          "item": "Botas Gruesas",
+          "nature": "Modesta",
+          "ability": "Impulso",
+          "moves": [
+            "Zumbido",
+            "poder pasado",
+            "tajo aéreo",
+            "protección"
+          ],
+          "ivs": "27/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Genesect",
+          "level": 69,
+          "item": "Piedra Pómez",
+          "nature": "Alegre",
+          "ability": "Armadura Batalla",
+          "moves": [
+            "Ida y vuelta",
+            "cabezahierro",
+            "chupavidas",
+            "patada ígnea"
+          ],
+          "ivs": "27/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Flygon",
+          "level": 70,
+          "item": "Pañuelo Elegido",
+          "nature": "Firme",
+          "ability": "Levitación",
+          "moves": [
+            "Terremoto",
+            "ida y vuelta",
+            "garra dragón",
+            "puño fuego"
+          ],
+          "ivs": "27/31",
+          "evs": "252 At, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Aerodactyl",
+          "level": 71,
+          "item": "Vidasfera",
+          "nature": "Alegre",
+          "ability": "Presión",
+          "moves": [
+            "Ala bis",
+            "avalancha",
+            "terremoto",
+            "colm.fuego"
+          ],
+          "ivs": "25/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Dudunsparce",
+          "level": 72,
+          "item": "Restos",
+          "nature": "Cauta",
+          "ability": "Dicha",
+          "moves": [
+            "Enrosque",
+            "respiro",
+            "hipertaladro",
+            "carga dragón"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        }
+      ]
+    },
+    {
+      "id": "arch7-s2-main-010",
+      "season": 2,
+      "region": "Arch7",
+      "category": "historia_principal",
+      "location": "SILPH SA - PISOS SUBTERRÁNEOS",
+      "trainer": "COLECCIONISTA BILL",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Porygon-Z",
+          "level": 73,
+          "item": "Pañuelo Elegido",
+          "nature": "Modesta",
+          "ability": "Adaptable",
+          "moves": [
+            "Tri-ataque",
+            "psíquico",
+            "rayo",
+            "rayo hielo"
+          ],
+          "ivs": "28/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Aerodactyl",
+          "level": 75,
+          "item": "Aerodactylita",
+          "nature": "Firme",
+          "ability": "Garra Dura",
+          "moves": [
+            "Ala bis",
+            "terremoto",
+            "roca veloz",
+            "roca afilada"
+          ],
+          "ivs": "28/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Articuno",
+          "level": 74,
+          "item": "Bola Férrea",
+          "nature": "Osada",
+          "ability": "Escama de Hielo",
+          "moves": [
+            "Respiro",
+            "despejar",
+            "aerochorro",
+            "ida y vuelta"
+          ],
+          "ivs": "28/31",
+          "evs": "252 Ps, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Zapdos",
+          "level": 74,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Llovizna",
+          "moves": [
+            "Trueno",
+            "aerochorro",
+            "meteorobola",
+            "respiro"
+          ],
+          "ivs": "28/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Moltres",
+          "level": 74,
+          "item": "Botas Gruesas",
+          "nature": "Miedosa",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Aerochorro",
+            "llamarada",
+            "poder pasado",
+            "ida y vuelta"
+          ],
+          "ivs": "28/31",
+          "evs": "252 Ps, 252 Vel, 6 At.Esp"
+        },
+        {
+          "name": "Porygon3",
+          "level": 75,
+          "item": "Vidasfera",
+          "nature": "Modesta",
+          "ability": "Levitación",
+          "moves": [
+            "Tri-ataque",
+            "bola sombra",
+            "rayo hielo",
+            "esfera aural"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "arch7-s2-main-011",
+      "season": 2,
+      "region": "Arch7",
+      "category": "historia_principal",
+      "location": "CULTO PUEBLO LAVANDA",
+      "trainer": "GHOST",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Ghost",
+          "level": 80,
+          "item": "Tabla Terror",
+          "nature": "Miedosa",
+          "ability": "Coránima",
+          "moves": [
+            "Rayo umbrío",
+            "vozarrón",
+            "brecha negra",
+            "esfera aural"
+          ],
+          "ivs": "31/31",
+          "evs": "252 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "arch7-s2-main-012",
+      "season": 2,
+      "region": "Arch7",
+      "category": "historia_principal",
+      "location": "CULTO PUEBLO LAVANDA",
+      "trainer": "CULTISTA 'M'",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Cursola",
+          "level": 73,
+          "item": "Refleluz",
+          "nature": "Modesta",
+          "ability": "Guardia Espectro",
+          "moves": [
+            "Reflejo",
+            "absorbefuerza",
+            "bola sombra",
+            "trampa rocas"
+          ],
+          "ivs": "29/31",
+          "evs": "252 Ps, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Azelf",
+          "level": 75,
+          "item": "Piedra Pómez",
+          "nature": "Modesta",
+          "ability": "Psicogénesis",
+          "moves": [
+            "Poder místico",
+            "lanzallamas",
+            "esfera aural",
+            "rayo"
+          ],
+          "ivs": "29/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Zoroark",
+          "level": 74,
+          "item": "Chal.Asalto",
+          "nature": "Miedosa",
+          "ability": "Ilusión",
+          "moves": [
+            "Pulso noche",
+            "bola sombra",
+            "lanzallamas",
+            "bomba lodo"
+          ],
+          "ivs": "29/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Spectrier",
+          "level": 75,
+          "item": "Baya Dillo",
+          "nature": "Osada",
+          "ability": "Relincho Negro",
+          "moves": [
+            "Bola sombra",
+            "fuego fatuo",
+            "beso drenaje",
+            "paz mental"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Def, 252 At.esp, 6 Vel"
+        },
+        {
+          "name": "Dragapult",
+          "level": 76,
+          "item": "Vidasfera",
+          "nature": "Activa",
+          "ability": "Cuerpo Puro",
+          "moves": [
+            "Dracoflechas",
+            "llamarada",
+            "hidrobomba",
+            "psicocolmillos"
+          ],
+          "ivs": "29/31",
+          "evs": "252 At, 252 Vel, 6 At.Esp"
+        },
+        {
+          "name": "Lucario",
+          "level": 76,
+          "item": "Lucarionita",
+          "nature": "Firme",
+          "ability": "Adaptable",
+          "moves": [
+            "Puño meteoro",
+            "a bocajarro",
+            "puño bala",
+            "bastión final"
+          ],
+          "ivs": "29/31",
+          "evs": "252 At, 252 Vel, 6 At.Esp"
+        }
+      ]
+    },
+    {
+      "id": "arch7-s2-main-013",
+      "season": 2,
+      "region": "Arch7",
+      "category": "historia_principal",
+      "location": "CULTO PUEBLO LAVANDA",
+      "trainer": "LÍDER SECTA LAIREB",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Stakataka",
+          "level": 74,
+          "item": "Banda focus",
+          "nature": "Grosera",
+          "ability": "Ultraimpulso",
+          "moves": [
+            "Trampa rocas",
+            "giro bola",
+            "plancha corporal",
+            "pedrada"
+          ],
+          "ivs": "29/31",
+          "evs": "252 At, 252 Def, 6 Ps"
+        },
+        {
+          "name": "Hydreigon",
+          "level": 75,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Mega Disparador",
+          "moves": [
+            "Esfera aural",
+            "pulso dragón",
+            "pulso umbrío",
+            "foco resplandor"
+          ],
+          "ivs": "29/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Delphox",
+          "level": 77,
+          "item": "Delphoxita",
+          "nature": "Miedosa",
+          "ability": "Levitación",
+          "moves": [
+            "Llamarada",
+            "psicocarga",
+            "hierba lado",
+            "brillo mágico"
+          ],
+          "ivs": "29/31",
+          "evs": "252 Ps, 128 Def, 128 Def.Esp"
+        },
+        {
+          "name": "Hoopa",
+          "level": 75,
+          "item": "Refleluz",
+          "nature": "Modesta",
+          "ability": "Bromista",
+          "moves": [
+            "Bola sombra",
+            "paso dimensional",
+            "reflejo",
+            "esfera aural"
+          ],
+          "ivs": "29/31",
+          "evs": "252 Ps, 128 Def, 128 Def.Esp"
+        },
+        {
+          "name": "Mew",
+          "level": 76,
+          "item": "Restos",
+          "nature": "Osada",
+          "ability": "Muro Mágico",
+          "moves": [
+            "Psíquico",
+            "brillo mágico",
+            "barrera",
+            "recuperación"
+          ],
+          "ivs": "29/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Ps"
+        },
+        {
+          "name": "Darkrai",
+          "level": 77,
+          "item": "Vidasfera",
+          "nature": "Modesta",
+          "ability": "Aura Oscura",
+          "moves": [
+            "Brecha negra",
+            "pulso umbrío",
+            "rayo hielo",
+            "psíquico"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "arch7-s2-main-014",
+      "season": 2,
+      "region": "Arch7",
+      "category": "historia_principal",
+      "location": "ROCA OMBLIGO",
+      "trainer": "LEGENDARIO LUGIA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Lugia",
+          "level": 85,
+          "item": "Ala Plateada",
+          "nature": "Modesta",
+          "ability": "Multiescamas",
+          "moves": [
+            "Ala aural",
+            "pulso primigenio",
+            "recuperación",
+            "aerochorro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 por cada stat"
+        }
+      ]
+    },
+    {
+      "id": "arch7-s2-main-015",
+      "season": 2,
+      "region": "Arch7",
+      "category": "historia_principal",
+      "location": "DESPACHO GIOVANNI BASE PROFUNDA",
+      "trainer": "TEAM ROCKET LÍDER GIOVANNI",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Honchcrow",
+          "level": 76,
+          "item": "Restos",
+          "nature": "Firme",
+          "ability": "Autoestima",
+          "moves": [
+            "Ala bis",
+            "ida y vuelta",
+            "golpe bajo",
+            "viento afín"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Def"
+        },
+        {
+          "name": "Nidoqueen Y",
+          "level": 77,
+          "item": "Chaleco Asalto",
+          "nature": "Modesta",
+          "ability": "Peluche",
+          "moves": [
+            "Tierra viva",
+            "lanzallamas",
+            "onda tóxica",
+            "rayo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At.Esp, 6 Def.Esp"
+        },
+        {
+          "name": "Celebi",
+          "level": 78,
+          "item": "Banda focus",
+          "nature": "Osada",
+          "ability": "Herbogénesis",
+          "moves": [
+            "Gigadrenado",
+            "tierra viva",
+            "psicocarga",
+            "ll.embrujada"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Def, 252 Vel, 6 At.Esp"
+        },
+        {
+          "name": "Garchomp",
+          "level": 79,
+          "item": "Garchompita Z",
+          "nature": "Miedosa",
+          "ability": "Adaptable",
+          "moves": [
+            "Pulso dragón",
+            "tierra viva",
+            "surf",
+            "llamarada"
+          ],
+          "ivs": "31/31",
+          "evs": "100 por cada stat (4 At, 106 At.Esp)"
+        },
+        {
+          "name": "Nidoking-X",
+          "level": 78,
+          "item": "Piedra Pómez",
+          "nature": "Alegre",
+          "ability": "Cortante",
+          "moves": [
+            "Veneno X",
+            "tajo umbrío",
+            "hoja aguda",
+            "golpe aéreo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Rhyperior-&",
+          "level": 79,
+          "item": "Baya Pasio",
+          "nature": "Firme",
+          "ability": "Impulso",
+          "moves": [
+            "Terremoto",
+            "protección",
+            "roca afilada",
+            "golpe calor"
+          ],
+          "ivs": "31/31",
+          "evs": "258 At, 128 Ps, 128 Def.Esp"
+        }
+      ]
+    },
+    {
+      "id": "arch7-s2-main-016",
+      "season": 2,
+      "region": "Arch7",
+      "category": "historia_principal",
+      "location": "MANSIÓN CANELA, CARA OCULTA",
+      "trainer": "ENTRENADORA DALIA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Blastoise",
+          "level": 74,
+          "item": "Chaleco Asalto",
+          "nature": "Osada",
+          "ability": "Mega Disparador",
+          "moves": [
+            "Plancha corporal",
+            "hidropulso",
+            "giro rápido",
+            "pulso umbrío"
+          ],
+          "ivs": "29/31",
+          "evs": "252 Hp, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Sylveon",
+          "level": 72,
+          "item": "Bola Férrea",
+          "nature": "Osada",
+          "ability": "Piel Feérica",
+          "moves": [
+            "Rayo",
+            "bola sombra",
+            "vozarrón",
+            "llama embrujada"
+          ],
+          "ivs": "29/31",
+          "evs": "252 At.Esp, 252 Def"
+        },
+        {
+          "name": "Blissey",
+          "level": 73,
+          "item": "Piedra Oval",
+          "nature": "Osada",
+          "ability": "Normalidad",
+          "moves": [
+            "Vozarrón",
+            "amortiguador",
+            "trampa rocas",
+            "onda trueno"
+          ],
+          "ivs": "29/31",
+          "evs": "252 Ps, 252 Def, 6 At.Esp"
+        },
+        {
+          "name": "Charizard",
+          "level": 75,
+          "item": "Charizardita Y",
+          "nature": "Miedosa",
+          "ability": "Sequía",
+          "moves": [
+            "Anillo ígneo",
+            "rayo solar",
+            "pulso dragón",
+            "tajo aéreo"
+          ],
+          "ivs": "29/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Def.Esp"
+        },
+        {
+          "name": "Venusaur",
+          "level": 74,
+          "item": "Vidasfera",
+          "nature": "Modesta",
+          "ability": "Clorofila",
+          "moves": [
+            "Día soleado",
+            "planta feroz",
+            "meteorobola",
+            "bomba lodo"
+          ],
+          "ivs": "29/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Tauros-X",
+          "level": 75,
+          "item": "Pañuelo Elegido",
+          "nature": "Firme",
+          "ability": "Cabeza Roca",
+          "moves": [
+            "Ariete",
+            "testarazo",
+            "envite ígneo",
+            "voltio cruel"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "arch7-s2-main-017",
+      "season": 2,
+      "region": "Arch7",
+      "category": "historia_principal",
+      "location": "MANSIÓN CANELA, CARA OCULTA",
+      "trainer": "LÍDER GIMNASIO BLAINE",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Magmortar",
+          "level": 73,
+          "item": "Magmatizador",
+          "nature": "Miedosa",
+          "ability": "Mega Disparador",
+          "moves": [
+            "Llamarada",
+            "pulso umbrío",
+            "rayo",
+            "esfera aural"
+          ],
+          "ivs": "29/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Metagross",
+          "level": 75,
+          "item": "B.Ziuela",
+          "nature": "Alegre",
+          "ability": "Cuerpo Puro",
+          "moves": [
+            "Agilidad",
+            "cabezazo zen",
+            "puño meteoro",
+            "terremoto"
+          ],
+          "ivs": "29/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Arcanine",
+          "level": 74,
+          "item": "Casco Dentado",
+          "nature": "Agitada",
+          "ability": "Intimidación",
+          "moves": [
+            "Fuego fatuo",
+            "envite ígneo",
+            "sol matinal",
+            "vel.extrema"
+          ],
+          "ivs": "29/31",
+          "evs": "252 Ps, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Salamence",
+          "level": 75,
+          "item": "Pañuelo Elegido",
+          "nature": "Firme",
+          "ability": "Autoestima",
+          "moves": [
+            "Enfado",
+            "vuelo",
+            "garra dragón",
+            "terremoto"
+          ],
+          "ivs": "29/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Typhlosion",
+          "level": 74,
+          "item": "Vidasfera",
+          "nature": "Modesta",
+          "ability": "Mar Llamas",
+          "moves": [
+            "Llamarada",
+            "onda certera",
+            "tierra viva",
+            "estallido"
+          ],
+          "ivs": "29/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Magmortar-Y",
+          "level": 76,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Indefenso",
+          "moves": [
+            "Infierno",
+            "electrocañón",
+            "onda certera",
+            "puñodinámico"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "arch7-s2-main-018",
+      "season": 2,
+      "region": "Arch7",
+      "category": "historia_principal",
+      "location": "MANSIÓN CANELA, CARA OCULTA",
+      "trainer": "INVESTIGADOR PKMN OAK",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Tyranitar",
+          "level": 79,
+          "item": "Tyranitarita",
+          "nature": "Agitada",
+          "ability": "Chorro Arena/Roca Sólida",
+          "moves": [
+            "Trampa rocas",
+            "plancha corporal",
+            "roca afilada",
+            "onda trueno"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Aerodactyl-P",
+          "level": 77,
+          "item": "Vidasfera",
+          "nature": "Alegre",
+          "ability": "Garra Dura",
+          "moves": [
+            "Roca afilada",
+            "aqua cola",
+            "garra dragón",
+            "ala bis"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Deoxys-S",
+          "level": 78,
+          "item": "Refleluz",
+          "nature": "Osada",
+          "ability": "Refleluz",
+          "moves": [
+            "Pantalla luz",
+            "esfera aural",
+            "psicocarga",
+            "reflejo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Deoxys-A",
+          "level": 78,
+          "item": "Hierb.Blanca",
+          "nature": "Miedosa",
+          "ability": "Muro Mágico",
+          "moves": [
+            "Psicocarga",
+            "rayo hielo",
+            "esfera aural",
+            "psicoataque"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Deoxys-D",
+          "level": 78,
+          "item": "Restos",
+          "nature": "Plácida",
+          "ability": "Espejomágico",
+          "moves": [
+            "Psíquico",
+            "recuperación",
+            "tinieblas",
+            "masa cósmica"
+          ],
+          "ivs": "30/31",
+          "evs": "252 Ps, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Mewtwo",
+          "level": 79,
+          "item": "Vidasfera",
+          "nature": "Modesta",
+          "ability": "Muro Mágico",
+          "moves": [
+            "Onda mental",
+            "lanzallamas",
+            "rayo",
+            "esfera aural"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "arch7-s2-side-001",
+      "season": 2,
+      "region": "Arch7",
+      "category": "mision_secundaria",
+      "location": "ISLA PRIMA - CUEVA TESORO",
+      "trainer": "ADMINISTRADOR DEVON ESMERALDA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Cradily",
+          "level": 67,
+          "item": "Restos",
+          "nature": "Osada",
+          "ability": "Sal Purificadora",
+          "moves": [
+            "Trampa rocas",
+            "recuperación",
+            "tóxico",
+            "gigadrenado"
+          ],
+          "ivs": "26/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        },
+        {
+          "name": "Tropius",
+          "level": 66,
+          "item": "Chal.Asalto",
+          "nature": "Osada",
+          "ability": "Respondón",
+          "moves": [
+            "Lluevehojas",
+            "cometa draco",
+            "tierra viva",
+            "tajo aéreo"
+          ],
+          "ivs": "26/31",
+          "evs": "252 Ps, 252 Def, 6 At.Esp"
+        },
+        {
+          "name": "Metagross",
+          "level": 68,
+          "item": "Globo Helio",
+          "nature": "Seria",
+          "ability": "Cuerpo Puro",
+          "moves": [
+            "Puño meteoro",
+            "agilidad",
+            "terremoto",
+            "cabezazo zen"
+          ],
+          "ivs": "26/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Registeel",
+          "level": 69,
+          "item": "Bola Férrea",
+          "nature": "Plácida",
+          "ability": "Adaptable",
+          "moves": [
+            "Giro bola",
+            "plancha corporal",
+            "descanso",
+            "sonámbulo"
+          ],
+          "ivs": "26/31",
+          "evs": "252 Def, 252 Def.Esp, 6 Ps"
+        },
+        {
+          "name": "Sceptile",
+          "level": 70,
+          "item": "Sceptilita",
+          "nature": "Modesta",
+          "ability": "Cortante",
+          "moves": [
+            "Lluevehojas",
+            "pulso dragón",
+            "gigadrenado",
+            "p.oculto (fuego)"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Deoxys",
+          "level": 70,
+          "item": "Hierba Única",
+          "nature": "Modesta",
+          "ability": "Presión",
+          "moves": [
+            "Rayo meteoro",
+            "psicocarga",
+            "rayo",
+            "esfera aural"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Ps, 6 Vel"
+        }
+      ]
+    },
+    {
+      "id": "arch7-s2-side-002",
+      "season": 2,
+      "region": "Arch7",
+      "category": "mision_secundaria",
+      "location": "ISLA SECUNDA - NEGOCIO RECREATIVOS COMBATE TRIPLE",
+      "trainer": "PRIMER EX-EJECUTIVO ROCKET",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Weezing",
+          "level": 60,
+          "item": "Chal.Asalto",
+          "nature": "Modesta",
+          "ability": "Levitación",
+          "moves": [
+            "Bomba lodo",
+            "llamarada",
+            "divide dolor",
+            "bola sombra"
+          ],
+          "ivs": "23/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        },
+        {
+          "name": "Kingler",
+          "level": 61,
+          "item": "Pañuelo Elegido",
+          "nature": "Seria",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Martillazo",
+            "avalancha",
+            "desarme",
+            "guillotina"
+          ],
+          "ivs": "23/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Mismagius",
+          "level": 61,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Levitación",
+          "moves": [
+            "Bola sombra",
+            "brillo mágico",
+            "ll.embrujada",
+            "psíquico"
+          ],
+          "ivs": "23/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Nidoqueen",
+          "level": 62,
+          "item": "Vidasfera",
+          "nature": "Modesta",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Lanzallamas",
+            "bomba lodo",
+            "rayo",
+            "tierra viva"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At.Esp, 6 Def"
+        }
+      ]
+    },
+    {
+      "id": "arch7-s2-side-003",
+      "season": 2,
+      "region": "Arch7",
+      "category": "mision_secundaria",
+      "location": "ISLA SECUNDA - NEGOCIO RECREATIVOS COMBATE TRIPLE",
+      "trainer": "SEGUNDO EX-EJECUTIVO ROCKET",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Victreebel",
+          "level": 60,
+          "item": "Banda focus",
+          "nature": "Miedosa",
+          "ability": "Clorofila",
+          "moves": [
+            "Lluevehojas",
+            "bomba lodo",
+            "gole bajo",
+            "abrecaminos"
+          ],
+          "ivs": "23/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Donphan",
+          "level": 61,
+          "item": "Cinta Fuerte",
+          "nature": "Firme",
+          "ability": "Robustez",
+          "moves": [
+            "Terremoto",
+            "avalancha",
+            "canto helado",
+            "abrecaminos"
+          ],
+          "ivs": "22/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Honchkrow",
+          "level": 61,
+          "item": "Pañuelo Elegido",
+          "nature": "Alegre",
+          "ability": "Autoestima",
+          "moves": [
+            "Golpe bajo",
+            "pájaro osado",
+            "ala de acero",
+            "fuerza bruta"
+          ],
+          "ivs": "22/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Scizor",
+          "level": 62,
+          "item": "B.Caoca",
+          "nature": "Cauta",
+          "ability": "Experto",
+          "moves": [
+            "Puño Bala",
+            "ida y vuelta",
+            "fuerza bruta",
+            "respiro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Vel"
+        }
+      ]
+    },
+    {
+      "id": "arch7-s2-side-004",
+      "season": 2,
+      "region": "Arch7",
+      "category": "mision_secundaria",
+      "location": "ISLA SECUNDA - NEGOCIO RECREATIVOS COMBATE TRIPLE",
+      "trainer": "EX-ADMINISTRADOR ROCKET FRANK",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Kabutops",
+          "level": 61,
+          "item": "Banda focus",
+          "nature": "Alegre",
+          "ability": "Arm.Frágil",
+          "moves": [
+            "Hidroariete",
+            "roca afilada",
+            "acua jet",
+            "trampa rocas"
+          ],
+          "ivs": "24/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Drapion",
+          "level": 62,
+          "item": "Chal.Asalto",
+          "nature": "Firme",
+          "ability": "Arm.Batalla",
+          "moves": [
+            "Puya nociva",
+            "guillotina",
+            "chupavidas",
+            "terremoto"
+          ],
+          "ivs": "24/31",
+          "evs": "252 At, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Nidoking",
+          "level": 63,
+          "item": "Pañuelo Elegido",
+          "nature": "Modesta",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Lanzallamas",
+            "bomba lodo",
+            "rayo hielo",
+            "tierra viva"
+          ],
+          "ivs": "24/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Torterra",
+          "level": 64,
+          "item": "Baya Rimoya",
+          "nature": "Firme",
+          "ability": "Audaz",
+          "moves": [
+            "Mazazo",
+            "pulimento",
+            "roca afilada",
+            "terremoto"
+          ],
+          "ivs": "24/31",
+          "evs": "252 Ps, 252 At, 6 Def"
+        },
+        {
+          "name": "Garchomp",
+          "level": 65,
+          "item": "Piedra Pómez",
+          "nature": "Alegre",
+          "ability": "Piel Tosca",
+          "moves": [
+            "Guillotina",
+            "terremoto",
+            "garra dragón",
+            "roca afilada"
+          ],
+          "ivs": "31/31",
+          "evs": "84 por cada stat"
+        },
+        {
+          "name": "Staraptor",
+          "level": 65,
+          "item": "Staraptorita",
+          "nature": "Alegre",
+          "ability": "Intimidación/Respondón",
+          "moves": [
+            "A bocajarro",
+            "respiro",
+            "pájaro osado",
+            "patada ígnea"
+          ],
+          "ivs": "24/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "arch7-s2-side-005",
+      "season": 2,
+      "region": "Arch7",
+      "category": "mision_secundaria",
+      "location": "ISLA TERA - BOSQUE BAYA - GIMNASIO PSÍQUICO",
+      "trainer": "LÍDER TERA MORFEO",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Bronzong",
+          "level": 68,
+          "item": "Refleluz",
+          "nature": "Agitada",
+          "ability": "Levitación",
+          "moves": [
+            "Trampa rocas",
+            "giro bola",
+            "reflejo",
+            "pantalla luz"
+          ],
+          "ivs": "28/31",
+          "evs": "252 Ps, 128 Def, 128 Def.Esp"
+        },
+        {
+          "name": "Blacephalon",
+          "level": 71,
+          "item": "Pañuelo Elegido",
+          "nature": "Modesta",
+          "ability": "Ultraimpulso",
+          "moves": [
+            "Cabeza sorpresa",
+            "bola sombra",
+            "psíquico",
+            "lanzallamas"
+          ],
+          "ivs": "28/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Musharna",
+          "level": 69,
+          "item": "Baya Kouba",
+          "nature": "Mansa",
+          "ability": "Psicogénesis",
+          "moves": [
+            "Premonición",
+            "espacio raro",
+            "brillo mágico",
+            "bostezo"
+          ],
+          "ivs": "28/31",
+          "evs": "136 Ps, 184 Def, 98 At.Esp, 92 Def.Esp"
+        },
+        {
+          "name": "Marshadow",
+          "level": 71,
+          "item": "Piedra Pómez",
+          "nature": "Firme",
+          "ability": "Experto",
+          "moves": [
+            "Robasombra",
+            "patada baja",
+            "tumba rocas",
+            "sombra vil"
+          ],
+          "ivs": "28/31",
+          "evs": "252 Ps, 252 Def, 6 Vel"
+        },
+        {
+          "name": "Farigiraf",
+          "level": 70,
+          "item": "Vidasfera",
+          "nature": "Mansa",
+          "ability": "Cola Armadura",
+          "moves": [
+            "Espacio raro",
+            "vozarrón",
+            "hierba lazo",
+            "láser doble"
+          ],
+          "ivs": "28/31",
+          "evs": "252 Ps, 252 At.Esp, 6 Def"
+        },
+        {
+          "name": "Hypno-&",
+          "level": 72,
+          "item": "Restos",
+          "nature": "Mansa",
+          "ability": "Espejomágico",
+          "moves": [
+            "Brecha negra",
+            "psicocarga",
+            "esfera aural",
+            "barrera"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 128 At.Esp, 128 Def.Esp (15 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "arch7-s2-side-006",
+      "season": 2,
+      "region": "Arch7",
+      "category": "mision_secundaria",
+      "location": "ISLA SÉTIMA - CAJAS ANCIANA - GIMNASIO NORMAL",
+      "trainer": "LÍDER SÉTIMA ZOE",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Ambipom",
+          "level": 67,
+          "item": "Vidasfera",
+          "nature": "Firme",
+          "ability": "Experto",
+          "moves": [
+            "Sorpresa",
+            "doble golpe",
+            "patada baja",
+            "triple axel"
+          ],
+          "ivs": "27/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Miltank",
+          "level": 68,
+          "item": "Restos",
+          "nature": "Firme",
+          "ability": "Intrépido",
+          "moves": [
+            "Golpe cuerpo",
+            "batido",
+            "terremoto",
+            "puño fuego"
+          ],
+          "ivs": "27/31",
+          "evs": "252 Ps, 252 At, 6 Def"
+        },
+        {
+          "name": "Kangaskhan",
+          "level": 68,
+          "item": "Baya Pomaro",
+          "nature": "Firme",
+          "ability": "Foco Interno",
+          "moves": [
+            "Golpe cuerpo",
+            "cabezazo zen",
+            "golpe bajo",
+            "sorpresa"
+          ],
+          "ivs": "27/31",
+          "evs": "252 Ps, 252 At, 6 Def"
+        },
+        {
+          "name": "Snorlax",
+          "level": 69,
+          "item": "Cola Plúmbea",
+          "nature": "Agitada",
+          "ability": "Sebo",
+          "moves": [
+            "Golpe cuerpo",
+            "sonámbulo",
+            "terremoto",
+            "descanso"
+          ],
+          "ivs": "27/31",
+          "evs": "252 Ps, 252 At, 6 Def"
+        },
+        {
+          "name": "Wyrdeer",
+          "level": 70,
+          "item": "Chaleco Asalto",
+          "nature": "Firme",
+          "ability": "Intimidación",
+          "moves": [
+            "Asalto barrera",
+            "megacuerno",
+            "abrecaminos",
+            "terremoto"
+          ],
+          "ivs": "27/31",
+          "evs": "252 Def.Esp, 252 At, 6 Def"
+        },
+        {
+          "name": "Ursaluna",
+          "level": 71,
+          "item": "Llamasfera",
+          "nature": "Firme",
+          "ability": "Agallas",
+          "moves": [
+            "Pulimento",
+            "imagen",
+            "roca afilada",
+            "puño drenaje"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Def"
+        }
+      ]
+    },
+    {
+      "id": "arch7-s2-side-007",
+      "season": 2,
+      "region": "Arch7",
+      "category": "mision_secundaria",
+      "location": "ISLA SÉTIMA - OESTE ISLA ORIGEN",
+      "trainer": "EXCULTISTA MAKI",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Alakazam",
+          "level": 70,
+          "item": "Banda Focus",
+          "nature": "Modesta",
+          "ability": "Muro Mágico",
+          "moves": [
+            "Psíquico",
+            "bola sombra",
+            "brillo mágico",
+            "onda certera"
+          ],
+          "ivs": "28/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Golurk",
+          "level": 72,
+          "item": "Golurkita",
+          "nature": "Firme",
+          "ability": "Puño Invisible",
+          "moves": [
+            "Poltergeist",
+            "a bocajarro",
+            "terremoto",
+            "puño hielo"
+          ],
+          "ivs": "28/31",
+          "evs": "252 Ps, 252 At, 6 Def"
+        },
+        {
+          "name": "Polteageist",
+          "level": 70,
+          "item": "Hierba Blanca",
+          "nature": "Osada",
+          "ability": "Cuerpo Maldito",
+          "moves": [
+            "Rompecoraza",
+            "bola sombra",
+            "poder reserva",
+            "absorbefuerza"
+          ],
+          "ivs": "28/31",
+          "evs": "252 Ps, 116 Def, 140 Vel"
+        },
+        {
+          "name": "Lucario",
+          "level": 71,
+          "item": "Vidasfera",
+          "nature": "Firme",
+          "ability": "Adaptable",
+          "moves": [
+            "A bocajarro",
+            "puño meteoro",
+            "roca afilada",
+            "puño bala"
+          ],
+          "ivs": "28/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Milotic",
+          "level": 71,
+          "item": "Escama Bella",
+          "nature": "Seria",
+          "ability": "Tenacidad",
+          "moves": [
+            "Hidrobomba",
+            "recuperación",
+            "fuerza lunar",
+            "escaldar"
+          ],
+          "ivs": "28/31",
+          "evs": "252 Ps, 252 At.Esp, 6 Def.Esp"
+        },
+        {
+          "name": "Trxatu",
+          "level": 72,
+          "item": "Piedra Pómez",
+          "nature": "Modesta",
+          "ability": "Coránima",
+          "moves": [
+            "Psicocarga",
+            "aerochorro",
+            "onda ígnea",
+            "gigadrenado"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Vel, 252 At.Esp, 6 Ps"
+        }
+      ]
+    }
+  ]
+}

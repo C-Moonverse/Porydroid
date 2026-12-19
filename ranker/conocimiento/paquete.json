@@ -1,0 +1,805 @@
+{
+ "entradas": [
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:absorber",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 100,
+    "movimiento": "ABSORBER",
+    "power": 30,
+    "pp": 25,
+    "secondary": "Recupera el 50% del daño causado",
+    "type_es": "planta"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:aerochorro",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 90,
+    "movimiento": "AEROCHORRO",
+    "power": 115,
+    "pp": 10,
+    "secondary": "+1 índice crítico",
+    "type_es": "volador"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:alabis",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 90,
+    "movimiento": "ALA BIS",
+    "power": 50,
+    "pp": 10,
+    "secondary": "Golpea dos veces",
+    "type_es": "volador"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:anilloigneo",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 95,
+    "movimiento": "ANILLO ÍGNEO",
+    "power": 105,
+    "pp": 10,
+    "secondary": "No",
+    "type_es": "fuego"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:ariete",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 100,
+    "movimiento": "ARIETE",
+    "power": 130,
+    "pp": 15,
+    "secondary": "25% daño retroceso",
+    "type_es": "normal"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:bofetonlodo",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 100,
+    "category": "Physical",
+    "movimiento": "BOFETÓN LODO",
+    "power": 30,
+    "pp": 10,
+    "secondary": "100% bajar precisión rival",
+    "type_es": "tierra"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:buceo",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 100,
+    "category": "Special",
+    "movimiento": "BUCEO",
+    "power": 110,
+    "pp": 5,
+    "secondary": "Ataque en dos turnos",
+    "type_es": "agua"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:colaveneno",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 100,
+    "movimiento": "COLA VENENO",
+    "power": 90,
+    "pp": 25,
+    "secondary": "10% envenenar",
+    "type_es": "veneno"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:corte",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 95,
+    "movimiento": "CORTE",
+    "power": 65,
+    "pp": 30,
+    "secondary": "50% de bajar un nivel la Defensa",
+    "type_es": "bicho"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:cortevacio",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 90,
+    "movimiento": "CORTE VACÍO",
+    "power": 115,
+    "pp": 10,
+    "secondary": "+1 índice crítico",
+    "type_es": "dragón"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:cuernocertero",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 0,
+    "movimiento": "CUERNO CERTERO",
+    "power": 75,
+    "pp": 10,
+    "secondary": "No",
+    "type_es": "acero"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:destello",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 100,
+    "movimiento": "DESTELLO",
+    "power": 50,
+    "pp": 20,
+    "secondary": "Recupera el 75% del daño causado",
+    "type_es": "eléctrico"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:distorsion",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 95,
+    "movimiento": "DISTORSIÓN",
+    "power": 180,
+    "pp": 5,
+    "secondary": "Baja Velocidad, defensa y def.esp",
+    "type_es": "dragón"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:dobleataque",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 100,
+    "movimiento": "DOBLEATAQUE",
+    "power": 40,
+    "pp": 20,
+    "secondary": "Golpea dos veces | 20% de envenenar",
+    "type_es": "bicho"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:fisura",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 90,
+    "movimiento": "FISURA",
+    "power": 130,
+    "pp": 5,
+    "secondary": "Baja un nivel At y Def del usuario",
+    "type_es": "tierra"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:friopolar",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 90,
+    "movimiento": "FRÍO POLAR",
+    "power": 130,
+    "pp": 5,
+    "secondary": "Baja un nivel ambas defensas",
+    "type_es": "hielo"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:fuerza",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 85,
+    "movimiento": "FUERZA",
+    "power": 85,
+    "pp": 15,
+    "secondary": "No",
+    "type_es": "roca"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:furiadragon",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 100,
+    "movimiento": "FURIA DRAGÓN",
+    "power": 70,
+    "pp": 25,
+    "secondary": "20% de causar retroceso",
+    "type_es": "dragón"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:gigaimpacto",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 90,
+    "movimiento": "GIGA IMPACTO",
+    "power": 170,
+    "pp": 5,
+    "secondary": "Inmoviliza un turno",
+    "type_es": "normal"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:girofuego",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 85,
+    "movimiento": "GIRO FUEGO",
+    "power": 65,
+    "pp": 15,
+    "secondary": "Atrapa al rival de 2 a 5 turnos",
+    "type_es": "fuego"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:golpeaereo",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 0,
+    "movimiento": "GOLPE AÉREO",
+    "power": 75,
+    "pp": 20,
+    "secondary": "No",
+    "type_es": "volador"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:golperoca",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 95,
+    "movimiento": "GOLPE ROCA",
+    "power": 65,
+    "pp": 15,
+    "secondary": "50% bajar un nivel la defensa rival",
+    "type_es": "lucha"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:guillotina",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 90,
+    "movimiento": "GUILLOTINA",
+    "power": 170,
+    "pp": 5,
+    "secondary": "Inmoviliza un turno",
+    "type_es": "siniestro"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:hidrocanon",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 95,
+    "movimiento": "HIDROCAÑÓN",
+    "power": 105,
+    "pp": 10,
+    "secondary": "No",
+    "type_es": "agua"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:hidropulso",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 100,
+    "movimiento": "HIDROPULSO",
+    "power": 75,
+    "pp": 20,
+    "secondary": "20% de confundir",
+    "type_es": "agua"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:hiperrayo",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 90,
+    "movimiento": "HIPERRAYO",
+    "power": 160,
+    "pp": 5,
+    "secondary": "Un turno inmovilizado",
+    "type_es": "normal"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:hojamagica",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 0,
+    "movimiento": "HOJA MÁGICA",
+    "power": 75,
+    "pp": 20,
+    "secondary": "No",
+    "type_es": "planta"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:laserprisma",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 100,
+    "movimiento": "LÁSER PRISMA",
+    "power": 175,
+    "pp": 10,
+    "secondary": "Inmoviliza un turno",
+    "type_es": "psíquico"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:llamagelida",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 90,
+    "movimiento": "LLAMA GÉLIDA",
+    "power": 130,
+    "pp": 10,
+    "secondary": "33% daño retroceso | 10% quemar",
+    "type_es": "hielo"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:luzaniquiladora",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 90,
+    "movimiento": "LUZ ANIQUILADORA",
+    "power": 140,
+    "pp": 10,
+    "secondary": "33% daño retroceso",
+    "type_es": "hada"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:megaagotar",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 100,
+    "movimiento": "MEGAAGOTAR",
+    "power": 50,
+    "pp": 15,
+    "secondary": "Recupera el 50% del daño causado",
+    "type_es": "planta"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:metalaser",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 95,
+    "movimiento": "METALÁSER",
+    "power": 140,
+    "pp": 10,
+    "secondary": "50% daño de retroceso",
+    "type_es": "acero"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:ondavoltio",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 0,
+    "movimiento": "ONDA VOLTIO",
+    "power": 75,
+    "pp": 20,
+    "secondary": "No",
+    "type_es": "eléctrico"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:perforador",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 90,
+    "movimiento": "PERFORADOR",
+    "power": 150,
+    "pp": 5,
+    "secondary": "50% daño de retroceso",
+    "type_es": "normal"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:plantaferoz",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 95,
+    "movimiento": "PLANTA FEROZ",
+    "power": 105,
+    "pp": 10,
+    "secondary": "No",
+    "type_es": "planta"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:poderpasado",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 100,
+    "movimiento": "PODER PASADO",
+    "power": 75,
+    "pp": 5,
+    "secondary": "10% subir todas las estadísticas",
+    "type_es": "roca"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:pulpocanon",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 100,
+    "movimiento": "PULPOCAÑÓN",
+    "power": 100,
+    "pp": 10,
+    "secondary": "50% reducir precisión | Categoría pulso",
+    "type_es": "agua"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:pulsoprimigenio",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 85,
+    "movimiento": "PULSO PRIMIGENIO",
+    "power": 120,
+    "pp": 10,
+    "secondary": "x1,5 con Megadisparador",
+    "type_es": "agua"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:rapidez",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 0,
+    "movimiento": "RAPIDEZ",
+    "power": 75,
+    "pp": 20,
+    "secondary": "No",
+    "type_es": "normal"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:rayogelido",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 90,
+    "movimiento": "RAYO GÉLIDO",
+    "power": 130,
+    "pp": 10,
+    "secondary": "33% daño retroceso | 10% paralizar",
+    "type_es": "hielo"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:rayoinfinito",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 90,
+    "movimiento": "RAYO INFINITO",
+    "power": 150,
+    "pp": 10,
+    "secondary": "50% daño de retroceso",
+    "type_es": "dragón"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:romperrocas",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 90,
+    "movimiento": "ROMPERROCAS",
+    "power": 165,
+    "pp": 5,
+    "secondary": "Inmoviliza un turno",
+    "type_es": "roca"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:triataque",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 100,
+    "movimiento": "TRIATAQUE",
+    "power": 90,
+    "pp": 10,
+    "secondary": "20% de quemar, congelar o paralizar",
+    "type_es": "normal"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:vientoaciago",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 100,
+    "movimiento": "VIENTO ACIAGO",
+    "power": 75,
+    "pp": 5,
+    "secondary": "10% subir todas las estadísticas",
+    "type_es": "fantasma"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:vientocortante",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 100,
+    "movimiento": "VIENTO CORTANTE",
+    "power": 130,
+    "pp": 10,
+    "secondary": "Un turno de carga",
+    "type_es": "normal"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:vientoplata",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 100,
+    "movimiento": "VIENTO PLATA",
+    "power": 75,
+    "pp": 5,
+    "secondary": "10% subir todas las estadísticas",
+    "type_es": "bicho"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-move-changes",
+   "id": "cambio_movimiento:vuelo",
+   "tipo": "cambio_movimiento",
+   "valor": {
+    "accuracy": 95,
+    "movimiento": "VUELO",
+    "power": 90,
+    "pp": 15,
+    "secondary": "No (Se ejecuta en un solo turno)",
+    "type_es": "volador"
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-stats-hackrom",
+   "id": "cambio_stats:megaabsol",
+   "tipo": "cambio_stats",
+   "valor": {
+    "base_stats": {
+     "atk": 150,
+     "def": 90,
+     "hp": 65,
+     "spa": 135,
+     "spd": 90,
+     "spe": 115
+    },
+    "forma": "MEGA ABSOL",
+    "tre_crudo": [
+     65,
+     154,
+     75,
+     125,
+     75,
+     151
+    ]
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-stats-hackrom",
+   "id": "cambio_stats:megahoundoom",
+   "tipo": "cambio_stats",
+   "valor": {
+    "base_stats": {
+     "atk": 90,
+     "def": 90,
+     "hp": 85,
+     "spa": 145,
+     "spd": 95,
+     "spe": 115
+    },
+    "forma": "MEGA HOUNDOOM",
+    "tre_crudo": [
+     85,
+     80,
+     90,
+     145,
+     95,
+     115
+    ]
+   },
+   "version": "0.2.0"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fuente": "tre-stats-hackrom",
+   "id": "cambio_stats:megamagearna",
+   "tipo": "cambio_stats",
+   "valor": {
+    "base_stats": {
+     "atk": 95,
+     "def": 115,
+     "hp": 95,
+     "spa": 170,
+     "spd": 115,
+     "spe": 110
+    },
+    "forma": "MEGA MAGEARNA",
+    "tre_crudo": [
+     115,
+     125,
+     115,
+     185,
+     115,
+     95
+    ]
+   },
+   "version": "0.2.0"
+  }
+ ],
+ "fecha": "2026-12-10",
+ "fuentes": {
+  "tre-move-changes": {
+   "archivo": "porydroid/data/tre_move_changes.json",
+   "fecha_tipo": "recepcion (la fecha de publicación original no está en los datos)",
+   "nombre": "Cambios de movimientos de Hackrom (tre_move_changes.json)",
+   "origen": "entregado por Porydroid; la procedencia exacta del archivo no viene en él"
+  },
+  "tre-stats-hackrom": {
+   "archivo": "porydroid/data/tre/reconciliacion/stats_reconciliacion.json",
+   "fecha_tipo": "recepcion (la fecha de publicación original no está en los datos)",
+   "nombre": "CAMBIOS_en_STATS (Hackrom), aplicados en la reconciliación de Porydroid",
+   "origen": "campo `fuente` de cada override en el archivo"
+  }
+ },
+ "version": "0.2.0"
+}

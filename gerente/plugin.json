@@ -1,0 +1,14 @@
+{
+ "id": "gerente",
+ "name": "Gerente-Z",
+ "version": "0.3.0",
+ "entry": "plugin.py",
+ "provides": [
+  "api:plugins",
+  "api:pipelines"
+ ],
+ "requires": {
+  "porydroid": ">=1.0.0"
+ },
+ "estado": "registro, instalación desde zip, dependencias, checklist y orquestador"
+}

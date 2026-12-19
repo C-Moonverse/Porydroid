@@ -1,0 +1,16 @@
+{
+ "id": "ranker",
+ "name": "Ranker-X",
+ "version": "0.4.0",
+ "entry": "plugin.py",
+ "provides": [
+  "api:spreads",
+  "api:evaluacion_competitiva",
+  "api:evaluacion_equipo",
+  "api:explicaciones"
+ ],
+ "requires": {
+  "porydroid": ">=1.0.0"
+ },
+ "estado": "R1 (esquema, borrador pendiente de revisión) a R5 hechos; pendientes en HANDOFF_ranker.md"
+}

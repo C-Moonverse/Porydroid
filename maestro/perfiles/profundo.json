@@ -1,0 +1,8 @@
+{
+  "nombre": "profundo",
+  "descripcion": "Mira 3 rondas por acción (juego voraz) pero valora solo la vida: ve cambios que rinden más tarde, sin criterios extra.",
+  "sobre": {
+    "horizonte": 3,
+    "presupuesto_nodos": 8000
+  }
+}

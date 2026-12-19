@@ -1,0 +1,44 @@
+{
+  "sistema": "porydroid-workspace",
+  "paquetes": {
+    "porydroid": {
+      "version": "1.1.0"
+    },
+    "porybattle": {
+      "version": "0.2.0"
+    },
+    "maestro": {
+      "version": "0.4.0"
+    },
+    "analisis": {
+      "version": "0.4.0"
+    },
+    "ranker": {
+      "version": "0.4.0"
+    },
+    "gerente": {
+      "version": "0.3.0"
+    }
+  },
+  "contratos": {
+    "esquema_eventos": 1,
+    "formato_log": 1
+  },
+  "requiere": {
+    "porybattle": {
+      "porydroid": ">=1.0.0"
+    },
+    "maestro": {
+      "porybattle": ">=0.2.0"
+    },
+    "analisis": {
+      "porydroid": ">=1.0.0"
+    },
+    "ranker": {
+      "porydroid": ">=1.0.0"
+    },
+    "gerente": {
+      "porydroid": ">=1.0.0"
+    }
+  }
+}

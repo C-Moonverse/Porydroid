@@ -1,0 +1,333 @@
+{
+  "GUILLOTINA": {
+    "power": 170,
+    "accuracy": 90,
+    "secondary": "Inmoviliza un turno",
+    "pp": 5,
+    "type_es": "siniestro"
+  },
+  "VIENTO CORTANTE": {
+    "power": 130,
+    "accuracy": 100,
+    "secondary": "Un turno de carga",
+    "pp": 10,
+    "type_es": "normal"
+  },
+  "CORTE": {
+    "power": 65,
+    "accuracy": 95,
+    "secondary": "50% de bajar un nivel la Defensa",
+    "pp": 30,
+    "type_es": "bicho"
+  },
+  "VUELO": {
+    "power": 90,
+    "accuracy": 95,
+    "secondary": "No (Se ejecuta en un solo turno)",
+    "pp": 15,
+    "type_es": "volador"
+  },
+  "PERFORADOR": {
+    "power": 150,
+    "accuracy": 90,
+    "secondary": "50% daño de retroceso",
+    "pp": 5,
+    "type_es": "normal"
+  },
+  "DOBLEATAQUE": {
+    "power": 40,
+    "accuracy": 100,
+    "secondary": "Golpea dos veces | 20% de envenenar",
+    "pp": 20,
+    "type_es": "bicho"
+  },
+  "HIPERRAYO": {
+    "power": 160,
+    "accuracy": 90,
+    "secondary": "Un turno inmovilizado",
+    "pp": 5,
+    "type_es": "normal"
+  },
+  "FUERZA": {
+    "power": 85,
+    "accuracy": 85,
+    "secondary": "No",
+    "pp": 15,
+    "type_es": "roca"
+  },
+  "ABSORBER": {
+    "power": 30,
+    "accuracy": 100,
+    "secondary": "Recupera el 50% del daño causado",
+    "pp": 25,
+    "type_es": "planta"
+  },
+  "MEGAAGOTAR": {
+    "power": 50,
+    "accuracy": 100,
+    "secondary": "Recupera el 50% del daño causado",
+    "pp": 15,
+    "type_es": "planta"
+  },
+  "FURIA DRAGÓN": {
+    "power": 70,
+    "accuracy": 100,
+    "secondary": "20% de causar retroceso",
+    "pp": 25,
+    "type_es": "dragón"
+  },
+  "FISURA": {
+    "power": 130,
+    "accuracy": 90,
+    "secondary": "Baja un nivel At y Def del usuario",
+    "pp": 5,
+    "type_es": "tierra"
+  },
+  "RAPIDEZ": {
+    "power": 75,
+    "accuracy": 0,
+    "secondary": "No",
+    "pp": 20,
+    "type_es": "normal"
+  },
+  "DESTELLO": {
+    "power": 50,
+    "accuracy": 100,
+    "secondary": "Recupera el 75% del daño causado",
+    "pp": 20,
+    "type_es": "eléctrico"
+  },
+  "TRIATAQUE": {
+    "power": 90,
+    "accuracy": 100,
+    "secondary": "20% de quemar, congelar o paralizar",
+    "pp": 10,
+    "type_es": "normal"
+  },
+  "AEROCHORRO": {
+    "power": 115,
+    "accuracy": 90,
+    "secondary": "+1 índice crítico",
+    "pp": 10,
+    "type_es": "volador"
+  },
+  "BOFETÓN LODO": {
+    "power": 30,
+    "category": "Physical",
+    "accuracy": 100,
+    "secondary": "100% bajar precisión rival",
+    "pp": 10,
+    "type_es": "tierra"
+  },
+  "PULPOCAÑÓN": {
+    "power": 100,
+    "accuracy": 100,
+    "secondary": "50% reducir precisión | Categoría pulso",
+    "pp": 10,
+    "type_es": "agua"
+  },
+  "PODER PASADO": {
+    "power": 75,
+    "accuracy": 100,
+    "secondary": "10% subir todas las estadísticas",
+    "pp": 5,
+    "type_es": "roca"
+  },
+  "GIRO FUEGO": {
+    "power": 65,
+    "accuracy": 85,
+    "secondary": "Atrapa al rival de 2 a 5 turnos",
+    "pp": 15,
+    "type_es": "fuego"
+  },
+  "GOLPE ROCA": {
+    "power": 65,
+    "accuracy": 95,
+    "secondary": "50% bajar un nivel la defensa rival",
+    "pp": 15,
+    "type_es": "lucha"
+  },
+  "BUCEO": {
+    "power": 110,
+    "category": "Special",
+    "accuracy": 100,
+    "secondary": "Ataque en dos turnos",
+    "pp": 5,
+    "type_es": "agua"
+  },
+  "ANILLO ÍGNEO": {
+    "power": 105,
+    "accuracy": 95,
+    "secondary": "No",
+    "pp": 10,
+    "type_es": "fuego"
+  },
+  "HIDROCAÑÓN": {
+    "power": 105,
+    "accuracy": 95,
+    "secondary": "No",
+    "pp": 10,
+    "type_es": "agua"
+  },
+  "PLANTA FEROZ": {
+    "power": 105,
+    "accuracy": 95,
+    "secondary": "No",
+    "pp": 10,
+    "type_es": "planta"
+  },
+  "VIENTO PLATA": {
+    "power": 75,
+    "accuracy": 100,
+    "secondary": "10% subir todas las estadísticas",
+    "pp": 5,
+    "type_es": "bicho"
+  },
+  "FRÍO POLAR": {
+    "power": 130,
+    "accuracy": 90,
+    "secondary": "Baja un nivel ambas defensas",
+    "pp": 5,
+    "type_es": "hielo"
+  },
+  "GOLPE AÉREO": {
+    "power": 75,
+    "accuracy": 0,
+    "secondary": "No",
+    "pp": 20,
+    "type_es": "volador"
+  },
+  "COLA VENENO": {
+    "power": 90,
+    "accuracy": 100,
+    "secondary": "10% envenenar",
+    "pp": 25,
+    "type_es": "veneno"
+  },
+  "HOJA MÁGICA": {
+    "power": 75,
+    "accuracy": 0,
+    "secondary": "No",
+    "pp": 20,
+    "type_es": "planta"
+  },
+  "ONDA VOLTIO": {
+    "power": 75,
+    "accuracy": 0,
+    "secondary": "No",
+    "pp": 20,
+    "type_es": "eléctrico"
+  },
+  "HIDROPULSO": {
+    "power": 75,
+    "accuracy": 100,
+    "secondary": "20% de confundir",
+    "pp": 20,
+    "type_es": "agua"
+  },
+  "GIGA IMPACTO": {
+    "power": 170,
+    "accuracy": 90,
+    "secondary": "Inmoviliza un turno",
+    "pp": 5,
+    "type_es": "normal"
+  },
+  "ROMPERROCAS": {
+    "power": 165,
+    "accuracy": 90,
+    "secondary": "Inmoviliza un turno",
+    "pp": 5,
+    "type_es": "roca"
+  },
+  "DISTORSIÓN": {
+    "power": 180,
+    "accuracy": 95,
+    "secondary": "Baja Velocidad, defensa y def.esp",
+    "pp": 5,
+    "type_es": "dragón"
+  },
+  "CORTE VACÍO": {
+    "power": 115,
+    "accuracy": 90,
+    "secondary": "+1 índice crítico",
+    "pp": 10,
+    "type_es": "dragón"
+  },
+  "VIENTO ACIAGO": {
+    "power": 75,
+    "accuracy": 100,
+    "secondary": "10% subir todas las estadísticas",
+    "pp": 5,
+    "type_es": "fantasma"
+  },
+  "ARIETE": {
+    "power": 130,
+    "accuracy": 100,
+    "secondary": "25% daño retroceso",
+    "pp": 15,
+    "type_es": "normal"
+  },
+  "RAYO GÉLIDO": {
+    "power": 130,
+    "accuracy": 90,
+    "secondary": "33% daño retroceso | 10% paralizar",
+    "pp": 10,
+    "type_es": "hielo"
+  },
+  "LLAMA GÉLIDA": {
+    "power": 130,
+    "accuracy": 90,
+    "secondary": "33% daño retroceso | 10% quemar",
+    "pp": 10,
+    "type_es": "hielo"
+  },
+  "LUZ ANIQUILADORA": {
+    "power": 140,
+    "accuracy": 90,
+    "secondary": "33% daño retroceso",
+    "pp": 10,
+    "type_es": "hada"
+  },
+  "PULSO PRIMIGENIO": {
+    "power": 120,
+    "accuracy": 85,
+    "secondary": "x1,5 con Megadisparador",
+    "pp": 10,
+    "type_es": "agua"
+  },
+  "CUERNO CERTERO": {
+    "power": 75,
+    "accuracy": 0,
+    "secondary": "No",
+    "pp": 10,
+    "type_es": "acero"
+  },
+  "LÁSER PRISMA": {
+    "power": 175,
+    "accuracy": 100,
+    "secondary": "Inmoviliza un turno",
+    "pp": 10,
+    "type_es": "psíquico"
+  },
+  "RAYO INFINITO": {
+    "power": 150,
+    "accuracy": 90,
+    "secondary": "50% daño de retroceso",
+    "pp": 10,
+    "type_es": "dragón"
+  },
+  "METALÁSER": {
+    "power": 140,
+    "accuracy": 95,
+    "secondary": "50% daño de retroceso",
+    "pp": 10,
+    "type_es": "acero"
+  },
+  "ALA BIS": {
+    "power": 50,
+    "accuracy": 90,
+    "secondary": "Golpea dos veces",
+    "pp": 10,
+    "type_es": "volador"
+  }
+}

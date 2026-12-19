@@ -1,0 +1,3325 @@
+[
+  {
+    "titulo": "Meganium",
+    "species": "Meganium",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setter de campo/terreno.",
+    "roles": [
+      "setter de campo/terreno"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Pista de terreno/campo: habilidad='Herbogénesis' objeto='Feeristal Z'"
+    ],
+    "ability_efecto": "Crea un campo de hierba al entrar en combate.",
+    "item_efecto": "Equipado en un Pokémon, el Feeristal Z potencia movimientos de tipo Hada.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 571,
+      "atk": 267,
+      "defense": 482,
+      "spa": 300,
+      "spd": 438,
+      "spe": 201,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Brillomágico",
+        "power": 80,
+        "type": "Hada",
+        "desc": "Daña a los enemigos con una haz de luz brillante."
+      },
+      {
+        "name": "Absorbefuerz",
+        "power": 0,
+        "type": "Planta",
+        "desc": "Restaura PS en función del Ataque enemigo y lo baja."
+      },
+      {
+        "name": "Planta Feroz",
+        "power": 100,
+        "type": "Planta",
+        "desc": "Categoría en función de si At. o At. Esp. es más alto."
+      },
+      {
+        "name": "Geocontrol",
+        "power": 0,
+        "type": "Hada",
+        "desc": "Sube At. Esp., Def. Esp. y Velocidad en el 2º turno."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Mega Feraligatr",
+    "species": "Mega Feraligatr",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo.",
+    "roles": [
+      "setup ofensivo"
+    ],
+    "veredicto": "atencion",
+    "contradicciones": [
+      "Hay setup ofensivo pero EVs muy defensivos y poca Spe: el set puede no cerrar antes de ser respondido (hipótesis; sin cálculo de speed del motor)."
+    ],
+    "evidencias": [
+      "Movimientos de setup: Danza Espada"
+    ],
+    "ability_efecto": "Convierte los movimientos de tipo Normal del Pokémon en movimientos de tipo Dragón y aumenta un 20% su potencia.",
+    "item_efecto": "Permite a Feraligatr megaevolucionar en combate.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 586,
+      "atk": 688,
+      "defense": 428,
+      "spa": 245,
+      "spd": 360,
+      "spe": 285,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Cuchillada",
+        "power": 70,
+        "type": "Normal",
+        "desc": "Acuchilla con pinzas, etc. Suele dar un golpe crítico."
+      },
+      {
+        "name": "Pirueta Helada",
+        "power": 80,
+        "type": "Hielo",
+        "desc": "Destruye el campo activo en combate."
+      },
+      {
+        "name": "Danza Espada",
+        "power": 0,
+        "type": "Normal",
+        "desc": "Baile que mejora el Ataque."
+      },
+      {
+        "name": "Hidrocañón",
+        "power": 100,
+        "type": "Agua",
+        "desc": "Categoría en función de si At. o At. Esp. es más alto."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Mega Staraptor",
+    "species": "Mega Staraptor",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): sustain.",
+    "roles": [
+      "sustain"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Curación: Respiro"
+    ],
+    "ability_efecto": "Invierte los cambios en las características: bajan cuando les toca subir y suben cuando les toca bajar.",
+    "item_efecto": "Permite a Staraptor megaevolucionar en combate.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 463,
+      "atk": 566,
+      "defense": 351,
+      "spa": 207,
+      "spd": 321,
+      "spe": 523,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Respiro",
+        "power": 0,
+        "type": "Volador",
+        "desc": "Recupera hasta la mitad de los PS del usuario."
+      },
+      {
+        "name": "Arremetida",
+        "power": 120,
+        "type": "Tierra",
+        "desc": "Arremete con todo su cuerpo. Baja Defensa y Def.Esp"
+      },
+      {
+        "name": "Pikapicado",
+        "power": 90,
+        "type": "Volador",
+        "desc": "Flota y cae en picado. 30% hacer retroceder."
+      },
+      {
+        "name": "A Bocajarro",
+        "power": 120,
+        "type": "Lucha",
+        "desc": "Ataca sin miramientos y descuida sus defensas."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Spiritomb",
+    "species": "Spiritomb",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): sustain.",
+    "roles": [
+      "sustain"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Curación: Recuperación"
+    ],
+    "ability_efecto": "Presiona al rival para que sus PP se acaben antes, gastando 2 PP por cada movimiento que use contra este Pokémon.",
+    "item_efecto": "+30% At.Esp y Def.Esp en Spiritomb.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 404,
+      "atk": 313,
+      "defense": 517,
+      "spa": 348,
+      "spd": 470,
+      "spe": 150,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Anulación",
+        "power": 0,
+        "type": "Normal",
+        "desc": "Desactiva un ataque del contrincante."
+      },
+      {
+        "name": "Llama Protectora",
+        "power": 0,
+        "type": "Fuego",
+        "desc": "Se protege y quema al rival si hay contacto."
+      },
+      {
+        "name": "Marcha Espectral",
+        "power": 60,
+        "type": "Fantasma",
+        "desc": "30% de quemar. Dobla potencia si el rival sufre estado."
+      },
+      {
+        "name": "Recuperación",
+        "power": 0,
+        "type": "Normal",
+        "desc": "Restaura hasta la mitad de los PS máximos."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Porygon-Z",
+    "species": "Porygon-Z",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo + atacante de cierre.",
+    "roles": [
+      "setup ofensivo",
+      "atacante de cierre"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Movimientos de setup: Maquinación",
+      "Setup + 252 Spe + 252 en ofensiva primaria → plan de cerrar tras boost"
+    ],
+    "ability_efecto": "Aumenta la bonificación de usar movimientos del mismo tipo del Pokémon x2 en lugar de x1,5.",
+    "item_efecto": "+30% Def y At.Esp en Porygon-Z.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 463,
+      "atk": 261,
+      "defense": 356,
+      "spa": 581,
+      "spd": 276,
+      "spe": 457,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Corte Vacío",
+        "power": 115,
+        "type": "Dragón",
+        "desc": "Distorsiona el espacio. Probabilidad de crítico."
+      },
+      {
+        "name": "Tecno Shock",
+        "power": 120,
+        "type": "Normal",
+        "desc": "Su tipo varía en función de la ROM equipada."
+      },
+      {
+        "name": "Cabeza Sorp.",
+        "power": 150,
+        "type": "Fuego",
+        "desc": "El usuario explota su cabeza para dañar todo alrededor."
+      },
+      {
+        "name": "Maquinación",
+        "power": 0,
+        "type": "Siniestro",
+        "desc": "Piensa cosas maléficas y sube mucho el At. Esp."
+      }
+    ],
+    "notas_lista": "6 HP / 252 Def / 252 SpA / 252 Spe *(suma 762 — PENDIENTE: corregir a ≤ 510)*"
+  },
+  {
+    "titulo": "Mega Gallade",
+    "species": "Mega Gallade",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo + atacante de cierre.",
+    "roles": [
+      "setup ofensivo",
+      "atacante de cierre"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Movimientos de setup: Danza Espada",
+      "Setup + 252 Spe + 252 en ofensiva primaria → plan de cerrar tras boost"
+    ],
+    "ability_efecto": "Aumenta la potencia de los movimientos cortantes en un 50%.",
+    "item_efecto": "Permite a Gallad megaevolucionar en combate.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 410,
+      "atk": 641,
+      "defense": 336,
+      "spa": 221,
+      "spd": 398,
+      "spe": 484,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Tajo Supremo",
+        "power": 100,
+        "type": "Acero",
+        "desc": "Un gran espadazo. Daña el doble a enemigos Dinamax."
+      },
+      {
+        "name": "Psicocorte",
+        "power": 70,
+        "type": "Psíquico",
+        "desc": "Usa cuchillas psíquicas. Probabilidad de crítico."
+      },
+      {
+        "name": "Danza Espada",
+        "power": 0,
+        "type": "Normal",
+        "desc": "Baile que mejora el Ataque."
+      },
+      {
+        "name": "Espada Santa",
+        "power": 90,
+        "type": "Lucha",
+        "desc": "Golpea sin tener en cuenta cambios de estadísticas."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Madaamu",
+    "species": "Madaamu",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): rol poco definido con los datos actuales.",
+    "roles": [
+      "rol poco definido con los datos actuales"
+    ],
+    "veredicto": "atencion",
+    "contradicciones": [],
+    "evidencias": [
+      "No hay pistas fuertes de clima, pivot, terreno, setup o tank en moves/item/ability/EVs"
+    ],
+    "ability_efecto": "Su buena suerte aumenta la probabilidad de asestar golpes críticos en uno.",
+    "item_efecto": "Aumenta en +1 nivel el índice de golpe crítico.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 437,
+      "atk": 581,
+      "defense": 336,
+      "spa": 216,
+      "spd": 297,
+      "spe": 441,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Espada Santa",
+        "power": 90,
+        "type": "Lucha",
+        "desc": "Golpea sin tener en cuenta cambios de estadísticas."
+      },
+      {
+        "name": "Hoja Aguda",
+        "power": 90,
+        "type": "Planta",
+        "desc": "Acuchilla con una hoja fina. Suele dar un golpe crítico."
+      },
+      {
+        "name": "Tajo Acuático",
+        "power": 70,
+        "type": "Agua",
+        "desc": "Agua a presión que corta al objetivo. +1 índice crítico."
+      },
+      {
+        "name": "Tajo Umbrío",
+        "power": 70,
+        "type": "Siniestro",
+        "desc": "Tiene alta propabilidad de golpe crítico."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Armaldo-P",
+    "species": "Armaldo-P",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo + atacante de cierre.",
+    "roles": [
+      "setup ofensivo",
+      "atacante de cierre"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Movimientos de setup: Rompecoraza",
+      "Setup + 252 Spe + 252 en ofensiva primaria → plan de cerrar tras boost"
+    ],
+    "ability_efecto": "Cuando un ataque reduce sus PS a la mitad, un arrebato de cólera reduce su Defensa y su Defensa Especial, pero aumenta su Ataque, su Ataque Especial y su Velocidad.",
+    "item_efecto": "Permite sobrevivir con 1 PS a un golpe que haría OHKO teniendo los PS al 100% (un solo uso).",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 433,
+      "atk": 611,
+      "defense": 411,
+      "spa": 234,
+      "spd": 351,
+      "spe": 408,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Arremetida",
+        "power": 120,
+        "type": "Tierra",
+        "desc": "Arremete con todo su cuerpo. Baja Defensa y Def.Esp"
+      },
+      {
+        "name": "Rompecoraza",
+        "power": 0,
+        "type": "Normal",
+        "desc": "Sube estadísticas ofensivas, pero baja las defensivas."
+      },
+      {
+        "name": "Torm.Diamant",
+        "power": 100,
+        "type": "Roca",
+        "desc": "Desata una tormenta de diamantes. 50% subir Def."
+      },
+      {
+        "name": "Chupavidas",
+        "power": 80,
+        "type": "Bicho",
+        "desc": "Absorbe la mitad del daño producido."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Dragapult",
+    "species": "Dragapult",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo.",
+    "roles": [
+      "setup ofensivo"
+    ],
+    "veredicto": "atencion",
+    "contradicciones": [
+      "Hay setup ofensivo pero EVs muy defensivos y poca Spe: el set puede no cerrar antes de ser respondido (hipótesis; sin cálculo de speed del motor)."
+    ],
+    "evidencias": [
+      "Movimientos de setup: Danza Dragón"
+    ],
+    "ability_efecto": "Ataca rodeando la barrera o el sustituto del rival.",
+    "item_efecto": "Cinta desgastada que potencia un 20 % el daño de los movimientos que resultan supereficaces.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 565,
+      "atk": 506,
+      "defense": 276,
+      "spa": 315,
+      "spd": 276,
+      "spe": 524,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Meteoimpacto",
+        "power": 100,
+        "type": "Acero",
+        "desc": "Golpe solar que ignora las habilidades."
+      },
+      {
+        "name": "Punt.Sombría",
+        "power": 80,
+        "type": "Fantasma",
+        "desc": "No deja escapar enemigos que te hayan golpeado."
+      },
+      {
+        "name": "Triple Flecha",
+        "power": 90,
+        "type": "Lucha",
+        "desc": "+1 índice crítico, y 50% de bajar la Defensa rival."
+      },
+      {
+        "name": "Danza Dragón",
+        "power": 0,
+        "type": "Dragón",
+        "desc": "Danza mística que sube el Ataque y la Velocidad."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Mega Noivern",
+    "species": "Mega Noivern",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo + atacante de cierre.",
+    "roles": [
+      "setup ofensivo",
+      "atacante de cierre"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Movimientos de setup: Maquinación",
+      "Setup + 252 Spe + 252 en ofensiva primaria → plan de cerrar tras boost"
+    ],
+    "ability_efecto": "Todos los movimientos acertarán siempre, tanto del Pokémon como del rival.",
+    "item_efecto": "Permite a Noivern megaevolucionar en combate.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 461,
+      "atk": 261,
+      "defense": 351,
+      "spa": 527,
+      "spd": 321,
+      "spe": 665,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Infierno",
+        "power": 100,
+        "type": "Fuego",
+        "desc": "Poderoso y seguro para quemar, pero impreciso."
+      },
+      {
+        "name": "Vendaval",
+        "power": 110,
+        "type": "Volador",
+        "desc": "Atrapa en un viento feroz que puede (30%) confundir."
+      },
+      {
+        "name": "Maquinación",
+        "power": 0,
+        "type": "Siniestro",
+        "desc": "Piensa cosas maléficas y sube mucho el At. Esp."
+      },
+      {
+        "name": "Dracoenergía",
+        "power": 150,
+        "type": "Dragón",
+        "desc": "Causa más daño si el usuario tiene más PS."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Goodra de Hisui (Set 1)",
+    "species": "Goodra de Hisui",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo.",
+    "roles": [
+      "setup ofensivo"
+    ],
+    "veredicto": "atencion",
+    "contradicciones": [
+      "Hay setup ofensivo pero EVs muy defensivos y poca Spe: el set puede no cerrar antes de ser respondido (hipótesis; sin cálculo de speed del motor)."
+    ],
+    "evidencias": [
+      "Movimientos de setup: Enrosque"
+    ],
+    "ability_efecto": "Neutraliza los movimientos de tipo Planta y sube el Ataque en un nivel, incluídos movimientos de estado.",
+    "item_efecto": "+35% Defensa. Reduce su Velocidad a la mitad. Lo deja en el suelo: los ataques de tipo Tierra le afectan aunque sea Volador o tenga Levitación.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 541,
+      "atk": 351,
+      "defense": 351,
+      "spa": 381,
+      "spd": 655,
+      "spe": 207,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Relajo",
+        "power": 0,
+        "type": "Normal",
+        "desc": "Te relaja y restaura la mitad de los PS máximos."
+      },
+      {
+        "name": "Furia Dragón",
+        "power": 70,
+        "type": "Dragón",
+        "desc": "Lanza extrañas ondas. Pueden (20%) causar retroceso."
+      },
+      {
+        "name": "Enrosque",
+        "power": 0,
+        "type": "Veneno",
+        "desc": "Se enrrolla para subir Ataque, Defensa y Precisión."
+      },
+      {
+        "name": "Rep. Metal",
+        "power": 1,
+        "type": "Acero",
+        "desc": "Reprime cualquier golpe con un gran poder."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Slowbro",
+    "species": "Slowbro",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): rol poco definido con los datos actuales.",
+    "roles": [
+      "rol poco definido con los datos actuales"
+    ],
+    "veredicto": "atencion",
+    "contradicciones": [],
+    "evidencias": [
+      "No hay pistas fuertes de clima, pivot, terreno, setup o tank en moves/item/ability/EVs"
+    ],
+    "ability_efecto": "La indiferencia del Pokémon evita que caiga presa del enamoramiento o sea provocado. También evita que sea afectado por Mofa o Intimidación.",
+    "item_efecto": null,
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 491,
+      "atk": 276,
+      "defense": 381,
+      "spa": 351,
+      "spd": 291,
+      "spe": 141,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Manto Espejo",
+        "power": 1,
+        "type": "Psíquico",
+        "desc": "Responde a un Ataque Especial con doble fuerza."
+      },
+      {
+        "name": "Moluscañón",
+        "power": 90,
+        "type": "Veneno",
+        "desc": "Usa el poder ofensivo más grande. 20% envenenar."
+      },
+      {
+        "name": "Poder Místico",
+        "power": 70,
+        "type": "Psíquico",
+        "desc": "Desata un misterioso poder. 100% de subir el At.Esp."
+      },
+      {
+        "name": "Ll.Embrujada",
+        "power": 75,
+        "type": "Fuego",
+        "desc": "Fuego mágico que siempre baja el At. Esp del rival."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Kingdra",
+    "species": "Kingdra",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo.",
+    "roles": [
+      "setup ofensivo"
+    ],
+    "veredicto": "atencion",
+    "contradicciones": [
+      "Hay setup ofensivo pero EVs muy defensivos y poca Spe: el set puede no cerrar antes de ser respondido (hipótesis; sin cálculo de speed del motor)."
+    ],
+    "evidencias": [
+      "Movimientos de setup: Danza Dragón"
+    ],
+    "ability_efecto": "Mientras haya lluvia en el combate el Pokémon duplica su estadística de Velocidad.",
+    "item_efecto": "+30% Velocidad y Defensa en Kingdra.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 526,
+      "atk": 474,
+      "defense": 336,
+      "spa": 302,
+      "spd": 336,
+      "spe": 306,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Golpe Bis",
+        "power": 40,
+        "type": "Dragón",
+        "desc": "Ataca brutalmente y golpea dos veces."
+      },
+      {
+        "name": "Danza Dragón",
+        "power": 0,
+        "type": "Dragón",
+        "desc": "Danza mística que sube el Ataque y la Velocidad."
+      },
+      {
+        "name": "Ala Bis",
+        "power": 50,
+        "type": "Volador",
+        "desc": "Golpea con las alas dos veces seguidas."
+      },
+      {
+        "name": "Danza Acuática",
+        "power": 80,
+        "type": "Agua",
+        "desc": "Elegante y fluida danza que aumenta la Velocidad."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Mega Absol (Siniestro)",
+    "species": "Mega Absol (Siniestro)",
+    "publicable": true,
+    "plan": "No se puede inferir plan: especie/forma sin ficha TRE.",
+    "roles": [
+      "setup ofensivo",
+      "atacante de cierre"
+    ],
+    "veredicto": "sin_datos",
+    "contradicciones": [],
+    "evidencias": [
+      "Movimientos de setup: Danza Espada",
+      "Setup + 252 Spe + 252 en ofensiva primaria → plan de cerrar tras boost"
+    ],
+    "ability_efecto": "Permite devolver los ataques de estado lanzados por el rival, sin verse afectado por ellos.",
+    "item_efecto": "Permite a Absol megaevolucionar en combate.",
+    "ficha_ok": false,
+    "sin_datos_campos": [
+      "ficha",
+      "movepool",
+      "stats_finales"
+    ],
+    "stats": {
+      "disponible": false,
+      "hp": null,
+      "atk": null,
+      "defense": null,
+      "spa": null,
+      "spd": null,
+      "spe": null,
+      "motivo": "especie «Mega Absol (Siniestro)» sin ficha TRE"
+    },
+    "moves": [
+      {
+        "name": "Danza Espada",
+        "power": 0,
+        "type": "Normal",
+        "desc": "Baile que mejora el Ataque."
+      },
+      {
+        "name": "Espada Santa",
+        "power": 90,
+        "type": "Lucha",
+        "desc": "Golpea sin tener en cuenta cambios de estadísticas."
+      },
+      {
+        "name": "Veneno X",
+        "power": 70,
+        "type": "Veneno",
+        "desc": "Corte que puede (10%) envenenar. +1 crítico."
+      },
+      {
+        "name": "Genufendiente",
+        "power": 85,
+        "type": "Siniestro",
+        "desc": "Golpe al objetivo con la guardia baja y nunca falla."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Mega Absol (Siniestro / Fantasma)",
+    "species": "Mega Absol (Siniestro / Fantasma)",
+    "publicable": true,
+    "plan": "No se puede inferir plan: especie/forma sin ficha TRE.",
+    "roles": [
+      "rol poco definido con los datos actuales"
+    ],
+    "veredicto": "sin_datos",
+    "contradicciones": [],
+    "evidencias": [
+      "No hay pistas fuertes de clima, pivot, terreno, setup o tank en moves/item/ability/EVs"
+    ],
+    "ability_efecto": "Aumenta la potencia de los movimientos cortantes en un 50%.",
+    "item_efecto": "Permite a Absol Z megaevolucionar en combate (efecto genérico de megapiedra).",
+    "ficha_ok": false,
+    "sin_datos_campos": [
+      "ficha",
+      "movepool",
+      "stats_finales"
+    ],
+    "stats": {
+      "disponible": false,
+      "hp": null,
+      "atk": null,
+      "defense": null,
+      "spa": null,
+      "spd": null,
+      "spe": null,
+      "motivo": "especie «Mega Absol (Siniestro / Fantasma)» sin ficha TRE"
+    },
+    "moves": [
+      {
+        "name": "Espada Santa",
+        "power": 90,
+        "type": "Lucha",
+        "desc": "Golpea sin tener en cuenta cambios de estadísticas."
+      },
+      {
+        "name": "Golpe Bajo",
+        "power": 70,
+        "type": "Siniestro",
+        "desc": "Golpea primero si el enemigo prepara un ataque."
+      },
+      {
+        "name": "Veneno X",
+        "power": 70,
+        "type": "Veneno",
+        "desc": "Corte que puede (10%) envenenar. +1 crítico."
+      },
+      {
+        "name": "Genufendiente",
+        "power": 85,
+        "type": "Siniestro",
+        "desc": "Golpe al objetivo con la guardia baja y nunca falla."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Kleavor",
+    "species": "Kleavor",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo + atacante de cierre.",
+    "roles": [
+      "setup ofensivo",
+      "atacante de cierre"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Movimientos de setup: Danza Espada",
+      "Setup + 252 Spe + 252 en ofensiva primaria → plan de cerrar tras boost"
+    ],
+    "ability_efecto": "Aumenta la potencia de los movimientos cortantes en un 50%.",
+    "item_efecto": "+30% Velocidad y Def.Esp en Kleavor.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 446,
+      "atk": 551,
+      "defense": 366,
+      "spa": 167,
+      "spd": 291,
+      "spe": 441,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Hachazo Pétreo",
+        "power": 65,
+        "type": "Roca",
+        "desc": "Coloca Trampa Rocas. +1 Índice de crítico."
+      },
+      {
+        "name": "Espada Santa",
+        "power": 90,
+        "type": "Lucha",
+        "desc": "Golpea sin tener en cuenta cambios de estadísticas."
+      },
+      {
+        "name": "Corte",
+        "power": 65,
+        "type": "Bicho",
+        "desc": "Corta con garras, uñas... 50% de bajar la Defensa."
+      },
+      {
+        "name": "Danza Espada",
+        "power": 0,
+        "type": "Normal",
+        "desc": "Baile que mejora el Ataque."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Hydrapple",
+    "species": "Hydrapple",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): sustain.",
+    "roles": [
+      "sustain"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Curación: Recuperación"
+    ],
+    "ability_efecto": "Recupera 1/3 de sus PS máximos cuando el Pokémon vuelve a su Pokéball en combate, tanto si es un cambio manual como causado por un mov. del rival.",
+    "item_efecto": "Restaura 1/16 (6.25%) de los PS máximos al final de cada turno.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 619,
+      "atk": 291,
+      "defense": 421,
+      "spa": 506,
+      "spd": 291,
+      "spe": 164,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Recuperación",
+        "power": 0,
+        "type": "Normal",
+        "desc": "Restaura hasta la mitad de los PS máximos."
+      },
+      {
+        "name": "Bramido Dragón",
+        "power": 0,
+        "type": "Dragón",
+        "desc": "+1 índice crítico en aliados y usuario. +2 en dragones."
+      },
+      {
+        "name": "Planta Feroz",
+        "power": 100,
+        "type": "Planta",
+        "desc": "Categoría en función de si At. o At. Esp. es más alto."
+      },
+      {
+        "name": "Anillo Ígneo",
+        "power": 100,
+        "type": "Fuego",
+        "desc": "Categoría en función de si At. o At. Esp. es más alto."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Snorlax",
+    "species": "Snorlax",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): switcher/tank de turnos.",
+    "roles": [
+      "switcher/tank de turnos"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Protección + inversión en aguante (HP/Def/SpD) sugiere elegir turnos"
+    ],
+    "ability_efecto": "Su sistema inmunitario evita el envenenamiento. Si un Pokémon con esta habilidad es envenenado, la baya se activa antes que la habilidad.",
+    "item_efecto": "+35% Defensa. Reduce su Velocidad a la mitad. Lo deja en el suelo: los ataques de tipo Tierra le afectan aunque sea Volador o tenga Levitación.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 781,
+      "atk": 381,
+      "defense": 246,
+      "spa": 221,
+      "spd": 523,
+      "spe": 141,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Golpe Calor",
+        "power": 1,
+        "type": "Fuego",
+        "desc": "Hace más daño si el usuario pesa más que el enemigo."
+      },
+      {
+        "name": "Bostezo",
+        "power": 0,
+        "type": "Normal",
+        "desc": "Provoca el bostezo y después el sueño."
+      },
+      {
+        "name": "Protección",
+        "power": 0,
+        "type": "Normal",
+        "desc": "Frena ataques, pero puede fallar si se usa sin cesar."
+      },
+      {
+        "name": "Def. Férrea",
+        "power": 0,
+        "type": "Acero",
+        "desc": "Te fortalece y sube mucho la Defensa."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Magmortar",
+    "species": "Magmortar",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): rol poco definido con los datos actuales.",
+    "roles": [
+      "rol poco definido con los datos actuales"
+    ],
+    "veredicto": "atencion",
+    "contradicciones": [],
+    "evidencias": [
+      "No hay pistas fuertes de clima, pivot, terreno, setup o tank en moves/item/ability/EVs"
+    ],
+    "ability_efecto": "Aumenta la potencia de los movimientos de pulsos y auras en un 50%.",
+    "item_efecto": "+30% At.Esp y Def.Esp en Magmortar.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 431,
+      "atk": 226,
+      "defense": 300,
+      "spa": 521,
+      "spd": 336,
+      "spe": 474,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Bomba Ígnea",
+        "power": 100,
+        "type": "Fuego",
+        "desc": "Llamas ardientes que abrasan todo alrededor del usuario."
+      },
+      {
+        "name": "Pulso Dragón",
+        "power": 85,
+        "type": "Dragón",
+        "desc": "Genera una onda de choque para dañar al enemigo."
+      },
+      {
+        "name": "Pulso Umbrío",
+        "power": 80,
+        "type": "Siniestro",
+        "desc": "Ataca con un aura oscura. 20% causar retroceso."
+      },
+      {
+        "name": "Esfera Aural",
+        "power": 80,
+        "type": "Lucha",
+        "desc": "Esfera imbuida en aura totalmente ineludible."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Ursaring",
+    "species": "Ursaring",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): rol poco definido con los datos actuales.",
+    "roles": [
+      "rol poco definido con los datos actuales"
+    ],
+    "veredicto": "atencion",
+    "contradicciones": [],
+    "evidencias": [
+      "No hay pistas fuertes de clima, pivot, terreno, setup o tank en moves/item/ability/EVs"
+    ],
+    "ability_efecto": "Aumenta la Velocidad en un 50% si sufre problemas de estado. En caso de estar paralizado, no se aplica la reducción de velocidad.",
+    "item_efecto": "Aumenta un 50 % la Defensa y la Defensa Especial si lo lleva equipado un Pokémon que aún puede evolucionar.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 631,
+      "atk": 589,
+      "defense": 276,
+      "spa": 180,
+      "spd": 276,
+      "spe": 261,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Relajo",
+        "power": 0,
+        "type": "Normal",
+        "desc": "Te relaja y restaura la mitad de los PS máximos."
+      },
+      {
+        "name": "Golpe Cuerpo",
+        "power": 85,
+        "type": "Normal",
+        "desc": "Ataque corporal que puede (30%) paralizar."
+      },
+      {
+        "name": "Tambor",
+        "power": 0,
+        "type": "Normal",
+        "desc": "Reduce tus PS para mejorar el Ataque."
+      },
+      {
+        "name": "Pulimento",
+        "power": 0,
+        "type": "Roca",
+        "desc": "Pule el cuerpo para subir mucho la Velocidad."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Weezing de Galar",
+    "species": "Weezing de Galar",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setter de campo/terreno + setup ofensivo.",
+    "roles": [
+      "setter de campo/terreno",
+      "setup ofensivo"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Pista de terreno/campo: habilidad='Nebulogénesis' objeto='Cond. Gas'",
+      "Movimientos de setup: Maquinación"
+    ],
+    "ability_efecto": "Crea un campo de niebla al entrar en combate.",
+    "item_efecto": "+30% Defensa, Ataque Especial y Defensa Especial. -30% Velocidad. Para Weezing y Weezing-Galar.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 401,
+      "atk": 288,
+      "defense": 523,
+      "spa": 336,
+      "spd": 446,
+      "spe": 231,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Maquinación",
+        "power": 0,
+        "type": "Siniestro",
+        "desc": "Piensa cosas maléficas y sube mucho el At. Esp."
+      },
+      {
+        "name": "Tóxico",
+        "power": 0,
+        "type": "Veneno",
+        "desc": "Envenena al rival de forma progresiva."
+      },
+      {
+        "name": "Carga Tóxica",
+        "power": 65,
+        "type": "Veneno",
+        "desc": "Hace el doble de daño si el enemigo está envenenado."
+      },
+      {
+        "name": "Cautivapor",
+        "power": 90,
+        "type": "Hada",
+        "desc": "Emite un vapor extraño. 20% de causar confusión."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Sylveon",
+    "species": "Sylveon",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo.",
+    "roles": [
+      "setup ofensivo"
+    ],
+    "veredicto": "atencion",
+    "contradicciones": [
+      "Hay setup ofensivo pero EVs muy defensivos y poca Spe: el set puede no cerrar antes de ser respondido (hipótesis; sin cálculo de speed del motor)."
+    ],
+    "evidencias": [
+      "Movimientos de setup: Danza Aleteo"
+    ],
+    "ability_efecto": "Convierte los movimientos de tipo Normal en tipo Hada y aumenta su potencia en un 20%.",
+    "item_efecto": "+30% potencia en movimientos de tipo Hada. Cambia el tipo de Arceus y su Sentencia. Efecto secundario: Sentencia.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 586,
+      "atk": 221,
+      "defense": 273,
+      "spa": 383,
+      "spd": 589,
+      "spe": 231,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Vendaval Gélido",
+        "power": 100,
+        "type": "Volador",
+        "desc": "Frío viento que puede (30%) reducir la Velocidad rival."
+      },
+      {
+        "name": "Sylveotornad",
+        "power": 120,
+        "type": "Hada",
+        "desc": "Torbellino aromático. Cura los estados del equipo."
+      },
+      {
+        "name": "Danza Aleteo",
+        "power": 0,
+        "type": "Bicho",
+        "desc": "Baila para subir At. Esp., Def Esp. y Velocidad."
+      },
+      {
+        "name": "Beso Drenaje",
+        "power": 50,
+        "type": "Hada",
+        "desc": "Ataque que absorbe el 75% del daño infligido."
+      }
+    ],
+    "notas_lista": "252 HP / 72 Def / 6 SpA / 252 SpD *(suma 582 — PENDIENTE: corregir a ≤ 510)*"
+  },
+  {
+    "titulo": "Shedinja",
+    "species": "Shedinja",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): rol poco definido con los datos actuales.",
+    "roles": [
+      "rol poco definido con los datos actuales"
+    ],
+    "veredicto": "atencion",
+    "contradicciones": [],
+    "evidencias": [
+      "No hay pistas fuertes de clima, pivot, terreno, setup o tank en moves/item/ability/EVs"
+    ],
+    "ability_efecto": "Gracias a un poder misterioso, solo le hacen daño los movimientos supereficaces.",
+    "item_efecto": "Inmunidad total a Trampa Rocas, Púas, Púas Tóxicas y Red Viscosa al entrar al campo.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 1,
+      "atk": 457,
+      "defense": 186,
+      "spa": 126,
+      "spd": 141,
+      "spe": 266,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Maldición",
+        "power": 0,
+        "type": "Fantasma",
+        "desc": "En el tipo Fantasma tiene un efecto distinto."
+      },
+      {
+        "name": "Al Ataque",
+        "power": 90,
+        "type": "Bicho",
+        "desc": "Los subordinados atacan. Probabilidad de crítico."
+      },
+      {
+        "name": "Poltergeist",
+        "power": 110,
+        "type": "Fantasma",
+        "desc": "Controla el objeto del enemigo y lo ataca con él."
+      },
+      {
+        "name": "Espada Santa",
+        "power": 90,
+        "type": "Lucha",
+        "desc": "Golpea sin tener en cuenta cambios de estadísticas."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Goodra de Hisui (Set 2)",
+    "species": "Goodra de Hisui",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo.",
+    "roles": [
+      "setup ofensivo"
+    ],
+    "veredicto": "atencion",
+    "contradicciones": [
+      "Hay setup ofensivo pero EVs muy defensivos y poca Spe: el set puede no cerrar antes de ser respondido (hipótesis; sin cálculo de speed del motor)."
+    ],
+    "evidencias": [
+      "Movimientos de setup: Enrosque"
+    ],
+    "ability_efecto": "Neutraliza los movimientos de tipo Planta y sube el Ataque en un nivel, incluídos movimientos de estado.",
+    "item_efecto": "+35% Defensa. Reduce su Velocidad a la mitad. Lo deja en el suelo: los ataques de tipo Tierra le afectan aunque sea Volador o tenga Levitación.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 541,
+      "atk": 386,
+      "defense": 351,
+      "spa": 381,
+      "spd": 596,
+      "spe": 207,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Cola Férrea",
+        "power": 100,
+        "type": "Acero",
+        "desc": "Ataca con una cola férrea, puede (30%) bajar la Def."
+      },
+      {
+        "name": "Golpe Bis",
+        "power": 40,
+        "type": "Dragón",
+        "desc": "Ataca brutalmente y golpea dos veces."
+      },
+      {
+        "name": "Relajo",
+        "power": 0,
+        "type": "Normal",
+        "desc": "Te relaja y restaura la mitad de los PS máximos."
+      },
+      {
+        "name": "Enrosque",
+        "power": 0,
+        "type": "Veneno",
+        "desc": "Se enrrolla para subir Ataque, Defensa y Precisión."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Flygon",
+    "species": "Flygon",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo.",
+    "roles": [
+      "setup ofensivo"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Movimientos de setup: Danza Aleteo"
+    ],
+    "ability_efecto": "Potencia los movimientos que no son muy eficaces, haciendo estos el doble de daño.",
+    "item_efecto": "Inmunidad total a Trampa Rocas, Púas, Púas Tóxicas y Red Viscosa al entrar al campo.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 541,
+      "atk": 315,
+      "defense": 291,
+      "spa": 353,
+      "spd": 291,
+      "spe": 523,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Simún de Arena",
+        "power": 100,
+        "type": "Tierra",
+        "desc": "Vendaval de arenas tórridas que pueden (20%) quemar."
+      },
+      {
+        "name": "Danza Aleteo",
+        "power": 0,
+        "type": "Bicho",
+        "desc": "Baila para subir At. Esp., Def Esp. y Velocidad."
+      },
+      {
+        "name": "Recogearena",
+        "power": 0,
+        "type": "Tierra",
+        "desc": "Restaura 1/2 PS usuario, 2/3 si hay Tor. Arena."
+      },
+      {
+        "name": "Pulso Dragón",
+        "power": 85,
+        "type": "Dragón",
+        "desc": "Genera una onda de choque para dañar al enemigo."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Tapu Lele (Set 1)",
+    "species": "Tapu Lele",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setter de campo/terreno + switcher/tank de turnos.",
+    "roles": [
+      "setter de campo/terreno",
+      "switcher/tank de turnos"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Pista de terreno/campo: habilidad='Psicogénesis' objeto='Tabla Duende'",
+      "Protección + inversión en aguante (HP/Def/SpD) sugiere elegir turnos"
+    ],
+    "ability_efecto": "Crea un campo psíquico al entrar en combate.",
+    "item_efecto": "+30% potencia en movimientos de tipo Hada. Cambia el tipo de Arceus y su Sentencia. Efecto secundario: Sentencia.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 511,
+      "atk": 275,
+      "defense": 276,
+      "spa": 443,
+      "spd": 540,
+      "spe": 336,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Furianatural",
+        "power": 1,
+        "type": "Hada",
+        "desc": "Reduce a la mitad los PS del enemigo."
+      },
+      {
+        "name": "Protección",
+        "power": 0,
+        "type": "Normal",
+        "desc": "Frena ataques, pero puede fallar si se usa sin cesar."
+      },
+      {
+        "name": "Beso Drenaje",
+        "power": 50,
+        "type": "Hada",
+        "desc": "Ataque que absorbe el 75% del daño infligido."
+      },
+      {
+        "name": "Vasta Fuerza",
+        "power": 80,
+        "type": "Psíquico",
+        "desc": "En Campo Psíquico golpea más fuerte y a todos."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Genesect",
+    "species": "Genesect",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo.",
+    "roles": [
+      "setup ofensivo"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Movimientos de setup: Maquinación"
+    ],
+    "ability_efecto": "Compara la Defensa y la Defensa Especial del rival para ver cuál es inferior y aumenta su propio Ataque o Ataque Especial, según corresponda.",
+    "item_efecto": "+30% Defensa y Defensa Especial. Cambia el tipo de Tecno Shock a Hielo.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 514,
+      "atk": 369,
+      "defense": 336,
+      "spa": 413,
+      "spd": 336,
+      "spe": 487,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Foco Resp.",
+        "power": 80,
+        "type": "Acero",
+        "desc": "Lanza un golpe luminoso que puede (10%) bajar Def. Esp."
+      },
+      {
+        "name": "Maquinación",
+        "power": 0,
+        "type": "Siniestro",
+        "desc": "Piensa cosas maléficas y sube mucho el At. Esp."
+      },
+      {
+        "name": "Tecno Shock",
+        "power": 120,
+        "type": "Normal",
+        "desc": "Su tipo varía en función de la ROM equipada."
+      },
+      {
+        "name": "Esfera Aural",
+        "power": 80,
+        "type": "Lucha",
+        "desc": "Esfera imbuida en aura totalmente ineludible."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Whimsicott",
+    "species": "Whimsicott",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): rol poco definido con los datos actuales.",
+    "roles": [
+      "rol poco definido con los datos actuales"
+    ],
+    "veredicto": "atencion",
+    "contradicciones": [],
+    "evidencias": [
+      "No hay pistas fuertes de clima, pivot, terreno, setup o tank en moves/item/ability/EVs"
+    ],
+    "ability_efecto": "Permite lanzar ataques de estado en primer lugar. Los Pokémon tipo Siniestro son inmunes a movimientos usados con esta habilidad.",
+    "item_efecto": "Permite sobrevivir con 1 PS a un golpe que haría OHKO teniendo los PS al 100% (un solo uso).",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 386,
+      "atk": 226,
+      "defense": 260,
+      "spa": 377,
+      "spd": 230,
+      "spe": 543,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Otra Vez",
+        "power": 0,
+        "type": "Normal",
+        "desc": "El rival repite el último ataque de 2 a 6 veces."
+      },
+      {
+        "name": "Tóxico",
+        "power": 0,
+        "type": "Veneno",
+        "desc": "Envenena al rival de forma progresiva."
+      },
+      {
+        "name": "Mismodestino",
+        "power": 0,
+        "type": "Fantasma",
+        "desc": "Si te debilitas, el enemigo se debilita contigo."
+      },
+      {
+        "name": "Esfuerzo",
+        "power": 1,
+        "type": "Normal",
+        "desc": "Gana fuerza si el atacante tiene menos PS que el rival."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Mega Raichu Y",
+    "species": "Mega Raichu Y",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): rol poco definido con los datos actuales.",
+    "roles": [
+      "rol poco definido con los datos actuales"
+    ],
+    "veredicto": "atencion",
+    "contradicciones": [],
+    "evidencias": [
+      "No hay pistas fuertes de clima, pivot, terreno, setup o tank en moves/item/ability/EVs"
+    ],
+    "ability_efecto": "Todos los movimientos acertarán siempre, tanto del Pokémon como del rival.",
+    "item_efecto": "Permite a Raichun Y megaevolucionar en combate.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 386,
+      "atk": 315,
+      "defense": 216,
+      "spa": 626,
+      "spd": 291,
+      "spe": 589,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Relámpago Súbito",
+        "power": 70,
+        "type": "Eléctrico",
+        "desc": "Golpea primero si el enemigo prepara un ataque."
+      },
+      {
+        "name": "Salpikasurf",
+        "power": 90,
+        "type": "Agua",
+        "desc": "Gran onda eléctrica que puede (30%) paralizar."
+      },
+      {
+        "name": "Aguante",
+        "power": 0,
+        "type": "Normal",
+        "desc": "Resiste el ataque de 1 turno y deja al menos 1 PS."
+      },
+      {
+        "name": "Electrocañón",
+        "power": 120,
+        "type": "Eléctrico",
+        "desc": "No es certero, pero causa parálisis si atina."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Silvally",
+    "species": "Silvally",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo.",
+    "roles": [
+      "setup ofensivo"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Movimientos de setup: Danza Espada"
+    ],
+    "ability_efecto": "Cambia su tipo según el disco que lleve instalado, cambiando también el tipo del ataque Multiataque.",
+    "item_efecto": "Cambia a SILVALLY al tipo FANTASMA. +30% Ataque y Defensa Especial.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 491,
+      "atk": 336,
+      "defense": 431,
+      "spa": 302,
+      "spd": 336,
+      "spe": 474,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Danza Lluvia",
+        "power": 0,
+        "type": "Agua",
+        "desc": "Refuerza los ataques de tipo Agua durante 5 turnos."
+      },
+      {
+        "name": "Danza Espada",
+        "power": 0,
+        "type": "Normal",
+        "desc": "Baile que mejora el Ataque."
+      },
+      {
+        "name": "Vel. Extrema",
+        "power": 80,
+        "type": "Normal",
+        "desc": "Ataque extremadamente rápido y demoledor."
+      },
+      {
+        "name": "Multiataque",
+        "power": 120,
+        "type": "Normal",
+        "desc": "Ataque que varía en función del Disco equipado."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Spectrier",
+    "species": "Spectrier",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo.",
+    "roles": [
+      "setup ofensivo"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Movimientos de setup: Maquinación"
+    ],
+    "ability_efecto": "Reduce el daño sufrido a la mitad si los PS están al máximo.",
+    "item_efecto": "Recupera 1/8 del daño que hace con sus ataques.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 601,
+      "atk": 221,
+      "defense": 231,
+      "spa": 486,
+      "spd": 291,
+      "spe": 589,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Psíquico",
+        "power": 90,
+        "type": "Psíquico",
+        "desc": "Fuerte ataque psíquico que puede (10%) bajar Def. Esp."
+      },
+      {
+        "name": "Orbes Espec.",
+        "power": 120,
+        "type": "Fantasma",
+        "desc": "Envía espíritus para golpear al enemigo."
+      },
+      {
+        "name": "Esfera Aural",
+        "power": 80,
+        "type": "Lucha",
+        "desc": "Esfera imbuida en aura totalmente ineludible."
+      },
+      {
+        "name": "Maquinación",
+        "power": 0,
+        "type": "Siniestro",
+        "desc": "Piensa cosas maléficas y sube mucho el At. Esp."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Mega Golurk",
+    "species": "Mega Golurk",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): rol poco definido con los datos actuales.",
+    "roles": [
+      "rol poco definido con los datos actuales"
+    ],
+    "veredicto": "atencion",
+    "contradicciones": [],
+    "evidencias": [
+      "No hay pistas fuertes de clima, pivot, terreno, setup o tank en moves/item/ability/EVs"
+    ],
+    "ability_efecto": "Si usa un movimiento de contacto, puede infligir daño al objetivo aunque este se proteja.",
+    "item_efecto": "Permite a Golurk megaevolucionar en combate.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 473,
+      "atk": 685,
+      "defense": 461,
+      "spa": 234,
+      "spd": 366,
+      "spe": 216,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Ferropuño D.",
+        "power": 60,
+        "type": "Acero",
+        "desc": "Gira y golpea con brazos. 30% hacer retroceder."
+      },
+      {
+        "name": "Maldición",
+        "power": 0,
+        "type": "Fantasma",
+        "desc": "En el tipo Fantasma tiene un efecto distinto."
+      },
+      {
+        "name": "Pl. Voladora",
+        "power": 100,
+        "type": "Lucha",
+        "desc": "Ataque con daño de tipo Lucha y tipo Volador."
+      },
+      {
+        "name": "Puños Plasma",
+        "power": 100,
+        "type": "Eléctrico",
+        "desc": "Golpea con puños eléctricos. Tipo Normal pasa a Eléc."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Basculegion",
+    "species": "Basculegion",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): rol poco definido con los datos actuales.",
+    "roles": [
+      "rol poco definido con los datos actuales"
+    ],
+    "veredicto": "atencion",
+    "contradicciones": [],
+    "evidencias": [
+      "No hay pistas fuertes de clima, pivot, terreno, setup o tank en moves/item/ability/EVs"
+    ],
+    "ability_efecto": "Mientras haya lluvia en el combate el Pokémon duplica su estadística de Velocidad.",
+    "item_efecto": "Permite sobrevivir con 1 PS a un golpe que haría OHKO teniendo los PS al 100% (un solo uso).",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 568,
+      "atk": 482,
+      "defense": 246,
+      "spa": 261,
+      "spd": 276,
+      "spe": 418,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Branquiboca",
+        "power": 85,
+        "type": "Agua",
+        "desc": "Dobla su poder si el usuario se mueve primero."
+      },
+      {
+        "name": "Azote",
+        "power": 1,
+        "type": "Normal",
+        "desc": "Causa un daño mayor si tienes pocos PS."
+      },
+      {
+        "name": "Poltergeist",
+        "power": 110,
+        "type": "Fantasma",
+        "desc": "Controla el objeto del enemigo y lo ataca con él."
+      },
+      {
+        "name": "Viraje",
+        "power": 60,
+        "type": "Agua",
+        "desc": "Ataca y corre para cambiarse con otro Pokémon del equipo."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Marshadow",
+    "species": "Marshadow",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): rol poco definido con los datos actuales.",
+    "roles": [
+      "rol poco definido con los datos actuales"
+    ],
+    "veredicto": "atencion",
+    "contradicciones": [],
+    "evidencias": [
+      "No hay pistas fuertes de clima, pivot, terreno, setup o tank en moves/item/ability/EVs"
+    ],
+    "ability_efecto": "Potencia los movimientos que tengan una Potencia de 60 o menos x1,5.",
+    "item_efecto": "Cinta desgastada que potencia un 20 % el daño de los movimientos que resultan supereficaces.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 500,
+      "atk": 498,
+      "defense": 321,
+      "spa": 261,
+      "spd": 321,
+      "spe": 573,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Azote Torr.",
+        "power": 25,
+        "type": "Agua",
+        "desc": "3 azotes torrenciales que siempre son golpes críticos."
+      },
+      {
+        "name": "Llave Corsé",
+        "power": 60,
+        "type": "Lucha",
+        "desc": "Este ataque siempre hace un golpe crítico."
+      },
+      {
+        "name": "Ultrapuño",
+        "power": 40,
+        "type": "Lucha",
+        "desc": "Puñetazo que se da rápido para golpear primero."
+      },
+      {
+        "name": "Robasombra",
+        "power": 90,
+        "type": "Fantasma",
+        "desc": "Roba el cambio de estadíst. y luego ataca."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Blacephalon",
+    "species": "Blacephalon",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo.",
+    "roles": [
+      "setup ofensivo"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Movimientos de setup: Maquinación"
+    ],
+    "ability_efecto": "Si el Pokémon derrota a un rival en ese turno, aumenta su característica más elevada en un nivel.",
+    "item_efecto": "Cinta desgastada que potencia un 20 % el daño de los movimientos que resultan supereficaces.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 671,
+      "atk": 188,
+      "defense": 209,
+      "spa": 508,
+      "spd": 286,
+      "spe": 509,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Rayo Umbrío",
+        "power": 100,
+        "type": "Fantasma",
+        "desc": "Golpe lunar que ignora las habilidades."
+      },
+      {
+        "name": "Gigadrenado",
+        "power": 75,
+        "type": "Planta",
+        "desc": "Absorbe la mitad del daño producido."
+      },
+      {
+        "name": "Cabeza Sorp.",
+        "power": 150,
+        "type": "Fuego",
+        "desc": "El usuario explota su cabeza para dañar todo alrededor."
+      },
+      {
+        "name": "Maquinación",
+        "power": 0,
+        "type": "Siniestro",
+        "desc": "Piensa cosas maléficas y sube mucho el At. Esp."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Moltres",
+    "species": "Moltres",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): control de clima + sustain.",
+    "roles": [
+      "control de clima",
+      "sustain"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Pista de clima: habilidad='Sequía' objeto='Roca Calor'",
+      "Curación: Respiro"
+    ],
+    "ability_efecto": "Cuando entra en combate induce clima soleado, que dura 5 turnos. Si el Pokémon lleva equipada Roca calor durará 8 turnos.",
+    "item_efecto": "Extiende la duración de Día Soleado o Sequía de 5 a 8 turnos.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 476,
+      "atk": 275,
+      "defense": 321,
+      "spa": 521,
+      "spd": 353,
+      "spe": 457,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Onda Ígnea",
+        "power": 95,
+        "type": "Fuego",
+        "desc": "Exhala un vaho ígneo que puede (10%) quemar."
+      },
+      {
+        "name": "Aerochorro",
+        "power": 115,
+        "type": "Volador",
+        "desc": "Lanza un chorro de aire que suele dar un golpe crítico."
+      },
+      {
+        "name": "Respiro",
+        "power": 0,
+        "type": "Volador",
+        "desc": "Recupera hasta la mitad de los PS del usuario."
+      },
+      {
+        "name": "Despejar",
+        "power": 0,
+        "type": "Volador",
+        "desc": "Elimina obstáculos y baja la evasión del enemigo."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Darmanitan de Galar (Modo Daruma)",
+    "species": "Darmanitan de Galar (Modo Daruma)",
+    "publicable": true,
+    "plan": "No se puede inferir plan: especie/forma sin ficha TRE.",
+    "roles": [
+      "rol poco definido con los datos actuales"
+    ],
+    "veredicto": "sin_datos",
+    "contradicciones": [],
+    "evidencias": [
+      "No hay pistas fuertes de clima, pivot, terreno, setup o tank en moves/item/ability/EVs"
+    ],
+    "ability_efecto": "El Pokémon solo recibe daño de ataques directos. No recibe daño indirecto de ataques, habilidades u objetos, ni puede ser atrapado por movimientos.",
+    "item_efecto": "Aumenta un +30% la potencia de todos los ataques a cambio de perder el 10% de PS máximos por ataque exitoso.",
+    "ficha_ok": false,
+    "sin_datos_campos": [
+      "ficha",
+      "movepool",
+      "stats_finales"
+    ],
+    "stats": {
+      "disponible": false,
+      "hp": null,
+      "atk": null,
+      "defense": null,
+      "spa": null,
+      "spd": null,
+      "spe": null,
+      "motivo": "especie «Darmanitan de Galar (Modo Daruma)» sin ficha TRE"
+    },
+    "moves": [
+      {
+        "name": "Chuzos",
+        "power": 85,
+        "type": "Hielo",
+        "desc": "Lanza carámbanos al enemigo y puede (30%) retroceder."
+      },
+      {
+        "name": "Llave Corsé",
+        "power": 60,
+        "type": "Lucha",
+        "desc": "Este ataque siempre hace un golpe crítico."
+      },
+      {
+        "name": "Puñoincremen",
+        "power": 40,
+        "type": "Lucha",
+        "desc": "Fuerte puñetazo que sube el Ataque del usuario."
+      },
+      {
+        "name": "Plancha Voltaica",
+        "power": 100,
+        "type": "Eléctrico",
+        "desc": "En caso de fallar, pierde el 50% de la salud total."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Ho-Oh",
+    "species": "Ho-Oh",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): sustain.",
+    "roles": [
+      "sustain"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Curación: Respiro"
+    ],
+    "ability_efecto": "El Pokémon solo recibe daño de ataques directos. No recibe daño indirecto de ataques, habilidades u objetos, ni puede ser atrapado por movimientos.",
+    "item_efecto": null,
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 619,
+      "atk": 441,
+      "defense": 321,
+      "spa": 342,
+      "spd": 668,
+      "spe": 323,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Fuegosagrado",
+        "power": 100,
+        "type": "Fuego",
+        "desc": "Fuego místico que puede (50%) quemar."
+      },
+      {
+        "name": "Llama Protectora",
+        "power": 0,
+        "type": "Fuego",
+        "desc": "Se protege y quema al rival si hay contacto."
+      },
+      {
+        "name": "Respiro",
+        "power": 0,
+        "type": "Volador",
+        "desc": "Recupera hasta la mitad de los PS del usuario."
+      },
+      {
+        "name": "Plegaria Vital",
+        "power": 0,
+        "type": "Normal",
+        "desc": "Revive a un aliado debilitado y restaura la mitad de sus PS."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Volcarona",
+    "species": "Volcarona",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo + sustain + atacante de cierre.",
+    "roles": [
+      "setup ofensivo",
+      "sustain",
+      "atacante de cierre"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Movimientos de setup: Danza Aleteo",
+      "Curación: Respiro",
+      "Setup + 252 Spe + 252 en ofensiva primaria → plan de cerrar tras boost"
+    ],
+    "ability_efecto": "El Pokémon solo recibe daño de ataques directos. No recibe daño indirecto de ataques, habilidades u objetos, ni puede ser atrapado por movimientos.",
+    "item_efecto": "Aumenta un +30% la potencia de todos los ataques a cambio de perder el 10% de PS máximos por ataque exitoso.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 461,
+      "atk": 207,
+      "defense": 246,
+      "spa": 551,
+      "spd": 368,
+      "spe": 490,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Danza Aleteo",
+        "power": 0,
+        "type": "Bicho",
+        "desc": "Baila para subir At. Esp., Def Esp. y Velocidad."
+      },
+      {
+        "name": "Danza Llama",
+        "power": 80,
+        "type": "Fuego",
+        "desc": "Baila envuelto en llamas. 50% subir el At. Esp."
+      },
+      {
+        "name": "Zumbido",
+        "power": 90,
+        "type": "Bicho",
+        "desc": "Una gran onda sonora que 10% bajar la Def. Esp."
+      },
+      {
+        "name": "Respiro",
+        "power": 0,
+        "type": "Volador",
+        "desc": "Recupera hasta la mitad de los PS del usuario."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Mega Pyroar",
+    "species": "Mega Pyroar",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo + atacante de cierre.",
+    "roles": [
+      "setup ofensivo",
+      "atacante de cierre"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Movimientos de setup: Maquinación",
+      "Setup + 252 Spe + 252 en ofensiva primaria → plan de cerrar tras boost"
+    ],
+    "ability_efecto": "Aumenta un 50% la potencia de los movimientos de tipo Fuego del Pokémon.",
+    "item_efecto": "Permite a Pyroar megaevolucionar en combate.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 494,
+      "atk": 310,
+      "defense": 327,
+      "spa": 533,
+      "spd": 341,
+      "spe": 609,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Llama Azul",
+        "power": 130,
+        "type": "Fuego",
+        "desc": "Envuelve al enemigo en una llama azul. 20% quemar."
+      },
+      {
+        "name": "Arenas Ard.",
+        "power": 70,
+        "type": "Tierra",
+        "desc": "Lanza arena ardiente al objetivo. 30% quemar."
+      },
+      {
+        "name": "Estruendo",
+        "power": 140,
+        "type": "Normal",
+        "desc": "Ataca a todos con una onda sonora destructiva."
+      },
+      {
+        "name": "Maquinación",
+        "power": 0,
+        "type": "Siniestro",
+        "desc": "Piensa cosas maléficas y sube mucho el At. Esp."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Skeledirge",
+    "species": "Skeledirge",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): rol poco definido con los datos actuales.",
+    "roles": [
+      "rol poco definido con los datos actuales"
+    ],
+    "veredicto": "atencion",
+    "contradicciones": [],
+    "evidencias": [
+      "No hay pistas fuertes de clima, pivot, terreno, setup o tank en moves/item/ability/EVs"
+    ],
+    "ability_efecto": "Ignora los cambios tanto positivos como negaticos en las características del rival al atacar, salvo la Velocidad.",
+    "item_efecto": "+35% Defensa. Reduce su Velocidad a la mitad. Lo deja en el suelo: los ataques de tipo Tierra le afectan aunque sea Volador o tenga Levitación.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 613,
+      "atk": 248,
+      "defense": 490,
+      "spa": 381,
+      "spd": 276,
+      "spe": 249,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Absorbefuerz",
+        "power": 0,
+        "type": "Planta",
+        "desc": "Restaura PS en función del Ataque enemigo y lo baja."
+      },
+      {
+        "name": "Llama Final",
+        "power": 130,
+        "type": "Fuego",
+        "desc": "Quema por completo al usuario. Pierde tipo Fuego."
+      },
+      {
+        "name": "Estr. Escama",
+        "power": 0,
+        "type": "Dragón",
+        "desc": "Usa algunos PS para subir todas las estadísticas."
+      },
+      {
+        "name": "Canto Ardiente",
+        "power": 80,
+        "type": "Fuego",
+        "desc": "Aumenta el At.Esp del usuario."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Typhlosion",
+    "species": "Typhlosion",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): rol poco definido con los datos actuales.",
+    "roles": [
+      "rol poco definido con los datos actuales"
+    ],
+    "veredicto": "atencion",
+    "contradicciones": [],
+    "evidencias": [
+      "No hay pistas fuertes de clima, pivot, terreno, setup o tank en moves/item/ability/EVs"
+    ],
+    "ability_efecto": "Potencia los movimientos de tipo Fuego del Pokémon en un 50% cuando tenga 1/3 o menos de sus PS máximos.",
+    "item_efecto": null,
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 440,
+      "atk": 232,
+      "defense": 285,
+      "spa": 503,
+      "spd": 321,
+      "spe": 490,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Miltemblores",
+        "power": 90,
+        "type": "Tierra",
+        "desc": "No deja escapar a los que han sido heridos."
+      },
+      {
+        "name": "Lluvia Ígnea",
+        "power": 100,
+        "type": "Fuego",
+        "desc": "Atrapa en un vórtice de llamas de 2 a 5 turnos."
+      },
+      {
+        "name": "Bomba Ígnea",
+        "power": 100,
+        "type": "Fuego",
+        "desc": "Llamas ardientes que abrasan todo alrededor del usuario."
+      },
+      {
+        "name": "Anillo Ígneo",
+        "power": 100,
+        "type": "Fuego",
+        "desc": "Categoría en función de si At. o At. Esp. es más alto."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Mega Eelektross",
+    "species": "Mega Eelektross",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo.",
+    "roles": [
+      "setup ofensivo"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Movimientos de setup: Enrosque"
+    ],
+    "ability_efecto": "Hace que el Pokémon flote y deje de estar en contacto con el suelo, lo que impide que le afecten los movimientos de tipo Tierra y los estados Púas, Púas tóxicas y Red Viscosa. Aumenta un nivel la característica más alta del Pokémon cuando debilita a un objetivo con un ataque.",
+    "item_efecto": "Permite a Eelektross megaevolucionar en combate.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 556,
+      "atk": 486,
+      "defense": 291,
+      "spa": 410,
+      "spd": 321,
+      "spe": 424,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Enrosque",
+        "power": 0,
+        "type": "Veneno",
+        "desc": "Se enrrolla para subir Ataque, Defensa y Precisión."
+      },
+      {
+        "name": "Cascada",
+        "power": 80,
+        "type": "Agua",
+        "desc": "Embiste con impulso para remontar una cascada."
+      },
+      {
+        "name": "Electropunz.",
+        "power": 80,
+        "type": "Eléctrico",
+        "desc": "Impacto eléctrico que puede (30%) hacer retroceder."
+      },
+      {
+        "name": "Chupavidas",
+        "power": 80,
+        "type": "Bicho",
+        "desc": "Absorbe la mitad del daño producido."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Mega Chesnaught",
+    "species": "Mega Chesnaught",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo + sustain.",
+    "roles": [
+      "setup ofensivo",
+      "sustain"
+    ],
+    "veredicto": "atencion",
+    "contradicciones": [
+      "Hay setup ofensivo pero EVs muy defensivos y poca Spe: el set puede no cerrar antes de ser respondido (hipótesis; sin cálculo de speed del motor)."
+    ],
+    "evidencias": [
+      "Movimientos de setup: Corpulencia",
+      "Curación: Síntesis"
+    ],
+    "ability_efecto": "EL poseedor es inmune a todos los movimientos basados en balas, cañones, bombas y bolas.",
+    "item_efecto": "Permite a Chesnaught megaevolucionar en combate.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 565,
+      "atk": 462,
+      "defense": 567,
+      "spa": 273,
+      "spd": 540,
+      "spe": 164,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Corpulencia",
+        "power": 0,
+        "type": "Lucha",
+        "desc": "Robustece el cuerpo para subir Ataque y Defensa."
+      },
+      {
+        "name": "Pl. Corporal",
+        "power": 80,
+        "type": "Lucha",
+        "desc": "Hace daño en función de la Defensa del usuario."
+      },
+      {
+        "name": "Leafitobomba",
+        "power": 100,
+        "type": "Planta",
+        "desc": "Esparce semillas que drenan PS cada turno."
+      },
+      {
+        "name": "Síntesis",
+        "power": 0,
+        "type": "Planta",
+        "desc": "Restaura PS. La cantidad varía según el clima."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Naganadel",
+    "species": "Naganadel",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo + atacante de cierre.",
+    "roles": [
+      "setup ofensivo",
+      "atacante de cierre"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Movimientos de setup: Maquinación",
+      "Setup + 252 Spe + 252 en ofensiva primaria → plan de cerrar tras boost"
+    ],
+    "ability_efecto": "Si el Pokémon derrota a un rival en ese turno, aumenta su característica más elevada en un nivel.",
+    "item_efecto": "Recupera 1/8 del daño que hace con sus ataques.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 425,
+      "atk": 243,
+      "defense": 270,
+      "spa": 579,
+      "spd": 270,
+      "spe": 509,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Vendaval",
+        "power": 110,
+        "type": "Volador",
+        "desc": "Atrapa en un viento feroz que puede (30%) confundir."
+      },
+      {
+        "name": "Dracoenergía",
+        "power": 150,
+        "type": "Dragón",
+        "desc": "Causa más daño si el usuario tiene más PS."
+      },
+      {
+        "name": "Tierra Viva",
+        "power": 90,
+        "type": "Tierra",
+        "desc": "Provoca una gran erupción. 10% bajar la Def. Esp."
+      },
+      {
+        "name": "Maquinación",
+        "power": 0,
+        "type": "Siniestro",
+        "desc": "Piensa cosas maléficas y sube mucho el At. Esp."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Duraludon",
+    "species": "Duraludon",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo + sustain.",
+    "roles": [
+      "setup ofensivo",
+      "sustain"
+    ],
+    "veredicto": "atencion",
+    "contradicciones": [
+      "Hay setup ofensivo pero EVs muy defensivos y poca Spe: el set puede no cerrar antes de ser respondido (hipótesis; sin cálculo de speed del motor)."
+    ],
+    "evidencias": [
+      "Movimientos de setup: Maquinación",
+      "Curación: Recuperación"
+    ],
+    "ability_efecto": "Aumenta la Defensa en un nivel al recibir un ataque de daño directo en combate.",
+    "item_efecto": "Aumenta un 50 % la Defensa y la Defensa Especial si lo lleva equipado un Pokémon que aún puede evolucionar.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 511,
+      "atk": 336,
+      "defense": 396,
+      "spa": 411,
+      "spd": 325,
+      "spe": 275,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Foco Resp.",
+        "power": 80,
+        "type": "Acero",
+        "desc": "Lanza un golpe luminoso que puede (10%) bajar Def. Esp."
+      },
+      {
+        "name": "Maquinación",
+        "power": 0,
+        "type": "Siniestro",
+        "desc": "Piensa cosas maléficas y sube mucho el At. Esp."
+      },
+      {
+        "name": "Pulso Dragón",
+        "power": 85,
+        "type": "Dragón",
+        "desc": "Genera una onda de choque para dañar al enemigo."
+      },
+      {
+        "name": "Recuperación",
+        "power": 0,
+        "type": "Normal",
+        "desc": "Restaura hasta la mitad de los PS máximos."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Auredian",
+    "species": "Auredian",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): sustain.",
+    "roles": [
+      "sustain"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Curación: Respiro"
+    ],
+    "ability_efecto": "Duplica el Ataque del poseedor de la habilidad.",
+    "item_efecto": "Permite sobrevivir con 1 PS a un golpe que haría OHKO teniendo los PS al 100% (un solo uso).",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 526,
+      "atk": 201,
+      "defense": 233,
+      "spa": 342,
+      "spd": 411,
+      "spe": 556,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Pl. Voladora",
+        "power": 100,
+        "type": "Lucha",
+        "desc": "Ataque con daño de tipo Lucha y tipo Volador."
+      },
+      {
+        "name": "Chupavidas",
+        "power": 80,
+        "type": "Bicho",
+        "desc": "Absorbe la mitad del daño producido."
+      },
+      {
+        "name": "Respiro",
+        "power": 0,
+        "type": "Volador",
+        "desc": "Recupera hasta la mitad de los PS del usuario."
+      },
+      {
+        "name": "Danza Triunfal",
+        "power": 0,
+        "type": "Lucha",
+        "desc": "Danza frenética, eleva Ataque, Defensa y Vel."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Zapdos",
+    "species": "Zapdos",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): control de clima + pivot.",
+    "roles": [
+      "control de clima",
+      "pivot"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Pista de clima: habilidad='Llovizna' objeto='Roca Lluvia'",
+      "Movimientos de pivot: Ida y Vuelta"
+    ],
+    "ability_efecto": "Cuando entra en combate invoca una lluvia que dura 5 turnos. Si el Pokémon lleva equipada Roca lluvia durará 8 turnos.",
+    "item_efecto": "Extiende la duración de Danza Lluvia o Llovizna de 5 a 8 turnos.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 571,
+      "atk": 275,
+      "defense": 321,
+      "spa": 426,
+      "spd": 321,
+      "spe": 490,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Ida y Vuelta",
+        "power": 70,
+        "type": "Bicho",
+        "desc": "Hace daño y luego se cambia con otro Pokémon."
+      },
+      {
+        "name": "Viento Afín",
+        "power": 0,
+        "type": "Volador",
+        "desc": "Levanta un aire turbulento que sube la Velocidad."
+      },
+      {
+        "name": "Onda Trueno",
+        "power": 0,
+        "type": "Eléctrico",
+        "desc": "Una descarga que puede paralizar al enemigo."
+      },
+      {
+        "name": "Aerochorro",
+        "power": 115,
+        "type": "Volador",
+        "desc": "Lanza un chorro de aire que suele dar un golpe crítico."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Quaquaval",
+    "species": "Quaquaval",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): sustain.",
+    "roles": [
+      "sustain"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Curación: Respiro"
+    ],
+    "ability_efecto": "Al debilitar a un objetivo, su confianza se refuerza de tal manera que aumenta en un nivel el Ataque.",
+    "item_efecto": "Permite sobrevivir con 1 PS a un golpe que haría OHKO teniendo los PS al 100% (un solo uso).",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 556,
+      "atk": 411,
+      "defense": 291,
+      "spa": 275,
+      "spd": 276,
+      "spe": 441,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Pat. S. Alta",
+        "power": 130,
+        "type": "Lucha",
+        "desc": "Si fallas esta patada, puedes autolesionarte."
+      },
+      {
+        "name": "Respiro",
+        "power": 0,
+        "type": "Volador",
+        "desc": "Recupera hasta la mitad de los PS del usuario."
+      },
+      {
+        "name": "Triple Axel",
+        "power": 20,
+        "type": "Hielo",
+        "desc": "3 patadas que se vuelven más poderosas en cada golpe."
+      },
+      {
+        "name": "Danza Triunfal",
+        "power": 0,
+        "type": "Lucha",
+        "desc": "Danza frenética, eleva Ataque, Defensa y Vel."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Mega Golisopod",
+    "species": "Mega Golisopod",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo.",
+    "roles": [
+      "setup ofensivo"
+    ],
+    "veredicto": "atencion",
+    "contradicciones": [
+      "Hay setup ofensivo pero EVs muy defensivos y poca Spe: el set puede no cerrar antes de ser respondido (hipótesis; sin cálculo de speed del motor)."
+    ],
+    "evidencias": [
+      "Movimientos de setup: Danza Espada"
+    ],
+    "ability_efecto": "Aumenta la potencia de los movimientos de contacto en 1/3.",
+    "item_efecto": "Permite a Golisopod megaevolucionar en combate.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 526,
+      "atk": 655,
+      "defense": 576,
+      "spa": 234,
+      "spd": 413,
+      "spe": 171,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Danza Espada",
+        "power": 0,
+        "type": "Normal",
+        "desc": "Baile que mejora el Ataque."
+      },
+      {
+        "name": "Cabezahierro",
+        "power": 80,
+        "type": "Acero",
+        "desc": "Gran cabezazo al enemigo. 30% hacer retroceder."
+      },
+      {
+        "name": "Golpe Bajo",
+        "power": 70,
+        "type": "Siniestro",
+        "desc": "Golpea primero si el enemigo prepara un ataque."
+      },
+      {
+        "name": "Chupavidas",
+        "power": 80,
+        "type": "Bicho",
+        "desc": "Absorbe la mitad del daño producido."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Relicanth-P",
+    "species": "Relicanth-P",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo + atacante de cierre.",
+    "roles": [
+      "setup ofensivo",
+      "atacante de cierre"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Movimientos de setup: Rompecoraza",
+      "Setup + 252 Spe + 252 en ofensiva primaria → plan de cerrar tras boost"
+    ],
+    "ability_efecto": "Evita que el rival pueda debilitarlo de un solo golpe cuando tiene los PS al máximo.",
+    "item_efecto": "Inmunidad total a Trampa Rocas, Púas, Púas Tóxicas y Red Viscosa al entrar al campo.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 536,
+      "atk": 476,
+      "defense": 471,
+      "spa": 194,
+      "spd": 276,
+      "spe": 507,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Branquiboca",
+        "power": 85,
+        "type": "Agua",
+        "desc": "Dobla su poder si el usuario se mueve primero."
+      },
+      {
+        "name": "Terremoto",
+        "power": 100,
+        "type": "Tierra",
+        "desc": "Fuerte, pero inútil contra voladores."
+      },
+      {
+        "name": "Avalancha",
+        "power": 75,
+        "type": "Roca",
+        "desc": "Lanza grandes pedruscos. Puede (30%) causar retroceso."
+      },
+      {
+        "name": "Rompecoraza",
+        "power": 0,
+        "type": "Normal",
+        "desc": "Sube estadísticas ofensivas, pero baja las defensivas."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Tapu Lele (Set 2)",
+    "species": "Tapu Lele",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setter de campo/terreno + switcher/tank de turnos.",
+    "roles": [
+      "setter de campo/terreno",
+      "switcher/tank de turnos"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Pista de terreno/campo: habilidad='Psicogénesis' objeto='Cubresuelos'",
+      "Protección + inversión en aguante (HP/Def/SpD) sugiere elegir turnos"
+    ],
+    "ability_efecto": "Crea un campo psíquico al entrar en combate.",
+    "item_efecto": "Protege al portador de los efectos secundarios adicionales de los ataques enemigos (retrocesos, estados, etc.).",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 511,
+      "atk": 275,
+      "defense": 276,
+      "spa": 443,
+      "spd": 540,
+      "spe": 336,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Furianatural",
+        "power": 1,
+        "type": "Hada",
+        "desc": "Reduce a la mitad los PS del enemigo."
+      },
+      {
+        "name": "Protección",
+        "power": 0,
+        "type": "Normal",
+        "desc": "Frena ataques, pero puede fallar si se usa sin cesar."
+      },
+      {
+        "name": "Beso Drenaje",
+        "power": 50,
+        "type": "Hada",
+        "desc": "Ataque que absorbe el 75% del daño infligido."
+      },
+      {
+        "name": "Vasta Fuerza",
+        "power": 80,
+        "type": "Psíquico",
+        "desc": "En Campo Psíquico golpea más fuerte y a todos."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Qwoltfish",
+    "species": "Qwoltfish",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setter de campo/terreno.",
+    "roles": [
+      "setter de campo/terreno"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Pista de terreno/campo: habilidad='Electrogénesis' objeto='Chal.Asalto'"
+    ],
+    "ability_efecto": "Crea un campo eléctrico al entrar en combate.",
+    "item_efecto": "Aumenta un 50 % la Defensa Especial del portador, pero le impide seleccionar movimientos de estado.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 586,
+      "atk": 221,
+      "defense": 306,
+      "spa": 540,
+      "spd": 306,
+      "spe": 246,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Relámpago Súbito",
+        "power": 70,
+        "type": "Eléctrico",
+        "desc": "Golpea primero si el enemigo prepara un ataque."
+      },
+      {
+        "name": "Surf",
+        "power": 90,
+        "type": "Agua",
+        "desc": "Crea una ola enorme y se la lanza al enemigo."
+      },
+      {
+        "name": "Alto Voltaje",
+        "power": 70,
+        "type": "Eléctrico",
+        "desc": "En Campo Eléctrico su potencia se duplica."
+      },
+      {
+        "name": "Giro Mortífero",
+        "power": 30,
+        "type": "Veneno",
+        "desc": "Envenena al rival y remueve drenadoras, ataduras etc…"
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Mega Audino",
+    "species": "Mega Audino",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): sustain.",
+    "roles": [
+      "sustain"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Curación: Amortiguador"
+    ],
+    "ability_efecto": "Reduce a la mitad el daño recibido por ataques físicos del rival o que actúen sobre la defensa del usuario.",
+    "item_efecto": "Permite a Audin megaevolucionar en combate.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 700,
+      "atk": 234,
+      "defense": 369,
+      "spa": 523,
+      "spd": 491,
+      "spe": 231,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Bálsamo Osado",
+        "power": 0,
+        "type": "Psíquico",
+        "desc": "Cura problemas de estado. +1 en At.Esp y Def.Esp."
+      },
+      {
+        "name": "Fuerza Lunar",
+        "power": 95,
+        "type": "Hada",
+        "desc": "Ataca con poder lunar. 30% bajar el At. Esp."
+      },
+      {
+        "name": "Amortiguador",
+        "power": 0,
+        "type": "Normal",
+        "desc": "Restaura hasta la mitad de tus PS máximos."
+      },
+      {
+        "name": "Poder Oculto",
+        "power": 60,
+        "type": "Normal",
+        "desc": "Su eficacia varía según el agresor."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Dunsparce",
+    "species": "Dunsparce",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo + sustain.",
+    "roles": [
+      "setup ofensivo",
+      "sustain"
+    ],
+    "veredicto": "atencion",
+    "contradicciones": [
+      "Hay setup ofensivo pero EVs muy defensivos y poca Spe: el set puede no cerrar antes de ser respondido (hipótesis; sin cálculo de speed del motor)."
+    ],
+    "evidencias": [
+      "Movimientos de setup: Enrosque",
+      "Curación: Respiro"
+    ],
+    "ability_efecto": "Reduce a la mitad el daño que recibe el Pokémon cuando sus PS están al máximo.",
+    "item_efecto": "+50% Ataque, Defensa, At.Esp, Def.Esp y +30% Velocidad en Pokémon que aún pueden evolucionar dos veces.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 601,
+      "atk": 263,
+      "defense": 261,
+      "spa": 221,
+      "spd": 375,
+      "spe": 186,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Hipertaladro",
+        "power": 100,
+        "type": "Normal",
+        "desc": "Atraviesa barreras como Protección y Detección."
+      },
+      {
+        "name": "Enrosque",
+        "power": 0,
+        "type": "Veneno",
+        "desc": "Se enrrolla para subir Ataque, Defensa y Precisión."
+      },
+      {
+        "name": "Respiro",
+        "power": 0,
+        "type": "Volador",
+        "desc": "Recupera hasta la mitad de los PS del usuario."
+      },
+      {
+        "name": "Avalancha",
+        "power": 75,
+        "type": "Roca",
+        "desc": "Lanza grandes pedruscos. Puede (30%) causar retroceso."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Blessparce",
+    "species": "Blessparce",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setter de campo/terreno + setup ofensivo + sustain.",
+    "roles": [
+      "setter de campo/terreno",
+      "setup ofensivo",
+      "sustain"
+    ],
+    "veredicto": "atencion",
+    "contradicciones": [
+      "Hay setup ofensivo pero EVs muy defensivos y poca Spe: el set puede no cerrar antes de ser respondido (hipótesis; sin cálculo de speed del motor)."
+    ],
+    "evidencias": [
+      "Pista de terreno/campo: habilidad='Psicogénesis' objeto='Min.Evolutivo'",
+      "Movimientos de setup: Danza Aleteo",
+      "Curación: Amortiguador"
+    ],
+    "ability_efecto": "Crea un campo psíquico al entrar en combate.",
+    "item_efecto": "Aumenta un 50 % la Defensa y la Defensa Especial si lo lleva equipado un Pokémon que aún puede evolucionar.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 676,
+      "atk": 207,
+      "defense": 368,
+      "spa": 302,
+      "spd": 354,
+      "spe": 249,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Danza Aleteo",
+        "power": 0,
+        "type": "Bicho",
+        "desc": "Baila para subir At. Esp., Def Esp. y Velocidad."
+      },
+      {
+        "name": "Poderreserva",
+        "power": 20,
+        "type": "Psíquico",
+        "desc": "Más daño si el usuario se ha subido estadísticas."
+      },
+      {
+        "name": "Estruendo",
+        "power": 140,
+        "type": "Normal",
+        "desc": "Ataca a todos con una onda sonora destructiva."
+      },
+      {
+        "name": "Amortiguador",
+        "power": 0,
+        "type": "Normal",
+        "desc": "Restaura hasta la mitad de tus PS máximos."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Zoroark de Hisui",
+    "species": "Zoroark de Hisui",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): setup ofensivo + atacante de cierre.",
+    "roles": [
+      "setup ofensivo",
+      "atacante de cierre"
+    ],
+    "veredicto": "ok",
+    "contradicciones": [],
+    "evidencias": [
+      "Movimientos de setup: Maquinación",
+      "Setup + 252 Spe + 252 en ofensiva primaria → plan de cerrar tras boost"
+    ],
+    "ability_efecto": "Adopta el aspecto del último Pokémon del equipo al entrar en combate para desconcertar al rival.",
+    "item_efecto": "Permite sobrevivir con 1 PS a un golpe que haría OHKO teniendo los PS al 100% (un solo uso).",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 371,
+      "atk": 315,
+      "defense": 231,
+      "spa": 521,
+      "spd": 231,
+      "spe": 523,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Último Lugar",
+        "power": 0,
+        "type": "Siniestro",
+        "desc": "Presiona al enemigo y hace que se mueva el último."
+      },
+      {
+        "name": "Bola Sombra",
+        "power": 80,
+        "type": "Fantasma",
+        "desc": "Lanza una bola negra que puede (20%) bajar D.Esp."
+      },
+      {
+        "name": "Maquinación",
+        "power": 0,
+        "type": "Siniestro",
+        "desc": "Piensa cosas maléficas y sube mucho el At. Esp."
+      },
+      {
+        "name": "Umbreozona",
+        "power": 80,
+        "type": "Siniestro",
+        "desc": "Ataque maléfico que baja el Ataque."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Ursaluna (forma alternativa)",
+    "species": "Ursaluna (forma alternativa)",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): rol poco definido con los datos actuales.",
+    "roles": [
+      "rol poco definido con los datos actuales"
+    ],
+    "veredicto": "atencion",
+    "contradicciones": [],
+    "evidencias": [
+      "No hay pistas fuertes de clima, pivot, terreno, setup o tank en moves/item/ability/EVs"
+    ],
+    "ability_efecto": "Alcanza a Pokémon de tipo Fantasma con movimientos de tipo Normal o Lucha. Su Precisión no se puede reducir e ignora los cambios en la Evasión del objetivo.",
+    "item_efecto": "Objeto de un solo uso que sube dos niveles el Ataque y el Ataque Especial del portador al recibir un golpe supereficaz.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 700,
+      "atk": 351,
+      "defense": 411,
+      "spa": 456,
+      "spd": 441,
+      "spe": 253,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Bálsamo Osado",
+        "power": 0,
+        "type": "Psíquico",
+        "desc": "Cura problemas de estado. +1 en At.Esp y Def.Esp."
+      },
+      {
+        "name": "Luz Lunar",
+        "power": 0,
+        "type": "Hada",
+        "desc": "Restaura PS. La cantidad varía según el clima."
+      },
+      {
+        "name": "Luna Roja",
+        "power": 140,
+        "type": "Normal",
+        "desc": "Desata la luna de sangre. No puede usarse seguido."
+      },
+      {
+        "name": "Tierra Viva",
+        "power": 90,
+        "type": "Tierra",
+        "desc": "Provoca una gran erupción. 10% bajar la Def. Esp."
+      }
+    ],
+    "notas_lista": null
+  },
+  {
+    "titulo": "Meloetta",
+    "species": "Meloetta",
+    "publicable": true,
+    "plan": "Plan inferido (hipótesis): rol poco definido con los datos actuales.",
+    "roles": [
+      "rol poco definido con los datos actuales"
+    ],
+    "veredicto": "atencion",
+    "contradicciones": [],
+    "evidencias": [
+      "No hay pistas fuertes de clima, pivot, terreno, setup o tank en moves/item/ability/EVs"
+    ],
+    "ability_efecto": "Duplica la probabilidad de que los movimientos causen efectos secundarios. También se aplica a los objetos Roca del rey y Colmillo agudo.",
+    "item_efecto": "Aumenta un +50% el Ataque físico, pero bloquea al usuario en el primer movimiento seleccionado.",
+    "ficha_ok": true,
+    "sin_datos_campos": [],
+    "stats": {
+      "disponible": true,
+      "hp": 597,
+      "atk": 282,
+      "defense": 280,
+      "spa": 388,
+      "spd": 432,
+      "spe": 454,
+      "motivo": null
+    },
+    "moves": [
+      {
+        "name": "Triple Axel",
+        "power": 20,
+        "type": "Hielo",
+        "desc": "3 patadas que se vuelven más poderosas en cada golpe."
+      },
+      {
+        "name": "Aria Burbuja",
+        "power": 90,
+        "type": "Agua",
+        "desc": "Canta con burbujas. Cura quemaduras al contacto."
+      },
+      {
+        "name": "Amplificador",
+        "power": 80,
+        "type": "Eléctrico",
+        "desc": "Toca la guitarra causando fuertes vibraciones."
+      },
+      {
+        "name": "Canto Encantador",
+        "power": 80,
+        "type": "Hada",
+        "desc": "Confunde al rival si este acaba de elevar sus stats."
+      }
+    ],
+    "notas_lista": null
+  }
+]

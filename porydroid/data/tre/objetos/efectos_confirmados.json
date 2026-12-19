@@ -1,0 +1,1126 @@
+{
+ "Disco Fuego": {
+  "efecto": "Cambia a SILVALLY al tipo FUEGO. +30% Ataque y Defensa Especial.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Disco Agua": {
+  "efecto": "Cambia a SILVALLY al tipo AGUA. +30% Ataque y Defensa Especial.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Disco Eléct": {
+  "efecto": "Cambia a SILVALLY al tipo ELÉCTRICO. +30% Ataque y Defensa Especial.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Disco Planta": {
+  "efecto": "Cambia a SILVALLY al tipo PLANTA. +30% Ataque y Defensa Especial.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Disco Hielo": {
+  "efecto": "Cambia a SILVALLY al tipo HIELO. +30% Ataque y Defensa Especial.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Disco Lucha": {
+  "efecto": "Cambia a SILVALLY al tipo LUCHA. +30% Ataque y Defensa Especial.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Disco Veneno": {
+  "efecto": "Cambia a SILVALLY al tipo VENENO. +30% Ataque y Defensa Especial.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Disco Tierra": {
+  "efecto": "Cambia a SILVALLY al tipo TIERRA. +30% Ataque y Defensa Especial.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Disco Volador": {
+  "efecto": "Cambia a SILVALLY al tipo VOLADOR. +30% Ataque y Defensa Especial.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Disco Psíquic": {
+  "efecto": "Cambia a SILVALLY al tipo PSÍQUICO. +30% Ataque y Defensa Especial.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Disco Bicho": {
+  "efecto": "Cambia a SILVALLY al tipo BICHO. +30% Ataque y Defensa Especial.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Disco Roca": {
+  "efecto": "Cambia a SILVALLY al tipo ROCA. +30% Ataque y Defensa Especial.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Disco Fantasm": {
+  "efecto": "Cambia a SILVALLY al tipo FANTASMA. +30% Ataque y Defensa Especial.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Disco Dragón": {
+  "efecto": "Cambia a SILVALLY al tipo DRAGÓN. +30% Ataque y Defensa Especial.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Disco Siniest": {
+  "efecto": "Cambia a SILVALLY al tipo SINIESTRO. +30% Ataque y Defensa Especial.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Disco Acero": {
+  "efecto": "Cambia a SILVALLY al tipo ACERO. +30% Ataque y Defensa Especial.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Disco Hada": {
+  "efecto": "Cambia a SILVALLY al tipo HADA. +30% Ataque y Defensa Especial.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Hidro Rom": {
+  "efecto": "+30% Defensa y Defensa Especial. Cambia el tipo de Tecno Shock a Agua.",
+  "fuente": "usuario + captura en juego (tipo por nombre; confirmar)"
+ },
+ "Fulgo Rom": {
+  "efecto": "+30% Defensa y Defensa Especial. Cambia el tipo de Tecno Shock a Eléctrico.",
+  "fuente": "usuario + captura en juego (tipo por nombre; confirmar)"
+ },
+ "Piro Rom": {
+  "efecto": "+30% Defensa y Defensa Especial. Cambia el tipo de Tecno Shock a Fuego.",
+  "fuente": "usuario + captura en juego (tipo por nombre; confirmar)"
+ },
+ "Crio Rom": {
+  "efecto": "+30% Defensa y Defensa Especial. Cambia el tipo de Tecno Shock a Hielo.",
+  "fuente": "usuario + captura en juego (tipo por nombre; confirmar)"
+ },
+ "Gema Normal": {
+  "efecto": "+40% potencia en un movimiento de tipo Normal. Un solo uso.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Gema Fuego": {
+  "efecto": "+40% potencia en un movimiento de tipo Fuego. Un solo uso.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Gema Agua": {
+  "efecto": "+40% potencia en un movimiento de tipo Agua. Un solo uso.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Gema Electr": {
+  "efecto": "+40% potencia en un movimiento de tipo Eléctrico. Un solo uso.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Gema Planta": {
+  "efecto": "+40% potencia en un movimiento de tipo Planta. Un solo uso.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Gema Hielo": {
+  "efecto": "+40% potencia en un movimiento de tipo Hielo. Un solo uso.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Gema lucha": {
+  "efecto": "+40% potencia en un movimiento de tipo Lucha. Un solo uso.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Gema Veneno": {
+  "efecto": "+40% potencia en un movimiento de tipo Veneno. Un solo uso.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Gema Tierra": {
+  "efecto": "+40% potencia en un movimiento de tipo Tierra. Un solo uso.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Gema Volador": {
+  "efecto": "+40% potencia en un movimiento de tipo Volador. Un solo uso.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Gema Psíquico": {
+  "efecto": "+40% potencia en un movimiento de tipo Psíquico. Un solo uso.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Gema Bicho": {
+  "efecto": "+40% potencia en un movimiento de tipo Bicho. Un solo uso.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Gema Roca": {
+  "efecto": "+40% potencia en un movimiento de tipo Roca. Un solo uso.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Gema Fantasma": {
+  "efecto": "+40% potencia en un movimiento de tipo Fantasma. Un solo uso.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Gema Dragón": {
+  "efecto": "+40% potencia en un movimiento de tipo Dragón. Un solo uso.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Gema Siniest": {
+  "efecto": "+40% potencia en un movimiento de tipo Siniestro. Un solo uso.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Gema Acero": {
+  "efecto": "+40% potencia en un movimiento de tipo Acero. Un solo uso.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Gema Hada": {
+  "efecto": "+40% potencia en un movimiento de tipo Hada. Un solo uso.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Tabla Bicho": {
+  "efecto": "+30% potencia en movimientos de tipo Bicho. Cambia el tipo de Arceus y su Sentencia. Efecto secundario: Sentencia.",
+  "fuente": "documento OBTENCIÓN/CAMBIOS (tipo) + captura en juego"
+ },
+ "Tabla Mental": {
+  "efecto": "+30% potencia en movimientos de tipo Psíquico. Cambia el tipo de Arceus y su Sentencia. Efecto secundario: Sentencia.",
+  "fuente": "documento OBTENCIÓN/CAMBIOS (tipo) + captura en juego"
+ },
+ "Tabla Trueno": {
+  "efecto": "+30% potencia en movimientos de tipo Eléctrico. Cambia el tipo de Arceus y su Sentencia. Efecto secundario: Sentencia.",
+  "fuente": "documento OBTENCIÓN/CAMBIOS (tipo) + captura en juego"
+ },
+ "Tabla Linfa": {
+  "efecto": "+30% potencia en movimientos de tipo Agua. Cambia el tipo de Arceus y su Sentencia. Efecto secundario: Sentencia.",
+  "fuente": "documento OBTENCIÓN/CAMBIOS (tipo) + captura en juego"
+ },
+ "Tabla Pétrea": {
+  "efecto": "+30% potencia en movimientos de tipo Roca. Cambia el tipo de Arceus y su Sentencia. Efecto secundario: Sentencia.",
+  "fuente": "documento OBTENCIÓN/CAMBIOS (tipo) + captura en juego"
+ },
+ "Tabla Llama": {
+  "efecto": "+30% potencia en movimientos de tipo Fuego. Cambia el tipo de Arceus y su Sentencia. Efecto secundario: Sentencia.",
+  "fuente": "documento OBTENCIÓN/CAMBIOS (tipo) + captura en juego"
+ },
+ "Tabla Helada": {
+  "efecto": "+30% potencia en movimientos de tipo Hielo. Cambia el tipo de Arceus y su Sentencia. Efecto secundario: Sentencia.",
+  "fuente": "documento OBTENCIÓN/CAMBIOS (tipo) + captura en juego"
+ },
+ "Tabla Fuerte": {
+  "efecto": "+30% potencia en movimientos de tipo Lucha. Cambia el tipo de Arceus y su Sentencia. Efecto secundario: Sentencia.",
+  "fuente": "documento OBTENCIÓN/CAMBIOS (tipo) + captura en juego"
+ },
+ "Tabla Tóxica": {
+  "efecto": "+30% potencia en movimientos de tipo Veneno. Cambia el tipo de Arceus y su Sentencia. Efecto secundario: Sentencia.",
+  "fuente": "documento OBTENCIÓN/CAMBIOS (tipo) + captura en juego"
+ },
+ "Tabla Terror": {
+  "efecto": "+30% potencia en movimientos de tipo Fantasma. Cambia el tipo de Arceus y su Sentencia. Efecto secundario: Sentencia.",
+  "fuente": "documento OBTENCIÓN/CAMBIOS (tipo) + captura en juego"
+ },
+ "Tabla Pradal": {
+  "efecto": "+30% potencia en movimientos de tipo Planta. Cambia el tipo de Arceus y su Sentencia. Efecto secundario: Sentencia.",
+  "fuente": "documento OBTENCIÓN/CAMBIOS (tipo) + captura en juego"
+ },
+ "Tabla Draco": {
+  "efecto": "+30% potencia en movimientos de tipo Dragón. Cambia el tipo de Arceus y su Sentencia. Efecto secundario: Sentencia.",
+  "fuente": "documento OBTENCIÓN/CAMBIOS (tipo) + captura en juego"
+ },
+ "Tabla Oscura": {
+  "efecto": "+30% potencia en movimientos de tipo Siniestro. Cambia el tipo de Arceus y su Sentencia. Efecto secundario: Sentencia.",
+  "fuente": "documento OBTENCIÓN/CAMBIOS (tipo) + captura en juego"
+ },
+ "Tabla Acero": {
+  "efecto": "+30% potencia en movimientos de tipo Acero. Cambia el tipo de Arceus y su Sentencia. Efecto secundario: Sentencia.",
+  "fuente": "documento OBTENCIÓN/CAMBIOS (tipo) + captura en juego"
+ },
+ "Tabla Duende": {
+  "efecto": "+30% potencia en movimientos de tipo Hada. Cambia el tipo de Arceus y su Sentencia. Efecto secundario: Sentencia.",
+  "fuente": "documento OBTENCIÓN/CAMBIOS (tipo) + captura en juego"
+ },
+ "Tabla Cielo": {
+  "efecto": "+30% potencia en movimientos de tipo Volador. Cambia el tipo de Arceus y su Sentencia. Efecto secundario: Sentencia.",
+  "fuente": "documento OBTENCIÓN/CAMBIOS (tipo) + captura en juego"
+ },
+ "Tabla Terrax": {
+  "efecto": "+30% potencia en movimientos de tipo Tierra. Cambia el tipo de Arceus y su Sentencia. Efecto secundario: Sentencia.",
+  "fuente": "documento OBTENCIÓN/CAMBIOS (tipo) + captura en juego"
+ },
+ "Cond. Gas": {
+  "efecto": "+30% Defensa, Ataque Especial y Defensa Especial. -30% Velocidad. Para Weezing y Weezing-Galar.",
+  "fuente": "usuario + captura en juego (reemplaza \"-30% Ataque\" de CAMBIOS_en_OBJETOS; la captura muestra -30% VEL)"
+ },
+ "Escama Mar.": {
+  "efecto": "+30% Ataque Especial y Velocidad en Gorebyss.",
+  "fuente": "usuario + captura en juego"
+ },
+ "Venusaurita": {
+  "efecto": "Permite a Venusaur megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "CharizarditaX": {
+  "efecto": "Permite a Charizard X megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "CharizarditaY": {
+  "efecto": "Permite a Charizard Y megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Blastoisenita": {
+  "efecto": "Permite a Blastoisen megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Beedrillita": {
+  "efecto": "Permite a Beedrill megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Pidgeotita": {
+  "efecto": "Permite a Pidgeot megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Alakazita": {
+  "efecto": "Permite a Alakaz megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Slowbronita": {
+  "efecto": "Permite a Slowbron megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Gengarita": {
+  "efecto": "Permite a Gengar megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Kangaskhanita": {
+  "efecto": "Permite a Kangaskhan megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Pinsirita": {
+  "efecto": "Permite a Pinsir megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Gyaradosita": {
+  "efecto": "Permite a Gyarados megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Aerodactylita": {
+  "efecto": "Permite a Aerodactyl megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Mewtwonita X": {
+  "efecto": "Permite a Mewtwon X megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Mewtwonita Y": {
+  "efecto": "Permite a Mewtwon Y megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Ampharosita": {
+  "efecto": "Permite a Ampharos megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Steelixita": {
+  "efecto": "Permite a Steelix megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Scizorita": {
+  "efecto": "Permite a Scizor megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Heracronita": {
+  "efecto": "Permite a Heracron megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Houndoomita": {
+  "efecto": "Permite a Houndoom megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Tyranitarita": {
+  "efecto": "Permite a Tyranitar megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Sceptilita": {
+  "efecto": "Permite a Sceptil megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Blazikenita": {
+  "efecto": "Permite a Blaziken megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Swampertita": {
+  "efecto": "Permite a Swampert megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Gardevoirita": {
+  "efecto": "Permite a Gardevoir megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Sablenita": {
+  "efecto": "Permite a Sablen megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Mawilita": {
+  "efecto": "Permite a Mawil megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Aggronita": {
+  "efecto": "Permite a Aggron megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Medichamita": {
+  "efecto": "Permite a Medicham megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Manectita": {
+  "efecto": "Permite a Manect megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Sharpedonita": {
+  "efecto": "Permite a Sharpedon megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Cameruptita": {
+  "efecto": "Permite a Camerupt megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Altarianita": {
+  "efecto": "Permite a Altarian megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Banettita": {
+  "efecto": "Permite a Banett megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Absolita": {
+  "efecto": "Permite a Absol megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Glalita": {
+  "efecto": "Permite a Glal megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Salamencita": {
+  "efecto": "Permite a Salamenc megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Metagrossita": {
+  "efecto": "Permite a Metagross megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Latiasita": {
+  "efecto": "Permite a Latias megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Latiosita": {
+  "efecto": "Permite a Latios megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Lopunnita": {
+  "efecto": "Permite a Lopunn megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Garchompita": {
+  "efecto": "Permite a Garchomp megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Lucarionita": {
+  "efecto": "Permite a Lucarion megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Abomasita": {
+  "efecto": "Permite a Abomas megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Galladita": {
+  "efecto": "Permite a Gallad megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Audinita": {
+  "efecto": "Permite a Audin megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Diancita": {
+  "efecto": "Permite a Dianc megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Flygonita": {
+  "efecto": "Permite a Flygon megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Miloticita": {
+  "efecto": "Permite a Milotic megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Starmitita-Y": {
+  "efecto": "Permite a Starmit Y megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Butterfrita": {
+  "efecto": "Permite a Butterfr megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Dusknoirita": {
+  "efecto": "Permite a Dusknoir megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Noivernita": {
+  "efecto": "Permite a Noivern megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Toxtricitita": {
+  "efecto": "Permite a Toxtricit megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Porygonita": {
+  "efecto": "Permite a Porygon megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Normastal Z": {
+  "efecto": "Equipado en un Pokémon, el Normastal Z potencia movimientos de tipo Normal.",
+  "fuente": "genérico (plantilla de cristal Z; confirmar contra wikidex)"
+ },
+ "Pirostal Z": {
+  "efecto": "Equipado en un Pokémon, el Pirostal Z potencia movimientos de tipo Fuego.",
+  "fuente": "genérico (plantilla de cristal Z; confirmar contra wikidex)"
+ },
+ "Hidrostal Z": {
+  "efecto": "Equipado en un Pokémon, el Hidrostal Z potencia movimientos de tipo Agua.",
+  "fuente": "genérico (plantilla de cristal Z; confirmar contra wikidex)"
+ },
+ "Electrostal Z": {
+  "efecto": "Equipado en un Pokémon, el Electrostal Z potencia movimientos de tipo Eléctrico.",
+  "fuente": "genérico (plantilla de cristal Z; confirmar contra wikidex)"
+ },
+ "Fitostal Z": {
+  "efecto": "Equipado en un Pokémon, el Fitostal Z potencia movimientos de tipo Planta.",
+  "fuente": "genérico (plantilla de cristal Z; confirmar contra wikidex)"
+ },
+ "Criostal Z": {
+  "efecto": "Equipado en un Pokémon, el Criostal Z potencia movimientos de tipo Hielo.",
+  "fuente": "genérico (plantilla de cristal Z; confirmar contra wikidex)"
+ },
+ "Lizastal Z": {
+  "efecto": "Equipado en un Pokémon, el Lizastal Z potencia movimientos de tipo Lucha.",
+  "fuente": "genérico (plantilla de cristal Z; confirmar contra wikidex)"
+ },
+ "Toxistal Z": {
+  "efecto": "Equipado en un Pokémon, el Toxistal Z potencia movimientos de tipo Veneno.",
+  "fuente": "genérico (plantilla de cristal Z; confirmar contra wikidex)"
+ },
+ "Geostal Z": {
+  "efecto": "Equipado en un Pokémon, el Geostal Z potencia movimientos de tipo Tierra.",
+  "fuente": "genérico (plantilla de cristal Z; confirmar contra wikidex)"
+ },
+ "Aerostal Z": {
+  "efecto": "Equipado en un Pokémon, el Aerostal Z potencia movimientos de tipo Volador.",
+  "fuente": "genérico (plantilla de cristal Z; confirmar contra wikidex)"
+ },
+ "Psicostal Z": {
+  "efecto": "Equipado en un Pokémon, el Psicostal Z potencia movimientos de tipo Psíquico.",
+  "fuente": "genérico (plantilla de cristal Z; confirmar contra wikidex)"
+ },
+ "Insectostal Z": {
+  "efecto": "Equipado en un Pokémon, el Insectostal Z potencia movimientos de tipo Bicho.",
+  "fuente": "genérico (plantilla de cristal Z; confirmar contra wikidex)"
+ },
+ "Espectrstal Z": {
+  "efecto": "Equipado en un Pokémon, el Espectrstal Z potencia movimientos de tipo Fantasma.",
+  "fuente": "genérico (plantilla de cristal Z; confirmar contra wikidex)"
+ },
+ "Dracostal Z": {
+  "efecto": "Equipado en un Pokémon, el Dracostal Z potencia movimientos de tipo Dragón.",
+  "fuente": "genérico (plantilla de cristal Z; confirmar contra wikidex)"
+ },
+ "Nictostal Z": {
+  "efecto": "Equipado en un Pokémon, el Nictostal Z potencia movimientos de tipo Siniestro.",
+  "fuente": "genérico (plantilla de cristal Z; confirmar contra wikidex)"
+ },
+ "Metalostal Z": {
+  "efecto": "Equipado en un Pokémon, el Metalostal Z potencia movimientos de tipo Acero.",
+  "fuente": "genérico (plantilla de cristal Z; confirmar contra wikidex)"
+ },
+ "Feeristal Z": {
+  "efecto": "Equipado en un Pokémon, el Feeristal Z potencia movimientos de tipo Hada.",
+  "fuente": "genérico (plantilla de cristal Z; confirmar contra wikidex)"
+ },
+ "Pikanium Z": {
+  "efecto": "Equipado en un Pokémon, el Pikanium Z permite usar su movimiento Z exclusivo (tipo único de la especie).",
+  "fuente": "genérico (plantilla de Z-ítem)"
+ },
+ "Mewnium Z": {
+  "efecto": "Equipado en un Pokémon, el Mewnium Z permite usar su movimiento Z exclusivo (tipo único de la especie).",
+  "fuente": "genérico (plantilla de Z-ítem)"
+ },
+ "Incinium Z": {
+  "efecto": "Equipado en un Pokémon, el Incinium Z permite usar su movimiento Z exclusivo (tipo único de la especie).",
+  "fuente": "genérico (plantilla de Z-ítem)"
+ },
+ "Lycanium Z": {
+  "efecto": "Equipado en un Pokémon, el Lycanium Z permite usar su movimiento Z exclusivo (tipo único de la especie).",
+  "fuente": "genérico (plantilla de Z-ítem)"
+ },
+ "Kommonium Z": {
+  "efecto": "Equipado en un Pokémon, el Kommonium Z permite usar su movimiento Z exclusivo (tipo único de la especie).",
+  "fuente": "genérico (plantilla de Z-ítem)"
+ },
+ "Tapunium Z": {
+  "efecto": "Equipado en un Pokémon, el Tapunium Z permite usar su movimiento Z exclusivo (tipo único de la especie).",
+  "fuente": "genérico (plantilla de Z-ítem)"
+ },
+ "Solganium Z": {
+  "efecto": "Equipado en un Pokémon, el Solganium Z permite usar su movimiento Z exclusivo (tipo único de la especie).",
+  "fuente": "genérico (plantilla de Z-ítem)"
+ },
+ "Pikashunium Z": {
+  "efecto": "Equipado en un Pokémon, el Pikashunium Z permite usar su movimiento Z exclusivo (tipo único de la especie).",
+  "fuente": "genérico (plantilla de Z-ítem)"
+ },
+ "Clefablita": {
+  "efecto": "Permite a Clefabl megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Victreebelita": {
+  "efecto": "Permite a Victreebel megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Starmita-X": {
+  "efecto": "Permite a Starm X megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Dragonitita": {
+  "efecto": "Permite a Dragonit megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Meganiumita": {
+  "efecto": "Permite a Meganium megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Feraligatrita": {
+  "efecto": "Permite a Feraligatr megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Skarmorita": {
+  "efecto": "Permite a Skarmor megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Froslassita": {
+  "efecto": "Permite a Froslass megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Emboarita": {
+  "efecto": "Permite a Emboar megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Excadrillita": {
+  "efecto": "Permite a Excadrill megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Scolipedita": {
+  "efecto": "Permite a Scoliped megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Scraftita": {
+  "efecto": "Permite a Scraft megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Eelektrossita": {
+  "efecto": "Permite a Eelektross megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Chandelurita": {
+  "efecto": "Permite a Chandelur megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Chesnaughtita": {
+  "efecto": "Permite a Chesnaught megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Delphoxita": {
+  "efecto": "Permite a Delphox megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Greninjanita": {
+  "efecto": "Permite a Greninjan megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Pyroarita": {
+  "efecto": "Permite a Pyroar megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Floettita": {
+  "efecto": "Permite a Floett megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Malamarita": {
+  "efecto": "Permite a Malamar megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Barbaraclita": {
+  "efecto": "Permite a Barbaracl megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Dragalgita": {
+  "efecto": "Permite a Dragalg megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Hawluchanita": {
+  "efecto": "Permite a Hawluchan megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Zygardita": {
+  "efecto": "Permite a Zygard megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Drampanita": {
+  "efecto": "Permite a Drampan megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Falinksita": {
+  "efecto": "Permite a Falinks megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Heatranita": {
+  "efecto": "Permite a Heatran megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Darkrainita": {
+  "efecto": "Permite a Darkrain megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Zeraoranita": {
+  "efecto": "Permite a Zeraoran megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Raichunita X": {
+  "efecto": "Permite a Raichun X megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Raichunita Y": {
+  "efecto": "Permite a Raichun Y megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Chimechita": {
+  "efecto": "Permite a Chimech megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Staraptorita": {
+  "efecto": "Permite a Staraptor megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Golurkita": {
+  "efecto": "Permite a Golurk megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Meowsticita": {
+  "efecto": "Permite a Meowstic megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Crabominablita": {
+  "efecto": "Permite a Crabominabl megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Golisopodita": {
+  "efecto": "Permite a Golisopod megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Magearnita": {
+  "efecto": "Permite a Magearn megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Scovillainita": {
+  "efecto": "Permite a Scovillain megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Baxcaliburita": {
+  "efecto": "Permite a Baxcalibur megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Tatsugirita": {
+  "efecto": "Permite a Tatsugir megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Glimmoranita": {
+  "efecto": "Permite a Glimmoran megaevolucionar en combate.",
+  "fuente": "genérico (megapiedra)"
+ },
+ "Orbe Rojo": {
+  "efecto": "Equipado en Groudon Primigenio: activa su forma primigenia en combate.",
+  "fuente": "genérico (plantilla de orbe)"
+ },
+ "Orbe Azul": {
+  "efecto": "Equipado en Kyogre Primigenio: activa su forma primigenia en combate.",
+  "fuente": "genérico (plantilla de orbe)"
+ },
+ "Litostal Z": {
+  "efecto": "Equipado en un Pokémon, el Litostal Z potencia movimientos de tipo Roca.",
+  "fuente": "genérico (plantilla de cristal Z; confirmar contra wikidex)"
+ },
+ "Eevium Z": {
+  "efecto": "Equipado en un Pokémon, el Eevium Z permite usar su movimiento Z exclusivo.",
+  "fuente": "genérico (plantilla de Z-ítem)"
+ },
+ "Snorlium Z": {
+  "efecto": "Equipado en un Pokémon, el Snorlium Z permite usar su movimiento Z exclusivo.",
+  "fuente": "genérico (plantilla de Z-ítem)"
+ },
+ "Decidium Z": {
+  "efecto": "Equipado en un Pokémon, el Decidium Z permite usar su movimiento Z exclusivo.",
+  "fuente": "genérico (plantilla de Z-ítem)"
+ },
+ "Primarium Z": {
+  "efecto": "Equipado en un Pokémon, el Primarium Z permite usar su movimiento Z exclusivo.",
+  "fuente": "genérico (plantilla de Z-ítem)"
+ },
+ "Mimikium Z": {
+  "efecto": "Equipado en un Pokémon, el Mimikium Z permite usar su movimiento Z exclusivo.",
+  "fuente": "genérico (plantilla de Z-ítem)"
+ },
+ "Lunalium Z": {
+  "efecto": "Equipado en un Pokémon, el Lunalium Z permite usar su movimiento Z exclusivo.",
+  "fuente": "genérico (plantilla de Z-ítem)"
+ },
+ "Marshadium Z": {
+  "efecto": "Equipado en un Pokémon, el Marshadium Z permite usar su movimiento Z exclusivo.",
+  "fuente": "genérico (plantilla de Z-ítem)"
+ },
+ "Aloraichium Z": {
+  "efecto": "Equipado en un Pokémon, el Aloraichium Z permite usar su movimiento Z exclusivo.",
+  "fuente": "genérico (plantilla de Z-ítem)"
+ },
+ "Ultranecrozium Z": {
+  "efecto": "Equipado en un Pokémon, el Ultranecrozium Z permite usar su movimiento Z exclusivo.",
+  "fuente": "genérico (plantilla de Z-ítem)"
+ },
+ "Baya Zreza": {
+  "efecto": "Baya que cura la parálisis cuando la lleva equipada un Pokémon o se usa sobre él.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Atania": {
+  "efecto": "Baya que despierta al Pokémon dormido cuando la lleva equipada o se usa sobre él.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Meloc": {
+  "efecto": "Baya que cura el envenenamiento cuando la lleva equipada un Pokémon o se usa sobre él.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Safre": {
+  "efecto": "Baya que cura las quemaduras cuando la lleva equipada un Pokémon o se usa sobre él.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Perasi": {
+  "efecto": "Baya que descongela al Pokémon cuando la lleva equipada o se usa sobre él.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Zanama": {
+  "efecto": "Restaura 10 PP del primer movimiento que se quede sin PP cuando la lleva equipada un Pokémon.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Aranja": {
+  "efecto": "Restaura 10 PS cuando los PS del Pokémon portador bajan de la mitad o al usarla desde la mochila.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Caquic": {
+  "efecto": "Cura la confusión del Pokémon que la lleva equipada o sobre el que se utiliza.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Ziuela": {
+  "efecto": "Cura cualquier problema de estado o confusión del Pokémon que la lleva equipada.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Zidra": {
+  "efecto": "Restaura el 25 % de los PS máximos del portador cuando su salud cae al 50 % o menos.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Higog": {
+  "efecto": "Restaura un tercio de los PS máximos cuando la salud cae al 25 % o menos, pero confunde si no le gusta el sabor picante.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Wiki": {
+  "efecto": "Restaura un tercio de los PS máximos cuando la salud cae al 25 % o menos, pero confunde si no le gusta el sabor seco.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Ango": {
+  "efecto": "Restaura un tercio de los PS máximos cuando la salud cae al 25 % o menos, pero confunde si no le gusta el sabor dulce.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Guaya": {
+  "efecto": "Restaura un tercio de los PS máximos cuando la salud cae al 25 % o menos, pero confunde si no le gusta el sabor amargo.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Pabaya": {
+  "efecto": "Restaura un tercio de los PS máximos cuando la salud cae al 25 % o menos, pero confunde si no le gusta el sabor ácido.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Chilan": {
+  "efecto": "Reduce a la mitad el daño recibido por un ataque de tipo Normal.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Caoca": {
+  "efecto": "Reduce a la mitad el daño recibido por un ataque supereficaz de tipo Fuego.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Pasio": {
+  "efecto": "Reduce a la mitad el daño recibido por un ataque supereficaz de tipo Agua.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Gualot": {
+  "efecto": "Reduce a la mitad el daño recibido por un ataque supereficaz de tipo Eléctrico.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Tamar": {
+  "efecto": "Reduce a la mitad el daño recibido por un ataque supereficaz de tipo Planta.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Rimoya": {
+  "efecto": "Reduce a la mitad el daño recibido por un ataque supereficaz de tipo Hielo.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Pomaro": {
+  "efecto": "Reduce a la mitad el daño recibido por un ataque supereficaz de tipo Lucha.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Kebia": {
+  "efecto": "Reduce a la mitad el daño recibido por un ataque supereficaz de tipo Veneno.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Acardo": {
+  "efecto": "Reduce a la mitad el daño recibido por un ataque supereficaz de tipo Tierra.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Couba": {
+  "efecto": "Reduce a la mitad el daño recibido por un ataque supereficaz de tipo Volador.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Payapa": {
+  "efecto": "Reduce a la mitad el daño recibido por un ataque supereficaz de tipo Psíquico.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Yecana": {
+  "efecto": "Reduce a la mitad el daño recibido por un ataque supereficaz de tipo Bicho.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Alcho": {
+  "efecto": "Reduce a la mitad el daño recibido por un ataque supereficaz de tipo Roca.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Drasi": {
+  "efecto": "Reduce a la mitad el daño recibido por un ataque supereficaz de tipo Fantasma.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Anjiro": {
+  "efecto": "Reduce a la mitad el daño recibido por un ataque supereficaz de tipo Dragón.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Dillo": {
+  "efecto": "Reduce a la mitad el daño recibido por un ataque supereficaz de tipo Siniestro.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Baribá": {
+  "efecto": "Reduce a la mitad el daño recibido por un ataque supereficaz de tipo Acero.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Roseli": {
+  "efecto": "Reduce a la mitad el daño recibido por un ataque supereficaz de tipo Hada.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Enigma": {
+  "efecto": "Restaura un 25 % de los PS máximos del portador cuando recibe un ataque supereficaz.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Lagro": {
+  "efecto": "Aumenta la precisión del siguiente movimiento en un 20 % cuando los PS caen al 25 % o menos.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Jaboca": {
+  "efecto": "Hiere al atacante quitándole 1/8 de sus PS máximos si golpea al portador con un movimiento físico.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Biglia": {
+  "efecto": "Hiere al atacante quitándole 1/8 de sus PS máximos si golpea al portador con un movimiento especial.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Baya Maranga": {
+  "efecto": "Aumenta un nivel la Defensa Especial del portador cuando recibe un ataque especial.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Piedra Oval": {
+  "efecto": "Piedra peculiar que hace evolucionar a Happiny en Chansey cuando sube de nivel de día mientras la lleva equipada.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Piedraeterna": {
+  "efecto": "Impide que el Pokémon que la lleva evolucione y transmite su naturaleza (y forma regional) a las crías al criar.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Puño Suerte": {
+  "efecto": "Aumenta en dos niveles el índice de golpe crítico cuando lo lleva equipado Chansey.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "P.Metálico": {
+  "efecto": "Polvo muy fino que aumenta un 50 % la Defensa de Ditto mientras no esté transformado.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Polvo Veloz": {
+  "efecto": "Polvo fino y brillante que duplica la Velocidad de Ditto mientras no esté transformado.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Griseosfera": {
+  "efecto": "Orbe brillante que cambia a Giratina a su Forma Origen y potencia un 20 % sus movimientos de tipo Dragón y Fantasma.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Inc.Mar": {
+  "efecto": "Potencia un 20 % los movimientos de tipo Agua y permite obtener huevos de Azurill al criar a Marill o Azumarill.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Inc.Suave": {
+  "efecto": "Reduce un 10 % la precisión de los ataques dirigidos al portador y permite obtener huevos de Wynaut al criar a Wobbuffet.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Inc.Raro": {
+  "efecto": "Potencia un 20 % los movimientos de tipo Psíquico y permite obtener huevos de Mime Jr. al criar a Mr. Mime.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Inc.Roca": {
+  "efecto": "Potencia un 20 % los movimientos de tipo Roca y permite obtener huevos de Bonsly al criar a Sudowoodo.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Inc.Puro": {
+  "efecto": "Reduce la aparición de Pokémon salvajes si lo lleva el líder del equipo y permite obtener huevos de Chingling al criar a Chimecho.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Vestidura": {
+  "efecto": "Prenda llamativa que aumenta ligeramente las probabilidades de atraer a un Pokémon del sexo opuesto.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Pañ.Seda": {
+  "efecto": "Pañuelo elegante que potencia un 20 % los movimientos de tipo Normal del Pokémon que lo lleva.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Sem.Milagro": {
+  "efecto": "Semilla imbuida de vida que potencia un 20 % los movimientos de tipo Planta del Pokémon que la lleva.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Cint.Negro": {
+  "efecto": "Cinturón que refuerza la determinación y potencia un 20 % los movimientos de tipo Lucha.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Flecha Ven.": {
+  "efecto": "Pequeña aguja impregnada de toxinas que potencia un 20 % los movimientos de tipo Veneno.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Cuchara Tor.": {
+  "efecto": "Cuchara doblada con poder telequinético que potencia un 20 % los movimientos de tipo Psíquico.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Gaf.Elegidas": {
+  "efecto": "Aumentan un 50 % el Ataque Especial del portador, pero solo permiten usar el primer movimiento elegido en combate.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Pañ.Elegido": {
+  "efecto": "Aumenta un 50 % la Velocidad del portador, pero solo permite usar el primer movimiento elegido en combate.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Sem.Electro": {
+  "efecto": "Objeto de un solo uso que sube un nivel la Defensa del portador si el terreno está bajo campo eléctrico.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Sem.Psique": {
+  "efecto": "Objeto de un solo uso que sube un nivel la Defensa Especial del portador si el terreno está bajo campo psíquico.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Sem.Bruma": {
+  "efecto": "Objeto de un solo uso que sube un nivel la Defensa Especial del portador si el terreno está bajo campo de niebla.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Sem.Hierba": {
+  "efecto": "Objeto de un solo uso que sube un nivel la Defensa del portador si el terreno está bajo campo de hierba.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Tubérculo": {
+  "efecto": "Objeto de un solo uso que aumenta un nivel el Ataque del portador cuando recibe un ataque de tipo Agua.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Pila": {
+  "efecto": "Objeto de un solo uso que aumenta un nivel el Ataque del portador cuando recibe un ataque de tipo Eléctrico.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Musgo Brill": {
+  "efecto": "Objeto de un solo uso que aumenta un nivel la Defensa Especial del portador cuando recibe un ataque de tipo Agua.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Bola de Nieve": {
+  "efecto": "Objeto de un solo uso que aumenta un nivel el Ataque del portador cuando recibe un ataque de tipo Hielo.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Repartir Exp.": {
+  "efecto": "Permite que el Pokémon que lo lleva equipado reciba puntos de experiencia en combate aunque no participe directamente.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Camp.Alivio": {
+  "efecto": "Campana de sonido reconfortante que acelera el aumento de amistad del Pokémon que la lleva equipada.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Mon.Amuleto": {
+  "efecto": "Duplica el dinero ganado tras un combate si el Pokémon que la lleva participa al menos una vez en la batalla.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Bola Humo": {
+  "efecto": "Permite huir siempre con éxito de cualquier combate contra Pokémon salvajes sin importar la velocidad.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Cinta Focus": {
+  "efecto": "Tiene un 10 % de probabilidad de evitar que el portador sea debilitado de un golpe, dejándolo con 1 PS.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Camp.Concha": {
+  "efecto": "Restaura al portador 1/8 del daño que inflija al rival en cada ataque.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Cinta Fuerte": {
+  "efecto": "Cinta que potencia un 10 % el daño de todos los movimientos físicos del Pokémon que la lleva.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "G.Especiales": {
+  "efecto": "Gafas que potencian un 10 % el daño de todos los movimientos especiales del Pokémon que las lleva.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Cinta Xperto": {
+  "efecto": "Cinta desgastada que potencia un 20 % el daño de los movimientos que resultan supereficaces.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Refleluz": {
+  "efecto": "Prolonga de 5 a 8 turnos la duración de movimientos protectores como Pantalla de Luz, Reflejo y Velo Aurora.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Hierba Única": {
+  "efecto": "Objeto de un solo uso que permite ejecutar inmediatamente en el mismo turno un movimiento que requiere carga previa.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Min.Evolutivo": {
+  "efecto": "Aumenta un 50 % la Defensa y la Defensa Especial si lo lleva equipado un Pokémon que aún puede evolucionar.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Seg.Debilidad": {
+  "efecto": "Objeto de un solo uso que sube dos niveles el Ataque y el Ataque Especial del portador al recibir un golpe supereficaz.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Chal.Asalto": {
+  "efecto": "Aumenta un 50 % la Defensa Especial del portador, pero le impide seleccionar movimientos de estado.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "G.Protectoras": {
+  "efecto": "Protegen al portador del daño por clima (tormenta de arena, granizo) y de movimientos basados en polvo o esporas.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Moch.Escape": {
+  "efecto": "Objeto de un solo uso que obliga al portador a retirarse del combate y ser relevado cuando baja alguna de sus características.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Servicio Raro": {
+  "efecto": "Objeto de un solo uso que reduce un nivel la Velocidad del portador cuando se activa Espacio Raro en el campo.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Par.Multiuso": {
+  "efecto": "Anula los efectos del clima soleado y lluvioso sobre el Pokémon que lo lleva equipado.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Gen loco": {
+  "efecto": "Objeto exclusivo de la segunda generación que sube dos niveles el Ataque al entrar en combate, pero confunde al portador.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Escudo Habilidad": {
+  "efecto": "Impide que la habilidad del Pokémon portador sea cambiada, suprimida o ignorada por otros Pokémon.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Guantes Boxeo": {
+  "efecto": "Potencian un 10 % los movimientos de puñetazos y evitan que el portador haga contacto directo al usarlos.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Capa Furtiva": {
+  "efecto": "Protege al portador de los efectos secundarios adicionales de los movimientos ofensivos que recibe.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "Dado Trucado": {
+  "efecto": "Hace que los movimientos de varios golpes (de 2 a 5 veces) acierten siempre al menos 4 o 5 veces.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ },
+ "En.Potenciadora": {
+  "efecto": "Objeto de un solo uso que activa las habilidades Paleosíntesis o Carga Cuark sin necesidad de sol o campo eléctrico.",
+  "fuente": "descripciones del usuario (objetos_pokemon_descripciones.json)"
+ }
+}

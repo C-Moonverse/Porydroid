@@ -1,0 +1,365 @@
+# 363 items — no public item icon endpoints found on treguiahard.tregh.workers.dev
+# Use ITEMS_DISPLAY.md fallback (Oleada 1). List for completeness:
+163	P.Espíritu	None
+164	Pluma Bella	ball
+236	Escama dragón	evolution
+237	Mejora	evolution
+238	Protector	evolution
+239	Electrizador	evolution
+240	Magmatizador	evolution
+241	Discoxtraño	evolution
+242	Telaterrible	evolution
+243	Escama Bella	evolution
+246	Piedra Oval	evolution
+254	Piedraeterna	evolution
+259	Tabla Llama	None
+260	Tabla Linfa	None
+261	Tabla Trueno	None
+262	Tabla Pradal	None
+263	Tabla Helada	None
+264	Tabla Fuerte	None
+265	Tabla Tóxica	None
+266	Tabla Terrax	None
+267	Tabla Cielo	None
+268	Tabla Mental	None
+269	Tabla Bicho	None
+270	Tabla Pétrea	None
+271	Tabla Terror	None
+272	Tabla Draco	None
+273	Tabla Oscura	None
+274	Tabla Acero	None
+275	Tabla Duende	None
+276	Hidro Rom	None
+277	Fulgo Rom	None
+278	Piro Rom	None
+279	Crio Rom	None
+280	Disco Fuego	evolution
+281	Disco Agua	evolution
+282	Disco Eléct	evolution
+283	Disco Planta	evolution
+284	Disco Hielo	evolution
+285	Disco Lucha	evolution
+286	Disco Veneno	evolution
+287	Disco Tierra	evolution
+288	Disco Volador	evolution
+289	Disco Psíquic	evolution
+290	Disco Bicho	evolution
+291	Disco Roca	evolution
+292	Disco Fantasm	evolution
+293	Disco Dragón	evolution
+294	Disco Siniest	evolution
+295	Disco Acero	evolution
+296	Disco Hada	evolution
+299	Orbe Rojo	None
+300	Orbe Azul	None
+301	Venusaurita	None
+302	CharizarditaX	None
+303	CharizarditaY	None
+304	Blastoisenita	None
+305	Beedrillita	None
+306	Pidgeotita	None
+307	Alakazita	ball
+308	Slowbronita	None
+309	Gengarita	None
+310	Kangaskhanita	None
+311	Pinsirita	None
+312	Gyaradosita	None
+313	Aerodactylita	None
+314	Mewtwonita X	None
+315	Mewtwonita Y	None
+316	Ampharosita	None
+317	Steelixita	None
+318	Scizorita	None
+319	Heracronita	None
+320	Houndoomita	None
+321	Tyranitarita	None
+322	Sceptilita	None
+323	Blazikenita	None
+324	Swampertita	None
+325	Gardevoirita	None
+326	Sablenita	None
+327	Mawilita	None
+328	Aggronita	None
+329	Medichamita	None
+330	Manectita	None
+331	Sharpedonita	None
+332	Cameruptita	None
+333	Altarianita	None
+334	Banettita	None
+335	Absolita	None
+336	Glalita	None
+337	Salamencita	ball
+338	Metagrossita	None
+339	Latiasita	None
+340	Latiosita	None
+341	Lopunnita	None
+342	Garchompita	None
+343	Lucarionita	None
+344	Abomasita	None
+345	Galladita	None
+346	Audinita	None
+347	Diancita	None
+348	Flygonita	None
+349	Miloticita	None
+350	Starmitita-Y	None
+351	Butterfrita	None
+352	Dusknoirita	None
+353	Noivernita	None
+354	Toxtricitita	None
+355	Porygonita	None
+356	Gema Normal	None
+357	Gema Fuego	None
+358	Gema Agua	None
+359	Gema Electr	None
+360	Gema Planta	None
+361	Gema Hielo	None
+362	Gema lucha	None
+363	Gema Veneno	None
+364	Gema Tierra	None
+365	Gema Volador	None
+366	Gema Psíquico	None
+367	Gema Bicho	None
+368	Gema Roca	hold
+369	Gema Fantasma	None
+370	Gema Dragón	None
+371	Gema Siniest	None
+372	Gema Acero	None
+373	Gema Hada	None
+374	Normastal Z	None
+375	Pirostal Z	None
+376	Hidrostal Z	None
+377	Electrostal Z	None
+378	Fitostal Z	None
+379	Criostal Z	None
+380	Lizastal Z	None
+381	Toxistal Z	None
+382	Geostal Z	None
+383	Aerostal Z	None
+384	Psicostal Z	None
+385	Insectostal Z	None
+386	Litostal Z	None
+387	Espectrstal Z	None
+388	Dracostal Z	None
+389	Nictostal Z	None
+390	Metalostal Z	None
+391	Feeristal Z	None
+392	Pikanium Z	None
+393	Eevium Z	None
+394	Snorlium Z	None
+395	Mewnium Z	None
+396	Decidium Z	None
+397	Incinium Z	None
+398	Primarium Z	None
+399	Lycanium Z	None
+400	Mimikium Z	None
+401	Kommonium Z	None
+402	Tapunium Z	None
+403	Solganium Z	None
+404	Lunalium Z	None
+405	Marshadium Z	None
+406	Aloraichium Z	None
+407	Pikashunium Z	None
+408	Ultranecrozium Z	ball
+409	Bolaluminosa	ball
+410	Palo	None
+411	Hueso Grueso	None
+412	Puño Suerte	None
+413	P.Metálico	None
+414	Polvo Veloz	ball
+415	Escama Mar.	evolution
+416	Diente Mar.	None
+417	Rocío Bondad	None
+420	Griseosfera	None
+421	Ala Plateada	ball
+422	Ala Arcoiris	ball
+423	Inc.Mar	None
+424	Inc.Suave	None
+425	Inc.Raro	None
+426	Inc.Roca	hold
+431	Inc.Puro	None
+437	Vestidura	None
+444	Pañ.Seda	None
+445	Carbón	None
+446	Agua Mística	None
+447	Imán	hold
+448	Sem.Milagro	None
+449	Antiderretir	None
+450	Cint.Negro	None
+451	Flecha Ven.	None
+452	Arena Fina	None
+453	Pico Afilado	None
+454	Cuchara Tor.	None
+455	Polvo Plata	hold
+456	Piedra Dura	evolution
+457	Hechizo	None
+458	Colmillo Dragón	hold
+459	Gafas de Sol	hold
+460	Rev. metálico	None
+461	Cinta Elegida	hold
+462	Gaf.Elegidas	None
+463	Pañ.Elegido	None
+464	Llamasfera	None
+465	Toxisfera	None
+466	Roca Lluvia	hold
+467	Roca Calor	hold
+468	Roca Suave	hold
+469	Roca Helada	hold
+470	Sem.Electro	None
+471	Sem.Psique	None
+472	Sem.Bruma	None
+473	Sem.Hierba	None
+474	Tubérculo	None
+475	Pila	None
+476	Musgo Brill	None
+477	Bola de Nieve	ball
+480	Hierba Blanca	None
+481	Repartir Exp.	None
+482	Garra Rápida	hold
+483	Camp.Alivio	None
+484	Hierba Mental	None
+485	Roca del Rey	hold
+486	Mon.Amuleto	hold
+488	Bola Humo	ball
+489	Cinta Focus	hold
+491	Periscopio	None
+492	Restos	hold
+493	Camp.Concha	None
+494	Lupa	None
+495	Cinta Fuerte	hold
+496	G.Especiales	None
+497	Cinta Xperto	hold
+498	Refleluz	None
+499	Vidasfera	None
+500	Hierba Única	None
+501	Banda Focus	hold
+502	Telescopio	None
+503	Metrónomo	None
+504	Bola férrea	ball
+505	Cola plúmbea	None
+507	Lodo Negro	None
+508	Garra Garfio	hold
+511	Raíz Grande	None
+512	Garra Afilada	hold
+513	Colm.Agudo	None
+514	Min.Evolutivo	None
+515	Piedra Pómez	evolution
+516	Casco Dentado	None
+517	Globo Helio	None
+518	Tarjeta Roja	None
+519	Blanco	None
+520	Banda Atadura	hold
+521	Botón Escape	None
+522	Seg.Debilidad	None
+523	Chal.Asalto	None
+524	G.Protectoras	evolution
+525	Nerviosfera	None
+526	Cubresuelos	None
+527	Paracontacto	None
+528	Spray Bucal	None
+529	Moch.Escape	tm
+530	Botas Gruesas	None
+531	Seguro Fallo	None
+532	Servicio Raro	None
+533	Par.Multiuso	None
+534	Baya Zreza	hold
+535	Baya Atania	hold
+536	Baya Meloc	hold
+537	Baya Safre	hold
+538	Baya Perasi	hold
+539	Baya Zanama	hold
+540	Baya Aranja	hold
+541	Baya Caquic	hold
+542	Baya Ziuela	hold
+543	Baya Zidra	hold
+544	Baya Higog	hold
+545	Baya Wiki	hold
+546	Baya Ango	hold
+547	Baya Guaya	hold
+548	Baya Pabaya	hold
+569	Baya Chilan	hold
+570	Baya Caoca	hold
+571	Baya Pasio	hold
+572	Baya Gualot	hold
+573	Baya Tamar	hold
+574	Baya Rimoya	hold
+575	Baya Pomaro	hold
+576	Baya Kebia	hold
+577	Baya Acardo	hold
+578	Baya Couba	hold
+579	Baya Payapa	hold
+580	Baya Yecana	hold
+581	Baya Alcho	hold
+582	Baya Drasi	hold
+583	Baya Anjiro	hold
+584	Baya Dillo	hold
+585	Baya Baribá	hold
+586	Baya Roseli	hold
+587	Baya Lichi	hold
+588	Baya Gonlan	hold
+589	Baya Aslac	hold
+590	Baya Yapati	hold
+591	Baya Aricoc	hold
+592	Baya Zonlan	hold
+593	Baya Arabol	hold
+594	Baya Enigma	hold
+595	Baya Lagro	hold
+596	Baya Chiri	hold
+597	Baya Jaboca	hold
+598	Gen loco	None
+599	Baya Biglia	hold
+600	Baya Maranga	hold
+873	Escama Roja	evolution
+874	Cond. Gas	None
+944	Escudo Habilidad	None
+946	Guantes Boxeo	None
+947	Capa Furtiva	None
+948	Dado Trucado	None
+950	En.Potenciadora	None
+981	Mineral Negro	None
+1000	Metal Compuesto	None
+1002	Clefablita	None
+1003	Victreebelita	None
+1004	Starmita-X	None
+1005	Dragonitita	None
+1006	Meganiumita	None
+1007	Feraligatrita	None
+1008	Skarmorita	None
+1009	Froslassita	None
+1010	Emboarita	None
+1011	Excadrillita	None
+1012	Scolipedita	None
+1013	Scraftita	None
+1014	Eelektrossita	None
+1015	Chandelurita	None
+1016	Chesnaughtita	None
+1017	Delphoxita	None
+1018	Greninjanita	None
+1019	Pyroarita	None
+1020	Floettita	None
+1021	Malamarita	ball
+1022	Barbaraclita	None
+1023	Dragalgita	None
+1024	Hawluchanita	None
+1025	Zygardita	None
+1026	Drampanita	None
+1027	Falinksita	None
+1028	Heatranita	None
+1029	Darkrainita	None
+1030	Zeraoranita	None
+1031	Raichunita X	None
+1032	Raichunita Y	None
+1033	Chimechita	None
+1034	Absolita Z	None
+1035	Staraptorita	None
+1036	Garchompita Z	None
+1037	Lucarita Z	None
+1038	Golurkita	None
+1039	Meowsticita	None
+1040	Crabominablita	None
+1041	Golisopodita	None
+1042	Magearnita	None
+1043	Scovillainita	None
+1044	Baxcaliburita	None
+1045	Tatsugirita	None
+1046	Glimmoranita	None
+1048	Súper Min.Evo.	None

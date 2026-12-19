@@ -1,0 +1,17 @@
+{
+ "id": "analisis",
+ "name": "Analista-Y",
+ "version": "0.4.0",
+ "entry": "plugin.py",
+ "provides": [
+  "api:simulator",
+  "api:analyst",
+  "api:team_builder",
+  "api:jefes",
+  "api:set_editor"
+ ],
+ "requires": {
+  "porydroid": ">=1.0.0"
+ },
+ "estado": "lógica independiente; API por host.module('analisis') (ver plugin.py: ROUTES, capabilities)"
+}

@@ -1,0 +1,65 @@
+{
+ "esquema": 1,
+ "perfil": "base",
+ "horizonte": 1,
+ "precision_media": 87.96,
+ "decisiones": 5,
+ "turnos_totales": 5,
+ "turnos_clave": [
+  {
+   "turno": 5,
+   "elegida": "Roca Afilada",
+   "mejor": "Terremoto",
+   "precision": 64.57,
+   "valor_elegida": -1.0,
+   "valor_mejor": -0.291,
+   "motivo": "Turno 5: elegiste Roca Afilada (valor de posición -1,000); Terremoto lo dejaba en -0,291. Pierdes 0,709 sobre un rango de 2: precisión 64,6 %."
+  }
+ ],
+ "detalle": [
+  {
+   "turno": 1,
+   "elegida": "Surf",
+   "mejor": "Rayo Hielo",
+   "precision": 84.73,
+   "valor_elegida": 0.001,
+   "valor_mejor": 0.306
+  },
+  {
+   "turno": 2,
+   "elegida": "Cabezazo",
+   "mejor": "Rayo Hielo",
+   "precision": 90.48,
+   "valor_elegida": -0.079,
+   "valor_mejor": 0.112
+  },
+  {
+   "turno": 3,
+   "elegida": "Cabezazo",
+   "mejor": "Cabezazo",
+   "precision": 100.0,
+   "valor_elegida": -0.19,
+   "valor_mejor": -0.19
+  },
+  {
+   "turno": 4,
+   "elegida": "cambio a 1",
+   "mejor": "cambio a 1",
+   "precision": 100.0,
+   "valor_elegida": -0.482,
+   "valor_mejor": -0.482
+  },
+  {
+   "turno": 5,
+   "elegida": "Roca Afilada",
+   "mejor": "Terremoto",
+   "precision": 64.57,
+   "valor_elegida": -1.0,
+   "valor_mejor": -0.291
+  }
+ ],
+ "nodos_usados": 20,
+ "presupuesto_nodos": 5000,
+ "parcial": false,
+ "alcance": "movimientos y cambios; sin objetos, estados, clima ni terreno"
+}

@@ -1,0 +1,7802 @@
+[
+ {
+  "species_id": 3,
+  "species_name": "Venusaur",
+  "form_id": 906,
+  "form_key": "mega",
+  "form_name": "Mega Venusaur",
+  "sprite_index": 905,
+  "icon_index": 905,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 3,
+  "species_name": "Venusaur",
+  "form_id": 1489,
+  "form_key": "gmax",
+  "form_name": "Venusaur Gigamax",
+  "sprite_index": 1406,
+  "icon_index": 1313,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 6,
+  "species_name": "Charizard",
+  "form_id": 907,
+  "form_key": "mega",
+  "form_name": "Mega Charizard",
+  "sprite_index": 906,
+  "icon_index": 906,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 6,
+  "species_name": "Charizard",
+  "form_id": 908,
+  "form_key": "mega",
+  "form_name": "Mega Charizard",
+  "sprite_index": 907,
+  "icon_index": 907,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 6,
+  "species_name": "Charizard",
+  "form_id": 1491,
+  "form_key": "gmax",
+  "form_name": "Charizard Gigamax",
+  "sprite_index": 1408,
+  "icon_index": 1315,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 9,
+  "species_name": "Blastoise",
+  "form_id": 909,
+  "form_key": "mega",
+  "form_name": "Mega Blastoise",
+  "sprite_index": 908,
+  "icon_index": 908,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 9,
+  "species_name": "Blastoise",
+  "form_id": 1490,
+  "form_key": "gmax",
+  "form_name": "Blastoise Gigamax",
+  "sprite_index": 1407,
+  "icon_index": 1314,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 12,
+  "species_name": "Butterfree",
+  "form_id": 1492,
+  "form_key": "gmax",
+  "form_name": "Butterfree Gigamax",
+  "sprite_index": 1409,
+  "icon_index": 1316,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 12,
+  "species_name": "Butterfree",
+  "form_id": 1577,
+  "form_key": "hack",
+  "form_name": "Butterfree-&",
+  "sprite_index": 1486,
+  "icon_index": 1398,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 12,
+  "species_name": "Butterfree",
+  "form_id": 1629,
+  "form_key": "mega",
+  "form_name": "Mega Butterfree",
+  "sprite_index": 1538,
+  "icon_index": 1450,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 15,
+  "species_name": "Beedrill",
+  "form_id": 910,
+  "form_key": "mega",
+  "form_name": "Mega Beedrill",
+  "sprite_index": 909,
+  "icon_index": 909,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 18,
+  "species_name": "Pidgeot",
+  "form_id": 911,
+  "form_key": "mega",
+  "form_name": "Mega Pidgeot",
+  "sprite_index": 910,
+  "icon_index": 910,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 19,
+  "species_name": "Rattata",
+  "form_id": 956,
+  "form_key": "alt",
+  "form_name": "Rattata (Siniestro/Normal)",
+  "sprite_index": 955,
+  "icon_index": 955,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 20,
+  "species_name": "Raticate",
+  "form_id": 957,
+  "form_key": "reg",
+  "form_name": "Raticate de Alola",
+  "sprite_index": 956,
+  "icon_index": 956,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 20,
+  "species_name": "Raticate",
+  "form_id": 1476,
+  "form_key": "reg",
+  "form_name": "Raticate Dominante",
+  "sprite_index": 956,
+  "icon_index": 956,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 25,
+  "species_name": "Pikachu",
+  "form_id": 1487,
+  "form_key": "alt",
+  "form_name": "Compañero",
+  "sprite_index": 24,
+  "icon_index": 1311,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 25,
+  "species_name": "Pikachu",
+  "form_id": 1493,
+  "form_key": "gmax",
+  "form_name": "Pikachu Gigamax",
+  "sprite_index": 1410,
+  "icon_index": 1317,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 26,
+  "species_name": "Raichu",
+  "form_id": 958,
+  "form_key": "reg",
+  "form_name": "Raichu de Alola",
+  "sprite_index": 957,
+  "icon_index": 957,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 26,
+  "species_name": "Raichu",
+  "form_id": 1676,
+  "form_key": "mega",
+  "form_name": "Mega Raichu X",
+  "sprite_index": 1577,
+  "icon_index": 1489,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 26,
+  "species_name": "Raichu",
+  "form_id": 1677,
+  "form_key": "mega",
+  "form_name": "Mega Raichu Y",
+  "sprite_index": 1578,
+  "icon_index": 1490,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 27,
+  "species_name": "Sandshrew",
+  "form_id": 959,
+  "form_key": "reg",
+  "form_name": "Sandshrew de Alola",
+  "sprite_index": 958,
+  "icon_index": 958,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 28,
+  "species_name": "Sandslash",
+  "form_id": 960,
+  "form_key": "reg",
+  "form_name": "Sandslash de Alola",
+  "sprite_index": 959,
+  "icon_index": 959,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 36,
+  "species_name": "Clefable",
+  "form_id": 1524,
+  "form_key": "mega",
+  "form_name": "Mega Clefable",
+  "sprite_index": 1439,
+  "icon_index": 1346,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 37,
+  "species_name": "Vulpix",
+  "form_id": 961,
+  "form_key": "reg",
+  "form_name": "Vulpix de Alola",
+  "sprite_index": 960,
+  "icon_index": 960,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 38,
+  "species_name": "Ninetales",
+  "form_id": 962,
+  "form_key": "reg",
+  "form_name": "Ninetales de Alola",
+  "sprite_index": 961,
+  "icon_index": 961,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 38,
+  "species_name": "Ninetales",
+  "form_id": 1643,
+  "form_key": "hack",
+  "form_name": "Ninetales-&",
+  "sprite_index": 1551,
+  "icon_index": 1463,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 41,
+  "species_name": "Zubat",
+  "form_id": 1669,
+  "form_key": "hack",
+  "form_name": "Zubat del inicio",
+  "sprite_index": 40,
+  "icon_index": 40,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 42,
+  "species_name": "Golbat",
+  "form_id": 1670,
+  "form_key": "hack",
+  "form_name": "Línea del Zubat del inicio",
+  "sprite_index": 41,
+  "icon_index": 41,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 50,
+  "species_name": "Diglett",
+  "form_id": 963,
+  "form_key": "reg",
+  "form_name": "Diglett de Alola",
+  "sprite_index": 962,
+  "icon_index": 962,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 51,
+  "species_name": "Dugtrio",
+  "form_id": 964,
+  "form_key": "reg",
+  "form_name": "Dugtrio de Alola",
+  "sprite_index": 963,
+  "icon_index": 963,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 52,
+  "species_name": "Meowth",
+  "form_id": 965,
+  "form_key": "reg",
+  "form_name": "Meowth de Alola",
+  "sprite_index": 964,
+  "icon_index": 964,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 52,
+  "species_name": "Meowth",
+  "form_id": 974,
+  "form_key": "reg",
+  "form_name": "Meowth de Galar",
+  "sprite_index": 973,
+  "icon_index": 973,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 52,
+  "species_name": "Meowth",
+  "form_id": 1494,
+  "form_key": "gmax",
+  "form_name": "Meowth Gigamax",
+  "sprite_index": 1411,
+  "icon_index": 1318,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 53,
+  "species_name": "Persian",
+  "form_id": 966,
+  "form_key": "reg",
+  "form_name": "Persian de Alola",
+  "sprite_index": 965,
+  "icon_index": 965,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 58,
+  "species_name": "Growlithe",
+  "form_id": 993,
+  "form_key": "reg",
+  "form_name": "Growlithe de Hisui",
+  "sprite_index": 992,
+  "icon_index": 992,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 59,
+  "species_name": "Arcanine",
+  "form_id": 994,
+  "form_key": "reg",
+  "form_name": "Arcanine de Hisui",
+  "sprite_index": 993,
+  "icon_index": 993,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 62,
+  "species_name": "Poliwrath",
+  "form_id": 1576,
+  "form_key": "hack",
+  "form_name": "Poliwrath-&",
+  "sprite_index": 1485,
+  "icon_index": 1397,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 65,
+  "species_name": "Alakazam",
+  "form_id": 912,
+  "form_key": "mega",
+  "form_name": "Mega Alakazam",
+  "sprite_index": 911,
+  "icon_index": 911,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 68,
+  "species_name": "Machamp",
+  "form_id": 1495,
+  "form_key": "gmax",
+  "form_name": "Machamp Gigamax",
+  "sprite_index": 1412,
+  "icon_index": 1319,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 71,
+  "species_name": "Victreebel",
+  "form_id": 1525,
+  "form_key": "mega",
+  "form_name": "Mega Victreebel",
+  "sprite_index": 1440,
+  "icon_index": 1347,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 74,
+  "species_name": "Geodude",
+  "form_id": 967,
+  "form_key": "reg",
+  "form_name": "Geodude de Alola",
+  "sprite_index": 966,
+  "icon_index": 966,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 75,
+  "species_name": "Graveler",
+  "form_id": 968,
+  "form_key": "reg",
+  "form_name": "Graveler de Alola",
+  "sprite_index": 967,
+  "icon_index": 967,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 76,
+  "species_name": "Golem",
+  "form_id": 969,
+  "form_key": "reg",
+  "form_name": "Golem de Alola",
+  "sprite_index": 968,
+  "icon_index": 968,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 77,
+  "species_name": "Ponyta",
+  "form_id": 975,
+  "form_key": "reg",
+  "form_name": "Ponyta de Galar",
+  "sprite_index": 974,
+  "icon_index": 974,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 78,
+  "species_name": "Rapidash",
+  "form_id": 976,
+  "form_key": "reg",
+  "form_name": "Rapidash de Galar",
+  "sprite_index": 975,
+  "icon_index": 975,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 78,
+  "species_name": "Rapidash",
+  "form_id": 1579,
+  "form_key": "hack",
+  "form_name": "Rapidash-&",
+  "sprite_index": 1488,
+  "icon_index": 1400,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 79,
+  "species_name": "Slowpoke",
+  "form_id": 977,
+  "form_key": "reg",
+  "form_name": "Slowpoke de Galar",
+  "sprite_index": 976,
+  "icon_index": 976,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 80,
+  "species_name": "Slowbro",
+  "form_id": 913,
+  "form_key": "mega",
+  "form_name": "Mega Slowbro",
+  "sprite_index": 912,
+  "icon_index": 912,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 80,
+  "species_name": "Slowbro",
+  "form_id": 978,
+  "form_key": "reg",
+  "form_name": "Slowbro de Galar",
+  "sprite_index": 977,
+  "icon_index": 977,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 83,
+  "species_name": "Farfetch'd",
+  "form_id": 979,
+  "form_key": "reg",
+  "form_name": "Farfetch'd de Galar",
+  "sprite_index": 978,
+  "icon_index": 978,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 88,
+  "species_name": "Grimer",
+  "form_id": 970,
+  "form_key": "reg",
+  "form_name": "Grimer de Alola",
+  "sprite_index": 969,
+  "icon_index": 969,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 89,
+  "species_name": "Muk",
+  "form_id": 971,
+  "form_key": "reg",
+  "form_name": "Muk de Alola",
+  "sprite_index": 970,
+  "icon_index": 970,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 94,
+  "species_name": "Gengar",
+  "form_id": 914,
+  "form_key": "mega",
+  "form_name": "Mega Gengar",
+  "sprite_index": 913,
+  "icon_index": 913,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 94,
+  "species_name": "Gengar",
+  "form_id": 1496,
+  "form_key": "gmax",
+  "form_name": "Gengar Gigamax",
+  "sprite_index": 1413,
+  "icon_index": 1320,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 97,
+  "species_name": "Hypno",
+  "form_id": 1583,
+  "form_key": "hack",
+  "form_name": "Hypno-&",
+  "sprite_index": 1492,
+  "icon_index": 1404,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 99,
+  "species_name": "Kingler",
+  "form_id": 1497,
+  "form_key": "gmax",
+  "form_name": "Kingler Gigamax",
+  "sprite_index": 1414,
+  "icon_index": 1321,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 100,
+  "species_name": "Voltorb",
+  "form_id": 995,
+  "form_key": "reg",
+  "form_name": "Voltorb de Hisui",
+  "sprite_index": 994,
+  "icon_index": 994,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 101,
+  "species_name": "Electrode",
+  "form_id": 996,
+  "form_key": "reg",
+  "form_name": "Electrode de Hisui",
+  "sprite_index": 995,
+  "icon_index": 995,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 103,
+  "species_name": "Exeggutor",
+  "form_id": 972,
+  "form_key": "reg",
+  "form_name": "Exeggutor de Alola",
+  "sprite_index": 971,
+  "icon_index": 971,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 105,
+  "species_name": "Marowak",
+  "form_id": 973,
+  "form_key": "reg",
+  "form_name": "Marowak de Alola",
+  "sprite_index": 972,
+  "icon_index": 972,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 105,
+  "species_name": "Marowak",
+  "form_id": 1483,
+  "form_key": "reg",
+  "form_name": "Marowak Dominante",
+  "sprite_index": 972,
+  "icon_index": 972,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 105,
+  "species_name": "Marowak",
+  "form_id": 1599,
+  "form_key": "hack",
+  "form_name": "Maroghost",
+  "sprite_index": 1508,
+  "icon_index": 1420,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 110,
+  "species_name": "Weezing",
+  "form_id": 980,
+  "form_key": "reg",
+  "form_name": "Weezing de Galar",
+  "sprite_index": 979,
+  "icon_index": 979,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 115,
+  "species_name": "Kangaskhan",
+  "form_id": 915,
+  "form_key": "mega",
+  "form_name": "Mega Kangaskhan",
+  "sprite_index": 914,
+  "icon_index": 914,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 121,
+  "species_name": "Starmie",
+  "form_id": 1526,
+  "form_key": "mega",
+  "form_name": "Mega Starmie",
+  "sprite_index": 1441,
+  "icon_index": 1348,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 121,
+  "species_name": "Starmie",
+  "form_id": 1628,
+  "form_key": "mega",
+  "form_name": "Mega Starmie",
+  "sprite_index": 1537,
+  "icon_index": 1449,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 122,
+  "species_name": "Mr. Mime",
+  "form_id": 981,
+  "form_key": "reg",
+  "form_name": "Mr. Mime de Galar",
+  "sprite_index": 980,
+  "icon_index": 980,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 127,
+  "species_name": "Pinsir",
+  "form_id": 916,
+  "form_key": "mega",
+  "form_name": "Mega Pinsir",
+  "sprite_index": 915,
+  "icon_index": 915,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 128,
+  "species_name": "Tauros",
+  "form_id": 1402,
+  "form_key": "reg",
+  "form_name": "Tauros de Paldea",
+  "sprite_index": 1375,
+  "icon_index": 1284,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 128,
+  "species_name": "Tauros",
+  "form_id": 1403,
+  "form_key": "reg",
+  "form_name": "Tauros de Paldea",
+  "sprite_index": 1376,
+  "icon_index": 1285,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 128,
+  "species_name": "Tauros",
+  "form_id": 1404,
+  "form_key": "reg",
+  "form_name": "Tauros de Paldea",
+  "sprite_index": 1377,
+  "icon_index": 1286,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 130,
+  "species_name": "Gyarados",
+  "form_id": 917,
+  "form_key": "mega",
+  "form_name": "Mega Gyarados",
+  "sprite_index": 916,
+  "icon_index": 916,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 131,
+  "species_name": "Lapras",
+  "form_id": 1498,
+  "form_key": "gmax",
+  "form_name": "Lapras Gigamax",
+  "sprite_index": 1415,
+  "icon_index": 1322,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 131,
+  "species_name": "Lapras",
+  "form_id": 1587,
+  "form_key": "hack",
+  "form_name": "Lapras-&",
+  "sprite_index": 1496,
+  "icon_index": 1408,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 133,
+  "species_name": "Eevee",
+  "form_id": 1488,
+  "form_key": "alt",
+  "form_name": "Compañero",
+  "sprite_index": 132,
+  "icon_index": 1312,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 133,
+  "species_name": "Eevee",
+  "form_id": 1499,
+  "form_key": "gmax",
+  "form_name": "Eevee Gigamax",
+  "sprite_index": 1416,
+  "icon_index": 1323,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 133,
+  "species_name": "Eevee",
+  "form_id": 1582,
+  "form_key": "hack",
+  "form_name": "Eevee-&",
+  "sprite_index": 1491,
+  "icon_index": 1403,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 141,
+  "species_name": "Kabutops",
+  "form_id": 1600,
+  "form_key": "hack",
+  "form_name": "Kabu-Skel",
+  "sprite_index": 1509,
+  "icon_index": 1421,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 142,
+  "species_name": "Aerodactyl",
+  "form_id": 918,
+  "form_key": "mega",
+  "form_name": "Mega Aerodactyl",
+  "sprite_index": 917,
+  "icon_index": 917,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 142,
+  "species_name": "Aerodactyl",
+  "form_id": 1561,
+  "form_key": "hack",
+  "form_name": "Aero-skel",
+  "sprite_index": 1476,
+  "icon_index": 1383,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 143,
+  "species_name": "Snorlax",
+  "form_id": 1500,
+  "form_key": "gmax",
+  "form_name": "Snorlax Gigamax",
+  "sprite_index": 1417,
+  "icon_index": 1324,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 144,
+  "species_name": "Articuno",
+  "form_id": 982,
+  "form_key": "reg",
+  "form_name": "Articuno de Galar",
+  "sprite_index": 981,
+  "icon_index": 981,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 144,
+  "species_name": "Articuno",
+  "form_id": 1604,
+  "form_key": "hack",
+  "form_name": "Articuno-P",
+  "sprite_index": 1513,
+  "icon_index": 1425,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 145,
+  "species_name": "Zapdos",
+  "form_id": 983,
+  "form_key": "reg",
+  "form_name": "Zapdos de Galar",
+  "sprite_index": 982,
+  "icon_index": 982,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 146,
+  "species_name": "Moltres",
+  "form_id": 984,
+  "form_key": "reg",
+  "form_name": "Moltres de Galar",
+  "sprite_index": 983,
+  "icon_index": 983,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 146,
+  "species_name": "Moltres",
+  "form_id": 1606,
+  "form_key": "hack",
+  "form_name": "Moltres-P",
+  "sprite_index": 1515,
+  "icon_index": 1427,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 149,
+  "species_name": "Dragonite",
+  "form_id": 1527,
+  "form_key": "mega",
+  "form_name": "Mega Dragonite",
+  "sprite_index": 1442,
+  "icon_index": 1349,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 149,
+  "species_name": "Dragonite",
+  "form_id": 1598,
+  "form_key": "hack",
+  "form_name": "Dragonite-&",
+  "sprite_index": 1507,
+  "icon_index": 1419,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 150,
+  "species_name": "Mewtwo",
+  "form_id": 919,
+  "form_key": "mega",
+  "form_name": "Mega Mewtwo",
+  "sprite_index": 918,
+  "icon_index": 918,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 150,
+  "species_name": "Mewtwo",
+  "form_id": 920,
+  "form_key": "mega",
+  "form_name": "Mega Mewtwo",
+  "sprite_index": 919,
+  "icon_index": 919,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 150,
+  "species_name": "Mewtwo",
+  "form_id": 1572,
+  "form_key": "hack",
+  "form_name": "Mewtwo Arm.",
+  "sprite_index": 1481,
+  "icon_index": 1393,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 150,
+  "species_name": "Mewtwo",
+  "form_id": 1575,
+  "form_key": "hack",
+  "form_name": "Ult. Project",
+  "sprite_index": 1484,
+  "icon_index": 1396,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 154,
+  "species_name": "Meganium",
+  "form_id": 1528,
+  "form_key": "mega",
+  "form_name": "Mega Meganium",
+  "sprite_index": 1443,
+  "icon_index": 1350,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 157,
+  "species_name": "Typhlosion",
+  "form_id": 997,
+  "form_key": "reg",
+  "form_name": "Typhlosion de Hisui",
+  "sprite_index": 996,
+  "icon_index": 996,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 160,
+  "species_name": "Feraligatr",
+  "form_id": 1529,
+  "form_key": "mega",
+  "form_name": "Mega Feraligatr",
+  "sprite_index": 1444,
+  "icon_index": 1351,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 160,
+  "species_name": "Feraligatr",
+  "form_id": 1578,
+  "form_key": "hack",
+  "form_name": "Feraligatr-&",
+  "sprite_index": 1487,
+  "icon_index": 1399,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 169,
+  "species_name": "Crobat",
+  "form_id": 1659,
+  "form_key": "hack",
+  "form_name": "Crobat-&",
+  "sprite_index": 1567,
+  "icon_index": 1479,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 169,
+  "species_name": "Crobat",
+  "form_id": 1660,
+  "form_key": "hack",
+  "form_name": "Crobat-&",
+  "sprite_index": 1568,
+  "icon_index": 1480,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 169,
+  "species_name": "Crobat",
+  "form_id": 1671,
+  "form_key": "hack",
+  "form_name": "Línea del Zubat del inicio",
+  "sprite_index": 168,
+  "icon_index": 168,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 172,
+  "species_name": "Pichu",
+  "form_id": 1023,
+  "form_key": "alt",
+  "form_name": "Pichu (forma alternativa)",
+  "sprite_index": 1008,
+  "icon_index": 1008,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 181,
+  "species_name": "Ampharos",
+  "form_id": 921,
+  "form_key": "mega",
+  "form_name": "Mega Ampharos",
+  "sprite_index": 920,
+  "icon_index": 920,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 194,
+  "species_name": "Wooper",
+  "form_id": 1405,
+  "form_key": "reg",
+  "form_name": "Wooper de Paldea",
+  "sprite_index": 1378,
+  "icon_index": 1287,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 199,
+  "species_name": "Slowking",
+  "form_id": 985,
+  "form_key": "reg",
+  "form_name": "Slowking de Galar",
+  "sprite_index": 984,
+  "icon_index": 984,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1024,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1009,
+  "icon_index": 1009,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1025,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1010,
+  "icon_index": 1010,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1026,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1011,
+  "icon_index": 1011,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1027,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1012,
+  "icon_index": 1012,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1028,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1013,
+  "icon_index": 1013,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1029,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1014,
+  "icon_index": 1014,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1030,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1015,
+  "icon_index": 1015,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1031,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1016,
+  "icon_index": 1016,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1032,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1017,
+  "icon_index": 1017,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1033,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1018,
+  "icon_index": 1018,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1034,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1019,
+  "icon_index": 1019,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1035,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1020,
+  "icon_index": 1020,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1036,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1021,
+  "icon_index": 1021,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1037,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1022,
+  "icon_index": 1022,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1038,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1023,
+  "icon_index": 1023,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1039,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1024,
+  "icon_index": 1024,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1040,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1025,
+  "icon_index": 1025,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1041,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1026,
+  "icon_index": 1026,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1042,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1027,
+  "icon_index": 1027,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1043,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1028,
+  "icon_index": 1028,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1044,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1029,
+  "icon_index": 1029,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1045,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1030,
+  "icon_index": 1030,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1046,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1031,
+  "icon_index": 1031,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1047,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1032,
+  "icon_index": 1032,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1048,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1033,
+  "icon_index": 1033,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1049,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1034,
+  "icon_index": 1034,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 201,
+  "species_name": "Unown",
+  "form_id": 1050,
+  "form_key": "alt",
+  "form_name": "Unown (forma alternativa)",
+  "sprite_index": 1035,
+  "icon_index": 1035,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 208,
+  "species_name": "Steelix",
+  "form_id": 922,
+  "form_key": "mega",
+  "form_name": "Mega Steelix",
+  "sprite_index": 921,
+  "icon_index": 921,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 211,
+  "species_name": "Qwilfish",
+  "form_id": 998,
+  "form_key": "reg",
+  "form_name": "Qwilfish de Hisui",
+  "sprite_index": 997,
+  "icon_index": 997,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 212,
+  "species_name": "Scizor",
+  "form_id": 923,
+  "form_key": "mega",
+  "form_name": "Mega Scizor",
+  "sprite_index": 922,
+  "icon_index": 922,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 214,
+  "species_name": "Heracross",
+  "form_id": 924,
+  "form_key": "mega",
+  "form_name": "Mega Heracross",
+  "sprite_index": 923,
+  "icon_index": 923,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 215,
+  "species_name": "Sneasel",
+  "form_id": 999,
+  "form_key": "reg",
+  "form_name": "Sneasel de Hisui",
+  "sprite_index": 998,
+  "icon_index": 998,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 222,
+  "species_name": "Corsola",
+  "form_id": 986,
+  "form_key": "reg",
+  "form_name": "Corsola de Galar",
+  "sprite_index": 985,
+  "icon_index": 985,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 227,
+  "species_name": "Skarmory",
+  "form_id": 1530,
+  "form_key": "mega",
+  "form_name": "Mega Skarmory",
+  "sprite_index": 1445,
+  "icon_index": 1352,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 227,
+  "species_name": "Skarmory",
+  "form_id": 1581,
+  "form_key": "hack",
+  "form_name": "Skarmory-&",
+  "sprite_index": 1490,
+  "icon_index": 1402,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 229,
+  "species_name": "Houndoom",
+  "form_id": 925,
+  "form_key": "mega",
+  "form_name": "Mega Houndoom",
+  "sprite_index": 924,
+  "icon_index": 924,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 230,
+  "species_name": "Kingdra",
+  "form_id": 1580,
+  "form_key": "hack",
+  "form_name": "Kingdra-&",
+  "sprite_index": 1489,
+  "icon_index": 1401,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 243,
+  "species_name": "Raikou",
+  "form_id": 1607,
+  "form_key": "hack",
+  "form_name": "Raikou-&",
+  "sprite_index": 1516,
+  "icon_index": 1428,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 243,
+  "species_name": "Raikou",
+  "form_id": 1620,
+  "form_key": "hack",
+  "form_name": "Rai",
+  "sprite_index": 1529,
+  "icon_index": 1441,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 244,
+  "species_name": "Entei",
+  "form_id": 1608,
+  "form_key": "hack",
+  "form_name": "Entei-&",
+  "sprite_index": 1517,
+  "icon_index": 1429,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 244,
+  "species_name": "Entei",
+  "form_id": 1621,
+  "form_key": "hack",
+  "form_name": "En",
+  "sprite_index": 1530,
+  "icon_index": 1442,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 245,
+  "species_name": "Suicune",
+  "form_id": 1609,
+  "form_key": "hack",
+  "form_name": "Suicune-&",
+  "sprite_index": 1518,
+  "icon_index": 244,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 245,
+  "species_name": "Suicune",
+  "form_id": 1619,
+  "form_key": "hack",
+  "form_name": "Sui",
+  "sprite_index": 1528,
+  "icon_index": 244,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 248,
+  "species_name": "Tyranitar",
+  "form_id": 926,
+  "form_key": "mega",
+  "form_name": "Mega Tyranitar",
+  "sprite_index": 925,
+  "icon_index": 925,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 249,
+  "species_name": "Lugia",
+  "form_id": 1637,
+  "form_key": "hack",
+  "form_name": "Lugia-P",
+  "sprite_index": 1545,
+  "icon_index": 1457,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 249,
+  "species_name": "Lugia",
+  "form_id": 1672,
+  "form_key": "hack",
+  "form_name": "XD-001",
+  "sprite_index": 1573,
+  "icon_index": 1485,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 250,
+  "species_name": "Ho-Oh",
+  "form_id": 1636,
+  "form_key": "hack",
+  "form_name": "Ho-oh-P",
+  "sprite_index": 1544,
+  "icon_index": 1456,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 251,
+  "species_name": "Celebi",
+  "form_id": 1638,
+  "form_key": "hack",
+  "form_name": "Celebi-P",
+  "sprite_index": 1546,
+  "icon_index": 1458,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 254,
+  "species_name": "Sceptile",
+  "form_id": 927,
+  "form_key": "mega",
+  "form_name": "Mega Sceptile",
+  "sprite_index": 926,
+  "icon_index": 926,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 257,
+  "species_name": "Blaziken",
+  "form_id": 928,
+  "form_key": "mega",
+  "form_name": "Mega Blaziken",
+  "sprite_index": 927,
+  "icon_index": 927,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 260,
+  "species_name": "Swampert",
+  "form_id": 929,
+  "form_key": "mega",
+  "form_name": "Mega Swampert",
+  "sprite_index": 928,
+  "icon_index": 928,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 263,
+  "species_name": "Zigzagoon",
+  "form_id": 987,
+  "form_key": "reg",
+  "form_name": "Zigzagoon de Galar",
+  "sprite_index": 986,
+  "icon_index": 986,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 264,
+  "species_name": "Linoone",
+  "form_id": 988,
+  "form_key": "reg",
+  "form_name": "Linoone de Galar",
+  "sprite_index": 987,
+  "icon_index": 987,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 282,
+  "species_name": "Gardevoir",
+  "form_id": 930,
+  "form_key": "mega",
+  "form_name": "Mega Gardevoir",
+  "sprite_index": 929,
+  "icon_index": 929,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 302,
+  "species_name": "Sableye",
+  "form_id": 931,
+  "form_key": "mega",
+  "form_name": "Mega Sableye",
+  "sprite_index": 930,
+  "icon_index": 930,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 303,
+  "species_name": "Mawile",
+  "form_id": 932,
+  "form_key": "mega",
+  "form_name": "Mega Mawile",
+  "sprite_index": 931,
+  "icon_index": 931,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 306,
+  "species_name": "Aggron",
+  "form_id": 933,
+  "form_key": "mega",
+  "form_name": "Mega Aggron",
+  "sprite_index": 932,
+  "icon_index": 932,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 308,
+  "species_name": "Medicham",
+  "form_id": 934,
+  "form_key": "mega",
+  "form_name": "Mega Medicham",
+  "sprite_index": 933,
+  "icon_index": 933,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 310,
+  "species_name": "Manectric",
+  "form_id": 935,
+  "form_key": "mega",
+  "form_name": "Mega Manectric",
+  "sprite_index": 934,
+  "icon_index": 934,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 319,
+  "species_name": "Sharpedo",
+  "form_id": 936,
+  "form_key": "mega",
+  "form_name": "Mega Sharpedo",
+  "sprite_index": 935,
+  "icon_index": 935,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 323,
+  "species_name": "Camerupt",
+  "form_id": 937,
+  "form_key": "mega",
+  "form_name": "Mega Camerupt",
+  "sprite_index": 936,
+  "icon_index": 936,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 330,
+  "species_name": "Flygon",
+  "form_id": 1627,
+  "form_key": "mega",
+  "form_name": "Mega Flygon",
+  "sprite_index": 1536,
+  "icon_index": 1448,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 334,
+  "species_name": "Altaria",
+  "form_id": 938,
+  "form_key": "mega",
+  "form_name": "Mega Altaria",
+  "sprite_index": 937,
+  "icon_index": 937,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 350,
+  "species_name": "Milotic",
+  "form_id": 1631,
+  "form_key": "mega",
+  "form_name": "Mega Milotic",
+  "sprite_index": 1540,
+  "icon_index": 1452,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 350,
+  "species_name": "Milotic",
+  "form_id": 1654,
+  "form_key": "hack",
+  "form_name": "Milotic-&",
+  "sprite_index": 1562,
+  "icon_index": 1474,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 351,
+  "species_name": "Castform",
+  "form_id": 1051,
+  "form_key": "alt",
+  "form_name": "Castform (Fuego)",
+  "sprite_index": 1036,
+  "icon_index": 1036,
+  "has_css_mini": true
+ },
+ {
+  "species_id": 351,
+  "species_name": "Castform",
+  "form_id": 1052,
+  "form_key": "alt",
+  "form_name": "Castform (Agua)",
+  "sprite_index": 1037,
+  "icon_index": 1037,
+  "has_css_mini": true
+ },
+ {
+  "species_id": 351,
+  "species_name": "Castform",
+  "form_id": 1053,
+  "form_key": "alt",
+  "form_name": "Castform (Hielo)",
+  "sprite_index": 1038,
+  "icon_index": 1038,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 354,
+  "species_name": "Banette",
+  "form_id": 939,
+  "form_key": "mega",
+  "form_name": "Mega Banette",
+  "sprite_index": 938,
+  "icon_index": 938,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 358,
+  "species_name": "Chimecho",
+  "form_id": 1678,
+  "form_key": "mega",
+  "form_name": "Mega Chimecho",
+  "sprite_index": 1579,
+  "icon_index": 1491,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 359,
+  "species_name": "Absol",
+  "form_id": 940,
+  "form_key": "mega",
+  "form_name": "Mega Absol",
+  "sprite_index": 939,
+  "icon_index": 939,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 359,
+  "species_name": "Absol",
+  "form_id": 1679,
+  "form_key": "mega",
+  "form_name": "Mega Absol",
+  "sprite_index": 1580,
+  "icon_index": 1492,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 362,
+  "species_name": "Glalie",
+  "form_id": 941,
+  "form_key": "mega",
+  "form_name": "Mega Glalie",
+  "sprite_index": 940,
+  "icon_index": 940,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 369,
+  "species_name": "Relicanth",
+  "form_id": 1653,
+  "form_key": "hack",
+  "form_name": "Sharkanth",
+  "sprite_index": 1561,
+  "icon_index": 1473,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 373,
+  "species_name": "Salamence",
+  "form_id": 942,
+  "form_key": "mega",
+  "form_name": "Mega Salamence",
+  "sprite_index": 941,
+  "icon_index": 941,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 373,
+  "species_name": "Salamence",
+  "form_id": 1665,
+  "form_key": "hack",
+  "form_name": "Salamence-&",
+  "sprite_index": 372,
+  "icon_index": 372,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 376,
+  "species_name": "Metagross",
+  "form_id": 943,
+  "form_key": "mega",
+  "form_name": "Mega Metagross",
+  "sprite_index": 942,
+  "icon_index": 942,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 377,
+  "species_name": "Regirock",
+  "form_id": 1567,
+  "form_key": "hack",
+  "form_name": "Regirock-Z",
+  "sprite_index": 376,
+  "icon_index": 1388,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 378,
+  "species_name": "Regice",
+  "form_id": 1568,
+  "form_key": "hack",
+  "form_name": "Regice-Z",
+  "sprite_index": 377,
+  "icon_index": 1389,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 379,
+  "species_name": "Registeel",
+  "form_id": 1569,
+  "form_key": "hack",
+  "form_name": "Registeel-Z",
+  "sprite_index": 378,
+  "icon_index": 1390,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 380,
+  "species_name": "Latias",
+  "form_id": 944,
+  "form_key": "mega",
+  "form_name": "Mega Latias",
+  "sprite_index": 943,
+  "icon_index": 943,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 381,
+  "species_name": "Latios",
+  "form_id": 945,
+  "form_key": "mega",
+  "form_name": "Mega Latios",
+  "sprite_index": 944,
+  "icon_index": 944,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 382,
+  "species_name": "Kyogre",
+  "form_id": 954,
+  "form_key": "mega",
+  "form_name": "Kyogre Primigenio",
+  "sprite_index": 953,
+  "icon_index": 953,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 383,
+  "species_name": "Groudon",
+  "form_id": 955,
+  "form_key": "mega",
+  "form_name": "Groudon Primigenio",
+  "sprite_index": 954,
+  "icon_index": 954,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 384,
+  "species_name": "Rayquaza",
+  "form_id": 953,
+  "form_key": "mega",
+  "form_name": "Mega Rayquaza",
+  "sprite_index": 952,
+  "icon_index": 952,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 385,
+  "species_name": "Jirachi",
+  "form_id": 1639,
+  "form_key": "hack",
+  "form_name": "Jirachi-&",
+  "sprite_index": 1547,
+  "icon_index": 1459,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 386,
+  "species_name": "Deoxys",
+  "form_id": 1054,
+  "form_key": "alt",
+  "form_name": "Deoxys (forma alternativa)",
+  "sprite_index": 1039,
+  "icon_index": 1039,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 386,
+  "species_name": "Deoxys",
+  "form_id": 1055,
+  "form_key": "alt",
+  "form_name": "Deoxys (forma alternativa)",
+  "sprite_index": 1040,
+  "icon_index": 1040,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 386,
+  "species_name": "Deoxys",
+  "form_id": 1056,
+  "form_key": "alt",
+  "form_name": "Deoxys (forma alternativa)",
+  "sprite_index": 1041,
+  "icon_index": 1041,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 386,
+  "species_name": "Deoxys",
+  "form_id": 1570,
+  "form_key": "hack",
+  "form_name": "Deoxys (forma alternativa)",
+  "sprite_index": 1039,
+  "icon_index": 1391,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 386,
+  "species_name": "Deoxys",
+  "form_id": 1571,
+  "form_key": "hack",
+  "form_name": "Deoxys (forma alternativa)",
+  "sprite_index": 1041,
+  "icon_index": 1392,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 392,
+  "species_name": "Infernape",
+  "form_id": 1589,
+  "form_key": "hack",
+  "form_name": "Infernape-&",
+  "sprite_index": 1498,
+  "icon_index": 1410,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 395,
+  "species_name": "Empoleon",
+  "form_id": 1588,
+  "form_key": "hack",
+  "form_name": "Empoleon-&",
+  "sprite_index": 1497,
+  "icon_index": 1409,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 398,
+  "species_name": "Staraptor",
+  "form_id": 1680,
+  "form_key": "mega",
+  "form_name": "Mega Staraptor",
+  "sprite_index": 1581,
+  "icon_index": 1493,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 409,
+  "species_name": "Rampardos",
+  "form_id": 1563,
+  "form_key": "hack",
+  "form_name": "Rampardos-X",
+  "sprite_index": 1478,
+  "icon_index": 1385,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 411,
+  "species_name": "Bastiodon",
+  "form_id": 1564,
+  "form_key": "hack",
+  "form_name": "Bastiodon-X",
+  "sprite_index": 1478,
+  "icon_index": 1385,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 412,
+  "species_name": "Burmy",
+  "form_id": 1057,
+  "form_key": "alt",
+  "form_name": "Burmy (forma alternativa)",
+  "sprite_index": 1042,
+  "icon_index": 1042,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 412,
+  "species_name": "Burmy",
+  "form_id": 1058,
+  "form_key": "alt",
+  "form_name": "Burmy (forma alternativa)",
+  "sprite_index": 1043,
+  "icon_index": 1043,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 413,
+  "species_name": "Wormadam",
+  "form_id": 1059,
+  "form_key": "alt",
+  "form_name": "Wormadam (Bicho/Tierra)",
+  "sprite_index": 1044,
+  "icon_index": 1044,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 413,
+  "species_name": "Wormadam",
+  "form_id": 1060,
+  "form_key": "alt",
+  "form_name": "Wormadam (Bicho/Acero)",
+  "sprite_index": 1045,
+  "icon_index": 1045,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 414,
+  "species_name": "Mothim",
+  "form_id": 1436,
+  "form_key": "alt",
+  "form_name": "Mothim (forma alternativa)",
+  "sprite_index": 413,
+  "icon_index": 413,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 414,
+  "species_name": "Mothim",
+  "form_id": 1437,
+  "form_key": "alt",
+  "form_name": "Mothim (forma alternativa)",
+  "sprite_index": 413,
+  "icon_index": 413,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 421,
+  "species_name": "Cherrim",
+  "form_id": 1061,
+  "form_key": "alt",
+  "form_name": "Cherrim (forma alternativa)",
+  "sprite_index": 1046,
+  "icon_index": 1046,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 422,
+  "species_name": "Shellos",
+  "form_id": 1062,
+  "form_key": "alt",
+  "form_name": "Shellos (forma alternativa)",
+  "sprite_index": 1047,
+  "icon_index": 1047,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 423,
+  "species_name": "Gastrodon",
+  "form_id": 1063,
+  "form_key": "alt",
+  "form_name": "Gastrodon (forma alternativa)",
+  "sprite_index": 1048,
+  "icon_index": 1048,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 428,
+  "species_name": "Lopunny",
+  "form_id": 946,
+  "form_key": "mega",
+  "form_name": "Mega Lopunny",
+  "sprite_index": 945,
+  "icon_index": 945,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 445,
+  "species_name": "Garchomp",
+  "form_id": 947,
+  "form_key": "mega",
+  "form_name": "Mega Garchomp",
+  "sprite_index": 946,
+  "icon_index": 946,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 445,
+  "species_name": "Garchomp",
+  "form_id": 1681,
+  "form_key": "mega",
+  "form_name": "Mega Garchomp",
+  "sprite_index": 1582,
+  "icon_index": 1494,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 448,
+  "species_name": "Lucario",
+  "form_id": 948,
+  "form_key": "mega",
+  "form_name": "Mega Lucario",
+  "sprite_index": 947,
+  "icon_index": 947,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 448,
+  "species_name": "Lucario",
+  "form_id": 1682,
+  "form_key": "mega",
+  "form_name": "Mega Lucario",
+  "sprite_index": 1583,
+  "icon_index": 1495,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 460,
+  "species_name": "Abomasnow",
+  "form_id": 949,
+  "form_key": "mega",
+  "form_name": "Mega Abomasnow",
+  "sprite_index": 948,
+  "icon_index": 948,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 461,
+  "species_name": "Weavile",
+  "form_id": 1593,
+  "form_key": "hack",
+  "form_name": "Weavile-&",
+  "sprite_index": 1502,
+  "icon_index": 1414,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 464,
+  "species_name": "Rhyperior",
+  "form_id": 1586,
+  "form_key": "hack",
+  "form_name": "Rhyperior-&",
+  "sprite_index": 1495,
+  "icon_index": 1407,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 473,
+  "species_name": "Mamoswine",
+  "form_id": 1661,
+  "form_key": "hack",
+  "form_name": "Mamoswine-&",
+  "sprite_index": 1569,
+  "icon_index": 1481,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 474,
+  "species_name": "Porygon-Z",
+  "form_id": 1558,
+  "form_key": "hack",
+  "form_name": "PorygonZ-X",
+  "sprite_index": 1473,
+  "icon_index": 1380,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 474,
+  "species_name": "Porygon-Z",
+  "form_id": 1559,
+  "form_key": "hack",
+  "form_name": "PorygonZ-Y",
+  "sprite_index": 1474,
+  "icon_index": 1381,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 474,
+  "species_name": "Porygon-Z",
+  "form_id": 1632,
+  "form_key": "mega",
+  "form_name": "Mega Porygon-Z",
+  "sprite_index": 1541,
+  "icon_index": 1453,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 475,
+  "species_name": "Gallade",
+  "form_id": 950,
+  "form_key": "mega",
+  "form_name": "Mega Gallade",
+  "sprite_index": 949,
+  "icon_index": 949,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 477,
+  "species_name": "Dusknoir",
+  "form_id": 1626,
+  "form_key": "mega",
+  "form_name": "Mega Dusknoir",
+  "sprite_index": 1535,
+  "icon_index": 1447,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 478,
+  "species_name": "Froslass",
+  "form_id": 1531,
+  "form_key": "mega",
+  "form_name": "Mega Froslass",
+  "sprite_index": 1446,
+  "icon_index": 1353,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 479,
+  "species_name": "Rotom",
+  "form_id": 1064,
+  "form_key": "alt",
+  "form_name": "Rotom (Eléctrico/Fuego)",
+  "sprite_index": 1049,
+  "icon_index": 1049,
+  "has_css_mini": true
+ },
+ {
+  "species_id": 479,
+  "species_name": "Rotom",
+  "form_id": 1065,
+  "form_key": "alt",
+  "form_name": "Rotom (Eléctrico/Agua)",
+  "sprite_index": 1050,
+  "icon_index": 1050,
+  "has_css_mini": true
+ },
+ {
+  "species_id": 479,
+  "species_name": "Rotom",
+  "form_id": 1066,
+  "form_key": "alt",
+  "form_name": "Rotom (Eléctrico/Hielo)",
+  "sprite_index": 1051,
+  "icon_index": 1051,
+  "has_css_mini": true
+ },
+ {
+  "species_id": 479,
+  "species_name": "Rotom",
+  "form_id": 1067,
+  "form_key": "alt",
+  "form_name": "Rotom (Eléctrico/Volador)",
+  "sprite_index": 1052,
+  "icon_index": 1052,
+  "has_css_mini": true
+ },
+ {
+  "species_id": 479,
+  "species_name": "Rotom",
+  "form_id": 1068,
+  "form_key": "alt",
+  "form_name": "Rotom (Eléctrico/Planta)",
+  "sprite_index": 1053,
+  "icon_index": 1053,
+  "has_css_mini": true
+ },
+ {
+  "species_id": 481,
+  "species_name": "Mesprit",
+  "form_id": 1590,
+  "form_key": "hack",
+  "form_name": "Mesprit-&",
+  "sprite_index": 1499,
+  "icon_index": 1411,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 483,
+  "species_name": "Dialga",
+  "form_id": 1069,
+  "form_key": "alt",
+  "form_name": "Dialga (forma alternativa)",
+  "sprite_index": 1054,
+  "icon_index": 1054,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 484,
+  "species_name": "Palkia",
+  "form_id": 1070,
+  "form_key": "alt",
+  "form_name": "Palkia (forma alternativa)",
+  "sprite_index": 1055,
+  "icon_index": 1055,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 485,
+  "species_name": "Heatran",
+  "form_id": 1673,
+  "form_key": "mega",
+  "form_name": "Mega Heatran",
+  "sprite_index": 1574,
+  "icon_index": 1486,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 486,
+  "species_name": "Regigigas",
+  "form_id": 1641,
+  "form_key": "hack",
+  "form_name": "Regigigas-P",
+  "sprite_index": 1549,
+  "icon_index": 1461,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 487,
+  "species_name": "Giratina",
+  "form_id": 1071,
+  "form_key": "alt",
+  "form_name": "Giratina (forma alternativa)",
+  "sprite_index": 1056,
+  "icon_index": 1056,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 491,
+  "species_name": "Darkrai",
+  "form_id": 1635,
+  "form_key": "hack",
+  "form_name": "Darkrai (forma alternativa)",
+  "sprite_index": 1543,
+  "icon_index": 1455,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 491,
+  "species_name": "Darkrai",
+  "form_id": 1674,
+  "form_key": "mega",
+  "form_name": "Mega Darkrai",
+  "sprite_index": 1575,
+  "icon_index": 1487,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 492,
+  "species_name": "Shaymin",
+  "form_id": 1072,
+  "form_key": "alt",
+  "form_name": "Shaymin (Planta/Volador)",
+  "sprite_index": 1057,
+  "icon_index": 1057,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 493,
+  "species_name": "Arceus",
+  "form_id": 1073,
+  "form_key": "alt",
+  "form_name": "Arceus (Lucha)",
+  "sprite_index": 1058,
+  "icon_index": 1058,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 493,
+  "species_name": "Arceus",
+  "form_id": 1074,
+  "form_key": "alt",
+  "form_name": "Arceus (Volador)",
+  "sprite_index": 1059,
+  "icon_index": 1059,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 493,
+  "species_name": "Arceus",
+  "form_id": 1075,
+  "form_key": "alt",
+  "form_name": "Arceus (Veneno)",
+  "sprite_index": 1060,
+  "icon_index": 1060,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 493,
+  "species_name": "Arceus",
+  "form_id": 1076,
+  "form_key": "alt",
+  "form_name": "Arceus (Tierra)",
+  "sprite_index": 1061,
+  "icon_index": 1061,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 493,
+  "species_name": "Arceus",
+  "form_id": 1077,
+  "form_key": "alt",
+  "form_name": "Arceus (Roca)",
+  "sprite_index": 1062,
+  "icon_index": 1062,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 493,
+  "species_name": "Arceus",
+  "form_id": 1078,
+  "form_key": "alt",
+  "form_name": "Arceus (Bicho)",
+  "sprite_index": 1063,
+  "icon_index": 1063,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 493,
+  "species_name": "Arceus",
+  "form_id": 1079,
+  "form_key": "alt",
+  "form_name": "Arceus (Fantasma)",
+  "sprite_index": 1064,
+  "icon_index": 1064,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 493,
+  "species_name": "Arceus",
+  "form_id": 1080,
+  "form_key": "alt",
+  "form_name": "Arceus (Acero)",
+  "sprite_index": 1065,
+  "icon_index": 1065,
+  "has_css_mini": true
+ },
+ {
+  "species_id": 493,
+  "species_name": "Arceus",
+  "form_id": 1081,
+  "form_key": "alt",
+  "form_name": "Arceus (Fuego)",
+  "sprite_index": 1066,
+  "icon_index": 1066,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 493,
+  "species_name": "Arceus",
+  "form_id": 1082,
+  "form_key": "alt",
+  "form_name": "Arceus (Agua)",
+  "sprite_index": 1067,
+  "icon_index": 1067,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 493,
+  "species_name": "Arceus",
+  "form_id": 1083,
+  "form_key": "alt",
+  "form_name": "Arceus (Planta)",
+  "sprite_index": 1068,
+  "icon_index": 1068,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 493,
+  "species_name": "Arceus",
+  "form_id": 1084,
+  "form_key": "alt",
+  "form_name": "Arceus (Eléctrico)",
+  "sprite_index": 1069,
+  "icon_index": 1069,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 493,
+  "species_name": "Arceus",
+  "form_id": 1085,
+  "form_key": "alt",
+  "form_name": "Arceus (Psíquico)",
+  "sprite_index": 1070,
+  "icon_index": 1070,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 493,
+  "species_name": "Arceus",
+  "form_id": 1086,
+  "form_key": "alt",
+  "form_name": "Arceus (Hielo)",
+  "sprite_index": 1071,
+  "icon_index": 1071,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 493,
+  "species_name": "Arceus",
+  "form_id": 1087,
+  "form_key": "alt",
+  "form_name": "Arceus (Dragón)",
+  "sprite_index": 1072,
+  "icon_index": 1072,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 493,
+  "species_name": "Arceus",
+  "form_id": 1088,
+  "form_key": "alt",
+  "form_name": "Arceus (Siniestro)",
+  "sprite_index": 1073,
+  "icon_index": 1073,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 493,
+  "species_name": "Arceus",
+  "form_id": 1089,
+  "form_key": "alt",
+  "form_name": "Arceus (Hada)",
+  "sprite_index": 1074,
+  "icon_index": 1074,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 493,
+  "species_name": "Arceus",
+  "form_id": 1624,
+  "form_key": "hack",
+  "form_name": "Arceus-P",
+  "sprite_index": 1533,
+  "icon_index": 1445,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 494,
+  "species_name": "Victini",
+  "form_id": 1640,
+  "form_key": "hack",
+  "form_name": "Victini-P",
+  "sprite_index": 1548,
+  "icon_index": 1460,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 497,
+  "species_name": "Serperior",
+  "form_id": 1591,
+  "form_key": "hack",
+  "form_name": "Serperior-&",
+  "sprite_index": 1500,
+  "icon_index": 1412,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 500,
+  "species_name": "Emboar",
+  "form_id": 1532,
+  "form_key": "mega",
+  "form_name": "Mega Emboar",
+  "sprite_index": 1447,
+  "icon_index": 1354,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 503,
+  "species_name": "Samurott",
+  "form_id": 1000,
+  "form_key": "reg",
+  "form_name": "Samurott de Hisui",
+  "sprite_index": 999,
+  "icon_index": 999,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 530,
+  "species_name": "Excadrill",
+  "form_id": 1533,
+  "form_key": "mega",
+  "form_name": "Mega Excadrill",
+  "sprite_index": 1448,
+  "icon_index": 1355,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 531,
+  "species_name": "Audino",
+  "form_id": 951,
+  "form_key": "mega",
+  "form_name": "Mega Audino",
+  "sprite_index": 950,
+  "icon_index": 950,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 545,
+  "species_name": "Scolipede",
+  "form_id": 1534,
+  "form_key": "mega",
+  "form_name": "Mega Scolipede",
+  "sprite_index": 1449,
+  "icon_index": 1356,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 549,
+  "species_name": "Lilligant",
+  "form_id": 1001,
+  "form_key": "reg",
+  "form_name": "Lilligant de Hisui",
+  "sprite_index": 1000,
+  "icon_index": 1000,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 550,
+  "species_name": "Basculin",
+  "form_id": 1090,
+  "form_key": "alt",
+  "form_name": "Basculin (forma alternativa)",
+  "sprite_index": 1075,
+  "icon_index": 1075,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 550,
+  "species_name": "Basculin",
+  "form_id": 1091,
+  "form_key": "alt",
+  "form_name": "Basculin (forma alternativa)",
+  "sprite_index": 1076,
+  "icon_index": 1076,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 554,
+  "species_name": "Darumaka",
+  "form_id": 989,
+  "form_key": "reg",
+  "form_name": "Darumaka de Galar",
+  "sprite_index": 988,
+  "icon_index": 988,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 555,
+  "species_name": "Darmanitan",
+  "form_id": 990,
+  "form_key": "reg",
+  "form_name": "Darmanitan de Galar",
+  "sprite_index": 989,
+  "icon_index": 989,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 555,
+  "species_name": "Darmanitan",
+  "form_id": 1092,
+  "form_key": "alt",
+  "form_name": "Darmanitan (Fuego/Psíquico)",
+  "sprite_index": 1077,
+  "icon_index": 1077,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 555,
+  "species_name": "Darmanitan",
+  "form_id": 1093,
+  "form_key": "reg",
+  "form_name": "Darmanitan de Galar",
+  "sprite_index": 1078,
+  "icon_index": 1078,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 555,
+  "species_name": "Darmanitan",
+  "form_id": 1666,
+  "form_key": "hack",
+  "form_name": "Darmanitan (Fuego/Psíquico)",
+  "sprite_index": 1077,
+  "icon_index": 1077,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 555,
+  "species_name": "Darmanitan",
+  "form_id": 1697,
+  "form_key": "hack",
+  "form_name": "Darmanitan (Hielo/Fuego)",
+  "sprite_index": 1078,
+  "icon_index": 1078,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 560,
+  "species_name": "Scrafty",
+  "form_id": 1535,
+  "form_key": "mega",
+  "form_name": "Mega Scrafty",
+  "sprite_index": 1450,
+  "icon_index": 1357,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 562,
+  "species_name": "Yamask",
+  "form_id": 991,
+  "form_key": "reg",
+  "form_name": "Yamask de Galar",
+  "sprite_index": 990,
+  "icon_index": 990,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 563,
+  "species_name": "Cofagrigus",
+  "form_id": 1633,
+  "form_key": "mega",
+  "form_name": "Mega Cofagrigus",
+  "sprite_index": 1542,
+  "icon_index": 1454,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 569,
+  "species_name": "Garbodor",
+  "form_id": 1501,
+  "form_key": "gmax",
+  "form_name": "Garbodor Gigamax",
+  "sprite_index": 1418,
+  "icon_index": 1325,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 570,
+  "species_name": "Zorua",
+  "form_id": 1002,
+  "form_key": "reg",
+  "form_name": "Zorua de Hisui",
+  "sprite_index": 1001,
+  "icon_index": 1001,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 571,
+  "species_name": "Zoroark",
+  "form_id": 1003,
+  "form_key": "reg",
+  "form_name": "Zoroark de Hisui",
+  "sprite_index": 1002,
+  "icon_index": 1002,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 585,
+  "species_name": "Deerling",
+  "form_id": 1094,
+  "form_key": "alt",
+  "form_name": "Deerling (forma alternativa)",
+  "sprite_index": 1079,
+  "icon_index": 1079,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 585,
+  "species_name": "Deerling",
+  "form_id": 1095,
+  "form_key": "alt",
+  "form_name": "Deerling (forma alternativa)",
+  "sprite_index": 1080,
+  "icon_index": 1080,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 585,
+  "species_name": "Deerling",
+  "form_id": 1096,
+  "form_key": "alt",
+  "form_name": "Deerling (forma alternativa)",
+  "sprite_index": 1081,
+  "icon_index": 1081,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 586,
+  "species_name": "Sawsbuck",
+  "form_id": 1097,
+  "form_key": "alt",
+  "form_name": "Sawsbuck (forma alternativa)",
+  "sprite_index": 1082,
+  "icon_index": 1082,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 586,
+  "species_name": "Sawsbuck",
+  "form_id": 1098,
+  "form_key": "alt",
+  "form_name": "Sawsbuck (forma alternativa)",
+  "sprite_index": 1083,
+  "icon_index": 1083,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 586,
+  "species_name": "Sawsbuck",
+  "form_id": 1099,
+  "form_key": "alt",
+  "form_name": "Sawsbuck (forma alternativa)",
+  "sprite_index": 1084,
+  "icon_index": 1084,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 604,
+  "species_name": "Eelektross",
+  "form_id": 1536,
+  "form_key": "mega",
+  "form_name": "Mega Eelektross",
+  "sprite_index": 1451,
+  "icon_index": 1358,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 609,
+  "species_name": "Chandelure",
+  "form_id": 1537,
+  "form_key": "mega",
+  "form_name": "Mega Chandelure",
+  "sprite_index": 1452,
+  "icon_index": 1359,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 612,
+  "species_name": "Haxorus",
+  "form_id": 1592,
+  "form_key": "hack",
+  "form_name": "Haxorus-&",
+  "sprite_index": 1501,
+  "icon_index": 1413,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 618,
+  "species_name": "Stunfisk",
+  "form_id": 992,
+  "form_key": "reg",
+  "form_name": "Stunfisk de Galar",
+  "sprite_index": 991,
+  "icon_index": 991,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 623,
+  "species_name": "Golurk",
+  "form_id": 1683,
+  "form_key": "mega",
+  "form_name": "Mega Golurk",
+  "sprite_index": 1584,
+  "icon_index": 1496,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 628,
+  "species_name": "Braviary",
+  "form_id": 1004,
+  "form_key": "reg",
+  "form_name": "Braviary de Hisui",
+  "sprite_index": 1003,
+  "icon_index": 1003,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 635,
+  "species_name": "Hydreigon",
+  "form_id": 1597,
+  "form_key": "hack",
+  "form_name": "Hydreigon-&",
+  "sprite_index": 1506,
+  "icon_index": 1418,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 637,
+  "species_name": "Volcarona",
+  "form_id": 1595,
+  "form_key": "hack",
+  "form_name": "Volcarona-&",
+  "sprite_index": 1504,
+  "icon_index": 1416,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 641,
+  "species_name": "Tornadus",
+  "form_id": 1100,
+  "form_key": "alt",
+  "form_name": "Tornadus (forma alternativa)",
+  "sprite_index": 1085,
+  "icon_index": 1085,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 642,
+  "species_name": "Thundurus",
+  "form_id": 1101,
+  "form_key": "alt",
+  "form_name": "Thundurus (forma alternativa)",
+  "sprite_index": 1086,
+  "icon_index": 1086,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 645,
+  "species_name": "Landorus",
+  "form_id": 1102,
+  "form_key": "alt",
+  "form_name": "Landorus (forma alternativa)",
+  "sprite_index": 1087,
+  "icon_index": 1087,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 646,
+  "species_name": "Kyurem",
+  "form_id": 1104,
+  "form_key": "alt",
+  "form_name": "Kyurem (forma alternativa)",
+  "sprite_index": 1089,
+  "icon_index": 1089,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 646,
+  "species_name": "Kyurem",
+  "form_id": 1105,
+  "form_key": "alt",
+  "form_name": "Kyurem (forma alternativa)",
+  "sprite_index": 1090,
+  "icon_index": 1090,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 646,
+  "species_name": "Kyurem",
+  "form_id": 1642,
+  "form_key": "hack",
+  "form_name": "Kyurem-P",
+  "sprite_index": 1550,
+  "icon_index": 1462,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 647,
+  "species_name": "Keldeo",
+  "form_id": 1106,
+  "form_key": "alt",
+  "form_name": "Keldeo (forma alternativa)",
+  "sprite_index": 1091,
+  "icon_index": 1091,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 648,
+  "species_name": "Meloetta",
+  "form_id": 1107,
+  "form_key": "alt",
+  "form_name": "Meloetta (Normal/Lucha)",
+  "sprite_index": 1092,
+  "icon_index": 1092,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 649,
+  "species_name": "Genesect",
+  "form_id": 1108,
+  "form_key": "alt",
+  "form_name": "Genesect (forma alternativa)",
+  "sprite_index": 1093,
+  "icon_index": 648,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 649,
+  "species_name": "Genesect",
+  "form_id": 1109,
+  "form_key": "alt",
+  "form_name": "Genesect (forma alternativa)",
+  "sprite_index": 1094,
+  "icon_index": 648,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 649,
+  "species_name": "Genesect",
+  "form_id": 1110,
+  "form_key": "alt",
+  "form_name": "Genesect (forma alternativa)",
+  "sprite_index": 1095,
+  "icon_index": 648,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 649,
+  "species_name": "Genesect",
+  "form_id": 1111,
+  "form_key": "alt",
+  "form_name": "Genesect (forma alternativa)",
+  "sprite_index": 1096,
+  "icon_index": 648,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 649,
+  "species_name": "Genesect",
+  "form_id": 1573,
+  "form_key": "hack",
+  "form_name": "Genesect (forma alternativa)",
+  "sprite_index": 1482,
+  "icon_index": 1394,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 649,
+  "species_name": "Genesect",
+  "form_id": 1574,
+  "form_key": "hack",
+  "form_name": "Genesect (forma alternativa)",
+  "sprite_index": 1483,
+  "icon_index": 1395,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 652,
+  "species_name": "Chesnaught",
+  "form_id": 1538,
+  "form_key": "mega",
+  "form_name": "Mega Chesnaught",
+  "sprite_index": 1453,
+  "icon_index": 1360,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 655,
+  "species_name": "Delphox",
+  "form_id": 1539,
+  "form_key": "mega",
+  "form_name": "Mega Delphox",
+  "sprite_index": 1454,
+  "icon_index": 1361,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 655,
+  "species_name": "Delphox",
+  "form_id": 1585,
+  "form_key": "hack",
+  "form_name": "Delphox-&",
+  "sprite_index": 1494,
+  "icon_index": 1406,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 658,
+  "species_name": "Greninja",
+  "form_id": 1112,
+  "form_key": "alt",
+  "form_name": "Greninja (forma alternativa)",
+  "sprite_index": 657,
+  "icon_index": 657,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 658,
+  "species_name": "Greninja",
+  "form_id": 1113,
+  "form_key": "alt",
+  "form_name": "Greninja (forma alternativa)",
+  "sprite_index": 1097,
+  "icon_index": 1093,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 658,
+  "species_name": "Greninja",
+  "form_id": 1540,
+  "form_key": "mega",
+  "form_name": "Mega Greninja",
+  "sprite_index": 1455,
+  "icon_index": 1362,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 664,
+  "species_name": "Scatterbug",
+  "form_id": 1438,
+  "form_key": "alt",
+  "form_name": "Scatterbug (forma alternativa)",
+  "sprite_index": 663,
+  "icon_index": 663,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 664,
+  "species_name": "Scatterbug",
+  "form_id": 1439,
+  "form_key": "alt",
+  "form_name": "Scatterbug (forma alternativa)",
+  "sprite_index": 663,
+  "icon_index": 663,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 664,
+  "species_name": "Scatterbug",
+  "form_id": 1440,
+  "form_key": "alt",
+  "form_name": "Scatterbug (forma alternativa)",
+  "sprite_index": 663,
+  "icon_index": 663,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 664,
+  "species_name": "Scatterbug",
+  "form_id": 1441,
+  "form_key": "alt",
+  "form_name": "Scatterbug (forma alternativa)",
+  "sprite_index": 663,
+  "icon_index": 663,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 664,
+  "species_name": "Scatterbug",
+  "form_id": 1442,
+  "form_key": "alt",
+  "form_name": "Scatterbug (forma alternativa)",
+  "sprite_index": 663,
+  "icon_index": 663,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 664,
+  "species_name": "Scatterbug",
+  "form_id": 1443,
+  "form_key": "alt",
+  "form_name": "Scatterbug (forma alternativa)",
+  "sprite_index": 663,
+  "icon_index": 663,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 664,
+  "species_name": "Scatterbug",
+  "form_id": 1444,
+  "form_key": "alt",
+  "form_name": "Scatterbug (forma alternativa)",
+  "sprite_index": 663,
+  "icon_index": 663,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 664,
+  "species_name": "Scatterbug",
+  "form_id": 1445,
+  "form_key": "alt",
+  "form_name": "Scatterbug (forma alternativa)",
+  "sprite_index": 663,
+  "icon_index": 663,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 664,
+  "species_name": "Scatterbug",
+  "form_id": 1446,
+  "form_key": "alt",
+  "form_name": "Scatterbug (forma alternativa)",
+  "sprite_index": 663,
+  "icon_index": 663,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 664,
+  "species_name": "Scatterbug",
+  "form_id": 1447,
+  "form_key": "alt",
+  "form_name": "Scatterbug (forma alternativa)",
+  "sprite_index": 663,
+  "icon_index": 663,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 664,
+  "species_name": "Scatterbug",
+  "form_id": 1448,
+  "form_key": "alt",
+  "form_name": "Scatterbug (forma alternativa)",
+  "sprite_index": 663,
+  "icon_index": 663,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 664,
+  "species_name": "Scatterbug",
+  "form_id": 1449,
+  "form_key": "alt",
+  "form_name": "Scatterbug (forma alternativa)",
+  "sprite_index": 663,
+  "icon_index": 663,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 664,
+  "species_name": "Scatterbug",
+  "form_id": 1450,
+  "form_key": "alt",
+  "form_name": "Scatterbug (forma alternativa)",
+  "sprite_index": 663,
+  "icon_index": 663,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 664,
+  "species_name": "Scatterbug",
+  "form_id": 1451,
+  "form_key": "alt",
+  "form_name": "Scatterbug (forma alternativa)",
+  "sprite_index": 663,
+  "icon_index": 663,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 664,
+  "species_name": "Scatterbug",
+  "form_id": 1452,
+  "form_key": "alt",
+  "form_name": "Scatterbug (forma alternativa)",
+  "sprite_index": 663,
+  "icon_index": 663,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 664,
+  "species_name": "Scatterbug",
+  "form_id": 1453,
+  "form_key": "alt",
+  "form_name": "Scatterbug (forma alternativa)",
+  "sprite_index": 663,
+  "icon_index": 663,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 664,
+  "species_name": "Scatterbug",
+  "form_id": 1454,
+  "form_key": "alt",
+  "form_name": "Scatterbug (forma alternativa)",
+  "sprite_index": 663,
+  "icon_index": 663,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 664,
+  "species_name": "Scatterbug",
+  "form_id": 1455,
+  "form_key": "alt",
+  "form_name": "Scatterbug (forma alternativa)",
+  "sprite_index": 663,
+  "icon_index": 663,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 664,
+  "species_name": "Scatterbug",
+  "form_id": 1456,
+  "form_key": "alt",
+  "form_name": "Scatterbug (forma alternativa)",
+  "sprite_index": 663,
+  "icon_index": 663,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 665,
+  "species_name": "Spewpa",
+  "form_id": 1457,
+  "form_key": "alt",
+  "form_name": "Spewpa (forma alternativa)",
+  "sprite_index": 664,
+  "icon_index": 664,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 665,
+  "species_name": "Spewpa",
+  "form_id": 1458,
+  "form_key": "alt",
+  "form_name": "Spewpa (forma alternativa)",
+  "sprite_index": 664,
+  "icon_index": 664,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 665,
+  "species_name": "Spewpa",
+  "form_id": 1459,
+  "form_key": "alt",
+  "form_name": "Spewpa (forma alternativa)",
+  "sprite_index": 664,
+  "icon_index": 664,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 665,
+  "species_name": "Spewpa",
+  "form_id": 1460,
+  "form_key": "alt",
+  "form_name": "Spewpa (forma alternativa)",
+  "sprite_index": 664,
+  "icon_index": 664,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 665,
+  "species_name": "Spewpa",
+  "form_id": 1461,
+  "form_key": "alt",
+  "form_name": "Spewpa (forma alternativa)",
+  "sprite_index": 664,
+  "icon_index": 664,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 665,
+  "species_name": "Spewpa",
+  "form_id": 1462,
+  "form_key": "alt",
+  "form_name": "Spewpa (forma alternativa)",
+  "sprite_index": 664,
+  "icon_index": 664,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 665,
+  "species_name": "Spewpa",
+  "form_id": 1463,
+  "form_key": "alt",
+  "form_name": "Spewpa (forma alternativa)",
+  "sprite_index": 664,
+  "icon_index": 664,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 665,
+  "species_name": "Spewpa",
+  "form_id": 1464,
+  "form_key": "alt",
+  "form_name": "Spewpa (forma alternativa)",
+  "sprite_index": 664,
+  "icon_index": 664,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 665,
+  "species_name": "Spewpa",
+  "form_id": 1465,
+  "form_key": "alt",
+  "form_name": "Spewpa (forma alternativa)",
+  "sprite_index": 664,
+  "icon_index": 664,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 665,
+  "species_name": "Spewpa",
+  "form_id": 1466,
+  "form_key": "alt",
+  "form_name": "Spewpa (forma alternativa)",
+  "sprite_index": 664,
+  "icon_index": 664,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 665,
+  "species_name": "Spewpa",
+  "form_id": 1467,
+  "form_key": "alt",
+  "form_name": "Spewpa (forma alternativa)",
+  "sprite_index": 664,
+  "icon_index": 664,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 665,
+  "species_name": "Spewpa",
+  "form_id": 1468,
+  "form_key": "alt",
+  "form_name": "Spewpa (forma alternativa)",
+  "sprite_index": 664,
+  "icon_index": 664,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 665,
+  "species_name": "Spewpa",
+  "form_id": 1469,
+  "form_key": "alt",
+  "form_name": "Spewpa (forma alternativa)",
+  "sprite_index": 664,
+  "icon_index": 664,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 665,
+  "species_name": "Spewpa",
+  "form_id": 1470,
+  "form_key": "alt",
+  "form_name": "Spewpa (forma alternativa)",
+  "sprite_index": 664,
+  "icon_index": 664,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 665,
+  "species_name": "Spewpa",
+  "form_id": 1471,
+  "form_key": "alt",
+  "form_name": "Spewpa (forma alternativa)",
+  "sprite_index": 664,
+  "icon_index": 664,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 665,
+  "species_name": "Spewpa",
+  "form_id": 1472,
+  "form_key": "alt",
+  "form_name": "Spewpa (forma alternativa)",
+  "sprite_index": 664,
+  "icon_index": 664,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 665,
+  "species_name": "Spewpa",
+  "form_id": 1473,
+  "form_key": "alt",
+  "form_name": "Spewpa (forma alternativa)",
+  "sprite_index": 664,
+  "icon_index": 664,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 665,
+  "species_name": "Spewpa",
+  "form_id": 1474,
+  "form_key": "alt",
+  "form_name": "Spewpa (forma alternativa)",
+  "sprite_index": 664,
+  "icon_index": 664,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 665,
+  "species_name": "Spewpa",
+  "form_id": 1475,
+  "form_key": "alt",
+  "form_name": "Spewpa (forma alternativa)",
+  "sprite_index": 664,
+  "icon_index": 664,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 666,
+  "species_name": "Vivillon",
+  "form_id": 1114,
+  "form_key": "alt",
+  "form_name": "Vivillon (forma alternativa)",
+  "sprite_index": 1098,
+  "icon_index": 1094,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 666,
+  "species_name": "Vivillon",
+  "form_id": 1115,
+  "form_key": "alt",
+  "form_name": "Vivillon (forma alternativa)",
+  "sprite_index": 1099,
+  "icon_index": 1095,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 666,
+  "species_name": "Vivillon",
+  "form_id": 1116,
+  "form_key": "alt",
+  "form_name": "Vivillon (forma alternativa)",
+  "sprite_index": 1100,
+  "icon_index": 1096,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 666,
+  "species_name": "Vivillon",
+  "form_id": 1117,
+  "form_key": "alt",
+  "form_name": "Vivillon (forma alternativa)",
+  "sprite_index": 1101,
+  "icon_index": 1097,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 666,
+  "species_name": "Vivillon",
+  "form_id": 1118,
+  "form_key": "alt",
+  "form_name": "Vivillon (forma alternativa)",
+  "sprite_index": 1102,
+  "icon_index": 1098,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 666,
+  "species_name": "Vivillon",
+  "form_id": 1119,
+  "form_key": "alt",
+  "form_name": "Vivillon (forma alternativa)",
+  "sprite_index": 1103,
+  "icon_index": 1099,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 666,
+  "species_name": "Vivillon",
+  "form_id": 1120,
+  "form_key": "alt",
+  "form_name": "Vivillon (forma alternativa)",
+  "sprite_index": 1104,
+  "icon_index": 1100,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 666,
+  "species_name": "Vivillon",
+  "form_id": 1121,
+  "form_key": "alt",
+  "form_name": "Vivillon (forma alternativa)",
+  "sprite_index": 1105,
+  "icon_index": 1101,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 666,
+  "species_name": "Vivillon",
+  "form_id": 1122,
+  "form_key": "alt",
+  "form_name": "Vivillon (forma alternativa)",
+  "sprite_index": 1106,
+  "icon_index": 1102,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 666,
+  "species_name": "Vivillon",
+  "form_id": 1123,
+  "form_key": "alt",
+  "form_name": "Vivillon (forma alternativa)",
+  "sprite_index": 1107,
+  "icon_index": 1103,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 666,
+  "species_name": "Vivillon",
+  "form_id": 1124,
+  "form_key": "alt",
+  "form_name": "Vivillon (forma alternativa)",
+  "sprite_index": 1108,
+  "icon_index": 1104,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 666,
+  "species_name": "Vivillon",
+  "form_id": 1125,
+  "form_key": "alt",
+  "form_name": "Vivillon (forma alternativa)",
+  "sprite_index": 1109,
+  "icon_index": 1105,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 666,
+  "species_name": "Vivillon",
+  "form_id": 1126,
+  "form_key": "alt",
+  "form_name": "Vivillon (forma alternativa)",
+  "sprite_index": 1110,
+  "icon_index": 1106,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 666,
+  "species_name": "Vivillon",
+  "form_id": 1127,
+  "form_key": "alt",
+  "form_name": "Vivillon (forma alternativa)",
+  "sprite_index": 1111,
+  "icon_index": 1107,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 666,
+  "species_name": "Vivillon",
+  "form_id": 1128,
+  "form_key": "alt",
+  "form_name": "Vivillon (forma alternativa)",
+  "sprite_index": 1112,
+  "icon_index": 1108,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 666,
+  "species_name": "Vivillon",
+  "form_id": 1129,
+  "form_key": "alt",
+  "form_name": "Vivillon (forma alternativa)",
+  "sprite_index": 1113,
+  "icon_index": 1109,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 666,
+  "species_name": "Vivillon",
+  "form_id": 1130,
+  "form_key": "alt",
+  "form_name": "Vivillon (forma alternativa)",
+  "sprite_index": 1114,
+  "icon_index": 1110,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 666,
+  "species_name": "Vivillon",
+  "form_id": 1131,
+  "form_key": "alt",
+  "form_name": "Vivillon (forma alternativa)",
+  "sprite_index": 1115,
+  "icon_index": 1111,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 666,
+  "species_name": "Vivillon",
+  "form_id": 1132,
+  "form_key": "alt",
+  "form_name": "Vivillon (forma alternativa)",
+  "sprite_index": 1116,
+  "icon_index": 1112,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 668,
+  "species_name": "Pyroar",
+  "form_id": 1541,
+  "form_key": "mega",
+  "form_name": "Mega Pyroar",
+  "sprite_index": 1456,
+  "icon_index": 1363,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 669,
+  "species_name": "Flabébé",
+  "form_id": 1133,
+  "form_key": "alt",
+  "form_name": "Flabébé (forma alternativa)",
+  "sprite_index": 1117,
+  "icon_index": 1113,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 669,
+  "species_name": "Flabébé",
+  "form_id": 1134,
+  "form_key": "alt",
+  "form_name": "Flabébé (forma alternativa)",
+  "sprite_index": 1118,
+  "icon_index": 1114,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 669,
+  "species_name": "Flabébé",
+  "form_id": 1135,
+  "form_key": "alt",
+  "form_name": "Flabébé (forma alternativa)",
+  "sprite_index": 1119,
+  "icon_index": 1115,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 669,
+  "species_name": "Flabébé",
+  "form_id": 1136,
+  "form_key": "alt",
+  "form_name": "Flabébé (forma alternativa)",
+  "sprite_index": 1120,
+  "icon_index": 1116,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 670,
+  "species_name": "Floette",
+  "form_id": 1137,
+  "form_key": "alt",
+  "form_name": "Floette (forma alternativa)",
+  "sprite_index": 1121,
+  "icon_index": 1117,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 670,
+  "species_name": "Floette",
+  "form_id": 1138,
+  "form_key": "alt",
+  "form_name": "Floette (forma alternativa)",
+  "sprite_index": 1122,
+  "icon_index": 1118,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 670,
+  "species_name": "Floette",
+  "form_id": 1139,
+  "form_key": "alt",
+  "form_name": "Floette (forma alternativa)",
+  "sprite_index": 1123,
+  "icon_index": 1119,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 670,
+  "species_name": "Floette",
+  "form_id": 1140,
+  "form_key": "alt",
+  "form_name": "Floette (forma alternativa)",
+  "sprite_index": 1124,
+  "icon_index": 1120,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 670,
+  "species_name": "Floette",
+  "form_id": 1141,
+  "form_key": "alt",
+  "form_name": "Floette (forma alternativa)",
+  "sprite_index": 1125,
+  "icon_index": 1121,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 670,
+  "species_name": "Floette",
+  "form_id": 1545,
+  "form_key": "mega",
+  "form_name": "Mega Floette",
+  "sprite_index": 1460,
+  "icon_index": 1367,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 671,
+  "species_name": "Florges",
+  "form_id": 1142,
+  "form_key": "alt",
+  "form_name": "Florges (forma alternativa)",
+  "sprite_index": 1126,
+  "icon_index": 1122,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 671,
+  "species_name": "Florges",
+  "form_id": 1143,
+  "form_key": "alt",
+  "form_name": "Florges (forma alternativa)",
+  "sprite_index": 1127,
+  "icon_index": 1123,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 671,
+  "species_name": "Florges",
+  "form_id": 1144,
+  "form_key": "alt",
+  "form_name": "Florges (forma alternativa)",
+  "sprite_index": 1128,
+  "icon_index": 1124,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 671,
+  "species_name": "Florges",
+  "form_id": 1145,
+  "form_key": "alt",
+  "form_name": "Florges (forma alternativa)",
+  "sprite_index": 1129,
+  "icon_index": 1125,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 676,
+  "species_name": "Furfrou",
+  "form_id": 1146,
+  "form_key": "alt",
+  "form_name": "Furfrou (forma alternativa)",
+  "sprite_index": 1130,
+  "icon_index": 1126,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 676,
+  "species_name": "Furfrou",
+  "form_id": 1147,
+  "form_key": "alt",
+  "form_name": "Furfrou (forma alternativa)",
+  "sprite_index": 1131,
+  "icon_index": 1127,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 676,
+  "species_name": "Furfrou",
+  "form_id": 1148,
+  "form_key": "alt",
+  "form_name": "Furfrou (forma alternativa)",
+  "sprite_index": 1132,
+  "icon_index": 1128,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 676,
+  "species_name": "Furfrou",
+  "form_id": 1149,
+  "form_key": "alt",
+  "form_name": "Furfrou (forma alternativa)",
+  "sprite_index": 1133,
+  "icon_index": 1129,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 676,
+  "species_name": "Furfrou",
+  "form_id": 1150,
+  "form_key": "alt",
+  "form_name": "Furfrou (forma alternativa)",
+  "sprite_index": 1134,
+  "icon_index": 1130,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 676,
+  "species_name": "Furfrou",
+  "form_id": 1151,
+  "form_key": "alt",
+  "form_name": "Furfrou (forma alternativa)",
+  "sprite_index": 1135,
+  "icon_index": 1131,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 676,
+  "species_name": "Furfrou",
+  "form_id": 1152,
+  "form_key": "alt",
+  "form_name": "Furfrou (forma alternativa)",
+  "sprite_index": 1136,
+  "icon_index": 1132,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 676,
+  "species_name": "Furfrou",
+  "form_id": 1153,
+  "form_key": "alt",
+  "form_name": "Furfrou (forma alternativa)",
+  "sprite_index": 1137,
+  "icon_index": 1133,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 676,
+  "species_name": "Furfrou",
+  "form_id": 1154,
+  "form_key": "alt",
+  "form_name": "Furfrou (forma alternativa)",
+  "sprite_index": 1138,
+  "icon_index": 1134,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 678,
+  "species_name": "Meowstic",
+  "form_id": 1155,
+  "form_key": "alt",
+  "form_name": "Meowstic (forma alternativa)",
+  "sprite_index": 1139,
+  "icon_index": 1135,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 678,
+  "species_name": "Meowstic",
+  "form_id": 1684,
+  "form_key": "mega",
+  "form_name": "Mega Meowstic (macho)",
+  "sprite_index": 1585,
+  "icon_index": 1497,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 678,
+  "species_name": "Meowstic",
+  "form_id": 1685,
+  "form_key": "mega",
+  "form_name": "Mega Meowstic (hembra)",
+  "sprite_index": 1585,
+  "icon_index": 1497,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 681,
+  "species_name": "Aegislash",
+  "form_id": 1156,
+  "form_key": "alt",
+  "form_name": "Aegislash (forma alternativa)",
+  "sprite_index": 1140,
+  "icon_index": 1136,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 681,
+  "species_name": "Aegislash",
+  "form_id": 1594,
+  "form_key": "hack",
+  "form_name": "Aegislash-&",
+  "sprite_index": 1503,
+  "icon_index": 1415,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 687,
+  "species_name": "Malamar",
+  "form_id": 1542,
+  "form_key": "mega",
+  "form_name": "Mega Malamar",
+  "sprite_index": 1457,
+  "icon_index": 1364,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 689,
+  "species_name": "Barbaracle",
+  "form_id": 1546,
+  "form_key": "mega",
+  "form_name": "Mega Barbaracle",
+  "sprite_index": 1461,
+  "icon_index": 1368,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 691,
+  "species_name": "Dragalge",
+  "form_id": 1543,
+  "form_key": "mega",
+  "form_name": "Mega Dragalge",
+  "sprite_index": 1458,
+  "icon_index": 1365,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 697,
+  "species_name": "Tyrantrum",
+  "form_id": 1565,
+  "form_key": "hack",
+  "form_name": "Tyrantrum-X",
+  "sprite_index": 1479,
+  "icon_index": 1386,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 701,
+  "species_name": "Hawlucha",
+  "form_id": 1544,
+  "form_key": "mega",
+  "form_name": "Mega Hawlucha",
+  "sprite_index": 1459,
+  "icon_index": 1366,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 705,
+  "species_name": "Sliggoo",
+  "form_id": 1005,
+  "form_key": "reg",
+  "form_name": "Sliggoo de Hisui",
+  "sprite_index": 1004,
+  "icon_index": 1004,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 706,
+  "species_name": "Goodra",
+  "form_id": 1006,
+  "form_key": "reg",
+  "form_name": "Goodra de Hisui",
+  "sprite_index": 1005,
+  "icon_index": 1005,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 706,
+  "species_name": "Goodra",
+  "form_id": 1596,
+  "form_key": "hack",
+  "form_name": "Goodra-&",
+  "sprite_index": 1505,
+  "icon_index": 1417,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 710,
+  "species_name": "Pumpkaboo",
+  "form_id": 1157,
+  "form_key": "alt",
+  "form_name": "Pumpkaboo (forma alternativa)",
+  "sprite_index": 1141,
+  "icon_index": 709,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 710,
+  "species_name": "Pumpkaboo",
+  "form_id": 1158,
+  "form_key": "alt",
+  "form_name": "Pumpkaboo (forma alternativa)",
+  "sprite_index": 1142,
+  "icon_index": 709,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 710,
+  "species_name": "Pumpkaboo",
+  "form_id": 1159,
+  "form_key": "alt",
+  "form_name": "Pumpkaboo (forma alternativa)",
+  "sprite_index": 1143,
+  "icon_index": 709,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 711,
+  "species_name": "Gourgeist",
+  "form_id": 1160,
+  "form_key": "alt",
+  "form_name": "Gourgeist (forma alternativa)",
+  "sprite_index": 1144,
+  "icon_index": 710,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 711,
+  "species_name": "Gourgeist",
+  "form_id": 1161,
+  "form_key": "alt",
+  "form_name": "Gourgeist (forma alternativa)",
+  "sprite_index": 1145,
+  "icon_index": 710,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 711,
+  "species_name": "Gourgeist",
+  "form_id": 1162,
+  "form_key": "alt",
+  "form_name": "Gourgeist (forma alternativa)",
+  "sprite_index": 1146,
+  "icon_index": 710,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 713,
+  "species_name": "Avalugg",
+  "form_id": 1007,
+  "form_key": "reg",
+  "form_name": "Avalugg de Hisui",
+  "sprite_index": 1006,
+  "icon_index": 1006,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 715,
+  "species_name": "Noivern",
+  "form_id": 1630,
+  "form_key": "mega",
+  "form_name": "Mega Noivern",
+  "sprite_index": 1539,
+  "icon_index": 1451,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 716,
+  "species_name": "Xerneas",
+  "form_id": 1163,
+  "form_key": "alt",
+  "form_name": "Xerneas (forma alternativa)",
+  "sprite_index": 1147,
+  "icon_index": 1137,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 718,
+  "species_name": "Zygarde",
+  "form_id": 1164,
+  "form_key": "alt",
+  "form_name": "Zygarde (forma alternativa)",
+  "sprite_index": 1148,
+  "icon_index": 1138,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 718,
+  "species_name": "Zygarde",
+  "form_id": 1165,
+  "form_key": "alt",
+  "form_name": "Zygarde (forma alternativa)",
+  "sprite_index": 1148,
+  "icon_index": 1138,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 718,
+  "species_name": "Zygarde",
+  "form_id": 1166,
+  "form_key": "alt",
+  "form_name": "Zygarde (forma alternativa)",
+  "sprite_index": 717,
+  "icon_index": 717,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 718,
+  "species_name": "Zygarde",
+  "form_id": 1167,
+  "form_key": "alt",
+  "form_name": "Zygarde (forma alternativa)",
+  "sprite_index": 1149,
+  "icon_index": 1139,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 718,
+  "species_name": "Zygarde",
+  "form_id": 1547,
+  "form_key": "mega",
+  "form_name": "Mega Zygarde",
+  "sprite_index": 1462,
+  "icon_index": 1369,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 719,
+  "species_name": "Diancie",
+  "form_id": 952,
+  "form_key": "mega",
+  "form_name": "Mega Diancie",
+  "sprite_index": 951,
+  "icon_index": 951,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 720,
+  "species_name": "Hoopa",
+  "form_id": 1168,
+  "form_key": "alt",
+  "form_name": "Hoopa (Psíquico/Siniestro)",
+  "sprite_index": 1150,
+  "icon_index": 1140,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 724,
+  "species_name": "Decidueye",
+  "form_id": 1008,
+  "form_key": "reg",
+  "form_name": "Decidueye de Hisui",
+  "sprite_index": 1007,
+  "icon_index": 1007,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 735,
+  "species_name": "Gumshoos",
+  "form_id": 1477,
+  "form_key": "totem",
+  "form_name": "Gumshoos Dominante",
+  "sprite_index": 734,
+  "icon_index": 734,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 738,
+  "species_name": "Vikavolt",
+  "form_id": 1478,
+  "form_key": "totem",
+  "form_name": "Vikavolt Dominante",
+  "sprite_index": 737,
+  "icon_index": 737,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 740,
+  "species_name": "Crabominable",
+  "form_id": 1686,
+  "form_key": "mega",
+  "form_name": "Mega Crabominable",
+  "sprite_index": 1586,
+  "icon_index": 1498,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 741,
+  "species_name": "Oricorio",
+  "form_id": 1169,
+  "form_key": "alt",
+  "form_name": "Oricorio (Eléctrico/Volador)",
+  "sprite_index": 1151,
+  "icon_index": 1141,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 741,
+  "species_name": "Oricorio",
+  "form_id": 1170,
+  "form_key": "alt",
+  "form_name": "Oricorio (Psíquico/Volador)",
+  "sprite_index": 1152,
+  "icon_index": 1142,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 741,
+  "species_name": "Oricorio",
+  "form_id": 1171,
+  "form_key": "alt",
+  "form_name": "Oricorio (Fantasma/Volador)",
+  "sprite_index": 1153,
+  "icon_index": 1143,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 743,
+  "species_name": "Ribombee",
+  "form_id": 1484,
+  "form_key": "totem",
+  "form_name": "Ribombee Dominante",
+  "sprite_index": 742,
+  "icon_index": 742,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 744,
+  "species_name": "Rockruff",
+  "form_id": 1172,
+  "form_key": "alt",
+  "form_name": "Rockruff (forma alternativa)",
+  "sprite_index": 743,
+  "icon_index": 743,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 745,
+  "species_name": "Lycanroc",
+  "form_id": 1173,
+  "form_key": "alt",
+  "form_name": "Lycanroc (forma alternativa)",
+  "sprite_index": 1154,
+  "icon_index": 1144,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 745,
+  "species_name": "Lycanroc",
+  "form_id": 1174,
+  "form_key": "alt",
+  "form_name": "Lycanroc (forma alternativa)",
+  "sprite_index": 1155,
+  "icon_index": 1145,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 746,
+  "species_name": "Wishiwashi",
+  "form_id": 1175,
+  "form_key": "alt",
+  "form_name": "Wishiwashi (forma alternativa)",
+  "sprite_index": 1156,
+  "icon_index": 1146,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 746,
+  "species_name": "Wishiwashi",
+  "form_id": 1667,
+  "form_key": "hack",
+  "form_name": "Wishiwashi (forma alternativa)",
+  "sprite_index": 1156,
+  "icon_index": 1146,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 752,
+  "species_name": "Araquanid",
+  "form_id": 1485,
+  "form_key": "totem",
+  "form_name": "Araquanid Dominante",
+  "sprite_index": 751,
+  "icon_index": 751,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 754,
+  "species_name": "Lurantis",
+  "form_id": 1479,
+  "form_key": "totem",
+  "form_name": "Lurantis Dominante",
+  "sprite_index": 753,
+  "icon_index": 753,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 758,
+  "species_name": "Salazzle",
+  "form_id": 1480,
+  "form_key": "totem",
+  "form_name": "Salazzle Dominante",
+  "sprite_index": 757,
+  "icon_index": 757,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 768,
+  "species_name": "Golisopod",
+  "form_id": 1687,
+  "form_key": "mega",
+  "form_name": "Mega Golisopod",
+  "sprite_index": 1587,
+  "icon_index": 1499,
+  "has_css_mini": true
+ },
+ {
+  "species_id": 773,
+  "species_name": "Silvally",
+  "form_id": 1176,
+  "form_key": "alt",
+  "form_name": "Silvally (Lucha)",
+  "sprite_index": 1157,
+  "icon_index": 772,
+  "has_css_mini": true
+ },
+ {
+  "species_id": 773,
+  "species_name": "Silvally",
+  "form_id": 1177,
+  "form_key": "alt",
+  "form_name": "Silvally (Volador)",
+  "sprite_index": 1158,
+  "icon_index": 772,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 773,
+  "species_name": "Silvally",
+  "form_id": 1178,
+  "form_key": "alt",
+  "form_name": "Silvally (Veneno)",
+  "sprite_index": 1159,
+  "icon_index": 772,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 773,
+  "species_name": "Silvally",
+  "form_id": 1179,
+  "form_key": "alt",
+  "form_name": "Silvally (Tierra)",
+  "sprite_index": 1160,
+  "icon_index": 772,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 773,
+  "species_name": "Silvally",
+  "form_id": 1180,
+  "form_key": "alt",
+  "form_name": "Silvally (Roca)",
+  "sprite_index": 1161,
+  "icon_index": 772,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 773,
+  "species_name": "Silvally",
+  "form_id": 1181,
+  "form_key": "alt",
+  "form_name": "Silvally (Bicho)",
+  "sprite_index": 1162,
+  "icon_index": 772,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 773,
+  "species_name": "Silvally",
+  "form_id": 1182,
+  "form_key": "alt",
+  "form_name": "Silvally (Fantasma)",
+  "sprite_index": 1163,
+  "icon_index": 772,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 773,
+  "species_name": "Silvally",
+  "form_id": 1183,
+  "form_key": "alt",
+  "form_name": "Silvally (Acero)",
+  "sprite_index": 1164,
+  "icon_index": 772,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 773,
+  "species_name": "Silvally",
+  "form_id": 1184,
+  "form_key": "alt",
+  "form_name": "Silvally (Fuego)",
+  "sprite_index": 1165,
+  "icon_index": 772,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 773,
+  "species_name": "Silvally",
+  "form_id": 1185,
+  "form_key": "alt",
+  "form_name": "Silvally (Agua)",
+  "sprite_index": 1166,
+  "icon_index": 772,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 773,
+  "species_name": "Silvally",
+  "form_id": 1186,
+  "form_key": "alt",
+  "form_name": "Silvally (Planta)",
+  "sprite_index": 1167,
+  "icon_index": 772,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 773,
+  "species_name": "Silvally",
+  "form_id": 1187,
+  "form_key": "alt",
+  "form_name": "Silvally (Eléctrico)",
+  "sprite_index": 1168,
+  "icon_index": 772,
+  "has_css_mini": true
+ },
+ {
+  "species_id": 773,
+  "species_name": "Silvally",
+  "form_id": 1188,
+  "form_key": "alt",
+  "form_name": "Silvally (Psíquico)",
+  "sprite_index": 1169,
+  "icon_index": 772,
+  "has_css_mini": true
+ },
+ {
+  "species_id": 773,
+  "species_name": "Silvally",
+  "form_id": 1189,
+  "form_key": "alt",
+  "form_name": "Silvally (Hielo)",
+  "sprite_index": 1170,
+  "icon_index": 772,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 773,
+  "species_name": "Silvally",
+  "form_id": 1190,
+  "form_key": "alt",
+  "form_name": "Silvally (Dragón)",
+  "sprite_index": 1171,
+  "icon_index": 772,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 773,
+  "species_name": "Silvally",
+  "form_id": 1191,
+  "form_key": "alt",
+  "form_name": "Silvally (Siniestro)",
+  "sprite_index": 1172,
+  "icon_index": 772,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 773,
+  "species_name": "Silvally",
+  "form_id": 1192,
+  "form_key": "alt",
+  "form_name": "Silvally (Hada)",
+  "sprite_index": 1173,
+  "icon_index": 772,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 774,
+  "species_name": "Minior",
+  "form_id": 1193,
+  "form_key": "alt",
+  "form_name": "Minior (forma alternativa)",
+  "sprite_index": 773,
+  "icon_index": 773,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 774,
+  "species_name": "Minior",
+  "form_id": 1194,
+  "form_key": "alt",
+  "form_name": "Minior (forma alternativa)",
+  "sprite_index": 773,
+  "icon_index": 773,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 774,
+  "species_name": "Minior",
+  "form_id": 1195,
+  "form_key": "alt",
+  "form_name": "Minior (forma alternativa)",
+  "sprite_index": 773,
+  "icon_index": 773,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 774,
+  "species_name": "Minior",
+  "form_id": 1196,
+  "form_key": "alt",
+  "form_name": "Minior (forma alternativa)",
+  "sprite_index": 773,
+  "icon_index": 773,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 774,
+  "species_name": "Minior",
+  "form_id": 1197,
+  "form_key": "alt",
+  "form_name": "Minior (forma alternativa)",
+  "sprite_index": 773,
+  "icon_index": 773,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 774,
+  "species_name": "Minior",
+  "form_id": 1198,
+  "form_key": "alt",
+  "form_name": "Minior (forma alternativa)",
+  "sprite_index": 773,
+  "icon_index": 773,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 774,
+  "species_name": "Minior",
+  "form_id": 1199,
+  "form_key": "alt",
+  "form_name": "Minior (forma alternativa)",
+  "sprite_index": 1174,
+  "icon_index": 1147,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 774,
+  "species_name": "Minior",
+  "form_id": 1200,
+  "form_key": "alt",
+  "form_name": "Minior (forma alternativa)",
+  "sprite_index": 1175,
+  "icon_index": 1148,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 774,
+  "species_name": "Minior",
+  "form_id": 1201,
+  "form_key": "alt",
+  "form_name": "Minior (forma alternativa)",
+  "sprite_index": 1176,
+  "icon_index": 1149,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 774,
+  "species_name": "Minior",
+  "form_id": 1202,
+  "form_key": "alt",
+  "form_name": "Minior (forma alternativa)",
+  "sprite_index": 1177,
+  "icon_index": 1150,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 774,
+  "species_name": "Minior",
+  "form_id": 1203,
+  "form_key": "alt",
+  "form_name": "Minior (forma alternativa)",
+  "sprite_index": 1178,
+  "icon_index": 1151,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 774,
+  "species_name": "Minior",
+  "form_id": 1204,
+  "form_key": "alt",
+  "form_name": "Minior (forma alternativa)",
+  "sprite_index": 1179,
+  "icon_index": 1152,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 774,
+  "species_name": "Minior",
+  "form_id": 1205,
+  "form_key": "alt",
+  "form_name": "Minior (forma alternativa)",
+  "sprite_index": 1180,
+  "icon_index": 1153,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 777,
+  "species_name": "Togedemaru",
+  "form_id": 1486,
+  "form_key": "totem",
+  "form_name": "Togedemaru Dominante",
+  "sprite_index": 776,
+  "icon_index": 776,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 778,
+  "species_name": "Mimikyu",
+  "form_id": 1206,
+  "form_key": "alt",
+  "form_name": "Mimikyu (forma alternativa)",
+  "sprite_index": 1181,
+  "icon_index": 1154,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 778,
+  "species_name": "Mimikyu",
+  "form_id": 1481,
+  "form_key": "totem",
+  "form_name": "Mimikyu Dominante",
+  "sprite_index": 777,
+  "icon_index": 777,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 778,
+  "species_name": "Mimikyu",
+  "form_id": 1523,
+  "form_key": "totem",
+  "form_name": "Mimikyu Dominante",
+  "sprite_index": 1181,
+  "icon_index": 1154,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 780,
+  "species_name": "Drampa",
+  "form_id": 1548,
+  "form_key": "mega",
+  "form_name": "Mega Drampa",
+  "sprite_index": 1463,
+  "icon_index": 1370,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 784,
+  "species_name": "Kommo-o",
+  "form_id": 1482,
+  "form_key": "totem",
+  "form_name": "Kommo-o Dominante",
+  "sprite_index": 783,
+  "icon_index": 783,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 800,
+  "species_name": "Necrozma",
+  "form_id": 1207,
+  "form_key": "alt",
+  "form_name": "Necrozma (Psíquico/Acero)",
+  "sprite_index": 1182,
+  "icon_index": 1155,
+  "has_css_mini": true
+ },
+ {
+  "species_id": 800,
+  "species_name": "Necrozma",
+  "form_id": 1208,
+  "form_key": "alt",
+  "form_name": "Necrozma (Psíquico/Fantasma)",
+  "sprite_index": 1183,
+  "icon_index": 1156,
+  "has_css_mini": true
+ },
+ {
+  "species_id": 800,
+  "species_name": "Necrozma",
+  "form_id": 1209,
+  "form_key": "mega",
+  "form_name": "Ultra-Necrozma",
+  "sprite_index": 1184,
+  "icon_index": 1157,
+  "has_css_mini": true
+ },
+ {
+  "species_id": 801,
+  "species_name": "Magearna",
+  "form_id": 1210,
+  "form_key": "alt",
+  "form_name": "Magearna (forma alternativa)",
+  "sprite_index": 1185,
+  "icon_index": 1158,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 801,
+  "species_name": "Magearna",
+  "form_id": 1688,
+  "form_key": "mega",
+  "form_name": "Mega Magearna",
+  "sprite_index": 1588,
+  "icon_index": 1500,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 801,
+  "species_name": "Magearna",
+  "form_id": 1689,
+  "form_key": "mega",
+  "form_name": "Mega Magearna (forma original)",
+  "sprite_index": 1589,
+  "icon_index": 1501,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 807,
+  "species_name": "Zeraora",
+  "form_id": 1675,
+  "form_key": "mega",
+  "form_name": "Mega Zeraora",
+  "sprite_index": 1576,
+  "icon_index": 1488,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 809,
+  "species_name": "Melmetal",
+  "form_id": 1502,
+  "form_key": "gmax",
+  "form_name": "Melmetal Gigamax",
+  "sprite_index": 1419,
+  "icon_index": 1326,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 812,
+  "species_name": "Rillaboom",
+  "form_id": 1503,
+  "form_key": "gmax",
+  "form_name": "Rillaboom Gigamax",
+  "sprite_index": 1420,
+  "icon_index": 1327,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 815,
+  "species_name": "Cinderace",
+  "form_id": 1504,
+  "form_key": "gmax",
+  "form_name": "Cinderace Gigamax",
+  "sprite_index": 1421,
+  "icon_index": 1328,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 818,
+  "species_name": "Inteleon",
+  "form_id": 1505,
+  "form_key": "gmax",
+  "form_name": "Inteleon Gigamax",
+  "sprite_index": 1422,
+  "icon_index": 1329,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 823,
+  "species_name": "Corviknight",
+  "form_id": 1506,
+  "form_key": "gmax",
+  "form_name": "Corviknight Gigamax",
+  "sprite_index": 1423,
+  "icon_index": 1330,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 826,
+  "species_name": "Orbeetle",
+  "form_id": 1507,
+  "form_key": "gmax",
+  "form_name": "Orbeetle Gigamax",
+  "sprite_index": 1424,
+  "icon_index": 1331,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 834,
+  "species_name": "Drednaw",
+  "form_id": 1508,
+  "form_key": "gmax",
+  "form_name": "Drednaw Gigamax",
+  "sprite_index": 1425,
+  "icon_index": 1332,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 839,
+  "species_name": "Coalossal",
+  "form_id": 1509,
+  "form_key": "gmax",
+  "form_name": "Coalossal Gigamax",
+  "sprite_index": 1426,
+  "icon_index": 1333,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 841,
+  "species_name": "Flapple",
+  "form_id": 1510,
+  "form_key": "gmax",
+  "form_name": "Flapple Gigamax",
+  "sprite_index": 1427,
+  "icon_index": 1334,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 842,
+  "species_name": "Appletun",
+  "form_id": 1511,
+  "form_key": "gmax",
+  "form_name": "Appletun Gigamax",
+  "sprite_index": 1428,
+  "icon_index": 1335,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 844,
+  "species_name": "Sandaconda",
+  "form_id": 1512,
+  "form_key": "gmax",
+  "form_name": "Sandaconda Gigamax",
+  "sprite_index": 1429,
+  "icon_index": 1336,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 845,
+  "species_name": "Cramorant",
+  "form_id": 1211,
+  "form_key": "alt",
+  "form_name": "Cramorant (forma alternativa)",
+  "sprite_index": 1186,
+  "icon_index": 1159,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 845,
+  "species_name": "Cramorant",
+  "form_id": 1212,
+  "form_key": "alt",
+  "form_name": "Cramorant (forma alternativa)",
+  "sprite_index": 1187,
+  "icon_index": 1160,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 849,
+  "species_name": "Toxtricity",
+  "form_id": 1213,
+  "form_key": "alt",
+  "form_name": "Toxtricity (forma alternativa)",
+  "sprite_index": 1188,
+  "icon_index": 1161,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 849,
+  "species_name": "Toxtricity",
+  "form_id": 1513,
+  "form_key": "gmax",
+  "form_name": "Toxtricity Gigamax",
+  "sprite_index": 1430,
+  "icon_index": 1337,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 849,
+  "species_name": "Toxtricity",
+  "form_id": 1514,
+  "form_key": "gmax",
+  "form_name": "Toxtricity Gigamax",
+  "sprite_index": 1430,
+  "icon_index": 1337,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 849,
+  "species_name": "Toxtricity",
+  "form_id": 1644,
+  "form_key": "mega",
+  "form_name": "Mega Toxtricity",
+  "sprite_index": 1552,
+  "icon_index": 1464,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 851,
+  "species_name": "Centiskorch",
+  "form_id": 1515,
+  "form_key": "gmax",
+  "form_name": "Centiskorch Gigamax",
+  "sprite_index": 1431,
+  "icon_index": 1338,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 854,
+  "species_name": "Sinistea",
+  "form_id": 1214,
+  "form_key": "alt",
+  "form_name": "Sinistea (forma alternativa)",
+  "sprite_index": 853,
+  "icon_index": 853,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 855,
+  "species_name": "Polteageist",
+  "form_id": 1215,
+  "form_key": "alt",
+  "form_name": "Polteageist (forma alternativa)",
+  "sprite_index": 854,
+  "icon_index": 854,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 858,
+  "species_name": "Hatterene",
+  "form_id": 1516,
+  "form_key": "gmax",
+  "form_name": "Hatterene Gigamax",
+  "sprite_index": 1432,
+  "icon_index": 1339,
+  "has_css_mini": true
+ },
+ {
+  "species_id": 861,
+  "species_name": "Grimmsnarl",
+  "form_id": 1517,
+  "form_key": "gmax",
+  "form_name": "Grimmsnarl Gigamax",
+  "sprite_index": 1433,
+  "icon_index": 1340,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1216,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1189,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1217,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1190,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1218,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1191,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1219,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1192,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1220,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1193,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1221,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1194,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1222,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1195,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1223,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1196,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1235,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1208,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1236,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1209,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1237,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1210,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1238,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1211,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1239,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1212,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1240,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1213,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1241,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1214,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1242,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1215,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1243,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1216,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1244,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1217,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1245,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1218,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1246,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1219,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1247,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1220,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1248,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1221,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1249,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1222,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1250,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1223,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1251,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1224,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1252,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1225,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1253,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1226,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1254,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1227,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1255,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1228,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1256,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1229,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1257,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1230,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1258,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1231,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1259,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1232,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1260,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1233,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1261,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1234,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1262,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1235,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1263,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1236,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1264,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1237,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1265,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1238,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1266,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1239,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1267,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1240,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1268,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1241,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1269,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1242,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1270,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1243,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1271,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1244,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1272,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1245,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1273,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1246,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1274,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1247,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1275,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1248,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1276,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1249,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1277,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1250,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1278,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1251,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1279,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1252,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1280,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1253,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1281,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1254,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1282,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1255,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1283,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1256,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1284,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1257,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1285,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1258,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1286,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1259,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1287,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1260,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1288,
+  "form_key": "alt",
+  "form_name": "Alcremie (forma alternativa)",
+  "sprite_index": 1261,
+  "icon_index": 868,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 869,
+  "species_name": "Alcremie",
+  "form_id": 1518,
+  "form_key": "gmax",
+  "form_name": "Alcremie Gigamax",
+  "sprite_index": 1434,
+  "icon_index": 1341,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 870,
+  "species_name": "Falinks",
+  "form_id": 1549,
+  "form_key": "mega",
+  "form_name": "Mega Falinks",
+  "sprite_index": 1464,
+  "icon_index": 1371,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 875,
+  "species_name": "Eiscue",
+  "form_id": 1224,
+  "form_key": "alt",
+  "form_name": "Eiscue (forma alternativa)",
+  "sprite_index": 1197,
+  "icon_index": 1162,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 876,
+  "species_name": "Indeedee",
+  "form_id": 1225,
+  "form_key": "alt",
+  "form_name": "Indeedee (forma alternativa)",
+  "sprite_index": 1198,
+  "icon_index": 1163,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 877,
+  "species_name": "Morpeko",
+  "form_id": 1226,
+  "form_key": "alt",
+  "form_name": "Morpeko (forma alternativa)",
+  "sprite_index": 1199,
+  "icon_index": 1164,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 879,
+  "species_name": "Copperajah",
+  "form_id": 1519,
+  "form_key": "gmax",
+  "form_name": "Copperajah Gigamax",
+  "sprite_index": 1435,
+  "icon_index": 1342,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 884,
+  "species_name": "Duraludon",
+  "form_id": 1520,
+  "form_key": "gmax",
+  "form_name": "Duraludon Gigamax",
+  "sprite_index": 1436,
+  "icon_index": 1343,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 888,
+  "species_name": "Zacian",
+  "form_id": 1227,
+  "form_key": "alt",
+  "form_name": "Zacian (Hada/Acero)",
+  "sprite_index": 1200,
+  "icon_index": 1165,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 889,
+  "species_name": "Zamazenta",
+  "form_id": 1228,
+  "form_key": "alt",
+  "form_name": "Zamazenta (Lucha/Acero)",
+  "sprite_index": 1201,
+  "icon_index": 1166,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 890,
+  "species_name": "Eternatus",
+  "form_id": 1229,
+  "form_key": "alt",
+  "form_name": "Eternatus (forma alternativa)",
+  "sprite_index": 1202,
+  "icon_index": 1167,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 892,
+  "species_name": "Urshifu",
+  "form_id": 1230,
+  "form_key": "alt",
+  "form_name": "Urshifu (Lucha/Agua)",
+  "sprite_index": 1203,
+  "icon_index": 891,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 892,
+  "species_name": "Urshifu",
+  "form_id": 1521,
+  "form_key": "gmax",
+  "form_name": "Urshifu Gigamax",
+  "sprite_index": 1437,
+  "icon_index": 1344,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 892,
+  "species_name": "Urshifu",
+  "form_id": 1522,
+  "form_key": "gmax",
+  "form_name": "Urshifu Gigamax",
+  "sprite_index": 1438,
+  "icon_index": 1345,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 893,
+  "species_name": "Zarude",
+  "form_id": 1231,
+  "form_key": "alt",
+  "form_name": "Zarude (forma alternativa)",
+  "sprite_index": 1204,
+  "icon_index": 1168,
+  "has_css_mini": true
+ },
+ {
+  "species_id": 898,
+  "species_name": "Calyrex",
+  "form_id": 1232,
+  "form_key": "alt",
+  "form_name": "Calyrex (Psíquico/Hielo)",
+  "sprite_index": 1205,
+  "icon_index": 1169,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 898,
+  "species_name": "Calyrex",
+  "form_id": 1233,
+  "form_key": "alt",
+  "form_name": "Calyrex (Psíquico/Fantasma)",
+  "sprite_index": 1206,
+  "icon_index": 1170,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 900,
+  "species_name": "Kleavor",
+  "form_id": 900,
+  "form_key": "base",
+  "form_name": "Kleavor",
+  "sprite_index": 899,
+  "icon_index": 899,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 901,
+  "species_name": "Ursaluna",
+  "form_id": 901,
+  "form_key": "base",
+  "form_name": "Ursaluna",
+  "sprite_index": 900,
+  "icon_index": 900,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 901,
+  "species_name": "Ursaluna",
+  "form_id": 1424,
+  "form_key": "alt",
+  "form_name": "Ursaluna (forma alternativa)",
+  "sprite_index": 1395,
+  "icon_index": 1300,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 902,
+  "species_name": "Basculegion",
+  "form_id": 902,
+  "form_key": "base",
+  "form_name": "Basculegion",
+  "sprite_index": 901,
+  "icon_index": 901,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 902,
+  "species_name": "Basculegion",
+  "form_id": 1234,
+  "form_key": "alt",
+  "form_name": "Basculegion (forma alternativa)",
+  "sprite_index": 1207,
+  "icon_index": 1171,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 903,
+  "species_name": "Sneasler",
+  "form_id": 903,
+  "form_key": "base",
+  "form_name": "Sneasler",
+  "sprite_index": 902,
+  "icon_index": 902,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 904,
+  "species_name": "Overqwil",
+  "form_id": 904,
+  "form_key": "base",
+  "form_name": "Overqwil",
+  "sprite_index": 903,
+  "icon_index": 903,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 905,
+  "species_name": "Enamorus",
+  "form_id": 905,
+  "form_key": "base",
+  "form_name": "Enamorus",
+  "sprite_index": 904,
+  "icon_index": 904,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 905,
+  "species_name": "Enamorus",
+  "form_id": 1103,
+  "form_key": "alt",
+  "form_name": "Enamorus (forma alternativa)",
+  "sprite_index": 1088,
+  "icon_index": 1088,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 906,
+  "species_name": "Sprigatito",
+  "form_id": 1289,
+  "form_key": "base",
+  "form_name": "Sprigatito",
+  "sprite_index": 1262,
+  "icon_index": 1172,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 907,
+  "species_name": "Floragato",
+  "form_id": 1290,
+  "form_key": "base",
+  "form_name": "Floragato",
+  "sprite_index": 1263,
+  "icon_index": 1173,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 908,
+  "species_name": "Meowscarada",
+  "form_id": 1291,
+  "form_key": "base",
+  "form_name": "Meowscarada",
+  "sprite_index": 1264,
+  "icon_index": 1174,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 909,
+  "species_name": "Fuecoco",
+  "form_id": 1292,
+  "form_key": "base",
+  "form_name": "Fuecoco",
+  "sprite_index": 1265,
+  "icon_index": 1175,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 910,
+  "species_name": "Crocalor",
+  "form_id": 1293,
+  "form_key": "base",
+  "form_name": "Crocalor",
+  "sprite_index": 1266,
+  "icon_index": 1176,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 911,
+  "species_name": "Skeledirge",
+  "form_id": 1294,
+  "form_key": "base",
+  "form_name": "Skeledirge",
+  "sprite_index": 1267,
+  "icon_index": 1177,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 912,
+  "species_name": "Quaxly",
+  "form_id": 1295,
+  "form_key": "base",
+  "form_name": "Quaxly",
+  "sprite_index": 1268,
+  "icon_index": 1178,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 913,
+  "species_name": "Quaxwell",
+  "form_id": 1296,
+  "form_key": "base",
+  "form_name": "Quaxwell",
+  "sprite_index": 1269,
+  "icon_index": 1179,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 914,
+  "species_name": "Quaquaval",
+  "form_id": 1297,
+  "form_key": "base",
+  "form_name": "Quaquaval",
+  "sprite_index": 1270,
+  "icon_index": 1180,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 915,
+  "species_name": "Lechonk",
+  "form_id": 1298,
+  "form_key": "base",
+  "form_name": "Lechonk",
+  "sprite_index": 1271,
+  "icon_index": 1181,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 916,
+  "species_name": "Oinkologne",
+  "form_id": 1299,
+  "form_key": "base",
+  "form_name": "Oinkologne",
+  "sprite_index": 1272,
+  "icon_index": 1182,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 916,
+  "species_name": "Oinkologne",
+  "form_id": 1300,
+  "form_key": "alt",
+  "form_name": "Oinkologne (forma alternativa)",
+  "sprite_index": 1273,
+  "icon_index": 1183,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 917,
+  "species_name": "Tarountula",
+  "form_id": 1301,
+  "form_key": "base",
+  "form_name": "Tarountula",
+  "sprite_index": 1274,
+  "icon_index": 1184,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 918,
+  "species_name": "Spidops",
+  "form_id": 1302,
+  "form_key": "base",
+  "form_name": "Spidops",
+  "sprite_index": 1275,
+  "icon_index": 1185,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 919,
+  "species_name": "Nymble",
+  "form_id": 1303,
+  "form_key": "base",
+  "form_name": "Nymble",
+  "sprite_index": 1276,
+  "icon_index": 1186,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 920,
+  "species_name": "Lokix",
+  "form_id": 1304,
+  "form_key": "base",
+  "form_name": "Lokix",
+  "sprite_index": 1277,
+  "icon_index": 1187,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 921,
+  "species_name": "Pawmi",
+  "form_id": 1305,
+  "form_key": "base",
+  "form_name": "Pawmi",
+  "sprite_index": 1278,
+  "icon_index": 1188,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 922,
+  "species_name": "Pawmo",
+  "form_id": 1306,
+  "form_key": "base",
+  "form_name": "Pawmo",
+  "sprite_index": 1279,
+  "icon_index": 1189,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 923,
+  "species_name": "Pawmot",
+  "form_id": 1307,
+  "form_key": "base",
+  "form_name": "Pawmot",
+  "sprite_index": 1280,
+  "icon_index": 1190,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 924,
+  "species_name": "Tandemaus",
+  "form_id": 1308,
+  "form_key": "base",
+  "form_name": "Tandemaus",
+  "sprite_index": 1281,
+  "icon_index": 1191,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 925,
+  "species_name": "Maushold",
+  "form_id": 1309,
+  "form_key": "base",
+  "form_name": "Maushold",
+  "sprite_index": 1282,
+  "icon_index": 1192,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 925,
+  "species_name": "Maushold",
+  "form_id": 1310,
+  "form_key": "alt",
+  "form_name": "Maushold (forma alternativa)",
+  "sprite_index": 1283,
+  "icon_index": 1193,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 926,
+  "species_name": "Fidough",
+  "form_id": 1311,
+  "form_key": "base",
+  "form_name": "Fidough",
+  "sprite_index": 1284,
+  "icon_index": 1194,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 927,
+  "species_name": "Dachsbun",
+  "form_id": 1312,
+  "form_key": "base",
+  "form_name": "Dachsbun",
+  "sprite_index": 1285,
+  "icon_index": 1195,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 928,
+  "species_name": "Smoliv",
+  "form_id": 1313,
+  "form_key": "base",
+  "form_name": "Smoliv",
+  "sprite_index": 1286,
+  "icon_index": 1196,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 929,
+  "species_name": "Dolliv",
+  "form_id": 1314,
+  "form_key": "base",
+  "form_name": "Dolliv",
+  "sprite_index": 1287,
+  "icon_index": 1197,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 930,
+  "species_name": "Arboliva",
+  "form_id": 1315,
+  "form_key": "base",
+  "form_name": "Arboliva",
+  "sprite_index": 1288,
+  "icon_index": 1198,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 931,
+  "species_name": "Squawkabilly",
+  "form_id": 1316,
+  "form_key": "base",
+  "form_name": "Squawkabilly",
+  "sprite_index": 1289,
+  "icon_index": 1199,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 931,
+  "species_name": "Squawkabilly",
+  "form_id": 1317,
+  "form_key": "alt",
+  "form_name": "Squawkabilly (forma alternativa)",
+  "sprite_index": 1290,
+  "icon_index": 1200,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 931,
+  "species_name": "Squawkabilly",
+  "form_id": 1318,
+  "form_key": "alt",
+  "form_name": "Squawkabilly (forma alternativa)",
+  "sprite_index": 1291,
+  "icon_index": 1201,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 931,
+  "species_name": "Squawkabilly",
+  "form_id": 1319,
+  "form_key": "alt",
+  "form_name": "Squawkabilly (forma alternativa)",
+  "sprite_index": 1292,
+  "icon_index": 1202,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 932,
+  "species_name": "Nacli",
+  "form_id": 1320,
+  "form_key": "base",
+  "form_name": "Nacli",
+  "sprite_index": 1293,
+  "icon_index": 1203,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 933,
+  "species_name": "Naclstack",
+  "form_id": 1321,
+  "form_key": "base",
+  "form_name": "Naclstack",
+  "sprite_index": 1294,
+  "icon_index": 1204,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 934,
+  "species_name": "Garganacl",
+  "form_id": 1322,
+  "form_key": "base",
+  "form_name": "Garganacl",
+  "sprite_index": 1295,
+  "icon_index": 1205,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 935,
+  "species_name": "Charcadet",
+  "form_id": 1323,
+  "form_key": "base",
+  "form_name": "Charcadet",
+  "sprite_index": 1296,
+  "icon_index": 1206,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 936,
+  "species_name": "Armarouge",
+  "form_id": 1324,
+  "form_key": "base",
+  "form_name": "Armarouge",
+  "sprite_index": 1297,
+  "icon_index": 1207,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 937,
+  "species_name": "Ceruledge",
+  "form_id": 1325,
+  "form_key": "base",
+  "form_name": "Ceruledge",
+  "sprite_index": 1298,
+  "icon_index": 1208,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 938,
+  "species_name": "Tadbulb",
+  "form_id": 1326,
+  "form_key": "base",
+  "form_name": "Tadbulb",
+  "sprite_index": 1299,
+  "icon_index": 1209,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 939,
+  "species_name": "Bellibolt",
+  "form_id": 1327,
+  "form_key": "base",
+  "form_name": "Bellibolt",
+  "sprite_index": 1300,
+  "icon_index": 1210,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 940,
+  "species_name": "Wattrel",
+  "form_id": 1328,
+  "form_key": "base",
+  "form_name": "Wattrel",
+  "sprite_index": 1301,
+  "icon_index": 1211,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 941,
+  "species_name": "Kilowattrel",
+  "form_id": 1329,
+  "form_key": "base",
+  "form_name": "Kilowattrel",
+  "sprite_index": 1302,
+  "icon_index": 1212,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 942,
+  "species_name": "Maschiff",
+  "form_id": 1330,
+  "form_key": "base",
+  "form_name": "Maschiff",
+  "sprite_index": 1303,
+  "icon_index": 1213,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 943,
+  "species_name": "Mabosstiff",
+  "form_id": 1331,
+  "form_key": "base",
+  "form_name": "Mabosstiff",
+  "sprite_index": 1304,
+  "icon_index": 1214,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 944,
+  "species_name": "Shroodle",
+  "form_id": 1332,
+  "form_key": "base",
+  "form_name": "Shroodle",
+  "sprite_index": 1305,
+  "icon_index": 1215,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 945,
+  "species_name": "Grafaiai",
+  "form_id": 1333,
+  "form_key": "base",
+  "form_name": "Grafaiai",
+  "sprite_index": 1306,
+  "icon_index": 1216,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 946,
+  "species_name": "Bramblin",
+  "form_id": 1334,
+  "form_key": "base",
+  "form_name": "Bramblin",
+  "sprite_index": 1307,
+  "icon_index": 1217,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 947,
+  "species_name": "Brambleghast",
+  "form_id": 1335,
+  "form_key": "base",
+  "form_name": "Brambleghast",
+  "sprite_index": 1308,
+  "icon_index": 1218,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 948,
+  "species_name": "Toedscool",
+  "form_id": 1336,
+  "form_key": "base",
+  "form_name": "Toedscool",
+  "sprite_index": 1309,
+  "icon_index": 1219,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 949,
+  "species_name": "Toedscruel",
+  "form_id": 1337,
+  "form_key": "base",
+  "form_name": "Toedscruel",
+  "sprite_index": 1310,
+  "icon_index": 1220,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 950,
+  "species_name": "Klawf",
+  "form_id": 1338,
+  "form_key": "base",
+  "form_name": "Klawf",
+  "sprite_index": 1311,
+  "icon_index": 1221,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 951,
+  "species_name": "Capsakid",
+  "form_id": 1339,
+  "form_key": "base",
+  "form_name": "Capsakid",
+  "sprite_index": 1312,
+  "icon_index": 1222,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 952,
+  "species_name": "Scovillain",
+  "form_id": 1340,
+  "form_key": "base",
+  "form_name": "Scovillain",
+  "sprite_index": 1313,
+  "icon_index": 1223,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 952,
+  "species_name": "Scovillain",
+  "form_id": 1690,
+  "form_key": "mega",
+  "form_name": "Mega Scovillain",
+  "sprite_index": 1590,
+  "icon_index": 1502,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 953,
+  "species_name": "Rellor",
+  "form_id": 1341,
+  "form_key": "base",
+  "form_name": "Rellor",
+  "sprite_index": 1314,
+  "icon_index": 1224,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 954,
+  "species_name": "Rabsca",
+  "form_id": 1342,
+  "form_key": "base",
+  "form_name": "Rabsca",
+  "sprite_index": 1315,
+  "icon_index": 1225,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 955,
+  "species_name": "Flittle",
+  "form_id": 1343,
+  "form_key": "base",
+  "form_name": "Flittle",
+  "sprite_index": 1316,
+  "icon_index": 1226,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 956,
+  "species_name": "Espathra",
+  "form_id": 1344,
+  "form_key": "base",
+  "form_name": "Espathra",
+  "sprite_index": 1317,
+  "icon_index": 1227,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 957,
+  "species_name": "Tinkatink",
+  "form_id": 1345,
+  "form_key": "base",
+  "form_name": "Tinkatink",
+  "sprite_index": 1318,
+  "icon_index": 1228,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 958,
+  "species_name": "Tinkatuff",
+  "form_id": 1346,
+  "form_key": "base",
+  "form_name": "Tinkatuff",
+  "sprite_index": 1319,
+  "icon_index": 1229,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 959,
+  "species_name": "Tinkaton",
+  "form_id": 1347,
+  "form_key": "base",
+  "form_name": "Tinkaton",
+  "sprite_index": 1320,
+  "icon_index": 1230,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 960,
+  "species_name": "Wiglett",
+  "form_id": 1348,
+  "form_key": "base",
+  "form_name": "Wiglett",
+  "sprite_index": 1321,
+  "icon_index": 1231,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 961,
+  "species_name": "Wugtrio",
+  "form_id": 1349,
+  "form_key": "base",
+  "form_name": "Wugtrio",
+  "sprite_index": 1322,
+  "icon_index": 1232,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 962,
+  "species_name": "Bombirdier",
+  "form_id": 1350,
+  "form_key": "base",
+  "form_name": "Bombirdier",
+  "sprite_index": 1323,
+  "icon_index": 1233,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 963,
+  "species_name": "Finizen",
+  "form_id": 1351,
+  "form_key": "base",
+  "form_name": "Finizen",
+  "sprite_index": 1324,
+  "icon_index": 1234,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 964,
+  "species_name": "Palafin",
+  "form_id": 1352,
+  "form_key": "base",
+  "form_name": "Palafin",
+  "sprite_index": 1325,
+  "icon_index": 1235,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 964,
+  "species_name": "Palafin",
+  "form_id": 1353,
+  "form_key": "alt",
+  "form_name": "Palafin (forma alternativa)",
+  "sprite_index": 1326,
+  "icon_index": 1236,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 965,
+  "species_name": "Varoom",
+  "form_id": 1354,
+  "form_key": "base",
+  "form_name": "Varoom",
+  "sprite_index": 1327,
+  "icon_index": 1237,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 966,
+  "species_name": "Revavroom",
+  "form_id": 1355,
+  "form_key": "base",
+  "form_name": "Revavroom",
+  "sprite_index": 1328,
+  "icon_index": 1238,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 967,
+  "species_name": "Cyclizar",
+  "form_id": 1356,
+  "form_key": "base",
+  "form_name": "Cyclizar",
+  "sprite_index": 1329,
+  "icon_index": 1239,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 968,
+  "species_name": "Orthworm",
+  "form_id": 1357,
+  "form_key": "base",
+  "form_name": "Orthworm",
+  "sprite_index": 1330,
+  "icon_index": 1240,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 969,
+  "species_name": "Glimmet",
+  "form_id": 1358,
+  "form_key": "base",
+  "form_name": "Glimmet",
+  "sprite_index": 1331,
+  "icon_index": 1241,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 970,
+  "species_name": "Glimmora",
+  "form_id": 1359,
+  "form_key": "base",
+  "form_name": "Glimmora",
+  "sprite_index": 1332,
+  "icon_index": 1242,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 970,
+  "species_name": "Glimmora",
+  "form_id": 1695,
+  "form_key": "mega",
+  "form_name": "Mega Glimmora",
+  "sprite_index": 1595,
+  "icon_index": 1507,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 971,
+  "species_name": "Greavard",
+  "form_id": 1360,
+  "form_key": "base",
+  "form_name": "Greavard",
+  "sprite_index": 1333,
+  "icon_index": 1243,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 972,
+  "species_name": "Houndstone",
+  "form_id": 1361,
+  "form_key": "base",
+  "form_name": "Houndstone",
+  "sprite_index": 1334,
+  "icon_index": 1244,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 973,
+  "species_name": "Flamigo",
+  "form_id": 1362,
+  "form_key": "base",
+  "form_name": "Flamigo",
+  "sprite_index": 1335,
+  "icon_index": 1245,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 974,
+  "species_name": "Cetoddle",
+  "form_id": 1363,
+  "form_key": "base",
+  "form_name": "Cetoddle",
+  "sprite_index": 1336,
+  "icon_index": 1246,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 975,
+  "species_name": "Cetitan",
+  "form_id": 1364,
+  "form_key": "base",
+  "form_name": "Cetitan",
+  "sprite_index": 1337,
+  "icon_index": 1247,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 976,
+  "species_name": "Veluza",
+  "form_id": 1365,
+  "form_key": "base",
+  "form_name": "Veluza",
+  "sprite_index": 1338,
+  "icon_index": 1248,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 977,
+  "species_name": "Dondozo",
+  "form_id": 1366,
+  "form_key": "base",
+  "form_name": "Dondozo",
+  "sprite_index": 1339,
+  "icon_index": 1249,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 978,
+  "species_name": "Tatsugiri",
+  "form_id": 1367,
+  "form_key": "base",
+  "form_name": "Tatsugiri",
+  "sprite_index": 1340,
+  "icon_index": 1250,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 978,
+  "species_name": "Tatsugiri",
+  "form_id": 1368,
+  "form_key": "alt",
+  "form_name": "Tatsugiri (forma alternativa)",
+  "sprite_index": 1341,
+  "icon_index": 1251,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 978,
+  "species_name": "Tatsugiri",
+  "form_id": 1369,
+  "form_key": "alt",
+  "form_name": "Tatsugiri (forma alternativa)",
+  "sprite_index": 1342,
+  "icon_index": 1252,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 978,
+  "species_name": "Tatsugiri",
+  "form_id": 1692,
+  "form_key": "mega",
+  "form_name": "Mega Tatsugiri",
+  "sprite_index": 1592,
+  "icon_index": 1504,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 979,
+  "species_name": "Annihilape",
+  "form_id": 1370,
+  "form_key": "base",
+  "form_name": "Annihilape",
+  "sprite_index": 1343,
+  "icon_index": 1253,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 980,
+  "species_name": "Clodsire",
+  "form_id": 1371,
+  "form_key": "base",
+  "form_name": "Clodsire",
+  "sprite_index": 1344,
+  "icon_index": 1254,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 981,
+  "species_name": "Farigiraf",
+  "form_id": 1372,
+  "form_key": "base",
+  "form_name": "Farigiraf",
+  "sprite_index": 1345,
+  "icon_index": 1255,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 982,
+  "species_name": "Dudunsparce",
+  "form_id": 1373,
+  "form_key": "base",
+  "form_name": "Dudunsparce",
+  "sprite_index": 1346,
+  "icon_index": 1256,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 982,
+  "species_name": "Dudunsparce",
+  "form_id": 1374,
+  "form_key": "alt",
+  "form_name": "Dudunsparce (forma alternativa)",
+  "sprite_index": 1347,
+  "icon_index": 1256,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 983,
+  "species_name": "Kingambit",
+  "form_id": 1375,
+  "form_key": "base",
+  "form_name": "Kingambit",
+  "sprite_index": 1348,
+  "icon_index": 1257,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 984,
+  "species_name": "Colmilargo",
+  "form_id": 1376,
+  "form_key": "base",
+  "form_name": "Colmilargo",
+  "sprite_index": 1349,
+  "icon_index": 1258,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 985,
+  "species_name": "Colagrito",
+  "form_id": 1377,
+  "form_key": "base",
+  "form_name": "Colagrito",
+  "sprite_index": 1350,
+  "icon_index": 1259,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 986,
+  "species_name": "Furioseta",
+  "form_id": 1378,
+  "form_key": "base",
+  "form_name": "Furioseta",
+  "sprite_index": 1351,
+  "icon_index": 1260,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 987,
+  "species_name": "Melenaleteo",
+  "form_id": 1379,
+  "form_key": "base",
+  "form_name": "Melenaleteo",
+  "sprite_index": 1352,
+  "icon_index": 1261,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 988,
+  "species_name": "Reptalada",
+  "form_id": 1380,
+  "form_key": "base",
+  "form_name": "Reptalada",
+  "sprite_index": 1353,
+  "icon_index": 1262,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 989,
+  "species_name": "Pelarena",
+  "form_id": 1381,
+  "form_key": "base",
+  "form_name": "Pelarena",
+  "sprite_index": 1354,
+  "icon_index": 1263,
+  "has_css_mini": true
+ },
+ {
+  "species_id": 990,
+  "species_name": "Ferrodada",
+  "form_id": 1382,
+  "form_key": "base",
+  "form_name": "Ferrodada",
+  "sprite_index": 1355,
+  "icon_index": 1264,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 991,
+  "species_name": "Ferrosaco",
+  "form_id": 1383,
+  "form_key": "base",
+  "form_name": "Ferrosaco",
+  "sprite_index": 1356,
+  "icon_index": 1265,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 992,
+  "species_name": "Ferropalmas",
+  "form_id": 1384,
+  "form_key": "base",
+  "form_name": "Ferropalmas",
+  "sprite_index": 1357,
+  "icon_index": 1266,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 993,
+  "species_name": "Ferrocuello",
+  "form_id": 1385,
+  "form_key": "base",
+  "form_name": "Ferrocuello",
+  "sprite_index": 1358,
+  "icon_index": 1267,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 994,
+  "species_name": "Ferropolilla",
+  "form_id": 1386,
+  "form_key": "base",
+  "form_name": "Ferropolilla",
+  "sprite_index": 1359,
+  "icon_index": 1268,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 995,
+  "species_name": "Ferropúas",
+  "form_id": 1387,
+  "form_key": "base",
+  "form_name": "Ferropúas",
+  "sprite_index": 1360,
+  "icon_index": 1269,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 996,
+  "species_name": "Frigibax",
+  "form_id": 1388,
+  "form_key": "base",
+  "form_name": "Frigibax",
+  "sprite_index": 1361,
+  "icon_index": 1270,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 997,
+  "species_name": "Arctibax",
+  "form_id": 1389,
+  "form_key": "base",
+  "form_name": "Arctibax",
+  "sprite_index": 1362,
+  "icon_index": 1271,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 998,
+  "species_name": "Baxcalibur",
+  "form_id": 1390,
+  "form_key": "base",
+  "form_name": "Baxcalibur",
+  "sprite_index": 1363,
+  "icon_index": 1272,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 998,
+  "species_name": "Baxcalibur",
+  "form_id": 1691,
+  "form_key": "mega",
+  "form_name": "Mega Baxcalibur",
+  "sprite_index": 1591,
+  "icon_index": 1503,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 999,
+  "species_name": "Gimmighoul",
+  "form_id": 1391,
+  "form_key": "base",
+  "form_name": "Gimmighoul",
+  "sprite_index": 1364,
+  "icon_index": 1273,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 999,
+  "species_name": "Gimmighoul",
+  "form_id": 1392,
+  "form_key": "alt",
+  "form_name": "Gimmighoul (forma alternativa)",
+  "sprite_index": 1365,
+  "icon_index": 1274,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1000,
+  "species_name": "Gholdengo",
+  "form_id": 1393,
+  "form_key": "base",
+  "form_name": "Gholdengo",
+  "sprite_index": 1366,
+  "icon_index": 1275,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1001,
+  "species_name": "Wo-Chien",
+  "form_id": 1394,
+  "form_key": "base",
+  "form_name": "Wo-Chien",
+  "sprite_index": 1367,
+  "icon_index": 1276,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1002,
+  "species_name": "Chien-Pao",
+  "form_id": 1395,
+  "form_key": "base",
+  "form_name": "Chien-Pao",
+  "sprite_index": 1368,
+  "icon_index": 1277,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1003,
+  "species_name": "Ting-Lu",
+  "form_id": 1396,
+  "form_key": "base",
+  "form_name": "Ting-Lu",
+  "sprite_index": 1369,
+  "icon_index": 1278,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1004,
+  "species_name": "Chi-Yu",
+  "form_id": 1397,
+  "form_key": "base",
+  "form_name": "Chi-Yu",
+  "sprite_index": 1370,
+  "icon_index": 1279,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1005,
+  "species_name": "Bramaluna",
+  "form_id": 1398,
+  "form_key": "base",
+  "form_name": "Bramaluna",
+  "sprite_index": 1371,
+  "icon_index": 1280,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1006,
+  "species_name": "Ferropaladín",
+  "form_id": 1399,
+  "form_key": "base",
+  "form_name": "Ferropaladín",
+  "sprite_index": 1372,
+  "icon_index": 1281,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1007,
+  "species_name": "Koraidon",
+  "form_id": 1400,
+  "form_key": "base",
+  "form_name": "Koraidon",
+  "sprite_index": 1373,
+  "icon_index": 1282,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1008,
+  "species_name": "Miraidon",
+  "form_id": 1401,
+  "form_key": "base",
+  "form_name": "Miraidon",
+  "sprite_index": 1374,
+  "icon_index": 1283,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1009,
+  "species_name": "Ondulagua",
+  "form_id": 1406,
+  "form_key": "base",
+  "form_name": "Ondulagua",
+  "sprite_index": 1379,
+  "icon_index": 1288,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1010,
+  "species_name": "Ferroverdor",
+  "form_id": 1407,
+  "form_key": "base",
+  "form_name": "Ferroverdor",
+  "sprite_index": 1380,
+  "icon_index": 1289,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1011,
+  "species_name": "Dipplin",
+  "form_id": 1408,
+  "form_key": "base",
+  "form_name": "Dipplin",
+  "sprite_index": 1381,
+  "icon_index": 1290,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1012,
+  "species_name": "Poltchageist",
+  "form_id": 1409,
+  "form_key": "base",
+  "form_name": "Poltchageist",
+  "sprite_index": 1382,
+  "icon_index": 1291,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1012,
+  "species_name": "Poltchageist",
+  "form_id": 1410,
+  "form_key": "alt",
+  "form_name": "Poltchageist (forma alternativa)",
+  "sprite_index": 1382,
+  "icon_index": 1291,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1013,
+  "species_name": "Sinistcha",
+  "form_id": 1411,
+  "form_key": "base",
+  "form_name": "Sinistcha",
+  "sprite_index": 1383,
+  "icon_index": 1292,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1013,
+  "species_name": "Sinistcha",
+  "form_id": 1412,
+  "form_key": "alt",
+  "form_name": "Sinistcha (forma alternativa)",
+  "sprite_index": 1383,
+  "icon_index": 1292,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1014,
+  "species_name": "Okidogi",
+  "form_id": 1413,
+  "form_key": "base",
+  "form_name": "Okidogi",
+  "sprite_index": 1384,
+  "icon_index": 1293,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1015,
+  "species_name": "Munkidori",
+  "form_id": 1414,
+  "form_key": "base",
+  "form_name": "Munkidori",
+  "sprite_index": 1385,
+  "icon_index": 1294,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1016,
+  "species_name": "Fezandipiti",
+  "form_id": 1415,
+  "form_key": "base",
+  "form_name": "Fezandipiti",
+  "sprite_index": 1386,
+  "icon_index": 1295,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1017,
+  "species_name": "Ogerpon",
+  "form_id": 1416,
+  "form_key": "base",
+  "form_name": "Ogerpon",
+  "sprite_index": 1387,
+  "icon_index": 1296,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1017,
+  "species_name": "Ogerpon",
+  "form_id": 1417,
+  "form_key": "alt",
+  "form_name": "Ogerpon (Planta/Agua)",
+  "sprite_index": 1388,
+  "icon_index": 1297,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1017,
+  "species_name": "Ogerpon",
+  "form_id": 1418,
+  "form_key": "alt",
+  "form_name": "Ogerpon (Planta/Fuego)",
+  "sprite_index": 1389,
+  "icon_index": 1298,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1017,
+  "species_name": "Ogerpon",
+  "form_id": 1419,
+  "form_key": "alt",
+  "form_name": "Ogerpon (Planta/Roca)",
+  "sprite_index": 1390,
+  "icon_index": 1299,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1017,
+  "species_name": "Ogerpon",
+  "form_id": 1420,
+  "form_key": "alt",
+  "form_name": "Ogerpon (forma alternativa)",
+  "sprite_index": 1391,
+  "icon_index": 1296,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1017,
+  "species_name": "Ogerpon",
+  "form_id": 1421,
+  "form_key": "alt",
+  "form_name": "Ogerpon (Planta/Agua)",
+  "sprite_index": 1392,
+  "icon_index": 1297,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1017,
+  "species_name": "Ogerpon",
+  "form_id": 1422,
+  "form_key": "alt",
+  "form_name": "Ogerpon (Planta/Fuego)",
+  "sprite_index": 1393,
+  "icon_index": 1298,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1017,
+  "species_name": "Ogerpon",
+  "form_id": 1423,
+  "form_key": "alt",
+  "form_name": "Ogerpon (Planta/Roca)",
+  "sprite_index": 1394,
+  "icon_index": 1299,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1018,
+  "species_name": "Archaludon",
+  "form_id": 1425,
+  "form_key": "base",
+  "form_name": "Archaludon",
+  "sprite_index": 1396,
+  "icon_index": 1301,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1019,
+  "species_name": "Hydrapple",
+  "form_id": 1426,
+  "form_key": "base",
+  "form_name": "Hydrapple",
+  "sprite_index": 1397,
+  "icon_index": 1302,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1020,
+  "species_name": "Flamariete",
+  "form_id": 1427,
+  "form_key": "base",
+  "form_name": "Flamariete",
+  "sprite_index": 1398,
+  "icon_index": 1303,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1021,
+  "species_name": "Electrofuria",
+  "form_id": 1428,
+  "form_key": "base",
+  "form_name": "Electrofuria",
+  "sprite_index": 1399,
+  "icon_index": 1304,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1022,
+  "species_name": "Ferromole",
+  "form_id": 1429,
+  "form_key": "base",
+  "form_name": "Ferromole",
+  "sprite_index": 1400,
+  "icon_index": 1305,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1023,
+  "species_name": "Ferrotesta",
+  "form_id": 1430,
+  "form_key": "base",
+  "form_name": "Ferrotesta",
+  "sprite_index": 1401,
+  "icon_index": 1306,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1024,
+  "species_name": "Terapagos",
+  "form_id": 1431,
+  "form_key": "base",
+  "form_name": "Terapagos",
+  "sprite_index": 1402,
+  "icon_index": 1307,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1024,
+  "species_name": "Terapagos",
+  "form_id": 1432,
+  "form_key": "alt",
+  "form_name": "Terapagos (forma alternativa)",
+  "sprite_index": 1403,
+  "icon_index": 1308,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1024,
+  "species_name": "Terapagos",
+  "form_id": 1433,
+  "form_key": "alt",
+  "form_name": "Terapagos (forma alternativa)",
+  "sprite_index": 1404,
+  "icon_index": 1309,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1025,
+  "species_name": "Pecharunt",
+  "form_id": 1434,
+  "form_key": "base",
+  "form_name": "Pecharunt",
+  "sprite_index": 1405,
+  "icon_index": 1310,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1026,
+  "species_name": "Trxatu",
+  "form_id": 1550,
+  "form_key": "base",
+  "form_name": "Trxatu",
+  "sprite_index": 1465,
+  "icon_index": 1372,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1027,
+  "species_name": "Ghost",
+  "form_id": 1601,
+  "form_key": "base",
+  "form_name": "Ghost",
+  "sprite_index": 1510,
+  "icon_index": 1422,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1028,
+  "species_name": "Electrode-Y",
+  "form_id": 1551,
+  "form_key": "base",
+  "form_name": "Electrode-Y",
+  "sprite_index": 1466,
+  "icon_index": 1373,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1029,
+  "species_name": "Tauros-X",
+  "form_id": 1552,
+  "form_key": "base",
+  "form_name": "Tauros-X",
+  "sprite_index": 1467,
+  "icon_index": 1374,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1030,
+  "species_name": "Porygon 3",
+  "form_id": 1553,
+  "form_key": "base",
+  "form_name": "Porygon 3",
+  "sprite_index": 1468,
+  "icon_index": 1375,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1031,
+  "species_name": "Electivire-X",
+  "form_id": 1554,
+  "form_key": "base",
+  "form_name": "Electivire-X",
+  "sprite_index": 1469,
+  "icon_index": 1376,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1032,
+  "species_name": "Magmortar-Y",
+  "form_id": 1555,
+  "form_key": "base",
+  "form_name": "Magmortar-Y",
+  "sprite_index": 1470,
+  "icon_index": 1377,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1033,
+  "species_name": "Aerodactyl-P",
+  "form_id": 1657,
+  "form_key": "base",
+  "form_name": "Aerodactyl-P",
+  "sprite_index": 1565,
+  "icon_index": 1477,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1034,
+  "species_name": "Nidoqueen-Y",
+  "form_id": 1556,
+  "form_key": "base",
+  "form_name": "Nidoqueen-Y",
+  "sprite_index": 1471,
+  "icon_index": 1378,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1035,
+  "species_name": "Nidoking-X",
+  "form_id": 1557,
+  "form_key": "base",
+  "form_name": "Nidoking-X",
+  "sprite_index": 1472,
+  "icon_index": 1379,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1036,
+  "species_name": "Nidogod",
+  "form_id": 1560,
+  "form_key": "base",
+  "form_name": "Nidogod",
+  "sprite_index": 1475,
+  "icon_index": 1382,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1037,
+  "species_name": "Kurusu",
+  "form_id": 1610,
+  "form_key": "base",
+  "form_name": "Kurusu",
+  "sprite_index": 1519,
+  "icon_index": 1431,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1038,
+  "species_name": "Akua",
+  "form_id": 1611,
+  "form_key": "base",
+  "form_name": "Akua",
+  "sprite_index": 1520,
+  "icon_index": 1432,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1039,
+  "species_name": "Akueria",
+  "form_id": 1612,
+  "form_key": "base",
+  "form_name": "Akueria",
+  "sprite_index": 1521,
+  "icon_index": 1433,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1040,
+  "species_name": "Boohoo",
+  "form_id": 1613,
+  "form_key": "base",
+  "form_name": "Boohoo",
+  "sprite_index": 1522,
+  "icon_index": 1434,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1041,
+  "species_name": "Ikary",
+  "form_id": 1614,
+  "form_key": "base",
+  "form_name": "Ikary",
+  "sprite_index": 1523,
+  "icon_index": 1435,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1042,
+  "species_name": "Purakkusu",
+  "form_id": 1615,
+  "form_key": "base",
+  "form_name": "Purakkusu",
+  "sprite_index": 1524,
+  "icon_index": 1436,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1043,
+  "species_name": "Taaban",
+  "form_id": 1616,
+  "form_key": "base",
+  "form_name": "Taaban",
+  "sprite_index": 1525,
+  "icon_index": 1437,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1044,
+  "species_name": "Wartillery",
+  "form_id": 1648,
+  "form_key": "base",
+  "form_name": "Wartillery",
+  "sprite_index": 1556,
+  "icon_index": 1468,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1045,
+  "species_name": "Bomushikaa",
+  "form_id": 1617,
+  "form_key": "base",
+  "form_name": "Bomushikaa",
+  "sprite_index": 1526,
+  "icon_index": 1438,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1046,
+  "species_name": "Madaamu",
+  "form_id": 1618,
+  "form_key": "base",
+  "form_name": "Madaamu",
+  "sprite_index": 1527,
+  "icon_index": 1439,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1047,
+  "species_name": "Qwoltfish",
+  "form_id": 1649,
+  "form_key": "base",
+  "form_name": "Qwoltfish",
+  "sprite_index": 1557,
+  "icon_index": 1469,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1048,
+  "species_name": "Gorochu",
+  "form_id": 1647,
+  "form_key": "base",
+  "form_name": "Gorochu",
+  "sprite_index": 1555,
+  "icon_index": 1467,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1049,
+  "species_name": "Yanmteura",
+  "form_id": 1668,
+  "form_key": "base",
+  "form_name": "Yanmteura",
+  "sprite_index": 1572,
+  "icon_index": 1484,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1050,
+  "species_name": "Auredian",
+  "form_id": 1696,
+  "form_key": "base",
+  "form_name": "Auredian",
+  "sprite_index": 1596,
+  "icon_index": 1508,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1051,
+  "species_name": "Guardia",
+  "form_id": 1650,
+  "form_key": "base",
+  "form_name": "Guardia",
+  "sprite_index": 1558,
+  "icon_index": 1470,
+  "has_css_mini": true
+ },
+ {
+  "species_id": 1052,
+  "species_name": "Blessparce",
+  "form_id": 1645,
+  "form_key": "base",
+  "form_name": "Blessparce",
+  "sprite_index": 1553,
+  "icon_index": 1465,
+  "has_css_mini": true
+ },
+ {
+  "species_id": 1053,
+  "species_name": "Dun",
+  "form_id": 1584,
+  "form_key": "base",
+  "form_name": "Dun",
+  "sprite_index": 1493,
+  "icon_index": 1405,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1053,
+  "species_name": "Dun",
+  "form_id": 1622,
+  "form_key": "hack",
+  "form_name": "Dun-&",
+  "sprite_index": 1531,
+  "icon_index": 1443,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1054,
+  "species_name": "Wrongsparce",
+  "form_id": 1646,
+  "form_key": "base",
+  "form_name": "Wrongsparce",
+  "sprite_index": 1554,
+  "icon_index": 1466,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1054,
+  "species_name": "Wrongsparce",
+  "form_id": 1663,
+  "form_key": "hack",
+  "form_name": "Wrongsparce (forma alternativa)",
+  "sprite_index": 1554,
+  "icon_index": 1466,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1055,
+  "species_name": "Zapdos-P",
+  "form_id": 1605,
+  "form_key": "base",
+  "form_name": "Zapdos-P",
+  "sprite_index": 1514,
+  "icon_index": 1426,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1056,
+  "species_name": "Armaldo-P",
+  "form_id": 1651,
+  "form_key": "base",
+  "form_name": "Armaldo-P",
+  "sprite_index": 1559,
+  "icon_index": 1471,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1057,
+  "species_name": "Cradily-P",
+  "form_id": 1562,
+  "form_key": "base",
+  "form_name": "Cradily-P",
+  "sprite_index": 1477,
+  "icon_index": 1384,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1058,
+  "species_name": "Relicanth-P",
+  "form_id": 1652,
+  "form_key": "base",
+  "form_name": "Relicanth-P",
+  "sprite_index": 1560,
+  "icon_index": 1472,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1059,
+  "species_name": "Gyarados-Z",
+  "form_id": 1655,
+  "form_key": "base",
+  "form_name": "Gyarados-Z",
+  "sprite_index": 1563,
+  "icon_index": 1475,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1060,
+  "species_name": "Blastoise-Z",
+  "form_id": 1662,
+  "form_key": "base",
+  "form_name": "Blastoise-Z",
+  "sprite_index": 1570,
+  "icon_index": 1482,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1061,
+  "species_name": "Porygon 3.1",
+  "form_id": 1656,
+  "form_key": "base",
+  "form_name": "Porygon 3.1",
+  "sprite_index": 1564,
+  "icon_index": 1476,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 1062,
+  "species_name": "Zapdos-Z",
+  "form_id": 1566,
+  "form_key": "base",
+  "form_name": "Zapdos-Z",
+  "sprite_index": 1480,
+  "icon_index": 1387,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 0,
+  "species_name": "Unown Áureo",
+  "form_id": 1602,
+  "form_key": "base",
+  "form_name": "Unown Áureo",
+  "sprite_index": 1511,
+  "icon_index": 1423,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 0,
+  "species_name": "Rey Unown",
+  "form_id": 1603,
+  "form_key": "base",
+  "form_name": "Rey Unown",
+  "sprite_index": 1512,
+  "icon_index": 1424,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 0,
+  "species_name": "O-Dragon",
+  "form_id": 1623,
+  "form_key": "base",
+  "form_name": "O-Dragon",
+  "sprite_index": 1532,
+  "icon_index": 1444,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 0,
+  "species_name": "???",
+  "form_id": 1625,
+  "form_key": "base",
+  "form_name": "???",
+  "sprite_index": 1534,
+  "icon_index": 1446,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 0,
+  "species_name": "Ghost-P",
+  "form_id": 1658,
+  "form_key": "base",
+  "form_name": "Ghost-P",
+  "sprite_index": 1566,
+  "icon_index": 1478,
+  "has_css_mini": false
+ },
+ {
+  "species_id": 0,
+  "species_name": "???",
+  "form_id": 1664,
+  "form_key": "base",
+  "form_name": "???",
+  "sprite_index": 1571,
+  "icon_index": 1483,
+  "has_css_mini": false
+ }
+]

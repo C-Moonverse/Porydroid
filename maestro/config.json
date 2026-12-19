@@ -1,0 +1,9 @@
+{
+  "valor_rango": 2.0,
+  "umbral_clave": 70,
+  "presupuesto_nodos": 5000,
+  "timeout_s": 60,
+  "nice": 15,
+  "horizonte": 1,
+  "pesos": {}
+}

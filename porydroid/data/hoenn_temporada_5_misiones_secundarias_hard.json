@@ -1,0 +1,3305 @@
+{
+  "schema_version": "1.0",
+  "game": "Pokémon TRE",
+  "season": 5,
+  "region": "Hoenn",
+  "difficulty_filter": "hard",
+  "notes": [
+    "Incluye exclusivamente los equipos identificados como DIFÍCIL en los archivos fuente; se excluyeron todos los equipos FÁCIL.",
+    "Los nombres, objetos, naturalezas, habilidades, movimientos, IVs y EVs se conservaron según la fuente. Los EVs se mantienen como texto.",
+    "Los movimientos de Flygon y Slaking en la misión secundaria Chica Playa aparecen con un solo movimiento en la fuente y se conservaron así."
+  ],
+  "battles": [
+    {
+      "id": "hoenn-s5-main-001",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 1 - MONTE CENIZO",
+      "trainer": "GROUDON PRIMIGENIO",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Groudon",
+          "level": 125,
+          "item": "Orbe Rojo",
+          "nature": "Firme",
+          "ability": "Tierra del Ocaso",
+          "moves": [
+            "Pulimento",
+            "filo del abismo",
+            "erupción de ira",
+            "recogearena"
+          ],
+          "ivs": "31/31",
+          "evs": "252 en todos los stats"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-002",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 1 - MONTE CENIZO",
+      "trainer": "LÍDER LAVACALDA CANDELA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Ninetales",
+          "level": 107,
+          "item": "Roca Calor",
+          "nature": "Miedosa",
+          "ability": "Sequía",
+          "moves": [
+            "Reflejo",
+            "rayo solar",
+            "sofoco",
+            "fuego fatuo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Arcanine",
+          "level": 108,
+          "item": "Pañuelo Elegido",
+          "nature": "Firme",
+          "ability": "Cabeza Roca",
+          "moves": [
+            "Envite ígneo",
+            "voltio cruel",
+            "a bocajarro",
+            "arremetida"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Magmortar",
+          "level": 108,
+          "item": "Electrostal Z",
+          "nature": "Modesta",
+          "ability": "Megadisparador",
+          "moves": [
+            "Bomba ígnea",
+            "esfera aural",
+            "rayo",
+            "pulso umbrío"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Def.Esp"
+        },
+        {
+          "name": "Camerupt",
+          "level": 109,
+          "item": "Restos",
+          "nature": "Modesta",
+          "ability": "Roca Sólida",
+          "moves": [
+            "Trampa rocas",
+            "flarembestida",
+            "llama protectora",
+            "recogearena"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Ps"
+        },
+        {
+          "name": "Blaziken",
+          "level": 110,
+          "item": "Blazikenita",
+          "nature": "Firme",
+          "ability": "Impulso",
+          "moves": [
+            "A bocajarro",
+            "envite ígneo",
+            "roca afilada",
+            "protección"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel (64 en el resto)"
+        },
+        {
+          "name": "Torkoal",
+          "level": 111,
+          "item": "Chal.Asalto",
+          "nature": "Osada",
+          "ability": "Sequía",
+          "moves": [
+            "Coraza trampa",
+            "hidrovapor",
+            "rayo solar",
+            "plancha corporal"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp (128 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-003",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 2 - CIUDAD MALVALONA",
+      "trainer": "DOCTOR RASMUS MALVALANOVA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Ferropúas",
+          "level": 112,
+          "item": "Dado Trucado",
+          "nature": "Alegre",
+          "ability": "Carga Cuark",
+          "moves": [
+            "Danza dragón",
+            "terremoto",
+            "pin misil",
+            "pedrada"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Deoxys-D",
+          "level": 110,
+          "item": "Restos",
+          "nature": "Osada",
+          "ability": "Espejomágico",
+          "moves": [
+            "Trampa rocas",
+            "púas",
+            "recuperación",
+            "teletransporte"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Vel"
+        },
+        {
+          "name": "Archaludon",
+          "level": 111,
+          "item": "Metalostal Z",
+          "nature": "Modesta",
+          "ability": "Firmeza",
+          "moves": [
+            "Metaláser",
+            "descanso",
+            "plancha corporal",
+            "sonámbulo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Def, 6 Ps"
+        },
+        {
+          "name": "Regieleki",
+          "level": 112,
+          "item": "Refleluz",
+          "nature": "Miedosa",
+          "ability": "Transistor",
+          "moves": [
+            "Llama fusión",
+            "voltiocambio",
+            "giro rápido",
+            "reflejo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Xurkitree",
+          "level": 113,
+          "item": "P.Elegido",
+          "nature": "Miedosa",
+          "ability": "Ultraimpulso",
+          "moves": [
+            "Rayo",
+            "energibola",
+            "brillo mágico",
+            "voltiocambio"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Zeraora",
+          "level": 114,
+          "item": "Zeraorita",
+          "nature": "Firme",
+          "ability": "Impulso/Garra Dura",
+          "moves": [
+            "Puños plasma",
+            "a bocajarro",
+            "desarme",
+            "sorpresa"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel (64 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-004",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 2 - CIUDAD MALVALONA",
+      "trainer": "LÍDER MALVALONA ERICO",
+      "difficulty": "hard",
+      "notes": "Campo Eléctrico activo",
+      "team": [
+        {
+          "name": "Ampharos",
+          "level": 110,
+          "item": "Hierb.Única",
+          "nature": "Modesta",
+          "ability": "Electrogénesis",
+          "moves": [
+            "Rayo meteoro",
+            "onda certera",
+            "onda trueno",
+            "alto voltaje"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Electivire",
+          "level": 111,
+          "item": "Electrizador",
+          "nature": "Miedosa",
+          "ability": "Puño Férreo",
+          "moves": [
+            "Puños plasma",
+            "puño drenaje",
+            "puño hielo",
+            "ultrapuño"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Ps (64 en el resto)"
+        },
+        {
+          "name": "Magnezone",
+          "level": 110,
+          "item": "Metalostal Z",
+          "nature": "Modesta",
+          "ability": "Robustez",
+          "moves": [
+            "Metaláser",
+            "rayo",
+            "cambio marcha",
+            "poder oculto (fuego)"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Electrode",
+          "level": 109,
+          "item": "Refleluz",
+          "nature": "Miedosa",
+          "ability": "Detonación",
+          "moves": [
+            "Reflejo",
+            "pantalla luz",
+            "mofa",
+            "rayo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Raichu",
+          "level": 109,
+          "item": "Pañuelo Elegido",
+          "nature": "Activa",
+          "ability": "El.Estática",
+          "moves": [
+            "Alto voltaje",
+            "pikatormenta",
+            "surf",
+            "onda certera"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Manectric",
+          "level": 112,
+          "item": "Manectita",
+          "nature": "Miedosa",
+          "ability": "Intimidación",
+          "moves": [
+            "Rayo",
+            "lanzallamas",
+            "poder oculto (planta)",
+            "rel.súbito"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-005",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 2 - CIUDAD MALVALONA",
+      "trainer": "PROPIETARIA CASINO MALVALONA ARIANA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Honchkrow",
+          "level": 112,
+          "item": "Nictostal Z",
+          "nature": "Alegre",
+          "ability": "Autoestima",
+          "moves": [
+            "Ala bis",
+            "golpe bajo",
+            "fuerza bruta",
+            "viento afín"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel (90 en el resto)"
+        },
+        {
+          "name": "Sneasler",
+          "level": 113,
+          "item": "Piedra Pómez",
+          "nature": "Firme",
+          "ability": "Toque Tóxico",
+          "moves": [
+            "Triple Axel",
+            "garra nociva",
+            "ida y vuelta",
+            "a bocajarro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel (30 en el resto)"
+        },
+        {
+          "name": "Tyranitar",
+          "level": 114,
+          "item": "Chal.Asalto",
+          "nature": "Firme",
+          "ability": "Chorro Arena",
+          "moves": [
+            "Puño fuego",
+            "avalancha",
+            "triturar",
+            "terremoto"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel (30 en el resto)"
+        },
+        {
+          "name": "Roserade",
+          "level": 112,
+          "item": "Pañuelo Elegido",
+          "nature": "Miedosa",
+          "ability": "Experto",
+          "moves": [
+            "Paranormal",
+            "clorofiláser",
+            "bomba lodo",
+            "poder oculto (fuego)"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel (30 en el resto)"
+        },
+        {
+          "name": "Lopunny",
+          "level": 114,
+          "item": "Lopunita",
+          "nature": "Alegre",
+          "ability": "Intrépido",
+          "moves": [
+            "A bocajarro",
+            "sorpresa",
+            "golpe cuerpo",
+            "triple Axel"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel (90 en el resto)"
+        },
+        {
+          "name": "Arbok",
+          "level": 115,
+          "item": "Lodo Negro",
+          "nature": "Firme",
+          "ability": "Intimidación",
+          "moves": [
+            "Enrosque",
+            "lanza mugre",
+            "terremoto",
+            "golpe bajo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def (180 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-006",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 3 - NAO ABANDONADA",
+      "trainer": "ADMINISTRADOR DEVON ZAFIRO",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Swampert",
+          "level": 113,
+          "item": "Swampertita",
+          "nature": "Firme",
+          "ability": "Torrente",
+          "moves": [
+            "Terremoto",
+            "puño jet",
+            "roca afilada",
+            "trampa rocas"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Def.Esp, 6 Ps"
+        },
+        {
+          "name": "Latios",
+          "level": 113,
+          "item": "Rocío Bondad",
+          "nature": "Miedosa",
+          "ability": "Levitación",
+          "moves": [
+            "Pulso dragón",
+            "resplandor",
+            "surf",
+            "esfera aural"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Regice",
+          "level": 112,
+          "item": "Lizastal Z",
+          "nature": "Modesta",
+          "ability": "Adaptable",
+          "moves": [
+            "Llama gélida",
+            "rayo",
+            "onda certera",
+            "pulimento"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Ferrotesta",
+          "level": 112,
+          "item": "Energia Potenciadora",
+          "nature": "Miedosa",
+          "ability": "Carga Cuark",
+          "moves": [
+            "Tajo taquión",
+            "psicocarga",
+            "paz mental",
+            "onda certera"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Vel, 172 At.Esp, 84 Ps"
+        },
+        {
+          "name": "Relicanth-P",
+          "level": 114,
+          "item": "Piedra Pómez",
+          "nature": "Alegre",
+          "ability": "Cabeza Roca",
+          "moves": [
+            "Terremoto",
+            "testarazo",
+            "envite acuático",
+            "aqua jet"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Def.Esp"
+        },
+        {
+          "name": "Kyogre-P",
+          "level": 115,
+          "item": "Bola Férrea",
+          "nature": "Osada",
+          "ability": "Mar del Arbor",
+          "moves": [
+            "Pulso primigenio",
+            "trueno",
+            "descanso",
+            "sonámbulo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 At.Esp"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-007",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 4 - PUEBLO AZULIZA",
+      "trainer": "LÍDER AZULIZA MARCIAL",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Heracross",
+          "level": 111,
+          "item": "Banda focus",
+          "nature": "Alegre",
+          "ability": "Agallas",
+          "moves": [
+            "A bocajarro",
+            "megacuerno",
+            "roca afilada",
+            "abrecaminos"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Hitmontop",
+          "level": 110,
+          "item": "Chal.Asalto",
+          "nature": "Firme",
+          "ability": "Intimidación",
+          "moves": [
+            "Sorpresa",
+            "triple Axel",
+            "a bocajarro",
+            "golpe bajo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Ps, 6 Def.Esp"
+        },
+        {
+          "name": "Blaziken",
+          "level": 111,
+          "item": "Vidasfera",
+          "nature": "Alegre",
+          "ability": "Impulso",
+          "moves": [
+            "Protección",
+            "envite ígneo",
+            "a bocajarro",
+            "roca afilada"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Machamp",
+          "level": 112,
+          "item": "Lizastal Z",
+          "nature": "Firme",
+          "ability": "Agallas",
+          "moves": [
+            "A bocajarro",
+            "desarme",
+            "imagen",
+            "puño bala"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Hariyama",
+          "level": 113,
+          "item": "Bola Férrea",
+          "nature": "Cauta",
+          "ability": "Sebo",
+          "moves": [
+            "Bastión final",
+            "puño drenaje",
+            "puño bala",
+            "roca afilada"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Def.Esp (128 en el resto)"
+        },
+        {
+          "name": "Medicham",
+          "level": 113,
+          "item": "Medichamita",
+          "nature": "Alegre",
+          "ability": "Energía Pura",
+          "moves": [
+            "Sorpresa",
+            "a bocajarro",
+            "cabezazo zen",
+            "puño bala"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel (64 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-008",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 4 - PUEBLO AZULIZA",
+      "trainer": "ADMINISTRADOR DEVON ESMERALDA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Ferroverdor",
+          "level": 114,
+          "item": "Energia Potenciadora",
+          "nature": "Alegre",
+          "ability": "Carga Cuark",
+          "moves": [
+            "Hoja aguda",
+            "psicohojas",
+            "a bocajarro",
+            "voltio cruel"
+          ],
+          "ivs": "31/31",
+          "evs": "160 At, 252 Vel, 96 Ps"
+        },
+        {
+          "name": "Cradily-P",
+          "level": 115,
+          "item": "Restos",
+          "nature": "Osada",
+          "ability": "Sal purificadora",
+          "moves": [
+            "Trampa rocas",
+            "poder pasado",
+            "leafitobombas",
+            "absorbefuerza"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Sceptile",
+          "level": 115,
+          "item": "Sceptilita",
+          "nature": "Miedosa",
+          "ability": "Cortante",
+          "moves": [
+            "Planta feroz",
+            "pulso dragón",
+            "carga parábola",
+            "onda certera"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Deoxys-A",
+          "level": 116,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Muro Mágico",
+          "moves": [
+            "Pulso umbrío",
+            "psicocarga",
+            "esfera aural",
+            "rayo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Registeel",
+          "level": 114,
+          "item": "Bola Férrea",
+          "nature": "Firme",
+          "ability": "Adaptable",
+          "moves": [
+            "Ferropuño doble",
+            "terremoto",
+            "amnesia",
+            "plancha corporal"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Rayquaza-M",
+          "level": 117,
+          "item": "Aerostal Z",
+          "nature": "Firme",
+          "ability": "Ráfaga Delta",
+          "moves": [
+            "V de fuego",
+            "ascenso draco",
+            "vel.extrema",
+            "terremoto"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Vel, 252 At, 6 Vel"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-009",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 5 - PUNTANEVA",
+      "trainer": "ALTO MANDO DRACÓN",
+      "difficulty": "hard",
+      "notes": "Campo Eléctrico activo",
+      "team": [
+        {
+          "name": "Salamence",
+          "level": 113,
+          "item": "Pañuelo Elegido",
+          "nature": "Alegre",
+          "ability": "Autoestima",
+          "moves": [
+            "Terremoto",
+            "ala bis",
+            "cabezahierro",
+            "garra dragón"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Def"
+        },
+        {
+          "name": "Kingdra",
+          "level": 112,
+          "item": "Escamadragón",
+          "nature": "Miedosa",
+          "ability": "Adaptable",
+          "moves": [
+            "Hidrobomba",
+            "viraje",
+            "rayo hielo",
+            "cometa draco"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Def.Esp, 6 Ps"
+        },
+        {
+          "name": "Latios",
+          "level": 114,
+          "item": "Dracostal Z",
+          "nature": "Miedosa",
+          "ability": "Levitación",
+          "moves": [
+            "Resplandor",
+            "cometa draco",
+            "viraje",
+            "esfera aural"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Latias",
+          "level": 114,
+          "item": "Rocío Bondad",
+          "nature": "Osada",
+          "ability": "Levitación",
+          "moves": [
+            "Paz mental",
+            "recuperación",
+            "bola neblina",
+            "esfera aural"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 Ps"
+        },
+        {
+          "name": "Regidrago",
+          "level": 114,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Mand.Dragón",
+          "moves": [
+            "Dracoenergía",
+            "tierra viva",
+            "pulso dragón",
+            "ráfaga escamas"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Def.Esp"
+        },
+        {
+          "name": "Salamence",
+          "level": 115,
+          "item": "Salamencita",
+          "nature": "Firme",
+          "ability": "Intimidación/Piel Celeste",
+          "moves": [
+            "Retroceso",
+            "terremoto",
+            "erupción de ira",
+            "danza dragón"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Ps (75 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-010",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 5 - PUNTANEVA",
+      "trainer": "ADMINISTRADOR JEFE DEVON AMATISTA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Necrozma-Crep",
+          "level": 118,
+          "item": "Solgaleostal Z",
+          "nature": "Firme",
+          "ability": "Arm.Prisma",
+          "moves": [
+            "Trampa rocas",
+            "sol matinal",
+            "terremoto",
+            "meteoimpacto"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Def.Esp"
+        },
+        {
+          "name": "Metagross",
+          "level": 119,
+          "item": "Metagrossita",
+          "nature": "Firme",
+          "ability": "C.Puro/Garra Dura",
+          "moves": [
+            "Ferropuño doble",
+            "puño bala",
+            "cabezazo zen",
+            "terremoto"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Ps, 6 Def.Esp"
+        },
+        {
+          "name": "Akueria",
+          "level": 118,
+          "item": "Pañ.Elegido",
+          "nature": "Modesta",
+          "ability": "Mand.Dragón",
+          "moves": [
+            "Branquibocado",
+            "pulso primigenio",
+            "cometa draco",
+            "viraje"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Ps, 6 Def.Esp"
+        },
+        {
+          "name": "Glastrier",
+          "level": 117,
+          "item": "Chal.Asalto",
+          "nature": "Firme",
+          "ability": "Relincho Blanco",
+          "moves": [
+            "Lanza glacial",
+            "plancha corporal",
+            "fuerza equina",
+            "triturar"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Giratina",
+          "level": 119,
+          "item": "Restos",
+          "nature": "Firme",
+          "ability": "Guardia Espectro",
+          "moves": [
+            "Golpe umbrío",
+            "fuego fatuo",
+            "cola dragón",
+            "descanso"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Ps, 6 Def.Esp"
+        },
+        {
+          "name": "Regigigas",
+          "level": 120,
+          "item": "Guantes Boxeo",
+          "nature": "Firme",
+          "ability": "Letargo Perenne",
+          "moves": [
+            "Agarrón",
+            "puño meteoro",
+            "puño fuego",
+            "puño drenaje"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Ps, 6 Def.Esp"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-011",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 5 - PUNTANEVA",
+      "trainer": "LÍDER PUNTANEVA INVERNA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Glaceon",
+          "level": 111,
+          "item": "Roca Helada",
+          "nature": "Modesta",
+          "ability": "Nevada",
+          "moves": [
+            "Ventisca",
+            "bola neblina",
+            "velo aurora",
+            "tierra viva"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 128 Ps, 128 Def.Esp"
+        },
+        {
+          "name": "Weavile",
+          "level": 112,
+          "item": "Garra Afilada",
+          "nature": "Firme",
+          "ability": "Foco Interno",
+          "moves": [
+            "Desarme",
+            "triple Axel",
+            "patada baja",
+            "canto helado"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Mamoswine",
+          "level": 112,
+          "item": "Tabla Hielo",
+          "nature": "Firme",
+          "ability": "Sebo",
+          "moves": [
+            "Chuzos",
+            "canto helado",
+            "terremoto",
+            "abrecaminos"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Lapras",
+          "level": 112,
+          "item": "Bola Férrea",
+          "nature": "Grosera",
+          "ability": "Caparazón",
+          "moves": [
+            "Maldición",
+            "descanso",
+            "sonámbulo",
+            "canto helado"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        },
+        {
+          "name": "Froslass",
+          "level": 113,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Allanamiento",
+          "moves": [
+            "Ventisca",
+            "bola sombra",
+            "hipnosis",
+            "rayo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Abomasnow",
+          "level": 112,
+          "item": "Abomasita",
+          "nature": "Firme",
+          "ability": "Nevada",
+          "moves": [
+            "Abrecaminos",
+            "mazazo",
+            "terremoto",
+            "canto helado"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Vel (64 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-012",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 6 - CIUDAD ARBORADA",
+      "trainer": "LÍDER ARBORADA ALANA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Dragonite",
+          "level": 112,
+          "item": "Restos",
+          "nature": "Firme",
+          "ability": "Multiescamas",
+          "moves": [
+            "Danza dragón",
+            "sustituto",
+            "ala bis",
+            "respiro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 128 Def, 128 Def.Esp"
+        },
+        {
+          "name": "Salamence",
+          "level": 113,
+          "item": "Aerostal Z",
+          "nature": "Firme",
+          "ability": "Intimidación",
+          "moves": [
+            "Ataque aéreo",
+            "terremoto",
+            "garra dragón",
+            "vuelo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Def.Esp"
+        },
+        {
+          "name": "Articuno",
+          "level": 114,
+          "item": "Botas Gruesas",
+          "nature": "Osada",
+          "ability": "Escama de Hielo",
+          "moves": [
+            "Respiro",
+            "liofilización",
+            "aerochorro",
+            "reflejo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 Vel"
+        },
+        {
+          "name": "Zapdos",
+          "level": 114,
+          "item": "Bola Férrea",
+          "nature": "Osada",
+          "ability": "Alas Vendaval",
+          "moves": [
+            "Carga parábola",
+            "aerochorro",
+            "respiro",
+            "pantalla luz"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Moltres",
+          "level": 114,
+          "item": "Botas Gruesas",
+          "nature": "Miedosa",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Aerochorro",
+            "respiro",
+            "llamarada",
+            "simún de arena"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Altaria",
+          "level": 115,
+          "item": "Altarianita",
+          "nature": "Modesta",
+          "ability": "Piel Feérica",
+          "moves": [
+            "Estruendo",
+            "llamarada",
+            "respiro",
+            "rizo algodón"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel (64 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-013",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 7 - CALAGUA Y ALGARIA",
+      "trainer": "LÍDERES VITO Y LETI (COMBATE DOBLE)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Xatu",
+          "level": 114,
+          "item": "Refleluz",
+          "nature": "Osada",
+          "ability": "Espejomágico",
+          "moves": [
+            "Aerochorro",
+            "reflejo",
+            "onda ígnea",
+            "vastafuerza"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Vel, 6 At.Esp"
+        },
+        {
+          "name": "Claydol",
+          "level": 114,
+          "item": "Cubresuelos",
+          "nature": "Osada",
+          "ability": "Psicogénesis",
+          "moves": [
+            "Recogearena",
+            "vastafuerza",
+            "tierra viva",
+            "pantalla luz"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 128 Def, 128 Def.Esp"
+        },
+        {
+          "name": "Gardevoir",
+          "level": 115,
+          "item": "Gardevoirita",
+          "nature": "Miedosa",
+          "ability": "Piel Feérica",
+          "moves": [
+            "Estruendo",
+            "vastafuerza",
+            "rayo",
+            "psicocarga"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Gallade",
+          "level": 115,
+          "item": "Galladita",
+          "nature": "Firme",
+          "ability": "Cortante",
+          "moves": [
+            "Puño drenaje",
+            "psicocorte",
+            "desarme",
+            "a bocajarro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Vel, 252 At, 6 Ps"
+        },
+        {
+          "name": "Lunatone",
+          "level": 116,
+          "item": "Hierb.Única",
+          "nature": "Modesta",
+          "ability": "Levitación",
+          "moves": [
+            "Rayo meteoro",
+            "rayo umbrío",
+            "vastafuerza",
+            "luz lunar"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel (180 en el resto)"
+        },
+        {
+          "name": "Solrock",
+          "level": 116,
+          "item": "Metalostal Z",
+          "nature": "Firme",
+          "ability": "Levitación",
+          "moves": [
+            "Avalancha",
+            "sol matinal",
+            "v de fuego",
+            "meteoimpacto"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Ps (180 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-014",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 8 - FOSA ABISAL",
+      "trainer": "KYOGRE PRIMIGENIO",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Kyogre",
+          "level": 128,
+          "item": "Orbe Azul",
+          "nature": "Modesta",
+          "ability": "Mar del Albor",
+          "moves": [
+            "Pulso origen",
+            "sonámbulo",
+            "trueno",
+            "descanso"
+          ],
+          "ivs": "31/31",
+          "evs": "252 en todos los stats"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-015",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 9 - CÁMARA SELLADA",
+      "trainer": "ADMINISTRADOR DEVON RUBÍ",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Regirock",
+          "level": 118,
+          "item": "Restos",
+          "nature": "Agitada",
+          "ability": "Robustez",
+          "moves": [
+            "Def.Férrea",
+            "recogearena",
+            "trampa rocas",
+            "plancha corporal"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Def.Esp, 6 Ps"
+        },
+        {
+          "name": "Blaziken",
+          "level": 119,
+          "item": "Blazikenita",
+          "nature": "Alegre",
+          "ability": "Impulso",
+          "moves": [
+            "A bocajarro",
+            "envite ígneo",
+            "protección",
+            "roca afilada"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Latias",
+          "level": 119,
+          "item": "Dracostal Z",
+          "nature": "Modesta",
+          "ability": "Levitación",
+          "moves": [
+            "Cometa draco",
+            "bola neblina",
+            "esfera aural",
+            "rayo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Armaldo-P",
+          "level": 120,
+          "item": "Piedra Pómez",
+          "nature": "Firme",
+          "ability": "Coraza Ira",
+          "moves": [
+            "Escaramuza",
+            "roca afilada",
+            "aqua jet",
+            "fuerza bruta"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Ferromoles",
+          "level": 119,
+          "item": "Energía Potenciadora",
+          "nature": "Alegre",
+          "ability": "Carga Cuark",
+          "moves": [
+            "Filo potente",
+            "cabezazo zen",
+            "terremoto",
+            "a bocajarro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Def.Esp"
+        },
+        {
+          "name": "Groudon-P",
+          "level": 121,
+          "item": "B.Ziuela",
+          "nature": "Firme",
+          "ability": "Tierra del Ocaso",
+          "moves": [
+            "Filo del abismo",
+            "roca afilada",
+            "erupción de ira",
+            "pulimento"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-016",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 9 - CÁMARA SELLADA",
+      "trainer": "AS DEL FRENTE VALENTE",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Registeel",
+          "level": 119,
+          "item": "Bola Férrea",
+          "nature": "Plácida",
+          "ability": "Adaptable",
+          "moves": [
+            "Giro bola",
+            "plancha corporal",
+            "trampa rocas",
+            "amnesia"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Regirock",
+          "level": 119,
+          "item": "Chal.Asalto",
+          "nature": "Agitada",
+          "ability": "Adaptable",
+          "moves": [
+            "Roca afilada",
+            "plancha corporal",
+            "cuerpopesado",
+            "terremoto"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Def, 252 Def.Esp, 6 At"
+        },
+        {
+          "name": "Regice",
+          "level": 119,
+          "item": "Botas Gruesas",
+          "nature": "Miedosa",
+          "ability": "Adaptable",
+          "moves": [
+            "Llama gélida",
+            "trueno",
+            "onda certera",
+            "pulimento"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Regidrago",
+          "level": 120,
+          "item": "Dado Trucado",
+          "nature": "Firme",
+          "ability": "Mand.Dragón",
+          "moves": [
+            "Tormenta diamantes",
+            "colm.fuego",
+            "pedrada",
+            "ráfaga escamas"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Regieleki",
+          "level": 120,
+          "item": "Hierba Única",
+          "nature": "Miedosa",
+          "ability": "Transistor",
+          "moves": [
+            "Electrorrayo",
+            "llama fusión",
+            "electrojaula",
+            "poder pasado"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Regigigas",
+          "level": 121,
+          "item": "Geostal Z",
+          "nature": "Firme",
+          "ability": "Letargo Perenne",
+          "moves": [
+            "Agarrón",
+            "fisura",
+            "roca afilada",
+            "puño drenaje"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Ps, 6 Def.Esp"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-017",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 9 - CÁMARA SELLADA",
+      "trainer": "ADMINISTRADORES DEVON ZAFIRO Y ESMERALDA (COMBATE DOBLE)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Relicanth-P",
+          "level": 121,
+          "item": "Banda focus",
+          "nature": "Firme",
+          "ability": "Cabeza Roca",
+          "moves": [
+            "Terremoto",
+            "testarazo",
+            "cascada",
+            "aqua jet"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Vel"
+        },
+        {
+          "name": "Cradily-Y",
+          "level": 122,
+          "item": "C.Elegida",
+          "nature": "Cauta",
+          "ability": "Sal Purificadora",
+          "moves": [
+            "Maldición",
+            "avalancha",
+            "terremoto",
+            "absorbefuerza"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 At"
+        },
+        {
+          "name": "Swampert",
+          "level": 120,
+          "item": "Swampertita",
+          "nature": "Firme",
+          "ability": "Torrente",
+          "moves": [
+            "Roca afilada",
+            "terremoto",
+            "trampa rocas",
+            "puño hielo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Ps, 6 Def.Esp"
+        },
+        {
+          "name": "Sceptile",
+          "level": 121,
+          "item": "Sceptilita",
+          "nature": "Modesta",
+          "ability": "Allanamiento",
+          "moves": [
+            "Pulso dragón",
+            "lluevehojas",
+            "onda certera",
+            "drenadoras"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Kyogre-P",
+          "level": 122,
+          "item": "Hierb.Blanca",
+          "nature": "Miedosa",
+          "ability": "Mar del Arbor",
+          "moves": [
+            "Pulso primigenio",
+            "trueno",
+            "frío polar",
+            "poder pasado"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Rayquaza-M",
+          "level": 123,
+          "item": "Vidasfera",
+          "nature": "Firme",
+          "ability": "Ráfaga Delta",
+          "moves": [
+            "Ascenso draco",
+            "v de fuego",
+            "cometa draco",
+            "vel.extrema"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-018",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 9 - CÁMARA SELLADA",
+      "trainer": "CIENTÍFICO MIGUEL Y DOCTOR RASMUS (COMBATE DOBLE)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Aerodactyl-P",
+          "level": 122,
+          "item": "Litostal Z",
+          "nature": "Alegre",
+          "ability": "Garra Dura",
+          "moves": [
+            "Testarazo",
+            "roca veloz",
+            "garra dragón",
+            "terremoto"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Vel, 252 At (90 en el resto)"
+        },
+        {
+          "name": "Zeraora",
+          "level": 124,
+          "item": "Zeraorita",
+          "nature": "Firme",
+          "ability": "Impulso/Garra Dura",
+          "moves": [
+            "Sorpresa",
+            "puños plasma",
+            "a bocajarro",
+            "desarme"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Flygon",
+          "level": 121,
+          "item": "Flygonita",
+          "nature": "Modesta",
+          "ability": "Piel Celeste",
+          "moves": [
+            "Zumbido",
+            "estruendo",
+            "danza aleteo",
+            "onda ígnea"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel (45 en el resto)"
+        },
+        {
+          "name": "Archaludon",
+          "level": 122,
+          "item": "Metalostal Z",
+          "nature": "Osada",
+          "ability": "Firmeza",
+          "moves": [
+            "Metaláser",
+            "trampa rocas",
+            "rayo",
+            "plancha corporal"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Def.Esp, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Wrongsparce",
+          "level": 123,
+          "item": "Sem.Hierba",
+          "nature": "Cauta",
+          "ability": "Herbogénesis",
+          "moves": [
+            "Mil flechas",
+            "amnesia",
+            "hipertaladro",
+            "respiro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp (180 en el resto)"
+        },
+        {
+          "name": "Miraidon",
+          "level": 123,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Motor Hadrónico",
+          "moves": [
+            "Sofoco",
+            "cometa draco",
+            "chispazo",
+            "brillo mágico"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-019",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 9 - CÁMARA SELLADA",
+      "trainer": "ADMINISTRADOR JEFE DEVON AMATISTA (COMBATE DOBLE)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Giratina-O",
+          "level": 124,
+          "item": "Griseosfera",
+          "nature": "Pícara",
+          "ability": "Guardia Espectro",
+          "moves": [
+            "Robasombra",
+            "roca afilada",
+            "terremoto",
+            "sombra vil"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Def"
+        },
+        {
+          "name": "Ultra Necrozma",
+          "level": 125,
+          "item": "Ultranecrostal Z",
+          "nature": "Osada",
+          "ability": "Fuerza Cerebral",
+          "moves": [
+            "Géiser fotónico",
+            "onda ígnea",
+            "trampa rocas",
+            "meteoimpacto"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At.Esp, 6 Vel"
+        },
+        {
+          "name": "Akueria",
+          "level": 123,
+          "item": "Pañ.Elegido",
+          "nature": "Firme",
+          "ability": "Mandíbula Dragón",
+          "moves": [
+            "Pirueta helada",
+            "martillo dragón",
+            "viraje",
+            "branquicocado"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Metagross",
+          "level": 124,
+          "item": "Metagrossita",
+          "nature": "Firme",
+          "ability": "Cuerpo Puro/Garra Dura",
+          "moves": [
+            "Puño bala",
+            "ferropuño doble",
+            "asalto barrera",
+            "terremoto"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Ps, 6 Def"
+        },
+        {
+          "name": "Calyrex Glaciar",
+          "level": 125,
+          "item": "Botas Gruesas",
+          "nature": "Firme",
+          "ability": "Unidad Ecuestre",
+          "moves": [
+            "Espacio raro",
+            "lanza glacial",
+            "plancha corporal",
+            "gota vital"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Regigigas-P",
+          "level": 126,
+          "item": "Chaleco Asalto",
+          "nature": "Firme",
+          "ability": "Rompemoldes",
+          "moves": [
+            "Terremoto",
+            "puño drenaje",
+            "agarrón",
+            "avalancha"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Ps, 6 Def"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-020",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 9 - CÁMARA SELLADA",
+      "trainer": "CRONISTA TRISTANA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Bramaluna",
+          "level": 122,
+          "item": "Energia Potenciadora",
+          "nature": "Firme",
+          "ability": "Paleosíntesis",
+          "moves": [
+            "Acróbata",
+            "ráfaga escamas",
+            "triturar",
+            "terremoto"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Vel, 252 At, 6 Ps"
+        },
+        {
+          "name": "Regidrago",
+          "level": 121,
+          "item": "Bola Férrea",
+          "nature": "Firme",
+          "ability": "Mand.Dragón",
+          "moves": [
+            "Garra dragón",
+            "cuerpopesado",
+            "terremoto",
+            "machada"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 At"
+        },
+        {
+          "name": "Naganadel",
+          "level": 122,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Ultraimpulso",
+          "moves": [
+            "Onda tóxica",
+            "cometa draco",
+            "llamarada",
+            "rayo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Guzzlord",
+          "level": 121,
+          "item": "Toxistal Z",
+          "nature": "Miedosa",
+          "ability": "Filtro",
+          "moves": [
+            "Pulimento",
+            "pulso umbrío",
+            "llamarada",
+            "bomba lodo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Ps, 6 Def"
+        },
+        {
+          "name": "Koraidon",
+          "level": 123,
+          "item": "Dado Trucado",
+          "nature": "Firme",
+          "ability": "Latido Oricarco",
+          "moves": [
+            "Ida y vuelta",
+            "envite ígneo",
+            "ráfaga escamas",
+            "nitrochoque"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Salamence",
+          "level": 124,
+          "item": "Salamencita",
+          "nature": "Firme",
+          "ability": "Intimidación/P.Celeste",
+          "moves": [
+            "Retroceso",
+            "terremoto",
+            "ráfaga escamas",
+            "sorpresa"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel (165 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-021",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 10 - LABORATORIO OAK",
+      "trainer": "SIMULADOR NIVEL 7",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Arceus Eléctrico",
+          "level": 123,
+          "item": "Tabla Trueno",
+          "nature": "Modesta",
+          "ability": "Multitipo",
+          "moves": [
+            "Sentencia",
+            "rayo hielo",
+            "distorsión",
+            "recuperación"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Def.Esp"
+        },
+        {
+          "name": "Garchomp",
+          "level": 122,
+          "item": "Garchompita Z",
+          "nature": "Afable",
+          "ability": "Adaptable",
+          "moves": [
+            "Tierra viva",
+            "pulso dragón",
+            "llamarada",
+            "roca afilada"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 128 At, 128 At.Esp"
+        },
+        {
+          "name": "Palkia",
+          "level": 122,
+          "item": "Hidrostal Z",
+          "nature": "Miedosa",
+          "ability": "Armadura Prisma",
+          "moves": [
+            "Hidrobomba",
+            "corte vacío",
+            "llamarada",
+            "rayo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Nidogod",
+          "level": 123,
+          "item": "Globo Helio",
+          "nature": "Firme",
+          "ability": "Firmeza",
+          "moves": [
+            "Puño meteoro",
+            "garra nociva",
+            "avalancha",
+            "terremoto"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Def.Esp"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-022",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 10 - LABORATORIO OAK",
+      "trainer": "SIMULADOR NIVEL 8",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Arceus Psíquico",
+          "level": 124,
+          "item": "Tabla Mental",
+          "nature": "Osada",
+          "ability": "Multitipo",
+          "moves": [
+            "Sentencia",
+            "sable místico",
+            "recuperación",
+            "anillo ígneo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 128 Def.Esp, 128 Def"
+        },
+        {
+          "name": "Tyranitar",
+          "level": 123,
+          "item": "Tyranitarita",
+          "nature": "Agitada",
+          "ability": "Torm.Arena",
+          "moves": [
+            "Terremoto",
+            "recogearena",
+            "triturar",
+            "roca afilada"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 At"
+        },
+        {
+          "name": "Dialga",
+          "level": 123,
+          "item": "Metalostal Z",
+          "nature": "Osada",
+          "ability": "Acero Templado",
+          "moves": [
+            "Distorsión",
+            "metaláser",
+            "rayo",
+            "llamarada"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 128 Def, 128 Def.Esp"
+        },
+        {
+          "name": "Gyarados-Z",
+          "level": 124,
+          "item": "Piedra Pómez",
+          "nature": "Alegre",
+          "ability": "Autoestima",
+          "moves": [
+            "Envite acuático",
+            "terremoto",
+            "latigazo",
+            "ala bis"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 At"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-023",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 10 - LABORATORIO OAK",
+      "trainer": "SIMULADOR NIVEL 9",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Arceus Lucha",
+          "level": 124,
+          "item": "Tabla Fuerte",
+          "nature": "Osada",
+          "ability": "Multitipo",
+          "moves": [
+            "Plancha corporal",
+            "masa cósmica",
+            "poder reserva",
+            "recuperación"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Def, 6 Vel"
+        },
+        {
+          "name": "Genesect",
+          "level": 123,
+          "item": "FulgoROM",
+          "nature": "Modesta",
+          "ability": "Arm.Batalla",
+          "moves": [
+            "Metaláser",
+            "zumbido",
+            "tecno shock",
+            "lanzallamas"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Def.Esp"
+        },
+        {
+          "name": "Metagross",
+          "level": 124,
+          "item": "Metagrossita",
+          "nature": "Firme",
+          "ability": "C.Puro/Garra Dura",
+          "moves": [
+            "Terremoto",
+            "puño meteoro",
+            "puño bala",
+            "cabezazo zen"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Def.Esp"
+        },
+        {
+          "name": "Giratina",
+          "level": 124,
+          "item": "Bola Férrea",
+          "nature": "Osada",
+          "ability": "Guardia Espectro",
+          "moves": [
+            "Paz mental",
+            "descanso",
+            "sonámbulo",
+            "pulso umbrío"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Ps, 6 Def.Esp"
+        },
+        {
+          "name": "Blastoise-Z",
+          "level": 125,
+          "item": "Chal.Asalto",
+          "nature": "Serena",
+          "ability": "Firmeza",
+          "moves": [
+            "Pulso primigenio",
+            "pulso umbrío",
+            "esfera aural",
+            "pulso dragón"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-024",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 10 - LABORATORIO OAK",
+      "trainer": "SIMULADOR NIVEL 10",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Arceus",
+          "level": 125,
+          "item": "Restos",
+          "nature": "Osada",
+          "ability": "Rompemoldes",
+          "moves": [
+            "Trampa rocas",
+            "sentencia",
+            "recuperación",
+            "sable místico"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Kyurem Blanco",
+          "level": 124,
+          "item": "Dracostal Z",
+          "nature": "Modesta",
+          "ability": "Turbollama",
+          "moves": [
+            "Llama gélida",
+            "cometa draco",
+            "llama fusión",
+            "respiro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At.Esp, 6 Def"
+        },
+        {
+          "name": "Diancie",
+          "level": 123,
+          "item": "Diancita",
+          "nature": "Miedosa",
+          "ability": "C.Puro/Espejomágico",
+          "moves": [
+            "Plancha corporal",
+            "fuerza lunar",
+            "torm.diamantes",
+            "tierra viva"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Mewtwo",
+          "level": 123,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Muro Mágico",
+          "moves": [
+            "Onda mental",
+            "rayo hielo",
+            "esfera aural",
+            "lanzallamas"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Kyurem Negro",
+          "level": 124,
+          "item": "Dado Trucado",
+          "nature": "Alegre",
+          "ability": "Teravoltaje",
+          "moves": [
+            "Carámbano",
+            "ráfaga escamas",
+            "rayo fusión",
+            "pedrada"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Zapdos-Z",
+          "level": 126,
+          "item": "Casco Dentado",
+          "nature": "Osada",
+          "ability": "Levitación",
+          "moves": [
+            "Carga parábola",
+            "plancha corporal",
+            "carga",
+            "respiro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 Vel"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-025",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 10 - LABORATORIO OAK",
+      "trainer": "VIAJERO EUSINE Y COLECCIONISTA BILL (COMBATE DOBLE)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Suicune-&",
+          "level": 127,
+          "item": "Refleluz",
+          "nature": "Modesta",
+          "ability": "Piel Feérica",
+          "moves": [
+            "Vapodrenaje",
+            "vozarrón",
+            "pantalla luz",
+            "reflejo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At.Esp, 6 Def"
+        },
+        {
+          "name": "Porygon3",
+          "level": 126,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Adaptable",
+          "moves": [
+            "Rayo umbrío",
+            "tecno shock",
+            "cabeza sorpresa",
+            "chispazo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Entei-&",
+          "level": 127,
+          "item": "Pirostal Z",
+          "nature": "Firme",
+          "ability": "Tierra del Ocaso",
+          "moves": [
+            "Terremoto",
+            "fuegosagrado",
+            "vel.extrema",
+            "avalancha"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Def"
+        },
+        {
+          "name": "Porygon-Z",
+          "level": 127,
+          "item": "Porygonita",
+          "nature": "Firme",
+          "ability": "Descarga/Potencia",
+          "moves": [
+            "Frustración",
+            "cola férrea",
+            "psicoataque",
+            "cambio marcha"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Raikou-&",
+          "level": 127,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Mar del Albor",
+          "moves": [
+            "Trueno",
+            "pulso primigenio",
+            "rayo umbrío",
+            "relámpago súbito"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Def"
+        },
+        {
+          "name": "Porygon 3.1",
+          "level": 128,
+          "item": "Psicostal Z",
+          "nature": "Miedosa",
+          "ability": "Peluche",
+          "moves": [
+            "Psicoataque",
+            "tecno shock",
+            "cabeza sorpresa",
+            "rayo umbrío"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-026",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 10 - LABORATORIO OAK",
+      "trainer": "SIMULADOR NIVEL IMPOSIBLE (COMBATE DOBLE)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Nidogod",
+          "level": 127,
+          "item": "Globo helio",
+          "nature": "Firme",
+          "ability": "Potencia Bruta",
+          "moves": [
+            "Avalancha",
+            "puño meteoro",
+            "lanza mugre",
+            "terremoto"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Def"
+        },
+        {
+          "name": "Zapdos-Z",
+          "level": 127,
+          "item": "Tabla Trueno",
+          "nature": "Modesta",
+          "ability": "Levitación",
+          "moves": [
+            "Carga parábola",
+            "onda ígnea",
+            "foco resplandor",
+            "relámpago súbito"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Def.Esp, 6 Def"
+        },
+        {
+          "name": "Blastoise-Z",
+          "level": 128,
+          "item": "Nictostal Z",
+          "nature": "Modesta",
+          "ability": "Mega Disparador",
+          "moves": [
+            "Pulso primigenio",
+            "pulso umbrío",
+            "esfera aural",
+            "pulso dragón"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 At.Esp"
+        },
+        {
+          "name": "Mewtwo",
+          "level": 128,
+          "item": "Mewtwonita X",
+          "nature": "Alegre",
+          "ability": "Muro Mágico/Puño Férreo",
+          "moves": [
+            "Cabezazo zen",
+            "puño drenaje",
+            "roca afilada",
+            "bastión final"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Mewtwo",
+          "level": 129,
+          "item": "Mewtwonita Y",
+          "nature": "Modesta",
+          "ability": "Muro Mágico/Psicogénesis",
+          "moves": [
+            "Onda mental",
+            "esfera aural",
+            "llamarada",
+            "vastafuerza"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Def"
+        },
+        {
+          "name": "XD001",
+          "level": 129,
+          "item": "Piedra Pómez",
+          "nature": "Huraña",
+          "ability": "Multiescamas",
+          "moves": [
+            "Golpe oscuro",
+            "cola veneno",
+            "psicoataque",
+            "respiro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-main-027",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "historia_principal",
+      "location": "MISIÓN 10 - LABORATORIO OAK",
+      "trainer": "INVESTIGADOR OAK Y JEFE ROCKET GIOVANNI (COMBATE DOBLE)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Mewtwo Armadura",
+          "level": 128,
+          "item": "Gen Loco",
+          "nature": "Firme",
+          "ability": "Arm.Batalla",
+          "moves": [
+            "Avalancha",
+            "puño drenaje",
+            "psico corte",
+            "puño meteoro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Def.Esp"
+        },
+        {
+          "name": "XD001",
+          "level": 130,
+          "item": "Restos",
+          "nature": "Afable",
+          "ability": "Filtro",
+          "moves": [
+            "Golpe oscuro",
+            "luz aniquiladora",
+            "ala aural",
+            "respiro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 At"
+        },
+        {
+          "name": "Mewtwo",
+          "level": 129,
+          "item": "Mewtwonita X",
+          "nature": "Firme",
+          "ability": "Muro Mágico/Puño Férreo",
+          "moves": [
+            "Puño meteoro",
+            "cabezazo zen",
+            "puño drenaje",
+            "avalancha"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Mewtwo",
+          "level": 129,
+          "item": "Mewtwonita Y",
+          "nature": "Miedosa",
+          "ability": "Muro Mágico/Psicogenesis",
+          "moves": [
+            "Onda mental",
+            "bola sombra",
+            "esfera aural",
+            "vastafuerza"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Ultimate Project",
+          "level": 130,
+          "item": "Restos",
+          "nature": "Modesta",
+          "ability": "Arm.Ultimate",
+          "moves": [
+            "Onda mental",
+            "esfera aural",
+            "pulso umbrío",
+            "bastión final"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 128 Ps, 128 Def"
+        },
+        {
+          "name": "Ultimate Project",
+          "level": 130,
+          "item": "Bola Férrea",
+          "nature": "Osada",
+          "ability": "Arm.Ultimate",
+          "moves": [
+            "Destello",
+            "paz mental",
+            "plancha corporal",
+            "onda mental"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 Def.Esp"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-side-001",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "mision_secundaria",
+      "location": "SECUNDARIA FUJI NEO TÚNEL ROCA",
+      "trainer": "NEO LÍDER FUCSIA SHACHIKO",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Ariados",
+          "level": 105,
+          "item": "Banda Focus",
+          "nature": "Alegre",
+          "ability": "Adaptable",
+          "moves": [
+            "Telaraña",
+            "púas tóxicas",
+            "golpe bajo",
+            "megacuerno"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel (38 en el resto)"
+        },
+        {
+          "name": "Gliscor",
+          "level": 106,
+          "item": "Colmillo Agudo",
+          "nature": "Alegre",
+          "ability": "Cortefuerte",
+          "moves": [
+            "Terremoto",
+            "ala bis",
+            "chupavidas",
+            "guillotina"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel (38 en el resto)"
+        },
+        {
+          "name": "Weezing",
+          "level": 106,
+          "item": "Condensador Gas",
+          "nature": "Osada",
+          "ability": "Levitación",
+          "moves": [
+            "Bomba lodo",
+            "fuego fatuo",
+            "relajo",
+            "chorro de vapor"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def (38 en el resto)"
+        },
+        {
+          "name": "Crobat",
+          "level": 107,
+          "item": "Piedra Pómez",
+          "nature": "Alegre",
+          "ability": "Allanamiento",
+          "moves": [
+            "Pájaro osado",
+            "lanza mugre",
+            "ida y vuelta",
+            "ala de acero"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel (38 en el resto)"
+        },
+        {
+          "name": "Venomoth",
+          "level": 108,
+          "item": "Banda focus",
+          "nature": "Miedosa",
+          "ability": "Cromolente",
+          "moves": [
+            "Danza aleteo",
+            "zumbido",
+            "gigadrenado",
+            "bomba lodo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel (38 en el resto)"
+        },
+        {
+          "name": "Kangaskhan",
+          "level": 109,
+          "item": "Kangaskhanita",
+          "nature": "Modesta",
+          "ability": "Amor Filial",
+          "moves": [
+            "Golpe cuerpo",
+            "golpe bajo",
+            "puño incremento",
+            "abrecaminos"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Def (75 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-side-002",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "mision_secundaria",
+      "location": "SECUNDARIA FUJI NEO TÚNEL ROCA",
+      "trainer": "GUARDIA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Kangaskhan",
+          "level": 110,
+          "item": "B.Zidra",
+          "nature": "Firme",
+          "ability": "Foco Interno",
+          "moves": [
+            "Golpe cuerpo",
+            "terremoto",
+            "golpe bajo",
+            "puño drenaje"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At (150 en el resto)"
+        },
+        {
+          "name": "Kangaskhan",
+          "level": 110,
+          "item": "Piedra Pómez",
+          "nature": "Alegre",
+          "ability": "Intrépido",
+          "moves": [
+            "Sorpresa",
+            "doble filo",
+            "abrecaminos",
+            "puño drenaje"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Vel, 252 At (150 en el resto)"
+        },
+        {
+          "name": "Marowak",
+          "level": 109,
+          "item": "Hueso Grueso",
+          "nature": "Firme",
+          "ability": "Arm.Batalla",
+          "moves": [
+            "Huesomerang",
+            "robasombra",
+            "filo potente",
+            "sombra vil"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Def.Esp (150 en el resto)"
+        },
+        {
+          "name": "Marowak",
+          "level": 109,
+          "item": "Hueso Grueso",
+          "nature": "Firme",
+          "ability": "Arm.Batalla",
+          "moves": [
+            "Huesomerang",
+            "roca afilada",
+            "poltergeist",
+            "imagen"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Def.Esp (150 en el resto)"
+        },
+        {
+          "name": "Marowak",
+          "level": 109,
+          "item": "Hueso Grueso",
+          "nature": "Firme",
+          "ability": "Cabeza Roca",
+          "moves": [
+            "Arremetida",
+            "roca afilada",
+            "desarme",
+            "ariete"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Def.Esp (150 en el resto)"
+        },
+        {
+          "name": "Guardia",
+          "level": 111,
+          "item": "Hueso Grueso",
+          "nature": "Firme",
+          "ability": "Amor Filial",
+          "moves": [
+            "Golpe cuerpo",
+            "sorpresa",
+            "huesomerang",
+            "abrecaminos"
+          ],
+          "ivs": "31/31",
+          "evs": "252 en todos los stats"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-side-003",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "mision_secundaria",
+      "location": "SECUNDARIA CHICA PLAYA CIUDAD PORTUAL",
+      "trainer": "DUEÑO CASA PLAYA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Crawdaunt",
+          "level": 109,
+          "item": "Banda Focus",
+          "nature": "Firme",
+          "ability": "Adaptable",
+          "moves": [
+            "Guillotina",
+            "acua jet",
+            "martillazo",
+            "a bocajarro"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel (50 en el resto)"
+        },
+        {
+          "name": "Walrein",
+          "level": 110,
+          "item": "Restos",
+          "nature": "Serena",
+          "ability": "Sebo",
+          "moves": [
+            "Tóxico",
+            "protección",
+            "escaldar",
+            "rayo hielo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp (75 en el resto)"
+        },
+        {
+          "name": "Flygon",
+          "level": 110,
+          "item": "P.Elegido",
+          "nature": "Firme",
+          "ability": "Levitación",
+          "moves": [
+            "Enfado"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel (75 en el resto)"
+        },
+        {
+          "name": "Slaking",
+          "level": 111,
+          "item": "C.Elegida",
+          "nature": "Firme",
+          "ability": "Pereza",
+          "moves": [
+            "Giga impacto"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Def.Esp (75 en el resto)"
+        },
+        {
+          "name": "Sharpedo",
+          "level": 112,
+          "item": "Sharpedonita",
+          "nature": "Firme",
+          "ability": "Mand.Fuerte",
+          "moves": [
+            "Triturar",
+            "colm.hielo",
+            "psicocolmillos",
+            "envite acuático"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel (150 en el resto)"
+        },
+        {
+          "name": "Toucannon",
+          "level": 112,
+          "item": "Vidasfera",
+          "nature": "Firme",
+          "ability": "Encadenado",
+          "moves": [
+            "Pico cañón",
+            "pedrada",
+            "recurrente",
+            "viento afín"
+          ],
+          "ivs": "31/31",
+          "evs": "252 en todos los stats"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-side-004",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "mision_secundaria",
+      "location": "SECUNDARIA CHICA PLAYA CIUDAD PORTUAL",
+      "trainer": "HIJA DUEÑO CASA PLAYA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Delcatty",
+          "level": 109,
+          "item": "Gema Normal",
+          "nature": "Firme",
+          "ability": "Normalidad",
+          "moves": [
+            "Sorpresa",
+            "golpe bajo",
+            "doble filo",
+            "onda trueno"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel (80 en el resto)"
+        },
+        {
+          "name": "Vigorish",
+          "level": 109,
+          "item": "Mineral Evol",
+          "nature": "Firme",
+          "ability": "Espíritu Vital",
+          "moves": [
+            "Corpulencia",
+            "retroceso",
+            "abrecaminos",
+            "relajo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel (80 en el resto)"
+        },
+        {
+          "name": "Exploud",
+          "level": 110,
+          "item": "Banda focus",
+          "nature": "Modesta",
+          "ability": "Intrépido",
+          "moves": [
+            "Estruendo",
+            "llamarada",
+            "surf",
+            "onda certera"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Chatot",
+          "level": 110,
+          "item": "P.Elegido",
+          "nature": "Miedosa",
+          "ability": "Vista Lince",
+          "moves": [
+            "Estruendo",
+            "onda ígnea",
+            "ida y vuelta",
+            "alarido"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Banette",
+          "level": 111,
+          "item": "Banettita",
+          "nature": "Firme",
+          "ability": "Bromista",
+          "moves": [
+            "Lanza mugre",
+            "golpe bajo",
+            "poltergeist",
+            "fuego fatuo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel (120 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-side-005",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "mision_secundaria",
+      "location": "SECUNDARIA MUSEOS HOENN",
+      "trainer": "AS DEL FRENTE FORTUNIA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Sandaconda",
+          "level": 113,
+          "item": "Casco Dentado",
+          "nature": "Agitada",
+          "ability": "Expulsarena",
+          "moves": [
+            "Trampa rocas",
+            "giro mortífero",
+            "terremoto",
+            "pedrada"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 At"
+        },
+        {
+          "name": "Shuckle",
+          "level": 114,
+          "item": "Restos",
+          "nature": "Cauta",
+          "ability": "Robustez",
+          "moves": [
+            "Tóxico",
+            "protección",
+            "salazón",
+            "recogearena"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def.Esp, 6 Def"
+        },
+        {
+          "name": "Gyarados",
+          "level": 115,
+          "item": "Gyaradosita",
+          "nature": "Firme",
+          "ability": "Intimidación/Rompemoldes",
+          "moves": [
+            "Latigazo",
+            "terremoto",
+            "triturar",
+            "danza acuática"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel (75 en el resto)"
+        },
+        {
+          "name": "Milotic",
+          "level": 115,
+          "item": "Escama Bella",
+          "nature": "Osada",
+          "ability": "Tenacidad",
+          "moves": [
+            "Hidrobomba",
+            "fuerza lunar",
+            "recuperación",
+            "alivio"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Seviper",
+          "level": 116,
+          "item": "Nictostal Z",
+          "nature": "Pícara",
+          "ability": "Allanamiento",
+          "moves": [
+            "Onda tóxica",
+            "absorbefuerza",
+            "lanzallamas",
+            "golpe bajo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel (150 en el resto)"
+        },
+        {
+          "name": "Serperior",
+          "level": 116,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Respondón",
+          "moves": [
+            "Cometa draco",
+            "lluevehojas",
+            "gigadrenado",
+            "poder oculto (fuego)"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel (150 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-side-006",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "mision_secundaria",
+      "location": "SECUNDARIA MUSEOS HOENN",
+      "trainer": "ASES DEL FRENTE SABINO Y TACTIO (COMBATE DOBLE)",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Articuno",
+          "level": 116,
+          "item": "Pañuelo Elegido",
+          "nature": "Miedosa",
+          "ability": "Indefenso",
+          "moves": [
+            "Ventisca",
+            "vendaval",
+            "viento aciago",
+            "poder pasado"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Charizard",
+          "level": 118,
+          "item": "Charizardita X",
+          "nature": "Firme",
+          "ability": "Garra Dura",
+          "moves": [
+            "Garra dragón",
+            "envite ígneo",
+            "terremoto",
+            "avalancha"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 At, 6 Vel"
+        },
+        {
+          "name": "Salamence",
+          "level": 117,
+          "item": "Aerostal Z",
+          "nature": "Modesta",
+          "ability": "Intimidación",
+          "moves": [
+            "Hidrobomba",
+            "onda ígnea",
+            "cometa draco",
+            "vendaval"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Metagross",
+          "level": 116,
+          "item": "Metalostal Z",
+          "nature": "Firme",
+          "ability": "Cuerpo Puro",
+          "moves": [
+            "Puño meteoro",
+            "asalto barrera",
+            "terremoto",
+            "puño bala"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Def.Esp, 6 Ps"
+        },
+        {
+          "name": "Lucario",
+          "level": 118,
+          "item": "Lucarionita",
+          "nature": "Alegre",
+          "ability": "Adaptable",
+          "moves": [
+            "A bocajarro",
+            "puño bala",
+            "puño meteoro",
+            "puño hielo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Latias",
+          "level": 117,
+          "item": "Rocío bondad",
+          "nature": "Osada",
+          "ability": "Levitación",
+          "moves": [
+            "Surf",
+            "cometa draco",
+            "bola neblina",
+            "llama embrujada"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 Vel"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-side-007",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "mision_secundaria",
+      "location": "SECUNDARIA MUSEOS HOENN",
+      "trainer": "DAMA TORRE DESTRA",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Archaludon",
+          "level": 116,
+          "item": "Hierba Única",
+          "nature": "Osada",
+          "ability": "Firmeza",
+          "moves": [
+            "Electrorrayo",
+            "plancha corporal",
+            "trampa rocas",
+            "metaláser"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 Def.Esp"
+        },
+        {
+          "name": "Snorlax",
+          "level": 116,
+          "item": "Snorlastal Z",
+          "nature": "Agitada",
+          "ability": "Sebo",
+          "moves": [
+            "Terremoto",
+            "cuerpopesado",
+            "giga impacto",
+            "triturar"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Def, 6 Ps"
+        },
+        {
+          "name": "Alakazam",
+          "level": 116,
+          "item": "Piedra Pómez",
+          "nature": "Miedosa",
+          "ability": "Muro Mágico",
+          "moves": [
+            "Psicoataque",
+            "esfera aural",
+            "brillo mágico",
+            "bola sombra"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Entei",
+          "level": 117,
+          "item": "Pañuelo Elegido",
+          "nature": "Alegre",
+          "ability": "Cabeza Roca",
+          "moves": [
+            "Envite ígneo",
+            "arremetida",
+            "testarazo",
+            "embate supremo"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Raikou",
+          "level": 117,
+          "item": "Globo Helio",
+          "nature": "Modesta",
+          "ability": "Pot.Bruta",
+          "moves": [
+            "Joltioparálisis",
+            "relámpago súbito",
+            "paranormal",
+            "esfera aural"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Latios",
+          "level": 119,
+          "item": "Latiosita",
+          "nature": "Osada",
+          "ability": "Levitación",
+          "moves": [
+            "Psicoataque",
+            "ala aural",
+            "aerochorro",
+            "esfera aural"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel (150 en el resto)"
+        }
+      ]
+    },
+    {
+      "id": "hoenn-s5-side-008",
+      "season": 5,
+      "region": "Hoenn",
+      "category": "mision_secundaria",
+      "location": "SECUNDARIA CUEVA CARDUMEN-ISLA SUPREMA",
+      "trainer": "AS DEL FRENTE ANICETO",
+      "difficulty": "hard",
+      "team": [
+        {
+          "name": "Jirachi",
+          "level": 121,
+          "item": "Banda Focus",
+          "nature": "Modesta",
+          "ability": "Rompemoldes",
+          "moves": [
+            "Trampa rocas",
+            "ida y vuelta",
+            "deseo oculto",
+            "plegaria vital"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Furioseta",
+          "level": 119,
+          "item": "Energía Potenciadora",
+          "nature": "Osada",
+          "ability": "Paleosíntesis",
+          "moves": [
+            "Golpe bajo",
+            "a bocajarro",
+            "bomba germen",
+            "síntesis"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 164 Def, 92 Ps"
+        },
+        {
+          "name": "Lycanrock-Dusk",
+          "level": 118,
+          "item": "Vidasfera",
+          "nature": "Agitada",
+          "ability": "Garra Dura",
+          "moves": [
+            "Roca veloz",
+            "a bocajarro",
+            "golpe bajo",
+            "roca afilada"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At, 252 Vel, 6 Ps"
+        },
+        {
+          "name": "Suicune",
+          "level": 119,
+          "item": "Chaleco Asalto",
+          "nature": "Modesta",
+          "ability": "Muro Mágico",
+          "moves": [
+            "Vapodrenaje",
+            "rayo hielo",
+            "bola sombra",
+            "paranormal"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Def, 6 Ps"
+        },
+        {
+          "name": "Audino",
+          "level": 121,
+          "item": "Audinita",
+          "nature": "Osada",
+          "ability": "Pelaje Recio",
+          "moves": [
+            "Fuerza lunar",
+            "esfera aural",
+            "amortiguador",
+            "bálsamo osado"
+          ],
+          "ivs": "31/31",
+          "evs": "252 Ps, 252 Def, 6 At.Esp"
+        },
+        {
+          "name": "Kyogre Primigenio",
+          "level": 120,
+          "item": "P.Elegido",
+          "nature": "Miedosa",
+          "ability": "Mar del Albor",
+          "moves": [
+            "Pulso primigenio",
+            "trueno",
+            "frío polar",
+            "salpicar"
+          ],
+          "ivs": "31/31",
+          "evs": "252 At.Esp, 252 Vel, 6 Ps"
+        }
+      ]
+    }
+  ]
+}

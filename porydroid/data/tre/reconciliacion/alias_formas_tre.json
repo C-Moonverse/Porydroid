@@ -1,0 +1,156 @@
+[
+ {
+  "nombre_usuario": "Darmanitan Zen",
+  "especie": "Darmanitan",
+  "form_index": 2,
+  "forma_indice": "Darmanitan (Fuego/Psíquico)",
+  "tipos": [
+   "Fuego",
+   "Psíquico"
+  ],
+  "stats_indice": [
+   105,
+   30,
+   105,
+   160,
+   105,
+   55
+  ],
+  "stats_referencia": [
+   105,
+   30,
+   105,
+   160,
+   105,
+   55
+  ],
+  "fuente": "CAMBIOS en STATS (Hackrom Darmanitan Zen)",
+  "estado": "VERIFICADO_POR_STATS"
+ },
+ {
+  "nombre_usuario": "Darmanitan Zen de Galar",
+  "especie": "Darmanitan",
+  "form_index": 5,
+  "forma_indice": "Darmanitan (Hielo/Fuego)",
+  "tipos": [
+   "Hielo",
+   "Fuego"
+  ],
+  "stats_indice": [
+   105,
+   160,
+   65,
+   30,
+   65,
+   135
+  ],
+  "stats_referencia": [
+   105,
+   160,
+   65,
+   30,
+   65,
+   135
+  ],
+  "fuente": "CAMBIOS en STATS (Hackrom Darmanitan Galar Zen)",
+  "estado": "VERIFICADO_POR_STATS"
+ },
+ {
+  "nombre_usuario": "Mewtwo Armadura",
+  "especie": "Mewtwo",
+  "form_index": 3,
+  "forma_indice": "Mewtwo Arm.",
+  "tipos": [
+   "Psíquico",
+   "Acero"
+  ],
+  "stats_indice": [
+   106,
+   120,
+   140,
+   164,
+   140,
+   110
+  ],
+  "stats_referencia": [
+   106,
+   120,
+   140,
+   164,
+   140,
+   110
+  ],
+  "fuente": "Experimentos Rocket (Mewtwo-Arm)",
+  "estado": "VERIFICADO_POR_STATS"
+ },
+ {
+  "nombre_usuario": "Ursaluna Luna Carmesí",
+  "especie": "Ursaluna",
+  "form_index": 1,
+  "forma_indice": "Ursaluna (forma alternativa)",
+  "tipos": [
+   "Tierra",
+   "Normal"
+  ],
+  "stats_indice": [
+   133,
+   100,
+   120,
+   135,
+   85,
+   77
+  ],
+  "stats_referencia": [
+   133,
+   100,
+   120,
+   135,
+   85,
+   77
+  ],
+  "fuente": "CAMBIOS en STATS (Hackrom Ursaluna Luna Carmesí)",
+  "estado": "VERIFICADO_POR_STATS"
+ },
+ {
+  "nombre_usuario": "Calyrex Jinete Espectral",
+  "especie": "Calyrex",
+  "form_index": 2,
+  "forma_indice": "Calyrex (Psíquico/Fantasma)",
+  "tipos": [
+   "Psíquico",
+   "Fantasma"
+  ],
+  "stats_indice": [
+   100,
+   85,
+   80,
+   165,
+   100,
+   150
+  ],
+  "stats_referencia": null,
+  "fuente": "descripción del usuario: muy rápido y mucho Ataque Especial (coincide con Psíquico/Fantasma); antes asignación manual",
+  "estado": "CONFIRMADO_POR_DESCRIPCION"
+ },
+ {
+  "nombre_usuario": "Calyrex Jinete Glacial",
+  "especie": "Calyrex",
+  "form_index": 1,
+  "forma_indice": "Calyrex (Psíquico/Hielo)",
+  "tipos": [
+   "Psíquico",
+   "Hielo"
+  ],
+  "stats_indice": [
+   100,
+   165,
+   150,
+   85,
+   130,
+   50
+  ],
+  "stats_referencia": null,
+  "fuente": "descripción del usuario: mucho Ataque y Defensa, Velocidad 50 (coincide con Psíquico/Hielo)",
+  "estado": "CONFIRMADO_POR_DESCRIPCION"
+ }
+]

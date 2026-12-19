@@ -1,0 +1,47 @@
+{
+  "id": "ref-relicanth-p-cierre-reserva",
+  "tipo": "set",
+  "estado": "aprobado",
+  "particion": "reserva",
+  "aprobado_por": "dueño",
+  "fecha": "2026-12-17",
+  "plan_esperado": "Atacante de cierre con desgaste: Rompecoraza para romper defensas propias y barrer; Branquiboca / Terremoto / Avalancha como STAB y cobertura; Botas Gruesas para no morir a trampas al entrar a cerrar.",
+  "veredicto_esperado": "ok",
+  "razones": [
+    "Rompecoraza marca intención de setup ofensivo de cierre",
+    "EVs 252 Atk / 252 Spe y naturaleza Alegre maximizan el golpe tras el boost",
+    "Botas Gruesas permiten entrar limpio a trampas (entrada de cierre)",
+    "Robustez da margen de un golpe mientras monta o termina el rival"
+  ],
+  "entrada": {
+    "species": "Relicanth-P",
+    "item": "Botas Gruesas",
+    "ability": "Robustez",
+    "level": 150,
+    "evs": {
+      "hp": 0,
+      "atk": 252,
+      "def": 0,
+      "spa": 0,
+      "spd": 0,
+      "spe": 252
+    },
+    "nature": "Alegre",
+    "ivs": {
+      "hp": 31,
+      "atk": 31,
+      "def": 31,
+      "spa": 31,
+      "spd": 31,
+      "spe": 31
+    },
+    "moves": [
+      "Branquiboca",
+      "Terremoto",
+      "Avalancha",
+      "Rompecoraza"
+    ]
+  },
+  "fuente_lista": "lista_pokemon_potencial_TRE-4.md",
+  "notas": "Caso semilla ORDEN. Borrador: el dueño debe confirmar plan/veredicto y firmar. Aprobado por el dueño en chat (2026-12-17, móvil); instancia registra firma. Copia en reserva para Fase 6 (medición). Expandir con casos nuevos cuando el dueño escriba más."
+}

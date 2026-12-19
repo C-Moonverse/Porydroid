@@ -1,0 +1,9700 @@
+[
+  {
+    "species_id": 65,
+    "species_name": "Alakazam",
+    "usage_count": 30,
+    "regions": [
+      "archi7",
+      "archi7-sec",
+      "dlc",
+      "hoenn-sec",
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 116,
+    "sample_trainers": [
+      "VIAJERO EUSINE",
+      "EXCULTISTA MAKI",
+      "CIUDAD IRIS - TORRE CAMPANA#1",
+      "REGRESO ISLA INTA#0",
+      "MISIÓN COMITÉ LIGA POKÉMON#3",
+      "MESETA AÑIL - CALLE VICTORIA#0",
+      "BASE CAOBA - COMBATE TRIPLE (3er adversario)",
+      "LÍDER IRIS JADEN"
+    ]
+  },
+  {
+    "species_id": 59,
+    "species_name": "Arcanine",
+    "usage_count": 26,
+    "regions": [
+      "archi7",
+      "dlc",
+      "hoenn",
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 108,
+    "sample_trainers": [
+      "CIENTÍFICO CELIO",
+      "Blaine",
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#6",
+      "REGRESO ISLA INTA#0",
+      "MISIÓN COMITÉ LIGA POKÉMON#3",
+      "MESETA AÑIL - CALLE VICTORIA#0",
+      "MT.ASCUAS - EVENTO EQUIPO MAGMA#0",
+      "EJECUTIVO ROCKET PROTÓN"
+    ]
+  },
+  {
+    "species_id": 110,
+    "species_name": "Weezing",
+    "usage_count": 26,
+    "regions": [
+      "archi7-sec",
+      "dlc",
+      "hoenn-sec",
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 106,
+    "sample_trainers": [
+      "ADMINISTRADOR PETREL",
+      "KOGA",
+      "NEO LÍDER FUCSIA SHACHIKO",
+      "PRIMER EX-EJECUTIVO ROCKET",
+      "CIENTÍFICO MIGUEL (3er encuentro)",
+      "ADMINISTRADOR ROCKET PETREL",
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#4",
+      "BASE CAOBA - COMBATE TRIPLE (2do adversario)"
+    ]
+  },
+  {
+    "species_id": 130,
+    "species_name": "Gyarados",
+    "usage_count": 25,
+    "regions": [
+      "archi7",
+      "hoenn-sec",
+      "johto",
+      "johto-sec",
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 115,
+    "sample_trainers": [
+      "CIENTÍFICO FUCSIA - MANSIÓN CANELA - COMBATE TRIPLE#2",
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#1",
+      "CUEVA PUNTEADA - EVENTO EQUIPO AQUA#1",
+      "MISTY",
+      "GURÚ PESCADOR FUCSIA",
+      "GURÚ PESCADOR RUTA 12 - CIUDAD FUCSIA#0",
+      "BASE CAOBA - COMBATE TRIPLE (3er adversario)",
+      "ALTO MANDO LANCE (1er encuentro)"
+    ]
+  },
+  {
+    "species_id": 150,
+    "species_name": "Mewtwo",
+    "usage_count": 25,
+    "regions": [
+      "archi7",
+      "dlc",
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 129,
+    "sample_trainers": [
+      "MISIÓN 10 - LABORATORIO OAK#5",
+      "INVESTIGADOR OAK Y JEFE ROCKET GIOVANNI (COMBATE DOBLE)",
+      "TEAM ROCKET LÍDER GIOVANNI",
+      "MISIÓN 10 - LABORATORIO OAK#3",
+      "MEWTWO ARMADURA",
+      "SIMULADOR NIVEL IMPOSIBLE (COMBATE DOBLE)",
+      "MANSIÓN CANELA, CARA OCULTA#2",
+      "MISIÓN 9 - TORRE RADIO LAVANDA#3"
+    ]
+  },
+  {
+    "species_id": 149,
+    "species_name": "Dragonite",
+    "usage_count": 24,
+    "regions": [
+      "archi7",
+      "dlc",
+      "hoenn",
+      "johto",
+      "johto-sec",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 112,
+    "sample_trainers": [
+      "FARERO KEPLER",
+      "SILPH SA - PISOS SUBTERRÁNEOS#2",
+      "EMPERADOR LANCE",
+      "CIUDAD ENDRINO - GUARIDA DRAGÓN#0",
+      "DISCÍPULO PEGASO",
+      "CIUDAD OLIVO - FARO#0",
+      "LÍDER ENDRINO M.DRAGÓN",
+      "ALTO MANDO TORRE DUN - 1ro"
+    ]
+  },
+  {
+    "species_id": 169,
+    "species_name": "Crobat",
+    "usage_count": 24,
+    "regions": [
+      "archi7",
+      "dlc",
+      "hoenn-sec",
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 107,
+    "sample_trainers": [
+      "NEO LÍDER FUCSIA SHACHIKO",
+      "ALTO MANDO AGATHA",
+      "CIUDAD IRIS - TORRE CAMPANA#0",
+      "EJECUTIVO ROCKET PROTÓN",
+      "PUEBLO CAOBA#0",
+      "BASE CAOBA - COMBATE TRIPLE (1er adversario)",
+      "RIVAL ANDRA",
+      "LIGA POKÉMON DE KANTO#2"
+    ]
+  },
+  {
+    "species_id": 373,
+    "species_name": "Salamence",
+    "usage_count": 24,
+    "regions": [
+      "archi7",
+      "hoenn",
+      "hoenn-sec",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 124,
+    "sample_trainers": [
+      "CIUDAD OLIVO - BARCO#0",
+      "MANSIÓN CANELA, CARA OCULTA#1",
+      "CAPITÁN BARCO",
+      "MISIÓN 5 - PUNTANEVA#0",
+      "MISIÓN 6 - CIUDAD ARBORADA#0",
+      "ALTO MANDO DRACÓN",
+      "MT.ASCUAS - EVENTO EQUIPO MAGMA#0",
+      "ASES DEL FRENTE SABINO Y TACTIO (COMBATE DOBLE)"
+    ]
+  },
+  {
+    "species_id": 376,
+    "species_name": "Metagross",
+    "usage_count": 23,
+    "regions": [
+      "archi7",
+      "archi7-sec",
+      "dlc",
+      "hoenn",
+      "hoenn-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 124,
+    "sample_trainers": [
+      "MISIÓN 5 - PUNTANEVA#1",
+      "MANSIÓN CANELA, CARA OCULTA#1",
+      "ADMINISTRADOR JEFE DEVON AMATISTA",
+      "MISIÓN 4 - BASE HOENN#0",
+      "ASES DEL FRENTE SABINO Y TACTIO (COMBATE DOBLE)",
+      "MISIÓN 9 - CÁMARA SELLADA#0",
+      "LÍDER GIMNASIO BLAINE",
+      "ADMINISTRADOR DEVON ZAFIRO"
+    ]
+  },
+  {
+    "species_id": 26,
+    "species_name": "Raichu",
+    "usage_count": 22,
+    "regions": [
+      "dlc",
+      "hoenn",
+      "johto",
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 109,
+    "sample_trainers": [
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#2",
+      "LÍDER MALVALONA ERICO",
+      "CIUDAD IRIS#4",
+      "MISIÓN 2 - CIUDAD MALVALONA#1",
+      "SURGE (1er encuentro)",
+      "CHICA KIMONO 5",
+      "LT.SURGE",
+      "CENTRAL ENERGÍA - MISIÓN ZAPDOS#1"
+    ]
+  },
+  {
+    "species_id": 135,
+    "species_name": "Jolteon",
+    "usage_count": 22,
+    "regions": [
+      "archi7",
+      "johto",
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 104,
+    "sample_trainers": [
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#2",
+      "POKEMANÍACO MATÍAS",
+      "CIUDAD IRIS#4",
+      "MISIÓN COMITÉ LIGA POKÉMON#1",
+      "SURGE (1er encuentro)",
+      "CHICA KIMONO 5",
+      "BASE CAOBA - COMBATE TRIPLE (3er adversario)",
+      "MANSIÓN CANELA, CARA OCULTA#0"
+    ]
+  },
+  {
+    "species_id": 142,
+    "species_name": "Aerodactyl",
+    "usage_count": 22,
+    "regions": [
+      "archi7",
+      "johto",
+      "johto-sec",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 104,
+    "sample_trainers": [
+      "CIENTÍFICO CELIO",
+      "BILL/MIGUEL COMBATE DOBLE",
+      "HO-OH PRIMIGENIO",
+      "CIENTÍFICO MIGUEL",
+      "COLECCIONISTA BILL (2do encuentro)",
+      "CIUDAD AZAFRÁN - MISIÓN SILPH SA#3",
+      "CIENTÍFICO LABORATORIO IRIS",
+      "ALTO MANDO LANCE (1er encuentro)"
+    ]
+  },
+  {
+    "species_id": 6,
+    "species_name": "Charizard",
+    "usage_count": 21,
+    "regions": [
+      "archi7",
+      "hoenn-sec",
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 118,
+    "sample_trainers": [
+      "MONTE PLATEADO - INTERIOR CUEVA#0",
+      "SECUNDARIA MUSEOS HOENN#1",
+      "ASES DEL FRENTE SABINO Y TACTIO (COMBATE DOBLE)",
+      "BASE CAOBA - COMBATE TRIPLE (3er adversario)",
+      "MANSIÓN CANELA, CARA OCULTA#0",
+      "ALTO MANDO LANCE (1er encuentro)",
+      "MIEMBRO COMITÉ 1",
+      "PRIMER ESTAFADOR"
+    ]
+  },
+  {
+    "species_id": 128,
+    "species_name": "Tauros",
+    "usage_count": 21,
+    "regions": [
+      "johto",
+      "johto-sec",
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 83,
+    "sample_trainers": [
+      "SECUNDARIA ESTAFADORES KANTO - ALMACÉN MAR ESTE C.OLIVO#0",
+      "SEGUNDO ESTAFADOR",
+      "GIMNASIO CIUDAD VERDE - ÚLTIMA MEDALLA#2",
+      "CRIAPOKEMON TAUROS/MILTANK RUTA 34#0",
+      "CRIAPOKEMON TAUROS/MILTANK RUTA 34#1",
+      "SEGUNDO CRIAPOKEMON",
+      "BASE CAOBA - COMBATE TRIPLE (2do adversario)",
+      "CIENTÍFICO FUCSIA - MANSIÓN CANELA - COMBATE TRIPLE#1"
+    ]
+  },
+  {
+    "species_id": 248,
+    "species_name": "Tyranitar",
+    "usage_count": 21,
+    "regions": [
+      "archi7",
+      "dlc",
+      "hoenn",
+      "johto",
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 123,
+    "sample_trainers": [
+      "CIUDAD OLIVO - BARCO#0",
+      "CAPITÁN BARCO",
+      "MISIÓN 10 - LABORATORIO OAK#1",
+      "MISIÓN 2 - CIUDAD MALVALONA#2",
+      "CUEVA UNIÓN#0",
+      "REGRESO ISLA INTA#0",
+      "MANSIÓN CANELA, CARA OCULTA#2",
+      "PROFESOR ELM"
+    ]
+  },
+  {
+    "species_id": 382,
+    "species_name": "Kyogre",
+    "usage_count": 21,
+    "regions": [
+      "archi7",
+      "dlc",
+      "hoenn",
+      "hoenn-sec",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 128,
+    "sample_trainers": [
+      "SECUNDARIA CUEVA CARDUMEN-ISLA SUPREMA#0",
+      "CUEVA PUNTEADA - EVENTO EQUIPO AQUA#1",
+      "RUINAS ALFA - CÁMARAS SELLADAS#8",
+      "ZEUS RUINAS ALFA",
+      "AS DEL FRENTE ANICETO",
+      "KYOGRE PRIMIGENIO",
+      "ADMINISTRADORES DEVON ZAFIRO Y ESMERALDA (COMBATE DOBLE)",
+      "ADMINISTRADOR DEVON ZAFIRO"
+    ]
+  },
+  {
+    "species_id": 9,
+    "species_name": "Blastoise",
+    "usage_count": 20,
+    "regions": [
+      "archi7",
+      "dlc",
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 105,
+    "sample_trainers": [
+      "MONTE PLATEADO - INTERIOR CUEVA#0",
+      "REGRESO ISLA INTA#0",
+      "MESETA AÑIL - CALLE VICTORIA#0",
+      "RUTA 13 - MISIÓN ARTICUNO#0",
+      "MANSIÓN CANELA, CARA OCULTA#0",
+      "MISIÓN 8 - CEMENTERIO PUEBLO LAVANDA#1",
+      "MIEMBRO COMITÉ 1",
+      "ENTRENADOR AZUL"
+    ]
+  },
+  {
+    "species_id": 115,
+    "species_name": "Kangaskhan",
+    "usage_count": 20,
+    "regions": [
+      "archi7-sec",
+      "hoenn-sec",
+      "johto",
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 110,
+    "sample_trainers": [
+      "CIENTÍFICO MIGUEL (2do encuentro)",
+      "NEO LÍDER FUCSIA SHACHIKO",
+      "POKEMANÍACO MATÍAS",
+      "COLECCIONISTA BILL (2do encuentro)",
+      "TÚNEL ROCA - MISIÓN KANGASKHAN PERDIDO#1",
+      "BASE CAOBA - COMBATE TRIPLE (3er adversario)",
+      "GUARDIA",
+      "CIUDAD AZAFRÁN - MISIÓN SILPH SA#3"
+    ]
+  },
+  {
+    "species_id": 217,
+    "species_name": "Ursaring",
+    "usage_count": 20,
+    "regions": [
+      "archi7",
+      "dlc",
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 99,
+    "sample_trainers": [
+      "CIUDAD AZAFRÁN - MISIÓN SILPH SA#0",
+      "PUEBLO CAOBA#1",
+      "MESETA AÑIL - CALLE VICTORIA#1",
+      "MOTORISTA 1",
+      "ANDRA (5to encuentro)",
+      "BASE CAOBA - COMBATE TRIPLE (2do adversario)",
+      "COMBATE TRIPLE VS MOTORISTAS#0",
+      "MONTE PLATEADO - RUTA 28#0"
+    ]
+  },
+  {
+    "species_id": 38,
+    "species_name": "Ninetales",
+    "usage_count": 19,
+    "regions": [
+      "hoenn",
+      "johto",
+      "johto-sec",
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 107,
+    "sample_trainers": [
+      "Blaine",
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#6",
+      "CIUDAD IRIS#0",
+      "SECUNDARIA ESTAFADORES KANTO - ALMACÉN MAR ESTE C.OLIVO#0",
+      "CHICA KIMONO 1",
+      "SEGUNDO ESTAFADOR",
+      "MISIÓN 1 - MONTE CENIZO#1",
+      "LÍDER CAOBA FREDO"
+    ]
+  },
+  {
+    "species_id": 80,
+    "species_name": "Slowbro",
+    "usage_count": 19,
+    "regions": [
+      "johto",
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 78,
+    "sample_trainers": [
+      "GUARDA SAFARI SLOWPOKE",
+      "GURÚ PESCADOR RUTA 12 - CIUDAD FUCSIA#1",
+      "TRABAJADOR SILPH",
+      "GIMNASIO CIUDAD VERDE - ÚLTIMA MEDALLA#0",
+      "EJECUTIVO ROCKET PROTÓN",
+      "LIGA POKÉMON DE KANTO#0",
+      "POZO SLOWPOKE#0",
+      "ALTO MANDO LORELEI"
+    ]
+  },
+  {
+    "species_id": 214,
+    "species_name": "Heracross",
+    "usage_count": 19,
+    "regions": [
+      "archi7",
+      "dlc",
+      "hoenn",
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 111,
+    "sample_trainers": [
+      "REGRESO ISLA INTA#0",
+      "MISIÓN 4 - PUEBLO AZULIZA#0",
+      "INTERIOR TORRE DUN#1",
+      "MISIÓN 8 - CEMENTERIO PUEBLO LAVANDA#1",
+      "LÍDER AZULIZA MARCIAL",
+      "MONTE PLATEADO - RUTA 28#0",
+      "RIVAL ANDRA",
+      "MISIÓN 3 - RUTA 47#2"
+    ]
+  },
+  {
+    "species_id": 18,
+    "species_name": "Pidgeot",
+    "usage_count": 18,
+    "regions": [
+      "archi7",
+      "dlc",
+      "johto",
+      "johto-sec",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 99,
+    "sample_trainers": [
+      "REGRESO ISLA INTA#0",
+      "DISCÍPULO PEGASO",
+      "MESETA AÑIL - CALLE VICTORIA#0",
+      "CIUDAD MALVA#1",
+      "RUTA 13 - MISIÓN ARTICUNO#0",
+      "MISIÓN 2 - VÍAS TREN#0",
+      "CORRIENTES AL OESTE DE CIUDAD CEREZO#0",
+      "AZUL (2do encuentro)"
+    ]
+  },
+  {
+    "species_id": 20,
+    "species_name": "Raticate",
+    "usage_count": 18,
+    "regions": [
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 41,
+    "sample_trainers": [
+      "ALTO RANGO FRANK (1er encuentro)",
+      "EJECUTIVO ROCKET FRANK",
+      "GURÚ PESCADOR CARMÍN - MANSIÓN AZULONA#0",
+      "CIENTÍFICO FUCSIA - MANSIÓN CANELA - COMBATE TRIPLE#0",
+      "MT.MOON - MISION FÓSILES#0",
+      "SEGUNDO ESTAFADOR",
+      "CIENTÍFICO FUCSIA - MANSIÓN CANELA - COMBATE TRIPLE#1",
+      "PRIMER ESTAFADOR"
+    ]
+  },
+  {
+    "species_id": 141,
+    "species_name": "Kabutops",
+    "usage_count": 18,
+    "regions": [
+      "archi7-sec",
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 97,
+    "sample_trainers": [
+      "ADMINISTRADOR ROCKET FRANK",
+      "EJECUTIVO ROCKET FRANK",
+      "MUSEO PLATEADA - MOTORISTA AZAFRÁN#0",
+      "BROCK",
+      "SABIO THOMAS",
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#0",
+      "MISIÓN COMITÉ LIGA POKÉMON#4",
+      "EX-ADMINISTRADOR ROCKET FRANK"
+    ]
+  },
+  {
+    "species_id": 24,
+    "species_name": "Arbok",
+    "usage_count": 17,
+    "regions": [
+      "hoenn",
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 115,
+    "sample_trainers": [
+      "EJECUTIVO ROCKET FRANK",
+      "CIUDAD CARMÍN - ANCIANO Y SU MACHOP#1",
+      "ALTO MANDO AGATHA",
+      "GURÚ PESCADOR CARMÍN - MANSIÓN AZULONA#0",
+      "MISIÓN 2 - CIUDAD MALVALONA#2",
+      "CIENTÍFICO FUCSIA - MANSIÓN CANELA - COMBATE TRIPLE#2",
+      "DOMADOR TIENDA BICIS",
+      "DOMADOR MACUTO"
+    ]
+  },
+  {
+    "species_id": 105,
+    "species_name": "Marowak",
+    "usage_count": 17,
+    "regions": [
+      "hoenn-sec",
+      "johto",
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 109,
+    "sample_trainers": [
+      "POKEMANÍACO MATÍAS",
+      "GUARDIÁN 3",
+      "CIUDAD IRIS - TORRE CAMPANA#0",
+      "TORRE POKÉMON - MISIÓN FUJI Y PROTÓN#2",
+      "SECUNDARIA FUJI NEO TÚNEL ROCA#1",
+      "GUARDIA",
+      "TORRE POKÉMON - MISIÓN FUJI Y PROTÓN#0",
+      "LABORATORIO CANELA - SUBTERRÁNEO RUTA 5#0"
+    ]
+  },
+  {
+    "species_id": 125,
+    "species_name": "Electabuzz",
+    "usage_count": 17,
+    "regions": [
+      "johto",
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 80,
+    "sample_trainers": [
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#2",
+      "CIUDAD AZAFRÁN - MISIÓN SILPH SA#0",
+      "CIUDAD IRIS#4",
+      "SEGUNDO ESTAFADOR",
+      "RUTA 10#0",
+      "SURGE (1er encuentro)",
+      "CHICA KIMONO 5",
+      "CIENTÍFICO FUCSIA - MANSIÓN CANELA - COMBATE TRIPLE#1"
+    ]
+  },
+  {
+    "species_id": 143,
+    "species_name": "Snorlax",
+    "usage_count": 17,
+    "regions": [
+      "archi7-sec",
+      "hoenn-sec",
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 116,
+    "sample_trainers": [
+      "MONTE PLATEADO - INTERIOR CUEVA#0",
+      "MISIÓN COMITÉ LIGA POKÉMON#3",
+      "MISIÓN COMITÉ LIGA POKÉMON#1",
+      "PRESIDENTE SILPH (1er encuentro)",
+      "MIEMBRO COMITÉ 2",
+      "MIEMBRO COMITÉ 1",
+      "MIEMBRO COMITÉ 3",
+      "PRESIDENTE SILPH"
+    ]
+  },
+  {
+    "species_id": 241,
+    "species_name": "Miltank",
+    "usage_count": 17,
+    "regions": [
+      "archi7-sec",
+      "johto-sec",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 80,
+    "sample_trainers": [
+      "CRIAPOKEMON TAUROS/MILTANK RUTA 34#0",
+      "CRIAPOKEMON TAUROS/MILTANK RUTA 34#1",
+      "SEGUNDO CRIAPOKEMON",
+      "POKÉLOTODO",
+      "ISLA SÉTIMA - CAJAS ANCIANA - GIMNASIO NORMAL#0",
+      "PRIMER CRIAPOKÉMON",
+      "LÍDER SÉTIMA ZOE",
+      "MISIÓN COMITÉ LIGA POKÉMON#2"
+    ]
+  },
+  {
+    "species_id": 383,
+    "species_name": "Groudon",
+    "usage_count": 17,
+    "regions": [
+      "archi7",
+      "dlc",
+      "hoenn",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 125,
+    "sample_trainers": [
+      "MISIÓN 1 - MONTE CENIZO#0",
+      "RUINAS ALFA - CÁMARAS SELLADAS#8",
+      "MISIÓN 4 - BASE HOENN#0",
+      "ZEUS RUINAS ALFA",
+      "CIUDAD IRIS - TORRE QUEMADA#0",
+      "MT.ASCUAS - EVENTO EQUIPO MAGMA#1",
+      "CIUDAD IRIS - TORRE CAMPANA#2",
+      "VIAJERO ZEUS"
+    ]
+  },
+  {
+    "species_id": 461,
+    "species_name": "Weavile",
+    "usage_count": 17,
+    "regions": [
+      "archi7",
+      "dlc",
+      "hoenn",
+      "johto",
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 113,
+    "sample_trainers": [
+      "LÍDER PUNTANEVA INVERNA",
+      "MISIÓN 2 - CIUDAD MALVALONA#2",
+      "MISIÓN 5 - PUNTANEVA#2",
+      "MONTE PLATEADO - RUTA 28#0",
+      "RIVAL ANDRA",
+      "MISIÓN 3 - RUTA 47#2",
+      "TERCER ESTAFADOR",
+      "SECUNDARIA ESTAFADORES KANTO - ALMACÉN MAR ESTE C.OLIVO#2"
+    ]
+  },
+  {
+    "species_id": 144,
+    "species_name": "Articuno",
+    "usage_count": 16,
+    "regions": [
+      "archi7",
+      "hoenn",
+      "hoenn-sec",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 116,
+    "sample_trainers": [
+      "MISIÓN 6 - CIUDAD ARBORADA#0",
+      "SILPH SA - PISOS SUBTERRÁNEOS#2",
+      "ISLAS ESPUMA - MISIÓN ARTICUNO#0",
+      "SECUNDARIA MUSEOS HOENN#1",
+      "ASES DEL FRENTE SABINO Y TACTIO (COMBATE DOBLE)",
+      "ARTICUNO",
+      "LÍDER IRIS JADEN",
+      "LÍDER CAOBA FREDO"
+    ]
+  },
+  {
+    "species_id": 146,
+    "species_name": "Moltres",
+    "usage_count": 16,
+    "regions": [
+      "archi7",
+      "hoenn",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 114,
+    "sample_trainers": [
+      "LÍDER ARBORADA ALANA",
+      "MISIÓN 6 - CIUDAD ARBORADA#0",
+      "SILPH SA - PISOS SUBTERRÁNEOS#2",
+      "LÍDER GIMNASIO TRIGAL VALERIA",
+      "LÍDER ENDRINO M.DRAGÓN",
+      "MT.ASCUAS - EVENTO EQUIPO MAGMA#1",
+      "ENTRENADOR ROJO",
+      "MISIÓN COMITÉ LIGA POKÉMON#7"
+    ]
+  },
+  {
+    "species_id": 68,
+    "species_name": "Machamp",
+    "usage_count": 15,
+    "regions": [
+      "dlc",
+      "hoenn",
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 112,
+    "sample_trainers": [
+      "LIGA POKÉMON DE KANTO#1",
+      "MONTE PLATEADO - INTERIOR CUEVA#0",
+      "CIUDAD ORQUÍDEA - GIMNASIO#0",
+      "MISIÓN COMITÉ LIGA POKÉMON#3",
+      "MISIÓN 4 - PUEBLO AZULIZA#0",
+      "COMBATE TRIPLE VS MOTORISTAS#2",
+      "MOTORISTA 3",
+      "ALTO MANDO BRUNO"
+    ]
+  },
+  {
+    "species_id": 73,
+    "species_name": "Tentacruel",
+    "usage_count": 15,
+    "regions": [
+      "archi7",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 66,
+    "sample_trainers": [
+      "KOGA",
+      "CIUDAD AZAFRÁN - MISIÓN SILPH SA#0",
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#4",
+      "MESETA AÑIL - CALLE VICTORIA#1",
+      "ANDRA (5to encuentro)",
+      "ANDRA (3er encuentro)",
+      "RIVAL ANDRA",
+      "BASE ROCKET PROFUNDA#1"
+    ]
+  },
+  {
+    "species_id": 94,
+    "species_name": "Gengar",
+    "usage_count": 15,
+    "regions": [
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 95,
+    "sample_trainers": [
+      "ALTO MANDO AGATHA",
+      "GUARDIÁN 4",
+      "CIUDAD IRIS - TORRE CAMPANA#1",
+      "CIUDAD IRIS - TORRE CAMPANA#0",
+      "CIUDAD MALVA#0",
+      "LIGA POKÉMON DE KANTO#2",
+      "EX ALTO MANDO AGATHA",
+      "MAESTRO TORRE BELLSPROUT"
+    ]
+  },
+  {
+    "species_id": 101,
+    "species_name": "Electrode",
+    "usage_count": 15,
+    "regions": [
+      "dlc",
+      "hoenn",
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 109,
+    "sample_trainers": [
+      "CIENTÍFICO MIGUEL (2do encuentro)",
+      "VIAJERO EUSINE",
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#2",
+      "LÍDER MALVALONA ERICO",
+      "CUEVA UNIÓN#0",
+      "MISIÓN 2 - CIUDAD MALVALONA#1",
+      "TÚNEL ROCA - MISIÓN KANGASKHAN PERDIDO#1",
+      "SURGE (1er encuentro)"
+    ]
+  },
+  {
+    "species_id": 145,
+    "species_name": "Zapdos",
+    "usage_count": 15,
+    "regions": [
+      "archi7",
+      "dlc",
+      "hoenn",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 114,
+    "sample_trainers": [
+      "LÍDER ORQUÍDEA ANÍBAL",
+      "MISIÓN 7 - SUBTERRÁNEOS KANTO#1",
+      "MISIÓN 6 - CIUDAD ARBORADA#0",
+      "SILPH SA - PISOS SUBTERRÁNEOS#2",
+      "CENTRAL ENERGÍA - MISIÓN ZAPDOS#0",
+      "LT.SURGE",
+      "CAMPEÓN ROJO",
+      "ZAPDOS"
+    ]
+  },
+  {
+    "species_id": 350,
+    "species_name": "Milotic",
+    "usage_count": 15,
+    "regions": [
+      "archi7-sec",
+      "dlc",
+      "hoenn-sec",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 115,
+    "sample_trainers": [
+      "CIUDAD OLIVO - BARCO#0",
+      "EXCULTISTA MAKI",
+      "CAPITÁN BARCO",
+      "ISLA SÉTIMA - OESTE ISLA ORIGEN#0",
+      "AS DEL FRENTE FORTUNIA",
+      "SECUNDARIA MUSEOS HOENN#0",
+      "MONTE PLATEADO - RUTA 28#0",
+      "RIVAL ANDRA"
+    ]
+  },
+  {
+    "species_id": 462,
+    "species_name": "Magnezone",
+    "usage_count": 15,
+    "regions": [
+      "archi7",
+      "hoenn",
+      "johto",
+      "johto-sec",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 110,
+    "sample_trainers": [
+      "LÍDER MALVALONA ERICO",
+      "CUEVA UNIÓN#0",
+      "CIUDAD OLIVO - GIMNASIO#0",
+      "MISIÓN 2 - CIUDAD MALVALONA#1",
+      "PROFESOR ELM",
+      "SILPH SA - PISOS SUBTERRÁNEOS#0",
+      "PRESIDENTE SILPH",
+      "MISIÓN COMITÉ LIGA POKÉMON#7"
+    ]
+  },
+  {
+    "species_id": 467,
+    "species_name": "Magmortar",
+    "usage_count": 15,
+    "regions": [
+      "archi7",
+      "hoenn",
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 108,
+    "sample_trainers": [
+      "Blaine",
+      "MANSIÓN CANELA, CARA OCULTA#1",
+      "SECUNDARIA ESTAFADORES KANTO - ALMACÉN MAR ESTE C.OLIVO#1",
+      "SEGUNDO ESTAFADOR",
+      "LÍDER GIMNASIO BLAINE",
+      "MISIÓN 1 - MONTE CENIZO#1",
+      "SECUNDARIA CARBÓN AZALEA - ANCIANOS PUEBLO CAOBA#0",
+      "SILPH SA - PISOS SUBTERRÁNEOS#0"
+    ]
+  },
+  {
+    "species_id": 3,
+    "species_name": "Venusaur",
+    "usage_count": 14,
+    "regions": [
+      "archi7",
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 83,
+    "sample_trainers": [
+      "MONTE PLATEADO - INTERIOR CUEVA#0",
+      "LIGA POKÉMON DE KANTO#4",
+      "PRESIDENTE SILPH (1er encuentro)",
+      "MANSIÓN CANELA, CARA OCULTA#0",
+      "MIEMBRO COMITÉ 1",
+      "SILPH SA - PISOS SUBTERRÁNEOS#0",
+      "PRESIDENTE SILPH",
+      "ENTRENADORA DALIA"
+    ]
+  },
+  {
+    "species_id": 330,
+    "species_name": "Flygon",
+    "usage_count": 14,
+    "regions": [
+      "archi7",
+      "dlc",
+      "hoenn",
+      "hoenn-sec",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 121,
+    "sample_trainers": [
+      "CIUDAD OLIVO - BARCO#0",
+      "SECUNDARIA CHICA PLAYA CIUDAD PORTUAL#0",
+      "CAPITÁN BARCO",
+      "MISIÓN 5 - PUNTANEVA#0",
+      "CIENTÍFICO MIGUEL Y DOCTOR RASMUS (COMBATE DOBLE)",
+      "CIENTÍFICO MIGUEL",
+      "MISIÓN 9 - TORRE RADIO LAVANDA#1",
+      "MISIÓN 9 - CÁMARA SELLADA#3"
+    ]
+  },
+  {
+    "species_id": 380,
+    "species_name": "Latias",
+    "usage_count": 14,
+    "regions": [
+      "dlc",
+      "hoenn",
+      "hoenn-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 119,
+    "sample_trainers": [
+      "ALTO MANDO TORRE DUN - 4ro",
+      "MISIÓN 5 - PUNTANEVA#0",
+      "ALTO MANDO DRACÓN",
+      "MISIÓN 4 - BASE HOENN#0",
+      "SECUNDARIA MUSEOS HOENN#1",
+      "ASES DEL FRENTE SABINO Y TACTIO (COMBATE DOBLE)",
+      "INTERIOR TORRE DUN#3",
+      "MISIÓN 9 - CÁMARA SELLADA#0"
+    ]
+  },
+  {
+    "species_id": 445,
+    "species_name": "Garchomp",
+    "usage_count": 14,
+    "regions": [
+      "archi7",
+      "archi7-sec",
+      "hoenn",
+      "johto-sec",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 122,
+    "sample_trainers": [
+      "ADMINISTRADOR ROCKET FRANK",
+      "TEAM ROCKET LÍDER GIOVANNI",
+      "SECUNDARIA BAR OLIVO - SUBTERRÁNEOS TRIGAL#0",
+      "MISIÓN COMITÉ LIGA POKÉMON#4",
+      "DESPACHO GIOVANNI BASE PROFUNDA#0",
+      "SIMULADOR NIVEL 7",
+      "EX-ADMINISTRADOR ROCKET FRANK",
+      "MISIÓN 10 - LABORATORIO OAK#0"
+    ]
+  },
+  {
+    "species_id": 466,
+    "species_name": "Electivire",
+    "usage_count": 14,
+    "regions": [
+      "archi7",
+      "dlc",
+      "johto-sec",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 111,
+    "sample_trainers": [
+      "LÍDER MALVALONA ERICO",
+      "SECUNDARIA ESTAFADORES KANTO - ALMACÉN MAR ESTE C.OLIVO#0",
+      "RIVAL ANDRA",
+      "ANDRA (5to encuentro)",
+      "PRIMER ESTAFADOR",
+      "MISIÓN 7 - SUBTERRÁNEOS KANTO#1",
+      "SURGE",
+      "MESETA AÑIL - CALLE VICTORIA#1"
+    ]
+  },
+  {
+    "species_id": 635,
+    "species_name": "Hydreigon",
+    "usage_count": 14,
+    "regions": [
+      "archi7",
+      "dlc",
+      "johto",
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 102,
+    "sample_trainers": [
+      "CULTO PUEBLO LAVANDA#0",
+      "CIUDAD TRIGAL#0",
+      "LÍDER GIMNASIO TRIGAL VALERIA",
+      "SECUNDARIA BAR OLIVO - SUBTERRÁNEOS TRIGAL#0",
+      "CULTO PUEBLO LAVANDA#2",
+      "LÍDER SECTA LAIREB",
+      "MOTORISTA 3",
+      "COMBATE TRIPLE VS MOTORISTAS#2"
+    ]
+  },
+  {
+    "species_id": 42,
+    "species_name": "Golbat",
+    "usage_count": 13,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 50,
+    "sample_trainers": [
+      "CIUDAD AZAFRÁN - MISIÓN SILPH SA#0",
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#4",
+      "GIMNASIO CIUDAD VERDE - ÚLTIMA MEDALLA#0",
+      "RUTA 10#0",
+      "ANDRA (5to encuentro)",
+      "ANDRA (3er encuentro)",
+      "BASE ROCKET PROFUNDA#1",
+      "ANDRA (4to encuentro)"
+    ]
+  },
+  {
+    "species_id": 78,
+    "species_name": "Rapidash",
+    "usage_count": 13,
+    "regions": [
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 100,
+    "sample_trainers": [
+      "Blaine",
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#6",
+      "CIUDAD CARMÍN - ANCIANO Y SU MACHOP#0",
+      "CIENTÍFICO FUCSIA - MANSIÓN CANELA - COMBATE TRIPLE#2",
+      "PRESIDENTE CLUB FANS",
+      "PRESIDENTE SILPH (1er encuentro)",
+      "LÍDER MALVA PEGASO",
+      "TERCER ESTAFADOR"
+    ]
+  },
+  {
+    "species_id": 89,
+    "species_name": "Muk",
+    "usage_count": 13,
+    "regions": [
+      "dlc",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 101,
+    "sample_trainers": [
+      "CIENTÍFICO MIGUEL (2do encuentro)",
+      "KOGA",
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#4",
+      "GIMNASIO CIUDAD VERDE - ÚLTIMA MEDALLA#0",
+      "EJECUTIVO ROCKET PROTÓN",
+      "TÚNEL ROCA - MISIÓN KANGASKHAN PERDIDO#1",
+      "MOTORISTA 1",
+      "COMBATE TRIPLE VS MOTORISTAS#0"
+    ]
+  },
+  {
+    "species_id": 131,
+    "species_name": "Lapras",
+    "usage_count": 13,
+    "regions": [
+      "dlc-sec",
+      "hoenn",
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 112,
+    "sample_trainers": [
+      "CIENTÍFICO CELIO",
+      "LÍDER PUNTANEVA INVERNA",
+      "MONTE PLATEADO - INTERIOR CUEVA#0",
+      "SECUNDARIA FARO BILL NEO CELESTE#0",
+      "MISIÓN COMITÉ LIGA POKÉMON#3",
+      "LIGA POKÉMON DE KANTO#0",
+      "MISIÓN 5 - PUNTANEVA#2",
+      "ALTO MANDO LORELEI"
+    ]
+  },
+  {
+    "species_id": 196,
+    "species_name": "Espeon",
+    "usage_count": 13,
+    "regions": [
+      "archi7-sec",
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 86,
+    "sample_trainers": [
+      "MONTE PLATEADO - INTERIOR CUEVA#0",
+      "ISLA SÉTIMA - OESTE ISLA ORIGEN#0",
+      "CIUDAD IRIS#1",
+      "SABRINA",
+      "CIUDAD MALVA#0",
+      "CAMPEÓN ROJO",
+      "CHICA KIMONO 2",
+      "LIGA POKÉMON DE KANTO#4"
+    ]
+  },
+  {
+    "species_id": 243,
+    "species_name": "Raikou",
+    "usage_count": 13,
+    "regions": [
+      "dlc",
+      "hoenn-sec",
+      "johto-sec",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 127,
+    "sample_trainers": [
+      "VIAJERO EUSINE",
+      "EMPERADOR LANCE",
+      "PROFESOR ELM",
+      "PUEBLO PRIMAVERA - LABORATORIO ELM#0",
+      "VIAJERO EUSINE Y COLECCIONISTA BILL (COMBATE DOBLE)",
+      "LIGA POKÉMON DE KANTO#5",
+      "GRAN MAESTRO TORRE DUN",
+      "SECUNDARIA MUSEOS HOENN#2"
+    ]
+  },
+  {
+    "species_id": 257,
+    "species_name": "Blaziken",
+    "usage_count": 13,
+    "regions": [
+      "archi7",
+      "dlc",
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 119,
+    "sample_trainers": [
+      "MT.ASCUAS - EVENTO EQUIPO MAGMA#0",
+      "MISIÓN 4 - BASE HOENN#0",
+      "MISIÓN 4 - PUEBLO AZULIZA#0",
+      "MISIÓN 9 - CÁMARA SELLADA#0",
+      "LÍDER LAVACALDA CANDELA",
+      "MISIÓN 1 - MONTE CENIZO#1",
+      "ADMINISTRADOR DEVON RUBÍ",
+      "LÍDER AZULIZA MARCIAL"
+    ]
+  },
+  {
+    "species_id": 430,
+    "species_name": "Honchkrow",
+    "usage_count": 13,
+    "regions": [
+      "archi7",
+      "archi7-sec",
+      "hoenn",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 112,
+    "sample_trainers": [
+      "ALTO MANDO AGATHA",
+      "MISIÓN 2 - CIUDAD MALVALONA#2",
+      "TEAM ROCKET LÍDER GIOVANNI",
+      "ISLA SECUNDA - NEGOCIO RECREATIVOS COMBATE TRIPLE#1",
+      "DESPACHO GIOVANNI BASE PROFUNDA#0",
+      "CHICA KIMONO 3",
+      "SEGUNDO EX-EJECUTIVO ROCKET",
+      "EX ALTO MANDO AGATHA"
+    ]
+  },
+  {
+    "species_id": 474,
+    "species_name": "Porygon-Z",
+    "usage_count": 13,
+    "regions": [
+      "archi7",
+      "dlc",
+      "hoenn",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 127,
+    "sample_trainers": [
+      "SILPH SA - PISOS SUBTERRÁNEOS#2",
+      "CABINA SEGURIDAD 4",
+      "MISIÓN 10 - LABORATORIO OAK#4",
+      "MISIÓN 5 - VOLCÁN ISLA CANELA#3",
+      "MISIÓN COMITÉ LIGA POKÉMON#7",
+      "VIAJERO EUSINE Y COLECCIONISTA BILL (COMBATE DOBLE)",
+      "DIRECTOR CG LIGA",
+      "COLECCIONISTA BILL"
+    ]
+  },
+  {
+    "species_id": 106,
+    "species_name": "Hitmonlee",
+    "usage_count": 12,
+    "regions": [
+      "johto",
+      "johto-sec",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 82,
+    "sample_trainers": [
+      "LIGA POKÉMON DE KANTO#1",
+      "BRUNO (1er encuentro)",
+      "SECUNDARIA ESTAFADORES KANTO - ALMACÉN MAR ESTE C.OLIVO#1",
+      "SEGUNDO ESTAFADOR",
+      "RUTA 16 - MISIÓN ARTICUNO#0",
+      "BASE CAOBA - COMBATE TRIPLE (2do adversario)",
+      "ALTO MANDO BRUNO",
+      "PRIMER ESTAFADOR"
+    ]
+  },
+  {
+    "species_id": 136,
+    "species_name": "Flareon",
+    "usage_count": 12,
+    "regions": [
+      "johto",
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 82,
+    "sample_trainers": [
+      "CIUDAD IRIS#0",
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#6",
+      "POKEMANÍACO MATÍAS",
+      "CHICA KIMONO 1",
+      "POKÉLOTODO",
+      "LABORATORIO OAK#0",
+      "DALIA (1er encuentro)",
+      "LABORATORIO CANELA - SUBTERRÁNEO RUTA 5#0"
+    ]
+  },
+  {
+    "species_id": 178,
+    "species_name": "Xatu",
+    "usage_count": 12,
+    "regions": [
+      "hoenn",
+      "johto",
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 114,
+    "sample_trainers": [
+      "MUSEO PLATEADA - MOTORISTA AZAFRÁN#0",
+      "GUARDIÁN 5",
+      "SABIO THOMAS",
+      "TORRE POKÉMON - MISIÓN FUJI Y PROTÓN#1",
+      "CIUDAD IRIS#1",
+      "MISIÓN 7 - CALAGUA Y ALGARIA#0",
+      "LÍDERES VITO Y LETI (COMBATE DOBLE)",
+      "RUINAS ALFA - CÁMARAS SELLADAS#4"
+    ]
+  },
+  {
+    "species_id": 181,
+    "species_name": "Ampharos",
+    "usage_count": 12,
+    "regions": [
+      "hoenn",
+      "johto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 110,
+    "sample_trainers": [
+      "FARERO KEPLER",
+      "MUSEO PLATEADA - MOTORISTA AZAFRÁN#0",
+      "LÍDER MALVALONA ERICO",
+      "SABIO THOMAS",
+      "CIUDAD OLIVO - FARO#0",
+      "MISIÓN 2 - CIUDAD MALVALONA#1",
+      "SURGE"
+    ]
+  },
+  {
+    "species_id": 229,
+    "species_name": "Houndoom",
+    "usage_count": 12,
+    "regions": [
+      "dlc",
+      "johto",
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 103,
+    "sample_trainers": [
+      "MOTORISTA FLORÍN",
+      "MOTORISTA 3",
+      "GIMNASIO CIUDAD VERDE - ÚLTIMA MEDALLA#2",
+      "BASE CAOBA - COMBATE TRIPLE (2do adversario)",
+      "CAZABICHOS PLATEADA - JARDÍN CARMÍN#0",
+      "MISIÓN 6 - NEO CENTRAL ENERGÍA & VÍAS TRIGAL-AZAFRÁN#0",
+      "ADMINISTRADOR JEFE ROCKET ATLAS",
+      "PUEBLO CAOBA#1"
+    ]
+  },
+  {
+    "species_id": 260,
+    "species_name": "Swampert",
+    "usage_count": 12,
+    "regions": [
+      "archi7",
+      "dlc",
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 120,
+    "sample_trainers": [
+      "MISIÓN 9 - CÁMARA SELLADA#2",
+      "ADMINISTRADORES DEVON ZAFIRO Y ESMERALDA (COMBATE DOBLE)",
+      "MISIÓN 3 - NAO ABANDONADA#0",
+      "ADMINISTRADOR DEVON ZAFIRO",
+      "ALMIRANTE TOLO",
+      "MISIÓN 1 - LAGO FURIA#0",
+      "CUEVA PUNTEADA - EVENTO EQUIPO AQUA#0"
+    ]
+  },
+  {
+    "species_id": 319,
+    "species_name": "Sharpedo",
+    "usage_count": 12,
+    "regions": [
+      "archi7",
+      "dlc",
+      "hoenn-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 112,
+    "sample_trainers": [
+      "SECUNDARIA CHICA PLAYA CIUDAD PORTUAL#0",
+      "CUEVA PUNTEADA - EVENTO EQUIPO AQUA#1",
+      "COMBATE TRIPLE VS MOTORISTAS#2",
+      "MOTORISTA 3",
+      "LÍDER AQUA AQUILES",
+      "ALMIRANTE TOLO",
+      "CUEVA PUNTEADA - EVENTO EQUIPO AQUA#0",
+      "DUEÑO CASA PLAYA"
+    ]
+  },
+  {
+    "species_id": 323,
+    "species_name": "Camerupt",
+    "usage_count": 12,
+    "regions": [
+      "archi7",
+      "hoenn",
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 109,
+    "sample_trainers": [
+      "MT.ASCUAS - EVENTO EQUIPO MAGMA#0",
+      "MT.ASCUAS - EVENTO EQUIPO MAGMA#1",
+      "LÍDER LAVACALDA CANDELA",
+      "MISIÓN 1 - MONTE CENIZO#1",
+      "SECUNDARIA CARBÓN AZALEA - ANCIANOS PUEBLO CAOBA#0",
+      "EMPRESARIO CARBÓN AZALEA",
+      "ADMINISTRADOR MAGMA TATIANO",
+      "LÍDER MAGMA MAGNO"
+    ]
+  },
+  {
+    "species_id": 381,
+    "species_name": "Latios",
+    "usage_count": 12,
+    "regions": [
+      "dlc",
+      "hoenn",
+      "hoenn-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 119,
+    "sample_trainers": [
+      "MISIÓN 5 - PUNTANEVA#0",
+      "ALTO MANDO DRACÓN",
+      "MISIÓN 3 - NAO ABANDONADA#0",
+      "ADMINISTRADOR DEVON ZAFIRO",
+      "SECUNDARIA MUSEOS HOENN#2",
+      "DAMA TORRE DESTRA",
+      "MISIÓN 1 - LAGO FURIA#0"
+    ]
+  },
+  {
+    "species_id": 384,
+    "species_name": "Rayquaza",
+    "usage_count": 12,
+    "regions": [
+      "archi7",
+      "hoenn",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 123,
+    "sample_trainers": [
+      "RUINAS ALFA - CÁMARAS SELLADAS#8",
+      "ZEUS RUINAS ALFA",
+      "CIUDAD IRIS - TORRE QUEMADA#0",
+      "ADMINISTRADORES DEVON ZAFIRO Y ESMERALDA (COMBATE DOBLE)",
+      "ADMINISTRADOR DEVON ESMERALDA",
+      "CIUDAD IRIS - TORRE CAMPANA#2",
+      "VIAJERO ZEUS",
+      "MISIÓN 4 - PUEBLO AZULIZA#1"
+    ]
+  },
+  {
+    "species_id": 91,
+    "species_name": "Cloyster",
+    "usage_count": 11,
+    "regions": [
+      "johto",
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 78,
+    "sample_trainers": [
+      "GUARDA SAFARI SLOWPOKE",
+      "ADMINISTRADOR ROCKET PETREL",
+      "GURÚ PESCADOR RUTA 12 - CIUDAD FUCSIA#1",
+      "LIGA POKÉMON DE KANTO#0",
+      "POZO SLOWPOKE#0",
+      "ALTO MANDO LORELEI",
+      "POKEMANÍACO LOUIS",
+      "GIMNASIO CIUDAD VERDE - ÚLTIMA MEDALLA#1"
+    ]
+  },
+  {
+    "species_id": 465,
+    "species_name": "Tangrowth",
+    "usage_count": 11,
+    "regions": [
+      "johto",
+      "johto-sec",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 85,
+    "sample_trainers": [
+      "BASE CAOBA - COMBATE TRIPLE (3er adversario)",
+      "MISIÓN COMITÉ LIGA POKÉMON#7",
+      "PUEBLO CAOBA#2",
+      "DIRECTOR CG LIGA",
+      "TERCER ESTAFADOR",
+      "SECUNDARIA ESTAFADORES KANTO - ALMACÉN MAR ESTE C.OLIVO#2",
+      "ERIKA"
+    ]
+  },
+  {
+    "species_id": 887,
+    "species_name": "Dragapult",
+    "usage_count": 11,
+    "regions": [
+      "archi7",
+      "dlc",
+      "dlc-sec",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 103,
+    "sample_trainers": [
+      "INTERIOR TORRE DUN#2",
+      "ALTO MANDO TORRE DUN - 3ro",
+      "CIUDAD IRIS - TORRE CAMPANA#1",
+      "CIUDAD ENDRINO - GUARIDA DRAGÓN#0",
+      "LÍDER ENDRINO M.DRAGÓN",
+      "LÍDER IRIS JADEN",
+      "SECUNDARIA EX CAMPEONA FANTASMA#0",
+      "CULTISTA 'M'"
+    ]
+  },
+  {
+    "species_id": 103,
+    "species_name": "Exeggutor",
+    "usage_count": 10,
+    "regions": [
+      "dlc",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 101,
+    "sample_trainers": [
+      "MESETA AÑIL - CALLE VICTORIA#0",
+      "SABRINA",
+      "MISIÓN 8 - CEMENTERIO PUEBLO LAVANDA#1",
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#5",
+      "ENTRENADOR AZUL",
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#3",
+      "ERIKA"
+    ]
+  },
+  {
+    "species_id": 107,
+    "species_name": "Hitmonchan",
+    "usage_count": 10,
+    "regions": [
+      "johto-sec",
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 81,
+    "sample_trainers": [
+      "LIGA POKÉMON DE KANTO#1",
+      "CIUDAD CARMÍN - ANCIANO Y SU MACHOP#1",
+      "DOMADOR TIENDA BICIS",
+      "SECUNDARIA ESTAFADORES KANTO - ALMACÉN MAR ESTE C.OLIVO#0",
+      "SEGUNDO ESTAFADOR",
+      "ALTO MANDO BRUNO",
+      "PRIMER ESTAFADOR"
+    ]
+  },
+  {
+    "species_id": 112,
+    "species_name": "Rhydon",
+    "usage_count": 10,
+    "regions": [
+      "archi7",
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 82,
+    "sample_trainers": [
+      "REGRESO ISLA INTA#0",
+      "MISIÓN COMITÉ LIGA POKÉMON#3",
+      "MESETA AÑIL - CALLE VICTORIA#0",
+      "PRESIDENTE SILPH (1er encuentro)",
+      "BASE CAOBA - COMBATE TRIPLE (2do adversario)",
+      "CIUDAD AZAFRÁN - MISIÓN SILPH SA#2",
+      "PUEBLO CAOBA#1"
+    ]
+  },
+  {
+    "species_id": 134,
+    "species_name": "Vaporeon",
+    "usage_count": 10,
+    "regions": [
+      "johto",
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 82,
+    "sample_trainers": [
+      "BILL/MIGUEL COMBATE DOBLE",
+      "CIUDAD IRIS#3",
+      "POKEMANÍACO MATÍAS",
+      "CHICA KIMONO 4",
+      "COLECCIONISTA BILL (2do encuentro)",
+      "CIUDAD AZAFRÁN - MISIÓN SILPH SA#3",
+      "LABORATORIO CANELA - SUBTERRÁNEO RUTA 5#0"
+    ]
+  },
+  {
+    "species_id": 151,
+    "species_name": "Mew",
+    "usage_count": 10,
+    "regions": [
+      "archi7",
+      "dlc-sec",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 105,
+    "sample_trainers": [
+      "CIENTÍFICO CELIO",
+      "CULTO PUEBLO LAVANDA#0",
+      "SECUNDARIA FARO BILL NEO CELESTE#0",
+      "CULTO PUEBLO LAVANDA#2",
+      "LÍDER SECTA LAIREB",
+      "PROYECTOS DE MEWTWO"
+    ]
+  },
+  {
+    "species_id": 157,
+    "species_name": "Typhlosion",
+    "usage_count": 10,
+    "regions": [
+      "archi7",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 99,
+    "sample_trainers": [
+      "Blaine",
+      "MANSIÓN CANELA, CARA OCULTA#1",
+      "CUEVA UNIÓN#0",
+      "LÍDER GIMNASIO BLAINE",
+      "MT.ASCUAS - EVENTO EQUIPO MAGMA#1",
+      "PROFESOR ELM",
+      "ALTO MANDO TORRE DUN - 3ro"
+    ]
+  },
+  {
+    "species_id": 199,
+    "species_name": "Slowking",
+    "usage_count": 10,
+    "regions": [
+      "archi7-sec",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 85,
+    "sample_trainers": [
+      "GUARDA SAFARI SLOWPOKE",
+      "ISLA SÉTIMA - OESTE ISLA ORIGEN#0",
+      "CIUDAD TRIGAL - REUNIÓN TORRE RADIO#0",
+      "EJECUTIVO ROCKET PROTÓN",
+      "POZO SLOWPOKE#0",
+      "SABRINA",
+      "POKEMANÍACO LOUIS",
+      "CIENTÍFICO COMITÉ"
+    ]
+  },
+  {
+    "species_id": 212,
+    "species_name": "Scizor",
+    "usage_count": 10,
+    "regions": [
+      "archi7-sec",
+      "johto",
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 87,
+    "sample_trainers": [
+      "SECUNDARIA ESTAFADORES KANTO - ALMACÉN MAR ESTE C.OLIVO#1",
+      "SEGUNDO ESTAFADOR",
+      "LÍDER GIMNASIO AZALEA CÉSAR",
+      "PUEBLO AZALEA#0",
+      "LIDER GIMNASIO OLIVO CROM",
+      "SEGUNDO EX-EJECUTIVO ROCKET",
+      "ADMINISTRADOR JEFE ROCKET ATLAS",
+      "ISLA SECUNDA - NEGOCIO RECREATIVOS COMBATE TRIPLE#1"
+    ]
+  },
+  {
+    "species_id": 230,
+    "species_name": "Kingdra",
+    "usage_count": 10,
+    "regions": [
+      "hoenn",
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 112,
+    "sample_trainers": [
+      "FARERO KEPLER",
+      "MISIÓN 5 - PUNTANEVA#0",
+      "ALTO MANDO DRACÓN",
+      "LÍDER GIMNASIO TRIGAL VALERIA",
+      "GURÚ PESCADOR FUCSIA",
+      "CIUDAD OLIVO - FARO#0",
+      "ALTO MANDO LANCE (1er encuentro)",
+      "LIGA POKÉMON DE KANTO#3"
+    ]
+  },
+  {
+    "species_id": 249,
+    "species_name": "Lugia",
+    "usage_count": 10,
+    "regions": [
+      "archi7",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 130,
+    "sample_trainers": [
+      "VIAJERO EUSINE",
+      "ROCA OMBLIGO#0",
+      "INVESTIGADOR OAK Y JEFE ROCKET GIOVANNI (COMBATE DOBLE)",
+      "SIMULADOR NIVEL IMPOSIBLE (COMBATE DOBLE)",
+      "CIUDAD IRIS - TORRE CAMPANA#2",
+      "LEGENDARIO LUGIA",
+      "VIAJERO ZEUS",
+      "LUGIA PRIMIGENIO"
+    ]
+  },
+  {
+    "species_id": 379,
+    "species_name": "Registeel",
+    "usage_count": 10,
+    "regions": [
+      "archi7-sec",
+      "dlc",
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 119,
+    "sample_trainers": [
+      "AS DEL FRENTE VALENTE",
+      "MISIÓN 9 - CÁMARA SELLADA#1",
+      "ADMINISTRADOR DEVON ESMERALDA",
+      "ISLA PRIMA - CUEVA TESORO#0",
+      "MISIÓN 6 - NEO CENTRAL ENERGÍA & VÍAS TRIGAL-AZAFRÁN#0",
+      "MISIÓN 4 - PUEBLO AZULIZA#1"
+    ]
+  },
+  {
+    "species_id": 649,
+    "species_name": "Genesect",
+    "usage_count": 10,
+    "regions": [
+      "dlc",
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 123,
+    "sample_trainers": [
+      "PRIMER PROTOTIPO DE NIVEL II",
+      "CABINA SEGURIDAD 4",
+      "CIENTÍFICO MIGUEL",
+      "CABINA SEGURIDAD 5",
+      "MISIÓN 9 - TORRE RADIO LAVANDA#1",
+      "MISIÓN 5 - VOLCÁN ISLA CANELA#5",
+      "SIMULADOR NIVEL 9",
+      "MISIÓN 10 - LABORATORIO OAK#2"
+    ]
+  },
+  {
+    "species_id": 901,
+    "species_name": "Ursaluna",
+    "usage_count": 10,
+    "regions": [
+      "archi7-sec",
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 104,
+    "sample_trainers": [
+      "GRAN MAESTRO TORRE DUN",
+      "MOTORISTA 1",
+      "ISLA SÉTIMA - CAJAS ANCIANA - GIMNASIO NORMAL#0",
+      "COMBATE TRIPLE VS MOTORISTAS#0",
+      "RIVAL ANDRA",
+      "MISIÓN 3 - RUTA 47#2",
+      "LÍDER SÉTIMA ZOE"
+    ]
+  },
+  {
+    "species_id": 34,
+    "species_name": "Nidoking",
+    "usage_count": 9,
+    "regions": [
+      "archi7-sec",
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 82,
+    "sample_trainers": [
+      "ADMINISTRADOR ROCKET FRANK",
+      "EJECUTIVO ROCKET FRANK",
+      "MISIÓN COMITÉ LIGA POKÉMON#4",
+      "EX-ADMINISTRADOR ROCKET FRANK",
+      "BASE CAOBA - COMBATE TRIPLE (1er adversario)",
+      "PUEBLO CAOBA#0",
+      "ISLA SECUNDA - NEGOCIO RECREATIVOS COMBATE TRIPLE#2"
+    ]
+  },
+  {
+    "species_id": 36,
+    "species_name": "Clefable",
+    "usage_count": 9,
+    "regions": [
+      "dlc-sec",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 106,
+    "sample_trainers": [
+      "CIENTÍFICO CELIO",
+      "SECUNDARIA FARO BILL NEO CELESTE#0",
+      "COLECCIONISTA BILL (2do encuentro)",
+      "CIUDAD AZAFRÁN - MISIÓN SILPH SA#3",
+      "TÚNEL ROCA - MISIÓN KANGASKHAN PERDIDO#0",
+      "ENTRENADORA GUAY VERO"
+    ]
+  },
+  {
+    "species_id": 71,
+    "species_name": "Victreebel",
+    "usage_count": 9,
+    "regions": [
+      "archi7-sec",
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 77,
+    "sample_trainers": [
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#3",
+      "ISLA SECUNDA - NEGOCIO RECREATIVOS COMBATE TRIPLE#1",
+      "SEGUNDO EX-EJECUTIVO ROCKET",
+      "CIUDAD MALVA#0",
+      "ERIKA",
+      "MAESTRO TORRE BELLSPROUT"
+    ]
+  },
+  {
+    "species_id": 82,
+    "species_name": "Magneton",
+    "usage_count": 9,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 46,
+    "sample_trainers": [
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#2",
+      "BILL/MIGUEL COMBATE DOBLE",
+      "CIENTÍFICO MIGUEL (3er encuentro)",
+      "TRABAJADOR SILPH",
+      "MUSEO PLATEADA - CAMINO A MISIÓN PUEBLO PALETA#0",
+      "SURGE",
+      "CIUDAD AZAFRÁN - MISIÓN SILPH SA#4"
+    ]
+  },
+  {
+    "species_id": 99,
+    "species_name": "Kingler",
+    "usage_count": 9,
+    "regions": [
+      "archi7-sec",
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 61,
+    "sample_trainers": [
+      "PRIMER EX-EJECUTIVO ROCKET",
+      "GURÚ PESCADOR CARMÍN - MANSIÓN AZULONA#0",
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#1",
+      "MISTY",
+      "DOMADOR MACUTO",
+      "ISLA SECUNDA - NEGOCIO RECREATIVOS COMBATE TRIPLE#0"
+    ]
+  },
+  {
+    "species_id": 121,
+    "species_name": "Starmie",
+    "usage_count": 9,
+    "regions": [
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 93,
+    "sample_trainers": [
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#1",
+      "MISTY",
+      "MISIÓN COMITÉ LIGA POKÉMON#1",
+      "MIEMBRO COMITÉ 2",
+      "LÍDER CAOBA FREDO",
+      "PUEBLO CAOBA - GIMNASIO#0"
+    ]
+  },
+  {
+    "species_id": 154,
+    "species_name": "Meganium",
+    "usage_count": 9,
+    "regions": [
+      "johto",
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 90,
+    "sample_trainers": [
+      "SECUNDARIA ESTAFADORES KANTO - ALMACÉN MAR ESTE C.OLIVO#1",
+      "CUEVA UNIÓN#0",
+      "SEGUNDO ESTAFADOR",
+      "CORRIENTES AL OESTE DE CIUDAD CEREZO#1",
+      "PROFESOR ELM",
+      "SRA.AROMA SHAKURA"
+    ]
+  },
+  {
+    "species_id": 164,
+    "species_name": "Noctowl",
+    "usage_count": 9,
+    "regions": [
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 84,
+    "sample_trainers": [
+      "FARERO KEPLER",
+      "GIMNASIO CIUDAD VERDE - ÚLTIMA MEDALLA#0",
+      "CIUDAD OLIVO - FARO#0",
+      "EJECUTIVO ROCKET PROTÓN",
+      "CIUDAD MALVA#0",
+      "MAESTRO TORRE BELLSPROUT"
+    ]
+  },
+  {
+    "species_id": 244,
+    "species_name": "Entei",
+    "usage_count": 9,
+    "regions": [
+      "dlc",
+      "hoenn-sec",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 127,
+    "sample_trainers": [
+      "VIAJERO EUSINE",
+      "EMPERADOR LANCE",
+      "VIAJERO EUSINE Y COLECCIONISTA BILL (COMBATE DOBLE)",
+      "LIGA POKÉMON DE KANTO#5",
+      "GRAN MAESTRO TORRE DUN",
+      "SECUNDARIA MUSEOS HOENN#2",
+      "DAMA TORRE DESTRA",
+      "MISIÓN 8 - CEMENTERIO PUEBLO LAVANDA#0"
+    ]
+  },
+  {
+    "species_id": 245,
+    "species_name": "Suicune",
+    "usage_count": 9,
+    "regions": [
+      "hoenn-sec",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 127,
+    "sample_trainers": [
+      "SECUNDARIA CUEVA CARDUMEN-ISLA SUPREMA#0",
+      "VIAJERO EUSINE",
+      "EMPERADOR LANCE",
+      "AS DEL FRENTE ANICETO",
+      "VIAJERO EUSINE Y COLECCIONISTA BILL (COMBATE DOBLE)",
+      "LIGA POKÉMON DE KANTO#5",
+      "GRAN MAESTRO TORRE DUN"
+    ]
+  },
+  {
+    "species_id": 254,
+    "species_name": "Sceptile",
+    "usage_count": 9,
+    "regions": [
+      "archi7-sec",
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 121,
+    "sample_trainers": [
+      "MISIÓN 9 - CÁMARA SELLADA#2",
+      "ADMINISTRADORES DEVON ZAFIRO Y ESMERALDA (COMBATE DOBLE)",
+      "ADMINISTRADOR DEVON ESMERALDA",
+      "ISLA PRIMA - CUEVA TESORO#0",
+      "MISIÓN 4 - PUEBLO AZULIZA#1"
+    ]
+  },
+  {
+    "species_id": 342,
+    "species_name": "Crawdaunt",
+    "usage_count": 9,
+    "regions": [
+      "hoenn-sec",
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 109,
+    "sample_trainers": [
+      "CIUDAD OLIVO - BARCO#0",
+      "SECUNDARIA CHICA PLAYA CIUDAD PORTUAL#0",
+      "CAPITÁN BARCO",
+      "SS.ANNE - MISIÓN FRASCO CAPITÁN BARCO#1",
+      "CAPITÁN EDWARD (1er encuentro)",
+      "DUEÑO CASA PLAYA"
+    ]
+  },
+  {
+    "species_id": 378,
+    "species_name": "Regice",
+    "usage_count": 9,
+    "regions": [
+      "dlc",
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 119,
+    "sample_trainers": [
+      "AS DEL FRENTE VALENTE",
+      "MISIÓN 9 - CÁMARA SELLADA#1",
+      "MISIÓN 3 - NAO ABANDONADA#0",
+      "ADMINISTRADOR DEVON ZAFIRO",
+      "MISIÓN 1 - LAGO FURIA#0"
+    ]
+  },
+  {
+    "species_id": 448,
+    "species_name": "Lucario",
+    "usage_count": 9,
+    "regions": [
+      "dlc",
+      "hoenn-sec",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 118,
+    "sample_trainers": [
+      "EXCULTISTA MAKI",
+      "SECUNDARIA MUSEOS HOENN#1",
+      "CIUDAD OLIVO - GIMNASIO#0",
+      "ASES DEL FRENTE SABINO Y TACTIO (COMBATE DOBLE)",
+      "INTERIOR TORRE DUN#4",
+      "CULTISTA 'M'",
+      "GRAN MAESTRO TORRE DUN"
+    ]
+  },
+  {
+    "species_id": 468,
+    "species_name": "Togekiss",
+    "usage_count": 9,
+    "regions": [
+      "dlc",
+      "johto",
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 96,
+    "sample_trainers": [
+      "SABIO THOMAS",
+      "DISCÍPULO PEGASO",
+      "ALTO MANDO TORRE DUN - 1ro",
+      "CORRIENTES AL OESTE DE CIUDAD CEREZO#0",
+      "CIUDAD MALVA#0",
+      "INTERIOR TORRE DUN#0",
+      "MAESTRO TORRE BELLSPROUT"
+    ]
+  },
+  {
+    "species_id": 895,
+    "species_name": "Regidrago",
+    "usage_count": 9,
+    "regions": [
+      "hoenn",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 121,
+    "sample_trainers": [
+      "AS DEL FRENTE VALENTE",
+      "MISIÓN 5 - PUNTANEVA#0",
+      "MISIÓN 9 - CÁMARA SELLADA#1",
+      "CIUDAD ENDRINO - GUARIDA DRAGÓN#0",
+      "ALTO MANDO DRACÓN",
+      "CRONISTA TRISTANA",
+      "LÍDER ENDRINO M.DRAGÓN",
+      "MISIÓN 9 - CÁMARA SELLADA#5"
+    ]
+  },
+  {
+    "species_id": 899,
+    "species_name": "Wyrdeer",
+    "usage_count": 9,
+    "regions": [
+      "archi7-sec",
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 100,
+    "sample_trainers": [
+      "VIAJERO EUSINE",
+      "ALTO MANDO TORRE DUN - 4ro",
+      "INTERIOR TORRE DUN#3",
+      "ISLA SÉTIMA - CAJAS ANCIANA - GIMNASIO NORMAL#0",
+      "LÍDER SÉTIMA ZOE",
+      "MISIÓN 3 - RUTA 47#0"
+    ]
+  },
+  {
+    "species_id": 900,
+    "species_name": "Kleavor",
+    "usage_count": 9,
+    "regions": [
+      "dlc",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 101,
+    "sample_trainers": [
+      "INTERIOR TORRE DUN#1",
+      "LÍDER GIMNASIO AZALEA CÉSAR",
+      "PUEBLO AZALEA#0",
+      "ALTO MANDO TORRE DUN - 2do",
+      "MISIÓN 6 - NEO CENTRAL ENERGÍA & VÍAS TRIGAL-AZAFRÁN#0",
+      "ADMINISTRADOR JEFE ROCKET ATLAS"
+    ]
+  },
+  {
+    "species_id": 1553,
+    "species_name": "Porygon 3",
+    "usage_count": 9,
+    "regions": [
+      "archi7",
+      "dlc",
+      "hoenn",
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 126,
+    "sample_trainers": [
+      "SILPH SA - PISOS SUBTERRÁNEOS#2",
+      "MISIÓN 10 - LABORATORIO OAK#4",
+      "PUEBLO PRIMAVERA - LABORATORIO ELM#0",
+      "MISIÓN 5 - VOLCÁN ISLA CANELA#3",
+      "MISIÓN 9 - TORRE RADIO LAVANDA#0"
+    ]
+  },
+  {
+    "species_id": 1601,
+    "species_name": "Ghost",
+    "usage_count": 9,
+    "regions": [
+      "archi7",
+      "dlc",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 112,
+    "sample_trainers": [
+      "MISIÓN 8 - CEMENTERIO PUEBLO LAVANDA#2",
+      "CULTO PUEBLO LAVANDA#0",
+      "RUINAS ALFA - CÁMARAS SELLADAS#5",
+      "RUINAS ALFA - CÁMARAS SELLADAS#3",
+      "RUINAS ALFA - CÁMARAS SELLADAS#9"
+    ]
+  },
+  {
+    "species_id": 15,
+    "species_name": "Beedrill",
+    "usage_count": 8,
+    "regions": [
+      "dlc",
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 103,
+    "sample_trainers": [
+      "KOGA",
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#4",
+      "BASE CAOBA - COMBATE TRIPLE (1er adversario)",
+      "PUEBLO CAOBA#0",
+      "LÍDER FUCSIA KOGA",
+      "FINAL MISIÓN SUBTERRÁNEOS#0"
+    ]
+  },
+  {
+    "species_id": 25,
+    "species_name": "Pikachu",
+    "usage_count": 8,
+    "regions": [
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 88,
+    "sample_trainers": [
+      "MONTE PLATEADO - INTERIOR CUEVA#0",
+      "SURGE (1er encuentro)",
+      "CENTRAL ENERGÍA - MISIÓN ZAPDOS#1",
+      "CAMPEÓN ROJO",
+      "LIGA POKÉMON DE KANTO#4",
+      "ENTRENADOR ROJO"
+    ]
+  },
+  {
+    "species_id": 76,
+    "species_name": "Golem",
+    "usage_count": 8,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 100,
+    "sample_trainers": [
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#0",
+      "BROCK",
+      "MISIÓN COMITÉ LIGA POKÉMON#1",
+      "MOTORISTA 3",
+      "MIEMBRO COMITÉ 2",
+      "LT.SURGE EXPLOSIVOS"
+    ]
+  },
+  {
+    "species_id": 160,
+    "species_name": "Feraligatr",
+    "usage_count": 8,
+    "regions": [
+      "johto",
+      "johto-sec",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 104,
+    "sample_trainers": [
+      "CUEVA UNIÓN#0",
+      "GIMNASIO CIUDAD VERDE - ÚLTIMA MEDALLA#2",
+      "PUEBLO PRIMAVERA - LABORATORIO ELM#0",
+      "PROFESOR ELM",
+      "ADMINISTRADOR JEFE ROCKET ATLAS"
+    ]
+  },
+  {
+    "species_id": 186,
+    "species_name": "Politoed",
+    "usage_count": 8,
+    "regions": [
+      "archi7",
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 81,
+    "sample_trainers": [
+      "CIUDAD IRIS#3",
+      "CHICA KIMONO 4",
+      "MISTY",
+      "ALMIRANTE TOLO",
+      "MISIÓN COMITÉ LIGA POKÉMON#7",
+      "DIRECTOR CG LIGA",
+      "CUEVA PUNTEADA - EVENTO EQUIPO AQUA#0"
+    ]
+  },
+  {
+    "species_id": 197,
+    "species_name": "Umbreon",
+    "usage_count": 8,
+    "regions": [
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 86,
+    "sample_trainers": [
+      "GIMNASIO CIUDAD VERDE - ÚLTIMA MEDALLA#0",
+      "CIUDAD TRIGAL - REUNIÓN TORRE RADIO#0",
+      "EJECUTIVO ROCKET PROTÓN",
+      "CHICA KIMONO 3",
+      "CIUDAD IRIS#2"
+    ]
+  },
+  {
+    "species_id": 208,
+    "species_name": "Steelix",
+    "usage_count": 8,
+    "regions": [
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 87,
+    "sample_trainers": [
+      "LIGA POKÉMON DE KANTO#1",
+      "BRUNO (1er encuentro)",
+      "CIUDAD OLIVO - GIMNASIO#0",
+      "RUTA 16 - MISIÓN ARTICUNO#0",
+      "ALTO MANDO BRUNO"
+    ]
+  },
+  {
+    "species_id": 215,
+    "species_name": "Sneasel",
+    "usage_count": 8,
+    "regions": [
+      "archi7",
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 80,
+    "sample_trainers": [
+      "CIUDAD IRIS#2",
+      "CIUDAD AZAFRÁN - MISIÓN SILPH SA#0",
+      "ANDRA (5to encuentro)",
+      "CHICA KIMONO 3",
+      "MESETA AÑIL - CALLE VICTORIA#1",
+      "EXPLORACIÓN ISLA SÉTIMA#0"
+    ]
+  },
+  {
+    "species_id": 233,
+    "species_name": "Porygon2",
+    "usage_count": 8,
+    "regions": [
+      "dlc",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 104,
+    "sample_trainers": [
+      "BILL/MIGUEL COMBATE DOBLE",
+      "COLECCIONISTA BILL (2do encuentro)",
+      "CIUDAD AZAFRÁN - MISIÓN SILPH SA#3",
+      "COLECCIONISTA BILL",
+      "CIUDAD AZAFRÁN - MISIÓN SILPH SA#4",
+      "MISIÓN 9 - TORRE RADIO LAVANDA#0"
+    ]
+  },
+  {
+    "species_id": 237,
+    "species_name": "Hitmontop",
+    "usage_count": 8,
+    "regions": [
+      "hoenn",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 110,
+    "sample_trainers": [
+      "LIGA POKÉMON DE KANTO#1",
+      "MISIÓN 4 - PUEBLO AZULIZA#0",
+      "POKÉLOTODO",
+      "LÍDER AZULIZA MARCIAL",
+      "MISIÓN COMITÉ LIGA POKÉMON#2"
+    ]
+  },
+  {
+    "species_id": 377,
+    "species_name": "Regirock",
+    "usage_count": 8,
+    "regions": [
+      "dlc",
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 119,
+    "sample_trainers": [
+      "AS DEL FRENTE VALENTE",
+      "MISIÓN 9 - CÁMARA SELLADA#1",
+      "MISIÓN 4 - BASE HOENN#0",
+      "MISIÓN 9 - CÁMARA SELLADA#0",
+      "ADMINISTRADOR DEVON RUBÍ"
+    ]
+  },
+  {
+    "species_id": 398,
+    "species_name": "Staraptor",
+    "usage_count": 8,
+    "regions": [
+      "archi7-sec",
+      "johto",
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 86,
+    "sample_trainers": [
+      "DISCÍPULO PEGASO",
+      "EX-ADMINISTRADOR ROCKET FRANK",
+      "CORRIENTES AL OESTE DE CIUDAD CEREZO#0",
+      "ISLA SECUNDA - NEGOCIO RECREATIVOS COMBATE TRIPLE#2",
+      "CIUDAD MALVA#1"
+    ]
+  },
+  {
+    "species_id": 487,
+    "species_name": "Giratina",
+    "usage_count": 8,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 124,
+    "sample_trainers": [
+      "MISIÓN 5 - PUNTANEVA#1",
+      "ADMINISTRADOR JEFE DEVON AMATISTA",
+      "REY UNOWN",
+      "ADMINISTRADOR JEFE DEVON AMATISTA (COMBATE DOBLE)",
+      "SIMULADOR NIVEL 9",
+      "MISIÓN 10 - LABORATORIO OAK#2"
+    ]
+  },
+  {
+    "species_id": 493,
+    "species_name": "Arceus",
+    "usage_count": 8,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 125,
+    "sample_trainers": [
+      "RUINAS ALFA - CÁMARAS SELLADAS#8",
+      "ZEUS RUINAS ALFA",
+      "SIMULADOR NIVEL 7",
+      "SIMULADOR NIVEL 9",
+      "DIOS LAIREB",
+      "SIMULADOR NIVEL 10",
+      "SIMULADOR NIVEL 8"
+    ]
+  },
+  {
+    "species_id": 1054,
+    "species_name": "Wrongsparce",
+    "usage_count": 8,
+    "regions": [
+      "archi7",
+      "dlc",
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 123,
+    "sample_trainers": [
+      "CIENTÍFICO MIGUEL Y DOCTOR RASMUS (COMBATE DOBLE)",
+      "CIENTÍFICO MIGUEL",
+      "MANSIÓN CANELA, CARA OCULTA#2",
+      "MISIÓN 5 - VOLCÁN ISLA CANELA#4",
+      "MISIÓN 4 - PUEBLO AZULIZA#1"
+    ]
+  },
+  {
+    "species_id": 1657,
+    "species_name": "Aerodactyl-P",
+    "usage_count": 8,
+    "regions": [
+      "archi7",
+      "dlc",
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 122,
+    "sample_trainers": [
+      "MISIÓN 9 - TORRE RADIO LAVANDA#1",
+      "MISIÓN 9 - CÁMARA SELLADA#3",
+      "MANSIÓN CANELA, CARA OCULTA#2",
+      "MISIÓN 5 - VOLCÁN ISLA CANELA#2"
+    ]
+  },
+  {
+    "species_id": 1370,
+    "species_name": "Annihilape",
+    "usage_count": 8,
+    "regions": [
+      "dlc",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 103,
+    "sample_trainers": [
+      "INTERIOR TORRE DUN#2",
+      "COMBATE TRIPLE VS MOTORISTAS#1",
+      "FINAL MISIÓN SUBTERRÁNEOS#1",
+      "CIUDAD ORQUÍDEA - GIMNASIO#0"
+    ]
+  },
+  {
+    "species_id": 1572,
+    "species_name": "Mewtwo Arm.",
+    "usage_count": 8,
+    "regions": [
+      "dlc",
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 128,
+    "sample_trainers": [
+      "COMBATE FINAL#0",
+      "MISIÓN 9 - TORRE RADIO LAVANDA#2",
+      "MISIÓN 5 - VOLCÁN ISLA CANELA#6"
+    ]
+  },
+  {
+    "species_id": 12,
+    "species_name": "Butterfree",
+    "usage_count": 7,
+    "regions": [
+      "dlc",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 99,
+    "sample_trainers": [
+      "INTERIOR TORRE DUN#1",
+      "LÍDER GIMNASIO AZALEA CÉSAR",
+      "ALTO MANDO TORRE DUN - 2do",
+      "POKÉLOTODO",
+      "MISIÓN COMITÉ LIGA POKÉMON#2"
+    ]
+  },
+  {
+    "species_id": 62,
+    "species_name": "Poliwrath",
+    "usage_count": 7,
+    "regions": [
+      "johto-sec",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 90,
+    "sample_trainers": [
+      "LÍDER ORQUÍDEA ANÍBAL",
+      "LIGA POKÉMON DE KANTO#1",
+      "BRUNO (1er encuentro)",
+      "SECUNDARIA BAR OLIVO - SUBTERRÁNEOS TRIGAL#0",
+      "RUTA 16 - MISIÓN ARTICUNO#0",
+      "ALTO MANDO BRUNO"
+    ]
+  },
+  {
+    "species_id": 64,
+    "species_name": "Kadabra",
+    "usage_count": 7,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 53,
+    "sample_trainers": [
+      "MISIÓN COMITÉ LIGA POKÉMON#3",
+      "RUTA 13 - MISIÓN ARTICUNO#0",
+      "TORRE POKÉMON - MISIÓN FUJI Y PROTÓN#0",
+      "AZUL (1er encuentro)",
+      "CRIAPOKÉMON FUJI",
+      "SS.ANNE - MISIÓN FRASCO CAPITÁN BARCO#0"
+    ]
+  },
+  {
+    "species_id": 126,
+    "species_name": "Magmar",
+    "usage_count": 7,
+    "regions": [
+      "johto",
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 80,
+    "sample_trainers": [
+      "CIUDAD IRIS#0",
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#6",
+      "CIENTÍFICO FUCSIA - MANSIÓN CANELA - COMBATE TRIPLE#0",
+      "CHICA KIMONO 1",
+      "PRIMER ESTAFADOR"
+    ]
+  },
+  {
+    "species_id": 139,
+    "species_name": "Omastar",
+    "usage_count": 7,
+    "regions": [
+      "archi7",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 69,
+    "sample_trainers": [
+      "CIENTÍFICO MIGUEL (3er encuentro)",
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#0",
+      "BROCK",
+      "MUSEO PLATEADA - CAMINO A MISIÓN PUEBLO PALETA#0",
+      "SILPH SA - PISOS SUBTERRÁNEOS#1"
+    ]
+  },
+  {
+    "species_id": 148,
+    "species_name": "Dragonair",
+    "usage_count": 7,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 59,
+    "sample_trainers": [
+      "COLECCIONISTA BILL (2do encuentro)",
+      "CIUDAD AZAFRÁN - MISIÓN SILPH SA#4",
+      "LIGA POKÉMON DE KANTO#3",
+      "CIUDAD AZAFRÁN - MISIÓN SILPH SA#3"
+    ]
+  },
+  {
+    "species_id": 201,
+    "species_name": "Unown",
+    "usage_count": 7,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 99,
+    "sample_trainers": [
+      "ALTO MANDO TORRE DUN - 4ro",
+      "GUARDIÁN 4",
+      "GUARDIÁN 5",
+      "GUARDIÁN 3",
+      "SABRINA",
+      "GUARDIÁN 1",
+      "GUARDIÁN 2"
+    ]
+  },
+  {
+    "species_id": 227,
+    "species_name": "Skarmory",
+    "usage_count": 7,
+    "regions": [
+      "johto-sec",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 88,
+    "sample_trainers": [
+      "DISCÍPULO PEGASO",
+      "GIMNASIO CIUDAD VERDE - ÚLTIMA MEDALLA#2",
+      "LIDER GIMNASIO OLIVO CROM",
+      "CORRIENTES AL OESTE DE CIUDAD CEREZO#0",
+      "ADMINISTRADOR JEFE ROCKET ATLAS"
+    ]
+  },
+  {
+    "species_id": 232,
+    "species_name": "Donphan",
+    "usage_count": 7,
+    "regions": [
+      "archi7-sec",
+      "dlc",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 102,
+    "sample_trainers": [
+      "GIMNASIO CIUDAD VERDE - ÚLTIMA MEDALLA#2",
+      "SEGUNDO EX-EJECUTIVO ROCKET",
+      "MISIÓN 6 - NEO CENTRAL ENERGÍA & VÍAS TRIGAL-AZAFRÁN#0",
+      "ADMINISTRADOR JEFE ROCKET ATLAS",
+      "ISLA SECUNDA - NEGOCIO RECREATIVOS COMBATE TRIPLE#1"
+    ]
+  },
+  {
+    "species_id": 310,
+    "species_name": "Manectric",
+    "usage_count": 7,
+    "regions": [
+      "hoenn",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 112,
+    "sample_trainers": [
+      "CIUDAD TRIGAL - REUNIÓN TORRE RADIO#0",
+      "EJECUTIVO ROCKET PROTÓN",
+      "LÍDER MALVALONA ERICO",
+      "MISIÓN 2 - CIUDAD MALVALONA#1"
+    ]
+  },
+  {
+    "species_id": 464,
+    "species_name": "Rhyperior",
+    "usage_count": 7,
+    "regions": [
+      "archi7"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 111,
+    "sample_trainers": [
+      "TEAM ROCKET LÍDER GIOVANNI",
+      "DESPACHO GIOVANNI BASE PROFUNDA#0",
+      "ALTO MANDO BRUNO",
+      "MIEMBRO COMITÉ 3",
+      "PRESIDENTE SILPH"
+    ]
+  },
+  {
+    "species_id": 486,
+    "species_name": "Regigigas",
+    "usage_count": 7,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 126,
+    "sample_trainers": [
+      "MISIÓN 5 - PUNTANEVA#1",
+      "AS DEL FRENTE VALENTE",
+      "ADMINISTRADOR JEFE DEVON AMATISTA",
+      "MISIÓN 9 - CÁMARA SELLADA#1",
+      "ADMINISTRADOR JEFE DEVON AMATISTA (COMBATE DOBLE)"
+    ]
+  },
+  {
+    "species_id": 773,
+    "species_name": "Silvally",
+    "usage_count": 7,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f"
+    ],
+    "max_level": 100,
+    "sample_trainers": [
+      "CABINA SEGURIDAD 3",
+      "PRIMER PROTOTIPO DE NIVEL II",
+      "CIUDAD IRIS - TORRE QUEMADA#0",
+      "EJECUTIVO ROCKET PROTÓN",
+      "VIAJERO ZEUS",
+      "CABINA SEGURIDAD 2",
+      "CABINA SEGURIDAD 1"
+    ]
+  },
+  {
+    "species_id": 894,
+    "species_name": "Regieleki",
+    "usage_count": 7,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 120,
+    "sample_trainers": [
+      "DOCTOR RASMUS MALVALANOVA",
+      "AS DEL FRENTE VALENTE",
+      "CAMPEÓN TESELIA MIRTO",
+      "MISIÓN 9 - CÁMARA SELLADA#1",
+      "MISIÓN 2 - CIUDAD MALVALONA#0"
+    ]
+  },
+  {
+    "species_id": 1055,
+    "species_name": "Zapdos-P",
+    "usage_count": 7,
+    "regions": [
+      "archi7",
+      "dlc",
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 110,
+    "sample_trainers": [
+      "AVE SAGRADA",
+      "ZAPDOS PRIMIGENIO",
+      "MANSIÓN CANELA, CARA OCULTA#2",
+      "MISIÓN 2 - CIUDAD MALVALONA#0",
+      "MISIÓN 5 - VOLCÁN ISLA CANELA#4"
+    ]
+  },
+  {
+    "species_id": 1557,
+    "species_name": "Nidoking-X",
+    "usage_count": 7,
+    "regions": [
+      "archi7",
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 108,
+    "sample_trainers": [
+      "FINAL MISIÓN SUBTERRÁNEOS#0",
+      "DESPACHO GIOVANNI BASE PROFUNDA#0",
+      "MISIÓN 9 - TORRE RADIO LAVANDA#3",
+      "MISIÓN 5 - VOLCÁN ISLA CANELA#0"
+    ]
+  },
+  {
+    "species_id": 1561,
+    "species_name": "Aero-skel",
+    "usage_count": 7,
+    "regions": [
+      "dlc-sec",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 103,
+    "sample_trainers": [
+      "RUINAS ALFA - CÁMARAS SELLADAS#6",
+      "SECUNDARIA FARO BILL NEO CELESTE#0",
+      "RUINAS ALFA - CÁMARAS SELLADAS#1",
+      "RUINAS ALFA - CÁMARAS SELLADAS#5"
+    ]
+  },
+  {
+    "species_id": 1613,
+    "species_name": "Boohoo",
+    "usage_count": 7,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 105,
+    "sample_trainers": [
+      "INTERIOR TORRE DUN#3",
+      "MISIÓN 8 - CEMENTERIO PUEBLO LAVANDA#0",
+      "INTERIOR TORRE DUN#0",
+      "MISIÓN 3 - RUTA 47#0"
+    ]
+  },
+  {
+    "species_id": 1551,
+    "species_name": "Electrode-Y",
+    "usage_count": 7,
+    "regions": [
+      "dlc",
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 105,
+    "sample_trainers": [
+      "MISIÓN 8 - CEMENTERIO PUEBLO LAVANDA#0",
+      "PUEBLO PRIMAVERA - LABORATORIO ELM#0",
+      "MISIÓN 5 - VOLCÁN ISLA CANELA#5",
+      "MISIÓN 7 - SUBTERRÁNEOS KANTO#1"
+    ]
+  },
+  {
+    "species_id": 57,
+    "species_name": "Primeape",
+    "usage_count": 6,
+    "regions": [
+      "dlc",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 99,
+    "sample_trainers": [
+      "MOTORISTA 2",
+      "COMBATE TRIPLE VS MOTORISTAS#1",
+      "ADMINISTRADOR ROCKET PETREL",
+      "GIMNASIO CIUDAD VERDE - ÚLTIMA MEDALLA#1"
+    ]
+  },
+  {
+    "species_id": 97,
+    "species_name": "Hypno",
+    "usage_count": 6,
+    "regions": [
+      "dlc",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 97,
+    "sample_trainers": [
+      "VIAJERO EUSINE",
+      "LÍDER TERA MORFEO",
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#5",
+      "CRIAPOKÉMON FUJI",
+      "MISIÓN 3 - RUTA 47#0"
+    ]
+  },
+  {
+    "species_id": 119,
+    "species_name": "Seaking",
+    "usage_count": 6,
+    "regions": [
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 45,
+    "sample_trainers": [
+      "MISTY",
+      "GURÚ PESCADOR FUCSIA",
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#1",
+      "GURÚ PESCADOR RUTA 12 - CIUDAD FUCSIA#0"
+    ]
+  },
+  {
+    "species_id": 122,
+    "species_name": "Mr. Mime",
+    "usage_count": 6,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 48,
+    "sample_trainers": [
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#5",
+      "LABORATORIO OAK#0",
+      "DALIA (1er encuentro)",
+      "SABRINA"
+    ]
+  },
+  {
+    "species_id": 123,
+    "species_name": "Scyther",
+    "usage_count": 6,
+    "regions": [
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 53,
+    "sample_trainers": [
+      "PRIMER ESTAFADOR",
+      "GIMNASIO CIUDAD VERDE - ÚLTIMA MEDALLA#2",
+      "CIENTÍFICO FUCSIA - MANSIÓN CANELA - COMBATE TRIPLE#0",
+      "ENTRENADORA GUAY VERO"
+    ]
+  },
+  {
+    "species_id": 124,
+    "species_name": "Jynx",
+    "usage_count": 6,
+    "regions": [
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 60,
+    "sample_trainers": [
+      "ALTO MANDO LORELEI",
+      "CIENTÍFICO FUCSIA - MANSIÓN CANELA - COMBATE TRIPLE#2",
+      "LIGA POKÉMON DE KANTO#0",
+      "TERCER ESTAFADOR"
+    ]
+  },
+  {
+    "species_id": 127,
+    "species_name": "Pinsir",
+    "usage_count": 6,
+    "regions": [
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 83,
+    "sample_trainers": [
+      "LÍDER GIMNASIO AZALEA CÉSAR",
+      "ADMINISTRADOR ROCKET PETREL",
+      "GIMNASIO CIUDAD VERDE - ÚLTIMA MEDALLA#1",
+      "PUEBLO AZALEA#0"
+    ]
+  },
+  {
+    "species_id": 132,
+    "species_name": "Ditto",
+    "usage_count": 6,
+    "regions": [
+      "dlc-sec",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 104,
+    "sample_trainers": [
+      "CIENTÍFICO CELIO",
+      "SECUNDARIA FARO BILL NEO CELESTE#0",
+      "CIENTÍFICO MIGUEL (3er encuentro)",
+      "MUSEO PLATEADA - CAMINO A MISIÓN PUEBLO PALETA#0"
+    ]
+  },
+  {
+    "species_id": 140,
+    "species_name": "Kabuto",
+    "usage_count": 6,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 28,
+    "sample_trainers": [
+      "CIENTÍFICO MIGUEL (2do encuentro)",
+      "TÚNEL ROCA - MISIÓN KANGASKHAN PERDIDO#1",
+      "COLECCIONISTA BILL (1er encuentro)",
+      "CASA DE BILL - MISIÓN PATENTE TELETRANSPORTE#0"
+    ]
+  },
+  {
+    "species_id": 168,
+    "species_name": "Ariados",
+    "usage_count": 6,
+    "regions": [
+      "hoenn-sec",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 105,
+    "sample_trainers": [
+      "CAZABICHOS PLATEADA - JARDÍN CARMÍN#0",
+      "NEO LÍDER FUCSIA SHACHIKO",
+      "SECUNDARIA FUJI NEO TÚNEL ROCA#0",
+      "MOTORISTA FLORÍN"
+    ]
+  },
+  {
+    "species_id": 192,
+    "species_name": "Sunflora",
+    "usage_count": 6,
+    "regions": [
+      "johto-sec",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 89,
+    "sample_trainers": [
+      "MUSEO PLATEADA - MOTORISTA AZAFRÁN#0",
+      "SRA.AROMA SHAKURA",
+      "CORRIENTES AL OESTE DE CIUDAD CEREZO#1",
+      "SABIO THOMAS"
+    ]
+  },
+  {
+    "species_id": 210,
+    "species_name": "Granbull",
+    "usage_count": 6,
+    "regions": [
+      "johto-sec",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 80,
+    "sample_trainers": [
+      "PRIMER ESTAFADOR",
+      "ADMINISTRADOR ROCKET PETREL",
+      "GIMNASIO CIUDAD VERDE - ÚLTIMA MEDALLA#1",
+      "SECUNDARIA ESTAFADORES KANTO - ALMACÉN MAR ESTE C.OLIVO#0"
+    ]
+  },
+  {
+    "species_id": 216,
+    "species_name": "Teddiursa",
+    "usage_count": 6,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 24,
+    "sample_trainers": [
+      "VÍA SUBTERRÁNEA - CIUDAD CARMÍN#0",
+      "ANDRA (3er encuentro)",
+      "RUTA 10#0",
+      "RIVAL ANDRA (2do encuentro)"
+    ]
+  },
+  {
+    "species_id": 251,
+    "species_name": "Celebi",
+    "usage_count": 6,
+    "regions": [
+      "archi7",
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 110,
+    "sample_trainers": [
+      "DESPACHO GIOVANNI BASE PROFUNDA#0",
+      "MISIÓN 9 - TORRE RADIO LAVANDA#3",
+      "TEAM ROCKET LÍDER GIOVANNI"
+    ]
+  },
+  {
+    "species_id": 321,
+    "species_name": "Wailord",
+    "usage_count": 6,
+    "regions": [
+      "archi7"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 72,
+    "sample_trainers": [
+      "LÍDER AQUA AQUILES",
+      "ALMIRANTE TOLO",
+      "CUEVA PUNTEADA - EVENTO EQUIPO AQUA#0",
+      "CUEVA PUNTEADA - EVENTO EQUIPO AQUA#1"
+    ]
+  },
+  {
+    "species_id": 324,
+    "species_name": "Torkoal",
+    "usage_count": 6,
+    "regions": [
+      "archi7",
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 111,
+    "sample_trainers": [
+      "MISIÓN 1 - MONTE CENIZO#1",
+      "MT.ASCUAS - EVENTO EQUIPO MAGMA#0",
+      "ADMINISTRADOR MAGMA TATIANO",
+      "LÍDER LAVACALDA CANDELA"
+    ]
+  },
+  {
+    "species_id": 359,
+    "species_name": "Absol",
+    "usage_count": 6,
+    "regions": [
+      "dlc-sec",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 105,
+    "sample_trainers": [
+      "LÍDER GIMNASIO TRIGAL VALERIA",
+      "CIUDAD TRIGAL#0",
+      "SECUNDARIA EX CAMPEONA FANTASMA#0",
+      "EX CAMPEONA JOHTO FRIDA"
+    ]
+  },
+  {
+    "species_id": 386,
+    "species_name": "Deoxys",
+    "usage_count": 6,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 116,
+    "sample_trainers": [
+      "DOCTOR RASMUS MALVALANOVA",
+      "TEAM ROCKET LÍDER GIOVANNI",
+      "CABINA SEGURIDAD 5",
+      "ADMINISTRADOR DEVON ESMERALDA",
+      "INVESTIGADOR PKMN OAK"
+    ]
+  },
+  {
+    "species_id": 389,
+    "species_name": "Torterra",
+    "usage_count": 6,
+    "regions": [
+      "archi7-sec",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 64,
+    "sample_trainers": [
+      "ADMINISTRADOR ROCKET FRANK",
+      "MISIÓN COMITÉ LIGA POKÉMON#4",
+      "ISLA SECUNDA - NEGOCIO RECREATIVOS COMBATE TRIPLE#2",
+      "EX-ADMINISTRADOR ROCKET FRANK"
+    ]
+  },
+  {
+    "species_id": 407,
+    "species_name": "Roserade",
+    "usage_count": 6,
+    "regions": [
+      "hoenn",
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 112,
+    "sample_trainers": [
+      "SECUNDARIA BAR OLIVO - SUBTERRÁNEOS TRIGAL#0",
+      "MISIÓN 2 - CIUDAD MALVALONA#2",
+      "CABALLERO DUEÑO POKETRÁFICO TRIGAL",
+      "PROPIETARIA CASINO MALVALONA ARIANA"
+    ]
+  },
+  {
+    "species_id": 424,
+    "species_name": "Ambipom",
+    "usage_count": 6,
+    "regions": [
+      "archi7-sec",
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 81,
+    "sample_trainers": [
+      "SEGUNDO ESTAFADOR",
+      "ISLA SÉTIMA - CAJAS ANCIANA - GIMNASIO NORMAL#0",
+      "SECUNDARIA ESTAFADORES KANTO - ALMACÉN MAR ESTE C.OLIVO#1",
+      "LÍDER SÉTIMA ZOE"
+    ]
+  },
+  {
+    "species_id": 429,
+    "species_name": "Mismagius",
+    "usage_count": 6,
+    "regions": [
+      "archi7-sec",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 88,
+    "sample_trainers": [
+      "ALTO MANDO AGATHA",
+      "PRIMER EX-EJECUTIVO ROCKET",
+      "EX ALTO MANDO AGATHA",
+      "ISLA SECUNDA - NEGOCIO RECREATIVOS COMBATE TRIPLE#0",
+      "CIUDAD IRIS - TORRE CAMPANA#0"
+    ]
+  },
+  {
+    "species_id": 473,
+    "species_name": "Mamoswine",
+    "usage_count": 6,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 112,
+    "sample_trainers": [
+      "LÍDER PUNTANEVA INVERNA",
+      "MISIÓN 5 - PUNTANEVA#2",
+      "POKÉLOTODO",
+      "ALTO MANDO LORELEI",
+      "LÍDER CAOBA FREDO"
+    ]
+  },
+  {
+    "species_id": 475,
+    "species_name": "Gallade",
+    "usage_count": 6,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 115,
+    "sample_trainers": [
+      "LÍDER ORQUÍDEA ANÍBAL",
+      "CIUDAD ORQUÍDEA - GIMNASIO#0",
+      "LÍDERES VITO Y LETI (COMBATE DOBLE)",
+      "BASE CAOBA - COMBATE TRIPLE (1er adversario)",
+      "PUEBLO CAOBA#0"
+    ]
+  },
+  {
+    "species_id": 491,
+    "species_name": "Darkrai",
+    "usage_count": 6,
+    "regions": [
+      "archi7",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 97,
+    "sample_trainers": [
+      "CULTO PUEBLO LAVANDA#0",
+      "CULTO PUEBLO LAVANDA#2",
+      "LÍDER SECTA LAIREB"
+    ]
+  },
+  {
+    "species_id": 655,
+    "species_name": "Delphox",
+    "usage_count": 6,
+    "regions": [
+      "archi7",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 101,
+    "sample_trainers": [
+      "CULTO PUEBLO LAVANDA#0",
+      "ALTO MANDO TORRE DUN - 4ro",
+      "LÍDER SECTA LAIREB",
+      "CULTO PUEBLO LAVANDA#2"
+    ]
+  },
+  {
+    "species_id": 804,
+    "species_name": "Naganadel",
+    "usage_count": 6,
+    "regions": [
+      "dlc-sec",
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 122,
+    "sample_trainers": [
+      "SECUNDARIA EX CAMPEON VENENO#0",
+      "CRONISTA TRISTANA",
+      "MISIÓN 9 - CÁMARA SELLADA#5",
+      "EX CAMPEÓN JOHTO VENENO"
+    ]
+  },
+  {
+    "species_id": 805,
+    "species_name": "Stakataka",
+    "usage_count": 6,
+    "regions": [
+      "archi7",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 94,
+    "sample_trainers": [
+      "CULTO PUEBLO LAVANDA#0",
+      "CULTO PUEBLO LAVANDA#2",
+      "LÍDER SECTA LAIREB"
+    ]
+  },
+  {
+    "species_id": 904,
+    "species_name": "Overqwil",
+    "usage_count": 6,
+    "regions": [
+      "dlc",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 101,
+    "sample_trainers": [
+      "CIUDAD TRIGAL - REUNIÓN TORRE RADIO#0",
+      "EJECUTIVO ROCKET PROTÓN",
+      "LÍDER FUCSIA KOGA",
+      "FINAL MISIÓN SUBTERRÁNEOS#0"
+    ]
+  },
+  {
+    "species_id": 1026,
+    "species_name": "Trxatu",
+    "usage_count": 6,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 101,
+    "sample_trainers": [
+      "CAMPEÓN TESELIA MIRTO",
+      "EXCULTISTA MAKI",
+      "GUARDIÁN 5",
+      "RIVAL ANDRA",
+      "UNOWN AÚREO"
+    ]
+  },
+  {
+    "species_id": 1056,
+    "species_name": "Armaldo-P",
+    "usage_count": 6,
+    "regions": [
+      "archi7",
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 120,
+    "sample_trainers": [
+      "MISIÓN 5 - VOLCÁN ISLA CANELA#4",
+      "ADMINISTRADOR DEVON RUBÍ",
+      "MANSIÓN CANELA, CARA OCULTA#2",
+      "MISIÓN 9 - TORRE RADIO LAVANDA#3"
+    ]
+  },
+  {
+    "species_id": 1554,
+    "species_name": "Electivire-X",
+    "usage_count": 6,
+    "regions": [
+      "dlc",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 100,
+    "sample_trainers": [
+      "MISIÓN 3 - RUTA 47#2",
+      "MISIÓN 5 - VOLCÁN ISLA CANELA#1",
+      "MONTE PLATEADO - RUTA 28#0"
+    ]
+  },
+  {
+    "species_id": 1550,
+    "species_name": "Trxatu",
+    "usage_count": 6,
+    "regions": [
+      "archi7-sec",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 95,
+    "sample_trainers": [
+      "ISLA SÉTIMA - OESTE ISLA ORIGEN#0",
+      "RUINAS ALFA - CÁMARAS SELLADAS#5",
+      "RUTA 44#0",
+      "RUINAS ALFA - CÁMARAS SELLADAS#4"
+    ]
+  },
+  {
+    "species_id": 1372,
+    "species_name": "Farigiraf",
+    "usage_count": 6,
+    "regions": [
+      "archi7-sec",
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 100,
+    "sample_trainers": [
+      "ISLA TERA - BOSQUE BAYA - GIMNASIO PSÍQUICO#0",
+      "INTERIOR TORRE DUN#3",
+      "MISIÓN 3 - RUTA 47#0"
+    ]
+  },
+  {
+    "species_id": 1556,
+    "species_name": "Nidoqueen-Y",
+    "usage_count": 6,
+    "regions": [
+      "dlc",
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 108,
+    "sample_trainers": [
+      "MISIÓN 9 - TORRE RADIO LAVANDA#3",
+      "MISIÓN 5 - VOLCÁN ISLA CANELA#0",
+      "PUEBLO PRIMAVERA - LABORATORIO ELM#0"
+    ]
+  },
+  {
+    "species_id": 1560,
+    "species_name": "Nidogod",
+    "usage_count": 6,
+    "regions": [
+      "dlc",
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 127,
+    "sample_trainers": [
+      "MISIÓN 10 - LABORATORIO OAK#5",
+      "MISIÓN 5 - VOLCÁN ISLA CANELA#5",
+      "MISIÓN 10 - LABORATORIO OAK#0"
+    ]
+  },
+  {
+    "species_id": 49,
+    "species_name": "Venomoth",
+    "usage_count": 5,
+    "regions": [
+      "hoenn-sec",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 108,
+    "sample_trainers": [
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#4",
+      "NEO LÍDER FUCSIA SHACHIKO",
+      "SECUNDARIA FUJI NEO TÚNEL ROCA#0"
+    ]
+  },
+  {
+    "species_id": 55,
+    "species_name": "Golduck",
+    "usage_count": 5,
+    "regions": [
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 80,
+    "sample_trainers": [
+      "MISTY",
+      "CIUDAD IRIS#3",
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#1",
+      "CHICA KIMONO 4"
+    ]
+  },
+  {
+    "species_id": 72,
+    "species_name": "Tentacool",
+    "usage_count": 5,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 24,
+    "sample_trainers": [
+      "VÍA SUBTERRÁNEA - CIUDAD CARMÍN#0",
+      "RUTA 10#0",
+      "RIVAL ANDRA (2do encuentro)"
+    ]
+  },
+  {
+    "species_id": 85,
+    "species_name": "Dodrio",
+    "usage_count": 5,
+    "regions": [
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 80,
+    "sample_trainers": [
+      "TERCER ESTAFADOR",
+      "CIUDAD AZAFRÁN - MISIÓN SILPH SA#2",
+      "PRESIDENTE SILPH (1er encuentro)",
+      "CIUDAD MALVA#1"
+    ]
+  },
+  {
+    "species_id": 92,
+    "species_name": "Gastly",
+    "usage_count": 5,
+    "regions": [
+      "dlc-sec",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 107,
+    "sample_trainers": [
+      "SECUNDARIA EX CAMPEONA FANTASMA#0",
+      "GUARDA SAFARI SLOWPOKE",
+      "GURÚ PESCADOR RUTA 12 - CIUDAD FUCSIA#1",
+      "EX CAMPEONA JOHTO FRIDA"
+    ]
+  },
+  {
+    "species_id": 117,
+    "species_name": "Seadra",
+    "usage_count": 5,
+    "regions": [
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 36,
+    "sample_trainers": [
+      "GURÚ PESCADOR RUTA 12 - CIUDAD FUCSIA#0",
+      "CAPITÁN EDWARD (1er encuentro)",
+      "SS.ANNE - MISIÓN FRASCO CAPITÁN BARCO#1"
+    ]
+  },
+  {
+    "species_id": 137,
+    "species_name": "Porygon",
+    "usage_count": 5,
+    "regions": [
+      "dlc",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 105,
+    "sample_trainers": [
+      "MISIÓN 9 - TORRE RADIO LAVANDA#0",
+      "COLECCIONISTA BILL",
+      "COLECCIONISTA BILL (1er encuentro)",
+      "CASA DE BILL - MISIÓN PATENTE TELETRANSPORTE#0"
+    ]
+  },
+  {
+    "species_id": 171,
+    "species_name": "Lanturn",
+    "usage_count": 5,
+    "regions": [
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 84,
+    "sample_trainers": [
+      "SURGE",
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#2",
+      "FARERO KEPLER",
+      "CIUDAD OLIVO - FARO#0"
+    ]
+  },
+  {
+    "species_id": 200,
+    "species_name": "Misdreavus",
+    "usage_count": 5,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 58,
+    "sample_trainers": [
+      "TORRE POKÉMON - MISIÓN FUJI Y PROTÓN#1",
+      "LIGA POKÉMON DE KANTO#2",
+      "CULTISTA 'M'"
+    ]
+  },
+  {
+    "species_id": 242,
+    "species_name": "Blissey",
+    "usage_count": 5,
+    "regions": [
+      "archi7",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 73,
+    "sample_trainers": [
+      "MANSIÓN CANELA, CARA OCULTA#0",
+      "MISIÓN COMITÉ LIGA POKÉMON#2",
+      "ENTRENADORA DALIA",
+      "POKÉLOTODO"
+    ]
+  },
+  {
+    "species_id": 306,
+    "species_name": "Aggron",
+    "usage_count": 5,
+    "regions": [
+      "hoenn",
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 122,
+    "sample_trainers": [
+      "MISIÓN 9 - CÁMARA SELLADA#3",
+      "SECUNDARIA BAR OLIVO - SUBTERRÁNEOS TRIGAL#0",
+      "CABALLERO DUEÑO POKETRÁFICO TRIGAL",
+      "MISIÓN 2 - CIUDAD MALVALONA#0"
+    ]
+  },
+  {
+    "species_id": 369,
+    "species_name": "Relicanth",
+    "usage_count": 5,
+    "regions": [
+      "archi7",
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 96,
+    "sample_trainers": [
+      "CIENTÍFICO MIGUEL",
+      "SILPH SA - PISOS SUBTERRÁNEOS#1",
+      "MISIÓN 1 - LAGO FURIA#0"
+    ]
+  },
+  {
+    "species_id": 463,
+    "species_name": "Lickilicky",
+    "usage_count": 5,
+    "regions": [
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 85,
+    "sample_trainers": [
+      "SECUNDARIA ESTAFADORES KANTO - ALMACÉN MAR ESTE C.OLIVO#2",
+      "TERCER ESTAFADOR",
+      "POKEMANÍACO MATÍAS",
+      "DALIA (1er encuentro)"
+    ]
+  },
+  {
+    "species_id": 469,
+    "species_name": "Yanmega",
+    "usage_count": 5,
+    "regions": [
+      "archi7",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 70,
+    "sample_trainers": [
+      "CIENTÍFICO MIGUEL",
+      "BILL/MIGUEL COMBATE DOBLE",
+      "CIUDAD AZAFRÁN - MISIÓN SILPH SA#4",
+      "SILPH SA - PISOS SUBTERRÁNEOS#1"
+    ]
+  },
+  {
+    "species_id": 472,
+    "species_name": "Gliscor",
+    "usage_count": 5,
+    "regions": [
+      "hoenn-sec",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 106,
+    "sample_trainers": [
+      "NEO LÍDER FUCSIA SHACHIKO",
+      "KOGA",
+      "SECUNDARIA FUJI NEO TÚNEL ROCA#0",
+      "CIUDAD MALVA#1"
+    ]
+  },
+  {
+    "species_id": 477,
+    "species_name": "Dusknoir",
+    "usage_count": 5,
+    "regions": [
+      "archi7",
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 100,
+    "sample_trainers": [
+      "INTERIOR TORRE DUN#2",
+      "CULTO PUEBLO LAVANDA#1",
+      "ALTO MANDO TORRE DUN - 3ro"
+    ]
+  },
+  {
+    "species_id": 809,
+    "species_name": "Melmetal",
+    "usage_count": 5,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 102,
+    "sample_trainers": [
+      "DIRECTOR CG LIGA",
+      "ADMINISTRADOR JEFE ROCKET ATLAS",
+      "LIDER GIMNASIO OLIVO CROM",
+      "MISIÓN COMITÉ LIGA POKÉMON#7"
+    ]
+  },
+  {
+    "species_id": 1027,
+    "species_name": "Ghost",
+    "usage_count": 5,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 114,
+    "sample_trainers": [
+      "GHOST",
+      "GHOST PRIMIGENIO",
+      "GUARDIÁN 4",
+      "REY UNOWN",
+      "UNOWN AÚREO"
+    ]
+  },
+  {
+    "species_id": 1030,
+    "species_name": "Porygon 3",
+    "usage_count": 5,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 126,
+    "sample_trainers": [
+      "COLECCIONISTA BILL",
+      "PROFESOR ELM",
+      "VIAJERO EUSINE Y COLECCIONISTA BILL (COMBATE DOBLE)",
+      "CABINA SEGURIDAD 4"
+    ]
+  },
+  {
+    "species_id": 1552,
+    "species_name": "Tauros-X",
+    "usage_count": 5,
+    "regions": [
+      "archi7",
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 102,
+    "sample_trainers": [
+      "MANSIÓN CANELA, CARA OCULTA#0",
+      "MISIÓN 5 - VOLCÁN ISLA CANELA#2",
+      "MISIÓN 6 - NEO CENTRAL ENERGÍA & VÍAS TRIGAL-AZAFRÁN#0"
+    ]
+  },
+  {
+    "species_id": 1600,
+    "species_name": "Kabu-Skel",
+    "usage_count": 5,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 97,
+    "sample_trainers": [
+      "RUINAS ALFA - CÁMARAS SELLADAS#0",
+      "RUINAS ALFA - CÁMARAS SELLADAS#7",
+      "RUINAS ALFA - CÁMARAS SELLADAS#5"
+    ]
+  },
+  {
+    "species_id": 954,
+    "species_name": "Kyogre-P",
+    "usage_count": 5,
+    "regions": [
+      "hoenn",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 122,
+    "sample_trainers": [
+      "MISIÓN 9 - CÁMARA SELLADA#2",
+      "MISIÓN 3 - NAO ABANDONADA#0",
+      "RUINAS ALFA - CÁMARAS SELLADAS#8"
+    ]
+  },
+  {
+    "species_id": 1612,
+    "species_name": "Akueria",
+    "usage_count": 5,
+    "regions": [
+      "dlc",
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 122,
+    "sample_trainers": [
+      "MISIÓN 1 - LAGO FURIA#1",
+      "MISIÓN 9 - CÁMARA SELLADA#4",
+      "MISIÓN 5 - PUNTANEVA#1"
+    ]
+  },
+  {
+    "species_id": 31,
+    "species_name": "Nidoqueen",
+    "usage_count": 4,
+    "regions": [
+      "archi7",
+      "archi7-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 76,
+    "sample_trainers": [
+      "DESPACHO GIOVANNI BASE PROFUNDA#0",
+      "PRIMER EX-EJECUTIVO ROCKET",
+      "ISLA SECUNDA - NEGOCIO RECREATIVOS COMBATE TRIPLE#0"
+    ]
+  },
+  {
+    "species_id": 53,
+    "species_name": "Persian",
+    "usage_count": 4,
+    "regions": [
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 101,
+    "sample_trainers": [
+      "CIUDAD CARMÍN - ANCIANO Y SU MACHOP#1",
+      "MOTORISTA 3",
+      "DOMADOR TIENDA BICIS"
+    ]
+  },
+  {
+    "species_id": 58,
+    "species_name": "Growlithe",
+    "usage_count": 4,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 37,
+    "sample_trainers": [
+      "RUTA 13 - MISIÓN ARTICUNO#0",
+      "AZUL (1er encuentro)",
+      "AZUL (2do encuentro)"
+    ]
+  },
+  {
+    "species_id": 87,
+    "species_name": "Dewgong",
+    "usage_count": 4,
+    "regions": [
+      "kanto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 58,
+    "sample_trainers": [
+      "LIGA POKÉMON DE KANTO#0",
+      "PRESIDENTE CLUB FANS",
+      "CIUDAD CARMÍN - ANCIANO Y SU MACHOP#0"
+    ]
+  },
+  {
+    "species_id": 133,
+    "species_name": "Eevee",
+    "usage_count": 4,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 93,
+    "sample_trainers": [
+      "AZUL (1er encuentro)",
+      "COLECCIONISTA BILL (1er encuentro)",
+      "LÍDER IRIS JADEN",
+      "AZUL (2do encuentro)"
+    ]
+  },
+  {
+    "species_id": 182,
+    "species_name": "Bellossom",
+    "usage_count": 4,
+    "regions": [
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 88,
+    "sample_trainers": [
+      "SRA.AROMA SHAKURA",
+      "CORRIENTES AL OESTE DE CIUDAD CEREZO#1",
+      "ERIKA"
+    ]
+  },
+  {
+    "species_id": 206,
+    "species_name": "Dunsparce",
+    "usage_count": 4,
+    "regions": [
+      "dlc",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 102,
+    "sample_trainers": [
+      "GRAN MAESTRO TORRE DUN",
+      "CIUDAD AZAFRÁN - MISIÓN SILPH SA#4",
+      "INTERIOR TORRE DUN#4"
+    ]
+  },
+  {
+    "species_id": 452,
+    "species_name": "Drapion",
+    "usage_count": 4,
+    "regions": [
+      "archi7-sec",
+      "kanto"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 62,
+    "sample_trainers": [
+      "ADMINISTRADOR ROCKET FRANK",
+      "MISIÓN COMITÉ LIGA POKÉMON#4",
+      "ISLA SECUNDA - NEGOCIO RECREATIVOS COMBATE TRIPLE#2",
+      "EX-ADMINISTRADOR ROCKET FRANK"
+    ]
+  },
+  {
+    "species_id": 471,
+    "species_name": "Glaceon",
+    "usage_count": 4,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 111,
+    "sample_trainers": [
+      "ALTO MANDO LORELEI",
+      "MISIÓN 5 - PUNTANEVA#2",
+      "LÍDER PUNTANEVA INVERNA"
+    ]
+  },
+  {
+    "species_id": 483,
+    "species_name": "Dialga",
+    "usage_count": 4,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 123,
+    "sample_trainers": [
+      "HO-OH PRIMIGENIO",
+      "SIMULADOR NIVEL 8",
+      "MISIÓN 10 - LABORATORIO OAK#1"
+    ]
+  },
+  {
+    "species_id": 484,
+    "species_name": "Palkia",
+    "usage_count": 4,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 122,
+    "sample_trainers": [
+      "LUGIA PRIMIGENIO",
+      "SIMULADOR NIVEL 7",
+      "MISIÓN 10 - LABORATORIO OAK#0"
+    ]
+  },
+  {
+    "species_id": 555,
+    "species_name": "Darmanitan",
+    "usage_count": 4,
+    "regions": [
+      "archi7"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 92,
+    "sample_trainers": [
+      "LÍDER CAOBA FREDO",
+      "ADMINISTRADOR MAGMA TATIANO",
+      "LÍDER MAGMA MAGNO",
+      "MT.ASCUAS - EVENTO EQUIPO MAGMA#0"
+    ]
+  },
+  {
+    "species_id": 571,
+    "species_name": "Zoroark",
+    "usage_count": 4,
+    "regions": [
+      "archi7"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 90,
+    "sample_trainers": [
+      "CULTO PUEBLO LAVANDA#1",
+      "CULTISTA 'M'",
+      "LÍDER IRIS JADEN"
+    ]
+  },
+  {
+    "species_id": 637,
+    "species_name": "Volcarona",
+    "usage_count": 4,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 98,
+    "sample_trainers": [
+      "RIVAL ANDRA",
+      "INTERIOR TORRE DUN#1",
+      "CAMPEÓN TESELIA MIRTO",
+      "ALTO MANDO TORRE DUN - 2do"
+    ]
+  },
+  {
+    "species_id": 646,
+    "species_name": "Kyurem",
+    "usage_count": 4,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f"
+    ],
+    "max_level": 124,
+    "sample_trainers": [
+      "ZEUS RUINAS ALFA",
+      "SIMULADOR NIVEL 10",
+      "LÍDER ENDRINO M.DRAGÓN",
+      "CIUDAD ENDRINO - GUARIDA DRAGÓN#0"
+    ]
+  },
+  {
+    "species_id": 784,
+    "species_name": "Kommo-o",
+    "usage_count": 4,
+    "regions": [
+      "johto",
+      "johto-sec"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 92,
+    "sample_trainers": [
+      "CIUDAD OLIVO - BARCO#0",
+      "CAPITÁN BARCO",
+      "EMPRESARIO CARBÓN AZALEA",
+      "SECUNDARIA CARBÓN AZALEA - ANCIANOS PUEBLO CAOBA#0"
+    ]
+  },
+  {
+    "species_id": 800,
+    "species_name": "Necrozma",
+    "usage_count": 4,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 125,
+    "sample_trainers": [
+      "MISIÓN 5 - PUNTANEVA#1",
+      "ADMINISTRADOR JEFE DEVON AMATISTA",
+      "ADMINISTRADOR JEFE DEVON AMATISTA (COMBATE DOBLE)"
+    ]
+  },
+  {
+    "species_id": 807,
+    "species_name": "Zeraora",
+    "usage_count": 4,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 124,
+    "sample_trainers": [
+      "DOCTOR RASMUS MALVALANOVA",
+      "MISIÓN 9 - CÁMARA SELLADA#3",
+      "CIENTÍFICO MIGUEL Y DOCTOR RASMUS (COMBATE DOBLE)",
+      "MISIÓN 2 - CIUDAD MALVALONA#0"
+    ]
+  },
+  {
+    "species_id": 897,
+    "species_name": "Spectrier",
+    "usage_count": 4,
+    "regions": [
+      "archi7",
+      "dlc-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 103,
+    "sample_trainers": [
+      "SECUNDARIA EX CAMPEONA FANTASMA#0",
+      "CULTISTA 'M'",
+      "CULTO PUEBLO LAVANDA#1"
+    ]
+  },
+  {
+    "species_id": 979,
+    "species_name": "Annihilape",
+    "usage_count": 4,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 103,
+    "sample_trainers": [
+      "LÍDER ORQUÍDEA ANÍBAL",
+      "MOTORISTA 2",
+      "ADMINISTRADOR PETREL",
+      "ALTO MANDO TORRE DUN - 3ro"
+    ]
+  },
+  {
+    "species_id": 982,
+    "species_name": "Dudunsparce",
+    "usage_count": 4,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 90,
+    "sample_trainers": [
+      "CIENTÍFICO MIGUEL",
+      "BILL/MIGUEL COMBATE DOBLE",
+      "CIUDAD IRIS - TORRE CAMPANA#1"
+    ]
+  },
+  {
+    "species_id": 1003,
+    "species_name": "Ting-Lu",
+    "usage_count": 4,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 95,
+    "sample_trainers": [
+      "LÍDER GIMNASIO TRIGAL VALERIA",
+      "CAMPEÓN TESELIA MIRTO",
+      "CIUDAD IRIS - TORRE CAMPANA#1"
+    ]
+  },
+  {
+    "species_id": 1018,
+    "species_name": "Archaludon",
+    "usage_count": 4,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 122,
+    "sample_trainers": [
+      "DOCTOR RASMUS MALVALANOVA",
+      "DAMA TORRE DESTRA",
+      "LIDER GIMNASIO OLIVO CROM",
+      "CIENTÍFICO MIGUEL Y DOCTOR RASMUS (COMBATE DOBLE)"
+    ]
+  },
+  {
+    "species_id": 1028,
+    "species_name": "Electrode-Y",
+    "usage_count": 4,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 105,
+    "sample_trainers": [
+      "LT.SURGE",
+      "VIAJERO EUSINE",
+      "PRIMER PROTOTIPO DE NIVEL II",
+      "PROFESOR ELM"
+    ]
+  },
+  {
+    "species_id": 1031,
+    "species_name": "Electivire-X",
+    "usage_count": 4,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 102,
+    "sample_trainers": [
+      "RIVAL ANDRA",
+      "LT.SURGE",
+      "CABINA SEGURIDAD 2"
+    ]
+  },
+  {
+    "species_id": 1033,
+    "species_name": "Aerodactyl-P",
+    "usage_count": 4,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 122,
+    "sample_trainers": [
+      "CIENTÍFICO MIGUEL Y DOCTOR RASMUS (COMBATE DOBLE)",
+      "CIENTÍFICO MIGUEL",
+      "CABINA SEGURIDAD 3",
+      "INVESTIGADOR PKMN OAK"
+    ]
+  },
+  {
+    "species_id": 1034,
+    "species_name": "Nidoqueen-Y",
+    "usage_count": 4,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 108,
+    "sample_trainers": [
+      "CABINA SEGURIDAD 1",
+      "TEAM ROCKET LÍDER GIOVANNI",
+      "PROFESOR ELM"
+    ]
+  },
+  {
+    "species_id": 1035,
+    "species_name": "Nidoking-X",
+    "usage_count": 4,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 108,
+    "sample_trainers": [
+      "CABINA SEGURIDAD 1",
+      "LÍDER FUCSIA KOGA",
+      "TEAM ROCKET LÍDER GIOVANNI"
+    ]
+  },
+  {
+    "species_id": 0,
+    "species_name": "Unown Áureo",
+    "usage_count": 4,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 101,
+    "sample_trainers": [
+      "DIOS LAIREB",
+      "REY UNOWN",
+      "UNOWN AÚREO"
+    ]
+  },
+  {
+    "species_id": 1141,
+    "species_name": "Floette-E",
+    "usage_count": 4,
+    "regions": [
+      "archi7",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 94,
+    "sample_trainers": [
+      "CIUDAD IRIS - TORRE QUEMADA#0",
+      "RUINAS ALFA - CÁMARAS SELLADAS#8",
+      "CUEVA CAMBIANTE ISLA EXTA#0"
+    ]
+  },
+  {
+    "species_id": 1586,
+    "species_name": "Rhyperior-&",
+    "usage_count": 4,
+    "regions": [
+      "archi7",
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 111,
+    "sample_trainers": [
+      "DESPACHO GIOVANNI BASE PROFUNDA#0",
+      "MISIÓN 9 - TORRE RADIO LAVANDA#3"
+    ]
+  },
+  {
+    "species_id": 1555,
+    "species_name": "Magmortar-Y",
+    "usage_count": 4,
+    "regions": [
+      "archi7",
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 98,
+    "sample_trainers": [
+      "MANSIÓN CANELA, CARA OCULTA#1",
+      "MISIÓN 5 - VOLCÁN ISLA CANELA#1"
+    ]
+  },
+  {
+    "species_id": 1579,
+    "species_name": "Rapidash-&",
+    "usage_count": 4,
+    "regions": [
+      "dlc",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 100,
+    "sample_trainers": [
+      "MISIÓN 2 - VÍAS TREN#0",
+      "CIUDAD MALVA#1"
+    ]
+  },
+  {
+    "species_id": 1660,
+    "species_name": "Crobat-&",
+    "usage_count": 4,
+    "regions": [
+      "dlc",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 102,
+    "sample_trainers": [
+      "MISIÓN 3 - RUTA 47#2",
+      "MONTE PLATEADO - RUTA 28#0"
+    ]
+  },
+  {
+    "species_id": 953,
+    "species_name": "Mega Rayquaza",
+    "usage_count": 4,
+    "regions": [
+      "hoenn",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 123,
+    "sample_trainers": [
+      "MISIÓN 4 - PUEBLO AZULIZA#1",
+      "MISIÓN 9 - CÁMARA SELLADA#2",
+      "RUINAS ALFA - CÁMARAS SELLADAS#8"
+    ]
+  },
+  {
+    "species_id": 1605,
+    "species_name": "Zapdos-P",
+    "usage_count": 4,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 108,
+    "sample_trainers": [
+      "MISIÓN 2 - VÍAS TREN#1",
+      "MISIÓN 6 - NEO CENTRAL ENERGÍA & VÍAS TRIGAL-AZAFRÁN#1"
+    ]
+  },
+  {
+    "species_id": 1615,
+    "species_name": "Purakkusu",
+    "usage_count": 4,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 104,
+    "sample_trainers": [
+      "INTERIOR TORRE DUN#1",
+      "FINAL MISIÓN SUBTERRÁNEOS#1"
+    ]
+  },
+  {
+    "species_id": 969,
+    "species_name": "Golem Alola",
+    "usage_count": 4,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 98,
+    "sample_trainers": [
+      "COMBATE TRIPLE VS MOTORISTAS#2",
+      "MISIÓN 7 - SUBTERRÁNEOS KANTO#0"
+    ]
+  },
+  {
+    "species_id": 1609,
+    "species_name": "Suicune-&",
+    "usage_count": 4,
+    "regions": [
+      "dlc",
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 127,
+    "sample_trainers": [
+      "MISIÓN 8 - CEMENTERIO PUEBLO LAVANDA#0",
+      "MISIÓN 10 - LABORATORIO OAK#4"
+    ]
+  },
+  {
+    "species_id": 1646,
+    "species_name": "Wrongsparce",
+    "usage_count": 4,
+    "regions": [
+      "dlc",
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 123,
+    "sample_trainers": [
+      "MISIÓN 9 - TORRE RADIO LAVANDA#1",
+      "MISIÓN 9 - CÁMARA SELLADA#3"
+    ]
+  },
+  {
+    "species_id": 1652,
+    "species_name": "Relicanth-P",
+    "usage_count": 4,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 121,
+    "sample_trainers": [
+      "MISIÓN 9 - CÁMARA SELLADA#2",
+      "MISIÓN 3 - NAO ABANDONADA#0"
+    ]
+  },
+  {
+    "species_id": 1562,
+    "species_name": "Cradily-P",
+    "usage_count": 4,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 122,
+    "sample_trainers": [
+      "MISIÓN 9 - CÁMARA SELLADA#2",
+      "MISIÓN 4 - PUEBLO AZULIZA#1"
+    ]
+  },
+  {
+    "species_id": 1425,
+    "species_name": "Archaludon",
+    "usage_count": 4,
+    "regions": [
+      "hoenn",
+      "hoenn-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 123,
+    "sample_trainers": [
+      "SECUNDARIA MUSEOS HOENN#2",
+      "MISIÓN 9 - CÁMARA SELLADA#3"
+    ]
+  },
+  {
+    "species_id": 1655,
+    "species_name": "Gyarados-Z",
+    "usage_count": 4,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 128,
+    "sample_trainers": [
+      "MISIÓN 10 - LABORATORIO OAK#5",
+      "MISIÓN 10 - LABORATORIO OAK#1"
+    ]
+  },
+  {
+    "species_id": 1662,
+    "species_name": "Blastoise-Z",
+    "usage_count": 4,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 128,
+    "sample_trainers": [
+      "MISIÓN 10 - LABORATORIO OAK#5",
+      "MISIÓN 10 - LABORATORIO OAK#2"
+    ]
+  },
+  {
+    "species_id": 1566,
+    "species_name": "Zapdos-Z",
+    "usage_count": 4,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 128,
+    "sample_trainers": [
+      "MISIÓN 10 - LABORATORIO OAK#3",
+      "MISIÓN 10 - LABORATORIO OAK#5"
+    ]
+  },
+  {
+    "species_id": 1575,
+    "species_name": "Ult. Project",
+    "usage_count": 4,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 130,
+    "sample_trainers": [
+      "COMBATE FINAL#0"
+    ]
+  },
+  {
+    "species_id": 8,
+    "species_name": "Wartortle",
+    "usage_count": 3,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 20,
+    "sample_trainers": [
+      "AZUL (1er encuentro)",
+      "SS.ANNE - MISIÓN FRASCO CAPITÁN BARCO#0"
+    ]
+  },
+  {
+    "species_id": 17,
+    "species_name": "Pidgeotto",
+    "usage_count": 3,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 19,
+    "sample_trainers": [
+      "AZUL (1er encuentro)",
+      "SS.ANNE - MISIÓN FRASCO CAPITÁN BARCO#0"
+    ]
+  },
+  {
+    "species_id": 19,
+    "species_name": "Rattata",
+    "usage_count": 3,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 15,
+    "sample_trainers": [
+      "ALTO RANGO FRANK (1er encuentro)",
+      "MT.MOON - MISION FÓSILES#0"
+    ]
+  },
+  {
+    "species_id": 22,
+    "species_name": "Fearow",
+    "usage_count": 3,
+    "regions": [
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 25,
+    "sample_trainers": [
+      "CIUDAD CARMÍN - ANCIANO Y SU MACHOP#0",
+      "PRESIDENTE CLUB FANS"
+    ]
+  },
+  {
+    "species_id": 23,
+    "species_name": "Ekans",
+    "usage_count": 3,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 16,
+    "sample_trainers": [
+      "ALTO RANGO FRANK (1er encuentro)",
+      "MT.MOON - MISION FÓSILES#0"
+    ]
+  },
+  {
+    "species_id": 28,
+    "species_name": "Sandslash",
+    "usage_count": 3,
+    "regions": [
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 27,
+    "sample_trainers": [
+      "GURÚ PESCADOR CARMÍN - MANSIÓN AZULONA#0",
+      "DOMADOR MACUTO"
+    ]
+  },
+  {
+    "species_id": 30,
+    "species_name": "Nidorina",
+    "usage_count": 3,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 26,
+    "sample_trainers": [
+      "TÚNEL ROCA - MISIÓN KANGASKHAN PERDIDO#0",
+      "ENTRENADORA GUAY VERO"
+    ]
+  },
+  {
+    "species_id": 41,
+    "species_name": "Zubat",
+    "usage_count": 3,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f"
+    ],
+    "max_level": 15,
+    "sample_trainers": [
+      "RIVAL ANDRA (1er encuentro)",
+      "VÍA SUBTERRÁNEA - CIUDAD CARMÍN#0",
+      "RIVAL ANDRA (2do encuentro)"
+    ]
+  },
+  {
+    "species_id": 45,
+    "species_name": "Vileplume",
+    "usage_count": 3,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 48,
+    "sample_trainers": [
+      "ERIKA",
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#3"
+    ]
+  },
+  {
+    "species_id": 52,
+    "species_name": "Meowth",
+    "usage_count": 3,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 11,
+    "sample_trainers": [
+      "ISLA INTA#1",
+      "CONSUL"
+    ]
+  },
+  {
+    "species_id": 61,
+    "species_name": "Poliwhirl",
+    "usage_count": 3,
+    "regions": [
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 35,
+    "sample_trainers": [
+      "GURÚ PESCADOR RUTA 12 - CIUDAD FUCSIA#0",
+      "GURÚ PESCADOR FUCSIA"
+    ]
+  },
+  {
+    "species_id": 69,
+    "species_name": "Bellsprout",
+    "usage_count": 3,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 80,
+    "sample_trainers": [
+      "MAESTRO TORRE BELLSPROUT",
+      "CIUDAD MALVA#0"
+    ]
+  },
+  {
+    "species_id": 77,
+    "species_name": "Ponyta",
+    "usage_count": 3,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 25,
+    "sample_trainers": [
+      "TÚNEL ROCA - MISIÓN KANGASKHAN PERDIDO#0",
+      "ENTRENADORA GUAY VERO"
+    ]
+  },
+  {
+    "species_id": 79,
+    "species_name": "Slowpoke",
+    "usage_count": 3,
+    "regions": [
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 37,
+    "sample_trainers": [
+      "GUARDA SAFARI SLOWPOKE",
+      "GURÚ PESCADOR RUTA 12 - CIUDAD FUCSIA#1"
+    ]
+  },
+  {
+    "species_id": 81,
+    "species_name": "Magnemite",
+    "usage_count": 3,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 58,
+    "sample_trainers": [
+      "MISIÓN COMITÉ LIGA POKÉMON#5",
+      "MAGNEMITE CIENTÍFICO COMITÉ"
+    ]
+  },
+  {
+    "species_id": 90,
+    "species_name": "Shellder",
+    "usage_count": 3,
+    "regions": [
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 37,
+    "sample_trainers": [
+      "GUARDA SAFARI SLOWPOKE",
+      "GURÚ PESCADOR RUTA 12 - CIUDAD FUCSIA#1"
+    ]
+  },
+  {
+    "species_id": 93,
+    "species_name": "Haunter",
+    "usage_count": 3,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 30,
+    "sample_trainers": [
+      "TORRE POKÉMON - MISIÓN FUJI Y PROTÓN#0",
+      "CRIAPOKÉMON FUJI"
+    ]
+  },
+  {
+    "species_id": 95,
+    "species_name": "Onix",
+    "usage_count": 3,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 45,
+    "sample_trainers": [
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#0",
+      "BROCK"
+    ]
+  },
+  {
+    "species_id": 108,
+    "species_name": "Lickitung",
+    "usage_count": 3,
+    "regions": [
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 41,
+    "sample_trainers": [
+      "CIENTÍFICO MIGUEL (2do encuentro)",
+      "LABORATORIO CANELA - SUBTERRÁNEO RUTA 5#0"
+    ]
+  },
+  {
+    "species_id": 113,
+    "species_name": "Chansey",
+    "usage_count": 3,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 36,
+    "sample_trainers": [
+      "LABORATORIO OAK#0",
+      "DALIA (1er encuentro)"
+    ]
+  },
+  {
+    "species_id": 147,
+    "species_name": "Dratini",
+    "usage_count": 3,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 18,
+    "sample_trainers": [
+      "COLECCIONISTA BILL (1er encuentro)",
+      "CASA DE BILL - MISIÓN PATENTE TELETRANSPORTE#0"
+    ]
+  },
+  {
+    "species_id": 159,
+    "species_name": "Croconaw",
+    "usage_count": 3,
+    "regions": [
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 34,
+    "sample_trainers": [
+      "CAZABICHOS PLATEADA - JARDÍN CARMÍN#0",
+      "MOTORISTA FLORÍN"
+    ]
+  },
+  {
+    "species_id": 162,
+    "species_name": "Furret",
+    "usage_count": 3,
+    "regions": [
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 87,
+    "sample_trainers": [
+      "SRA.AROMA SHAKURA",
+      "CORRIENTES AL OESTE DE CIUDAD CEREZO#1"
+    ]
+  },
+  {
+    "species_id": 166,
+    "species_name": "Ledian",
+    "usage_count": 3,
+    "regions": [
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 88,
+    "sample_trainers": [
+      "SRA.AROMA SHAKURA",
+      "CORRIENTES AL OESTE DE CIUDAD CEREZO#1"
+    ]
+  },
+  {
+    "species_id": 179,
+    "species_name": "Mareep",
+    "usage_count": 3,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 11,
+    "sample_trainers": [
+      "ISLA INTA#1",
+      "CONSUL"
+    ]
+  },
+  {
+    "species_id": 185,
+    "species_name": "Sudowoodo",
+    "usage_count": 3,
+    "regions": [
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 45,
+    "sample_trainers": [
+      "CAZABICHOS PLATEADA - JARDÍN CARMÍN#0",
+      "MOTORISTA FLORÍN",
+      "BROCK"
+    ]
+  },
+  {
+    "species_id": 194,
+    "species_name": "Wooper",
+    "usage_count": 3,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 11,
+    "sample_trainers": [
+      "ISLA INTA#1",
+      "CONSUL"
+    ]
+  },
+  {
+    "species_id": 211,
+    "species_name": "Qwilfish",
+    "usage_count": 3,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 49,
+    "sample_trainers": [
+      "GIMNASIO CIUDAD VERDE - ÚLTIMA MEDALLA#0",
+      "EJECUTIVO ROCKET PROTÓN"
+    ]
+  },
+  {
+    "species_id": 213,
+    "species_name": "Shuckle",
+    "usage_count": 3,
+    "regions": [
+      "hoenn-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 114,
+    "sample_trainers": [
+      "AS DEL FRENTE FORTUNIA",
+      "SECUNDARIA MUSEOS HOENN#0"
+    ]
+  },
+  {
+    "species_id": 219,
+    "species_name": "Magcargo",
+    "usage_count": 3,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 48,
+    "sample_trainers": [
+      "Blaine",
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#6"
+    ]
+  },
+  {
+    "species_id": 222,
+    "species_name": "Corsola",
+    "usage_count": 3,
+    "regions": [
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 88,
+    "sample_trainers": [
+      "SRA.AROMA SHAKURA",
+      "CORRIENTES AL OESTE DE CIUDAD CEREZO#1"
+    ]
+  },
+  {
+    "species_id": 224,
+    "species_name": "Octillery",
+    "usage_count": 3,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 51,
+    "sample_trainers": [
+      "ADMINISTRADOR ROCKET PETREL",
+      "GIMNASIO CIUDAD VERDE - ÚLTIMA MEDALLA#1"
+    ]
+  },
+  {
+    "species_id": 250,
+    "species_name": "Ho-Oh",
+    "usage_count": 3,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 103,
+    "sample_trainers": [
+      "ADMINISTRADOR JEFE ROCKET ATLAS",
+      "HO-OH PRIMIGENIO",
+      "MISIÓN 6 - NEO CENTRAL ENERGÍA & VÍAS TRIGAL-AZAFRÁN#0"
+    ]
+  },
+  {
+    "species_id": 275,
+    "species_name": "Shiftry",
+    "usage_count": 3,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 80,
+    "sample_trainers": [
+      "PUEBLO CAOBA#0",
+      "BASE CAOBA - COMBATE TRIPLE (1er adversario)"
+    ]
+  },
+  {
+    "species_id": 277,
+    "species_name": "Swellow",
+    "usage_count": 3,
+    "regions": [
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 86,
+    "sample_trainers": [
+      "DISCÍPULO PEGASO",
+      "CORRIENTES AL OESTE DE CIUDAD CEREZO#0"
+    ]
+  },
+  {
+    "species_id": 282,
+    "species_name": "Gardevoir",
+    "usage_count": 3,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 115,
+    "sample_trainers": [
+      "MISIÓN 7 - CALAGUA Y ALGARIA#0",
+      "LÍDERES VITO Y LETI (COMBATE DOBLE)"
+    ]
+  },
+  {
+    "species_id": 286,
+    "species_name": "Breloom",
+    "usage_count": 3,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 81,
+    "sample_trainers": [
+      "PUEBLO CAOBA#0",
+      "BASE CAOBA - COMBATE TRIPLE (1er adversario)"
+    ]
+  },
+  {
+    "species_id": 289,
+    "species_name": "Slaking",
+    "usage_count": 3,
+    "regions": [
+      "hoenn-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 120,
+    "sample_trainers": [
+      "SECUNDARIA CUEVA CARDUMEN-ISLA SUPREMA#0",
+      "SECUNDARIA CHICA PLAYA CIUDAD PORTUAL#0",
+      "DUEÑO CASA PLAYA"
+    ]
+  },
+  {
+    "species_id": 297,
+    "species_name": "Hariyama",
+    "usage_count": 3,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 113,
+    "sample_trainers": [
+      "MISIÓN 4 - PUEBLO AZULIZA#0",
+      "LÍDER AZULIZA MARCIAL"
+    ]
+  },
+  {
+    "species_id": 301,
+    "species_name": "Delcatty",
+    "usage_count": 3,
+    "regions": [
+      "hoenn-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 109,
+    "sample_trainers": [
+      "SECUNDARIA CHICA PLAYA CIUDAD PORTUAL#1",
+      "HIJA DUEÑO CASA PLAYA"
+    ]
+  },
+  {
+    "species_id": 308,
+    "species_name": "Medicham",
+    "usage_count": 3,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 113,
+    "sample_trainers": [
+      "MISIÓN 4 - PUEBLO AZULIZA#0",
+      "LÍDER AZULIZA MARCIAL"
+    ]
+  },
+  {
+    "species_id": 334,
+    "species_name": "Altaria",
+    "usage_count": 3,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 115,
+    "sample_trainers": [
+      "LÍDER ARBORADA ALANA",
+      "MISIÓN 6 - CIUDAD ARBORADA#0"
+    ]
+  },
+  {
+    "species_id": 336,
+    "species_name": "Seviper",
+    "usage_count": 3,
+    "regions": [
+      "hoenn-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 116,
+    "sample_trainers": [
+      "AS DEL FRENTE FORTUNIA",
+      "SECUNDARIA MUSEOS HOENN#0"
+    ]
+  },
+  {
+    "species_id": 337,
+    "species_name": "Lunatone",
+    "usage_count": 3,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 116,
+    "sample_trainers": [
+      "MISIÓN 7 - CALAGUA Y ALGARIA#0",
+      "LÍDERES VITO Y LETI (COMBATE DOBLE)"
+    ]
+  },
+  {
+    "species_id": 338,
+    "species_name": "Solrock",
+    "usage_count": 3,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 116,
+    "sample_trainers": [
+      "MISIÓN 7 - CALAGUA Y ALGARIA#0",
+      "LÍDERES VITO Y LETI (COMBATE DOBLE)"
+    ]
+  },
+  {
+    "species_id": 344,
+    "species_name": "Claydol",
+    "usage_count": 3,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 114,
+    "sample_trainers": [
+      "MISIÓN 7 - CALAGUA Y ALGARIA#0",
+      "LÍDERES VITO Y LETI (COMBATE DOBLE)"
+    ]
+  },
+  {
+    "species_id": 346,
+    "species_name": "Cradily",
+    "usage_count": 3,
+    "regions": [
+      "archi7-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 67,
+    "sample_trainers": [
+      "ISLA PRIMA - CUEVA TESORO#0",
+      "ADMINISTRADOR DEVON ESMERALDA"
+    ]
+  },
+  {
+    "species_id": 354,
+    "species_name": "Banette",
+    "usage_count": 3,
+    "regions": [
+      "hoenn-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 111,
+    "sample_trainers": [
+      "SECUNDARIA CHICA PLAYA CIUDAD PORTUAL#1",
+      "HIJA DUEÑO CASA PLAYA"
+    ]
+  },
+  {
+    "species_id": 356,
+    "species_name": "Dusclops",
+    "usage_count": 3,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 34,
+    "sample_trainers": [
+      "TORRE POKÉMON - MISIÓN FUJI Y PROTÓN#1",
+      "CULTISTA 'M'"
+    ]
+  },
+  {
+    "species_id": 357,
+    "species_name": "Tropius",
+    "usage_count": 3,
+    "regions": [
+      "archi7-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 66,
+    "sample_trainers": [
+      "ISLA PRIMA - CUEVA TESORO#0",
+      "ADMINISTRADOR DEVON ESMERALDA"
+    ]
+  },
+  {
+    "species_id": 365,
+    "species_name": "Walrein",
+    "usage_count": 3,
+    "regions": [
+      "hoenn-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 110,
+    "sample_trainers": [
+      "SECUNDARIA CHICA PLAYA CIUDAD PORTUAL#0",
+      "DUEÑO CASA PLAYA"
+    ]
+  },
+  {
+    "species_id": 372,
+    "species_name": "Shelgon",
+    "usage_count": 3,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 21,
+    "sample_trainers": [
+      "CAPITÁN EDWARD (1er encuentro)",
+      "SS.ANNE - MISIÓN FRASCO CAPITÁN BARCO#1"
+    ]
+  },
+  {
+    "species_id": 385,
+    "species_name": "Jirachi",
+    "usage_count": 3,
+    "regions": [
+      "hoenn-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 121,
+    "sample_trainers": [
+      "SECUNDARIA CUEVA CARDUMEN-ISLA SUPREMA#0",
+      "AS DEL FRENTE ANICETO"
+    ]
+  },
+  {
+    "species_id": 409,
+    "species_name": "Rampardos",
+    "usage_count": 3,
+    "regions": [
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 80,
+    "sample_trainers": [
+      "CIENTÍFICO LABORATORIO IRIS",
+      "CIUDAD IRIS - ESTUDIO RUINAS ALFA#0"
+    ]
+  },
+  {
+    "species_id": 411,
+    "species_name": "Bastiodon",
+    "usage_count": 3,
+    "regions": [
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 78,
+    "sample_trainers": [
+      "CIENTÍFICO LABORATORIO IRIS",
+      "CIUDAD IRIS - ESTUDIO RUINAS ALFA#0"
+    ]
+  },
+  {
+    "species_id": 428,
+    "species_name": "Lopunny",
+    "usage_count": 3,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 114,
+    "sample_trainers": [
+      "MISIÓN 2 - CIUDAD MALVALONA#2",
+      "PROPIETARIA CASINO MALVALONA ARIANA"
+    ]
+  },
+  {
+    "species_id": 437,
+    "species_name": "Bronzong",
+    "usage_count": 3,
+    "regions": [
+      "archi7-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 68,
+    "sample_trainers": [
+      "ISLA TERA - BOSQUE BAYA - GIMNASIO PSÍQUICO#0",
+      "LÍDER TERA MORFEO"
+    ]
+  },
+  {
+    "species_id": 441,
+    "species_name": "Chatot",
+    "usage_count": 3,
+    "regions": [
+      "hoenn-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 110,
+    "sample_trainers": [
+      "SECUNDARIA CHICA PLAYA CIUDAD PORTUAL#1",
+      "HIJA DUEÑO CASA PLAYA"
+    ]
+  },
+  {
+    "species_id": 460,
+    "species_name": "Abomasnow",
+    "usage_count": 3,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 114,
+    "sample_trainers": [
+      "MISIÓN 5 - PUNTANEVA#2",
+      "LÍDER PUNTANEVA INVERNA"
+    ]
+  },
+  {
+    "species_id": 478,
+    "species_name": "Froslass",
+    "usage_count": 3,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 113,
+    "sample_trainers": [
+      "MISIÓN 5 - PUNTANEVA#2",
+      "LÍDER PUNTANEVA INVERNA"
+    ]
+  },
+  {
+    "species_id": 479,
+    "species_name": "Rotom",
+    "usage_count": 3,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f"
+    ],
+    "max_level": 91,
+    "sample_trainers": [
+      "MISIÓN COMITÉ LIGA POKÉMON#6",
+      "EMPRESARIO CARBÓN AZALEA",
+      "CIENTÍFICO COMITÉ"
+    ]
+  },
+  {
+    "species_id": 482,
+    "species_name": "Azelf",
+    "usage_count": 3,
+    "regions": [
+      "archi7"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 75,
+    "sample_trainers": [
+      "CULTISTA 'M'",
+      "CULTO PUEBLO LAVANDA#1"
+    ]
+  },
+  {
+    "species_id": 518,
+    "species_name": "Musharna",
+    "usage_count": 3,
+    "regions": [
+      "archi7-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 69,
+    "sample_trainers": [
+      "ISLA TERA - BOSQUE BAYA - GIMNASIO PSÍQUICO#0",
+      "LÍDER TERA MORFEO"
+    ]
+  },
+  {
+    "species_id": 560,
+    "species_name": "Scrafty",
+    "usage_count": 3,
+    "regions": [
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 84,
+    "sample_trainers": [
+      "PRIMER ESTAFADOR",
+      "SECUNDARIA ESTAFADORES KANTO - ALMACÉN MAR ESTE C.OLIVO#0"
+    ]
+  },
+  {
+    "species_id": 567,
+    "species_name": "Archeops",
+    "usage_count": 3,
+    "regions": [
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 82,
+    "sample_trainers": [
+      "CIENTÍFICO LABORATORIO IRIS",
+      "CIUDAD IRIS - ESTUDIO RUINAS ALFA#0"
+    ]
+  },
+  {
+    "species_id": 623,
+    "species_name": "Golurk",
+    "usage_count": 3,
+    "regions": [
+      "archi7-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 71,
+    "sample_trainers": [
+      "ISLA SÉTIMA - OESTE ISLA ORIGEN#0",
+      "EXCULTISTA MAKI"
+    ]
+  },
+  {
+    "species_id": 626,
+    "species_name": "Bouffalant",
+    "usage_count": 3,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f"
+    ],
+    "max_level": 94,
+    "sample_trainers": [
+      "PRIMER CRIAPOKÉMON",
+      "RUTA 44#0",
+      "SEGUNDO CRIAPOKEMON"
+    ]
+  },
+  {
+    "species_id": 643,
+    "species_name": "Reshiram",
+    "usage_count": 3,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 91,
+    "sample_trainers": [
+      "VIAJERO ZEUS",
+      "CIUDAD IRIS - TORRE CAMPANA#2"
+    ]
+  },
+  {
+    "species_id": 670,
+    "species_name": "Floette",
+    "usage_count": 3,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 95,
+    "sample_trainers": [
+      "VIAJERO ZEUS",
+      "ZEUS RUINAS ALFA"
+    ]
+  },
+  {
+    "species_id": 681,
+    "species_name": "Aegislash",
+    "usage_count": 3,
+    "regions": [
+      "archi7",
+      "johto"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 83,
+    "sample_trainers": [
+      "VIAJERO ZEUS",
+      "CIUDAD IRIS - TORRE QUEMADA#0",
+      "CUEVA CAMBIANTE ISLA EXTA#0"
+    ]
+  },
+  {
+    "species_id": 689,
+    "species_name": "Barbaracle",
+    "usage_count": 3,
+    "regions": [
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 85,
+    "sample_trainers": [
+      "SEGUNDO ESTAFADOR",
+      "SECUNDARIA ESTAFADORES KANTO - ALMACÉN MAR ESTE C.OLIVO#1"
+    ]
+  },
+  {
+    "species_id": 691,
+    "species_name": "Dragalge",
+    "usage_count": 3,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 58,
+    "sample_trainers": [
+      "MISIÓN COMITÉ LIGA POKÉMON#6",
+      "CIENTÍFICO COMITÉ"
+    ]
+  },
+  {
+    "species_id": 697,
+    "species_name": "Tyrantrum",
+    "usage_count": 3,
+    "regions": [
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 81,
+    "sample_trainers": [
+      "CIENTÍFICO LABORATORIO IRIS",
+      "CIUDAD IRIS - ESTUDIO RUINAS ALFA#0"
+    ]
+  },
+  {
+    "species_id": 715,
+    "species_name": "Noivern",
+    "usage_count": 3,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 95,
+    "sample_trainers": [
+      "CAMPEÓN TESELIA MIRTO",
+      "RUTA 44#0"
+    ]
+  },
+  {
+    "species_id": 717,
+    "species_name": "Yveltal",
+    "usage_count": 3,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 98,
+    "sample_trainers": [
+      "CULTO PUEBLO LAVANDA#0",
+      "LÍDER SECTA LAIREB"
+    ]
+  },
+  {
+    "species_id": 719,
+    "species_name": "Diancie",
+    "usage_count": 3,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 123,
+    "sample_trainers": [
+      "MISIÓN 10 - LABORATORIO OAK#3",
+      "SIMULADOR NIVEL 10"
+    ]
+  },
+  {
+    "species_id": 738,
+    "species_name": "Vikavolt",
+    "usage_count": 3,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 81,
+    "sample_trainers": [
+      "LÍDER GIMNASIO AZALEA CÉSAR",
+      "PUEBLO AZALEA#0"
+    ]
+  },
+  {
+    "species_id": 772,
+    "species_name": "Código Cero",
+    "usage_count": 3,
+    "regions": [
+      "archi7"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 70,
+    "sample_trainers": [
+      "VIAJERO ZEUS",
+      "CUEVA CAMBIANTE ISLA EXTA#0"
+    ]
+  },
+  {
+    "species_id": 780,
+    "species_name": "Drampa",
+    "usage_count": 3,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 99,
+    "sample_trainers": [
+      "INTERIOR TORRE DUN#0",
+      "ALTO MANDO TORRE DUN - 1ro"
+    ]
+  },
+  {
+    "species_id": 844,
+    "species_name": "Sandaconda",
+    "usage_count": 3,
+    "regions": [
+      "hoenn-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 113,
+    "sample_trainers": [
+      "AS DEL FRENTE FORTUNIA",
+      "SECUNDARIA MUSEOS HOENN#0"
+    ]
+  },
+  {
+    "species_id": 849,
+    "species_name": "Toxtricity",
+    "usage_count": 3,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 105,
+    "sample_trainers": [
+      "ADMINISTRADOR PETREL",
+      "FINAL MISIÓN SUBTERRÁNEOS#1"
+    ]
+  },
+  {
+    "species_id": 864,
+    "species_name": "Cursola",
+    "usage_count": 3,
+    "regions": [
+      "archi7"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 73,
+    "sample_trainers": [
+      "CULTISTA 'M'",
+      "CULTO PUEBLO LAVANDA#1"
+    ]
+  },
+  {
+    "species_id": 865,
+    "species_name": "Sirfetch'd",
+    "usage_count": 3,
+    "regions": [
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 90,
+    "sample_trainers": [
+      "SECUNDARIA CARBÓN AZALEA - ANCIANOS PUEBLO CAOBA#0",
+      "EMPRESARIO CARBÓN AZALEA"
+    ]
+  },
+  {
+    "species_id": 882,
+    "species_name": "Dracovish",
+    "usage_count": 3,
+    "regions": [
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 79,
+    "sample_trainers": [
+      "CIENTÍFICO LABORATORIO IRIS",
+      "CIUDAD IRIS - ESTUDIO RUINAS ALFA#0"
+    ]
+  },
+  {
+    "species_id": 892,
+    "species_name": "Urshifu",
+    "usage_count": 3,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 93,
+    "sample_trainers": [
+      "LÍDER GIMNASIO TRIGAL VALERIA",
+      "CAMPEÓN TESELIA MIRTO",
+      "CIUDAD TRIGAL#0"
+    ]
+  },
+  {
+    "species_id": 896,
+    "species_name": "Glastrier",
+    "usage_count": 3,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 117,
+    "sample_trainers": [
+      "MISIÓN 5 - PUNTANEVA#1",
+      "ADMINISTRADOR JEFE DEVON AMATISTA"
+    ]
+  },
+  {
+    "species_id": 905,
+    "species_name": "Enamorus",
+    "usage_count": 3,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 99,
+    "sample_trainers": [
+      "LÍDER MALVA PEGASO",
+      "MISIÓN 2 - VÍAS TREN#0"
+    ]
+  },
+  {
+    "species_id": 981,
+    "species_name": "Farigiraf",
+    "usage_count": 3,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 100,
+    "sample_trainers": [
+      "VIAJERO EUSINE",
+      "ALTO MANDO TORRE DUN - 4ro",
+      "LÍDER TERA MORFEO"
+    ]
+  },
+  {
+    "species_id": 1029,
+    "species_name": "Tauros-X",
+    "usage_count": 3,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 102,
+    "sample_trainers": [
+      "ADMINISTRADOR JEFE ROCKET ATLAS",
+      "CABINA SEGURIDAD 3",
+      "ENTRENADORA DALIA"
+    ]
+  },
+  {
+    "species_id": 1036,
+    "species_name": "Nidogod",
+    "usage_count": 3,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 127,
+    "sample_trainers": [
+      "SIMULADOR NIVEL IMPOSIBLE (COMBATE DOBLE)",
+      "PRIMER PROTOTIPO DE NIVEL II",
+      "SIMULADOR NIVEL 7"
+    ]
+  },
+  {
+    "species_id": 1039,
+    "species_name": "Akueria",
+    "usage_count": 3,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 123,
+    "sample_trainers": [
+      "LEGENDARIO LAGO",
+      "ADMINISTRADOR JEFE DEVON AMATISTA",
+      "ADMINISTRADOR JEFE DEVON AMATISTA (COMBATE DOBLE)"
+    ]
+  },
+  {
+    "species_id": 1043,
+    "species_name": "Taaban",
+    "usage_count": 3,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 102,
+    "sample_trainers": [
+      "ADMINISTRADOR PETREL",
+      "POKEMANÍACO LOUIS",
+      "ALTO MANDO TORRE DUN - 3ro"
+    ]
+  },
+  {
+    "species_id": 1051,
+    "species_name": "Guardia",
+    "usage_count": 3,
+    "regions": [
+      "archi7"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 111,
+    "sample_trainers": [
+      "MT.ASCUAS - EVENTO EQUIPO MAGMA#1",
+      "GUARDIA"
+    ]
+  },
+  {
+    "species_id": 971,
+    "species_name": "Muk Alola",
+    "usage_count": 3,
+    "regions": [
+      "dlc",
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 101,
+    "sample_trainers": [
+      "FINAL MISIÓN SUBTERRÁNEOS#0",
+      "MISIÓN COMITÉ LIGA POKÉMON#6",
+      "COMBATE TRIPLE VS MOTORISTAS#0"
+    ]
+  },
+  {
+    "species_id": 176,
+    "species_name": "Togetic",
+    "usage_count": 3,
+    "regions": [
+      "johto",
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 78,
+    "sample_trainers": [
+      "MUSEO PLATEADA - MOTORISTA AZAFRÁN#0",
+      "CIUDAD MALVA#0"
+    ]
+  },
+  {
+    "species_id": 1101,
+    "species_name": "Thundurus-T",
+    "usage_count": 3,
+    "regions": [
+      "dlc",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 98,
+    "sample_trainers": [
+      "MISIÓN 2 - VÍAS TREN#0",
+      "CIUDAD MALVA#1"
+    ]
+  },
+  {
+    "species_id": 1100,
+    "species_name": "Tornadus-T",
+    "usage_count": 3,
+    "regions": [
+      "dlc",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 98,
+    "sample_trainers": [
+      "MISIÓN 2 - VÍAS TREN#0",
+      "CIUDAD MALVA#1"
+    ]
+  },
+  {
+    "species_id": 955,
+    "species_name": "Groudon-P",
+    "usage_count": 3,
+    "regions": [
+      "hoenn",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 121,
+    "sample_trainers": [
+      "MISIÓN 9 - CÁMARA SELLADA#0",
+      "RUINAS ALFA - CÁMARAS SELLADAS#8"
+    ]
+  },
+  {
+    "species_id": 1071,
+    "species_name": "Giratina-O",
+    "usage_count": 3,
+    "regions": [
+      "hoenn",
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 123,
+    "sample_trainers": [
+      "RUINAS ALFA - CÁMARAS SELLADAS#9",
+      "MISIÓN 9 - CÁMARA SELLADA#4"
+    ]
+  },
+  {
+    "species_id": 996,
+    "species_name": "Electrode Hisui",
+    "usage_count": 3,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 98,
+    "sample_trainers": [
+      "MISIÓN 7 - SUBTERRÁNEOS KANTO#0",
+      "MISIÓN 3 - RUTA 47#0"
+    ]
+  },
+  {
+    "species_id": 1584,
+    "species_name": "Dun",
+    "usage_count": 3,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 102,
+    "sample_trainers": [
+      "INTERIOR TORRE DUN#3",
+      "INTERIOR TORRE DUN#4"
+    ]
+  },
+  {
+    "species_id": 980,
+    "species_name": "Weezing Galar",
+    "usage_count": 3,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 106,
+    "sample_trainers": [
+      "COMBATE TRIPLE VS MOTORISTAS#1",
+      "FINAL MISIÓN SUBTERRÁNEOS#1"
+    ]
+  },
+  {
+    "species_id": 33,
+    "species_name": "Nidorino",
+    "usage_count": 2,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 32,
+    "sample_trainers": [
+      "BASE ROCKET PROFUNDA#0",
+      "ALTO RANGO FRANK (1er encuentro)"
+    ]
+  },
+  {
+    "species_id": 35,
+    "species_name": "Clefairy",
+    "usage_count": 2,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 18,
+    "sample_trainers": [
+      "COLECCIONISTA BILL (1er encuentro)",
+      "CASA DE BILL - MISIÓN PATENTE TELETRANSPORTE#0"
+    ]
+  },
+  {
+    "species_id": 189,
+    "species_name": "Jumpluff",
+    "usage_count": 2,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 46,
+    "sample_trainers": [
+      "ERIKA",
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#3"
+    ]
+  },
+  {
+    "species_id": 193,
+    "species_name": "Yanma",
+    "usage_count": 2,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f"
+    ],
+    "max_level": 42,
+    "sample_trainers": [
+      "CIUDAD AZAFRÁN - MISIÓN SILPH SA#4",
+      "CIENTÍFICO MIGUEL (3er encuentro)"
+    ]
+  },
+  {
+    "species_id": 203,
+    "species_name": "Girafarig",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 80,
+    "sample_trainers": [
+      "CHICA KIMONO 2",
+      "CIUDAD IRIS#1"
+    ]
+  },
+  {
+    "species_id": 247,
+    "species_name": "Pupitar",
+    "usage_count": 2,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 21,
+    "sample_trainers": [
+      "CAPITÁN EDWARD (1er encuentro)",
+      "SS.ANNE - MISIÓN FRASCO CAPITÁN BARCO#1"
+    ]
+  },
+  {
+    "species_id": 395,
+    "species_name": "Empoleon",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f"
+    ],
+    "max_level": 85,
+    "sample_trainers": [
+      "CIUDAD OLIVO - GIMNASIO#0",
+      "LIDER GIMNASIO OLIVO CROM"
+    ]
+  },
+  {
+    "species_id": 492,
+    "species_name": "Shaymin",
+    "usage_count": 2,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 85,
+    "sample_trainers": [
+      "VIAJERO ZEUS"
+    ]
+  },
+  {
+    "species_id": 497,
+    "species_name": "Serperior",
+    "usage_count": 2,
+    "regions": [
+      "hoenn-sec"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 116,
+    "sample_trainers": [
+      "AS DEL FRENTE FORTUNIA",
+      "SECUNDARIA MUSEOS HOENN#0"
+    ]
+  },
+  {
+    "species_id": 530,
+    "species_name": "Excadrill",
+    "usage_count": 2,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 56,
+    "sample_trainers": [
+      "MISIÓN COMITÉ LIGA POKÉMON#6",
+      "CIENTÍFICO COMITÉ"
+    ]
+  },
+  {
+    "species_id": 531,
+    "species_name": "Audino",
+    "usage_count": 2,
+    "regions": [
+      "hoenn-sec"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 121,
+    "sample_trainers": [
+      "SECUNDARIA CUEVA CARDUMEN-ISLA SUPREMA#0",
+      "AS DEL FRENTE ANICETO"
+    ]
+  },
+  {
+    "species_id": 628,
+    "species_name": "Braviary",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 95,
+    "sample_trainers": [
+      "CIUDAD MALVA#1",
+      "ALTO MANDO TORRE DUN - 1ro"
+    ]
+  },
+  {
+    "species_id": 638,
+    "species_name": "Cobalion",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 86,
+    "sample_trainers": [
+      "CIUDAD OLIVO - GIMNASIO#0",
+      "LIDER GIMNASIO OLIVO CROM"
+    ]
+  },
+  {
+    "species_id": 639,
+    "species_name": "Terrakion",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 88,
+    "sample_trainers": [
+      "LÍDER ORQUÍDEA ANÍBAL",
+      "CIUDAD ORQUÍDEA - GIMNASIO#0"
+    ]
+  },
+  {
+    "species_id": 641,
+    "species_name": "Tornadus",
+    "usage_count": 2,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 98,
+    "sample_trainers": [
+      "LÍDER MALVA PEGASO"
+    ]
+  },
+  {
+    "species_id": 642,
+    "species_name": "Thundurus",
+    "usage_count": 2,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 98,
+    "sample_trainers": [
+      "LÍDER MALVA PEGASO"
+    ]
+  },
+  {
+    "species_id": 644,
+    "species_name": "Zekrom",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 91,
+    "sample_trainers": [
+      "VIAJERO ZEUS",
+      "CIUDAD IRIS - TORRE CAMPANA#2"
+    ]
+  },
+  {
+    "species_id": 645,
+    "species_name": "Landorus",
+    "usage_count": 2,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 98,
+    "sample_trainers": [
+      "LÍDER MALVA PEGASO"
+    ]
+  },
+  {
+    "species_id": 668,
+    "species_name": "Pyroar",
+    "usage_count": 2,
+    "regions": [
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f"
+    ],
+    "max_level": 86,
+    "sample_trainers": [
+      "TERCER ESTAFADOR",
+      "SECUNDARIA ESTAFADORES KANTO - ALMACÉN MAR ESTE C.OLIVO#2"
+    ]
+  },
+  {
+    "species_id": 706,
+    "species_name": "Goodra",
+    "usage_count": 2,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 106,
+    "sample_trainers": [
+      "CIENTÍFICO MIGUEL",
+      "EX CAMPEÓN JOHTO VENENO"
+    ]
+  },
+  {
+    "species_id": 720,
+    "species_name": "Hoopa",
+    "usage_count": 2,
+    "regions": [
+      "archi7"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 75,
+    "sample_trainers": [
+      "CULTO PUEBLO LAVANDA#2",
+      "LÍDER SECTA LAIREB"
+    ]
+  },
+  {
+    "species_id": 721,
+    "species_name": "Volcanion",
+    "usage_count": 2,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 72,
+    "sample_trainers": [
+      "LÍDER AQUA AQUILES",
+      "LÍDER MAGMA MAGNO"
+    ]
+  },
+  {
+    "species_id": 733,
+    "species_name": "Toucannon",
+    "usage_count": 2,
+    "regions": [
+      "hoenn-sec"
+    ],
+    "difficulties": [
+      "f"
+    ],
+    "max_level": 112,
+    "sample_trainers": [
+      "SECUNDARIA CHICA PLAYA CIUDAD PORTUAL#0",
+      "DUEÑO CASA PLAYA"
+    ]
+  },
+  {
+    "species_id": 796,
+    "species_name": "Xurkitree",
+    "usage_count": 2,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f"
+    ],
+    "max_level": 113,
+    "sample_trainers": [
+      "DOCTOR RASMUS MALVALANOVA",
+      "MISIÓN 2 - CIUDAD MALVALONA#0"
+    ]
+  },
+  {
+    "species_id": 802,
+    "species_name": "Marshadow",
+    "usage_count": 2,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 92,
+    "sample_trainers": [
+      "LÍDER TERA MORFEO",
+      "LÍDER IRIS JADEN"
+    ]
+  },
+  {
+    "species_id": 806,
+    "species_name": "Blacephalon",
+    "usage_count": 2,
+    "regions": [
+      "archi7-sec"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 71,
+    "sample_trainers": [
+      "ISLA TERA - BOSQUE BAYA - GIMNASIO PSÍQUICO#0",
+      "LÍDER TERA MORFEO"
+    ]
+  },
+  {
+    "species_id": 855,
+    "species_name": "Polteageist",
+    "usage_count": 2,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 89,
+    "sample_trainers": [
+      "EX ALTO MANDO AGATHA",
+      "EXCULTISTA MAKI"
+    ]
+  },
+  {
+    "species_id": 898,
+    "species_name": "Calyrex",
+    "usage_count": 2,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 125,
+    "sample_trainers": [
+      "ADMINISTRADOR JEFE DEVON AMATISTA (COMBATE DOBLE)",
+      "EX CAMPEONA JOHTO FRIDA"
+    ]
+  },
+  {
+    "species_id": 903,
+    "species_name": "Sneasler",
+    "usage_count": 2,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 113,
+    "sample_trainers": [
+      "EX CAMPEÓN JOHTO VENENO",
+      "PROPIETARIA CASINO MALVALONA ARIANA"
+    ]
+  },
+  {
+    "species_id": 1022,
+    "species_name": "Ferromole",
+    "usage_count": 2,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 119,
+    "sample_trainers": [
+      "ADMINISTRADOR DEVON RUBÍ"
+    ]
+  },
+  {
+    "species_id": 1023,
+    "species_name": "Ferrotesta",
+    "usage_count": 2,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 112,
+    "sample_trainers": [
+      "ADMINISTRADOR DEVON ZAFIRO"
+    ]
+  },
+  {
+    "species_id": 1032,
+    "species_name": "Magmortar-Y",
+    "usage_count": 2,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 99,
+    "sample_trainers": [
+      "LÍDER GIMNASIO BLAINE",
+      "CABINA SEGURIDAD 2"
+    ]
+  },
+  {
+    "species_id": 1040,
+    "species_name": "Boohoo",
+    "usage_count": 2,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 100,
+    "sample_trainers": [
+      "VIAJERO EUSINE",
+      "ALTO MANDO TORRE DUN - 1ro"
+    ]
+  },
+  {
+    "species_id": 1042,
+    "species_name": "Purakkusu",
+    "usage_count": 2,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 104,
+    "sample_trainers": [
+      "ADMINISTRADOR PETREL",
+      "ALTO MANDO TORRE DUN - 2do"
+    ]
+  },
+  {
+    "species_id": 1053,
+    "species_name": "Dun",
+    "usage_count": 2,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 106,
+    "sample_trainers": [
+      "DRAGÓN SAGRADO",
+      "ALTO MANDO TORRE DUN - 4ro"
+    ]
+  },
+  {
+    "species_id": 1057,
+    "species_name": "Cradily-P",
+    "usage_count": 2,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 122,
+    "sample_trainers": [
+      "ADMINISTRADORES DEVON ZAFIRO Y ESMERALDA (COMBATE DOBLE)",
+      "ADMINISTRADOR DEVON ESMERALDA"
+    ]
+  },
+  {
+    "species_id": 1058,
+    "species_name": "Relicanth-P",
+    "usage_count": 2,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 121,
+    "sample_trainers": [
+      "ADMINISTRADORES DEVON ZAFIRO Y ESMERALDA (COMBATE DOBLE)",
+      "ADMINISTRADOR DEVON ZAFIRO"
+    ]
+  },
+  {
+    "species_id": 1060,
+    "species_name": "Blastoise-Z",
+    "usage_count": 2,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 128,
+    "sample_trainers": [
+      "SIMULADOR NIVEL IMPOSIBLE (COMBATE DOBLE)",
+      "SIMULADOR NIVEL 9"
+    ]
+  },
+  {
+    "species_id": 1062,
+    "species_name": "Zapdos-Z",
+    "usage_count": 2,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 127,
+    "sample_trainers": [
+      "SIMULADOR NIVEL 10",
+      "SIMULADOR NIVEL IMPOSIBLE (COMBATE DOBLE)"
+    ]
+  },
+  {
+    "species_id": 1599,
+    "species_name": "Maroghost",
+    "usage_count": 2,
+    "regions": [
+      "johto",
+      "kanto"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 95,
+    "sample_trainers": [
+      "TORRE POKÉMON - MISIÓN FUJI Y PROTÓN#2",
+      "RUINAS ALFA - CÁMARAS SELLADAS#5"
+    ]
+  },
+  {
+    "species_id": 114,
+    "species_name": "Tangela",
+    "usage_count": 2,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 45,
+    "sample_trainers": [
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#3"
+    ]
+  },
+  {
+    "species_id": 47,
+    "species_name": "Parasect",
+    "usage_count": 2,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 46,
+    "sample_trainers": [
+      "LÍDERES DE GIMNASIO - MISIÓN: ASALTO A LA LIGA POKÉMON#3"
+    ]
+  },
+  {
+    "species_id": 221,
+    "species_name": "Piloswine",
+    "usage_count": 2,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 59,
+    "sample_trainers": [
+      "LIGA POKÉMON DE KANTO#0",
+      "MISIÓN COMITÉ LIGA POKÉMON#2"
+    ]
+  },
+  {
+    "species_id": 978,
+    "species_name": "Slowbro",
+    "usage_count": 2,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 55,
+    "sample_trainers": [
+      "MISIÓN COMITÉ LIGA POKÉMON#6"
+    ]
+  },
+  {
+    "species_id": 1092,
+    "species_name": "Darmanitan-Zen",
+    "usage_count": 2,
+    "regions": [
+      "archi7"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 72,
+    "sample_trainers": [
+      "MT.ASCUAS - EVENTO EQUIPO MAGMA#1"
+    ]
+  },
+  {
+    "species_id": 1052,
+    "species_name": "Castform",
+    "usage_count": 2,
+    "regions": [
+      "archi7"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 72,
+    "sample_trainers": [
+      "CUEVA PUNTEADA - EVENTO EQUIPO AQUA#1"
+    ]
+  },
+  {
+    "species_id": 1175,
+    "species_name": "Wishiwashi Banco",
+    "usage_count": 2,
+    "regions": [
+      "archi7"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 73,
+    "sample_trainers": [
+      "CUEVA PUNTEADA - EVENTO EQUIPO AQUA#1"
+    ]
+  },
+  {
+    "species_id": 1577,
+    "species_name": "Butterfree-&",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 84,
+    "sample_trainers": [
+      "PUEBLO AZALEA#0"
+    ]
+  },
+  {
+    "species_id": 630,
+    "species_name": "Mandibuzz",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 82,
+    "sample_trainers": [
+      "CIUDAD TRIGAL#0"
+    ]
+  },
+  {
+    "species_id": 984,
+    "species_name": "Moltres Galar",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 84,
+    "sample_trainers": [
+      "CIUDAD TRIGAL#0"
+    ]
+  },
+  {
+    "species_id": 1580,
+    "species_name": "Kingdra-&",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 86,
+    "sample_trainers": [
+      "CIUDAD TRIGAL#0"
+    ]
+  },
+  {
+    "species_id": 1581,
+    "species_name": "Skarmory-&",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 88,
+    "sample_trainers": [
+      "CIUDAD OLIVO - GIMNASIO#0"
+    ]
+  },
+  {
+    "species_id": 983,
+    "species_name": "Zapdos Galar",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 88,
+    "sample_trainers": [
+      "CIUDAD ORQUÍDEA - GIMNASIO#0"
+    ]
+  },
+  {
+    "species_id": 1576,
+    "species_name": "Poliwrath-&",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 90,
+    "sample_trainers": [
+      "CIUDAD ORQUÍDEA - GIMNASIO#0"
+    ]
+  },
+  {
+    "species_id": 1183,
+    "species_name": "Silvally Acero",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 88,
+    "sample_trainers": [
+      "CIUDAD TRIGAL - REUNIÓN TORRE RADIO#0"
+    ]
+  },
+  {
+    "species_id": 1582,
+    "species_name": "Eevee-&",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 93,
+    "sample_trainers": [
+      "CIUDAD IRIS - TORRE CAMPANA#1"
+    ]
+  },
+  {
+    "species_id": 1390,
+    "species_name": "Baxcalibur",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 92,
+    "sample_trainers": [
+      "PUEBLO CAOBA - GIMNASIO#0"
+    ]
+  },
+  {
+    "species_id": 1604,
+    "species_name": "Articuno-P",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 94,
+    "sample_trainers": [
+      "PUEBLO CAOBA - GIMNASIO#0"
+    ]
+  },
+  {
+    "species_id": 1661,
+    "species_name": "Mamoswine-&",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 95,
+    "sample_trainers": [
+      "PUEBLO CAOBA - GIMNASIO#0"
+    ]
+  },
+  {
+    "species_id": 1230,
+    "species_name": "Urshifu-R",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 92,
+    "sample_trainers": [
+      "RUTA 44#0"
+    ]
+  },
+  {
+    "species_id": 1595,
+    "species_name": "Volcarona-&",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 96,
+    "sample_trainers": [
+      "RUTA 44#0"
+    ]
+  },
+  {
+    "species_id": 1606,
+    "species_name": "Moltres-P",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 97,
+    "sample_trainers": [
+      "CIUDAD ENDRINO - GUARIDA DRAGÓN#0"
+    ]
+  },
+  {
+    "species_id": 1598,
+    "species_name": "Dragonite-&",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 98,
+    "sample_trainers": [
+      "CIUDAD ENDRINO - GUARIDA DRAGÓN#0"
+    ]
+  },
+  {
+    "species_id": 1602,
+    "species_name": "Unown Áureo",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 96,
+    "sample_trainers": [
+      "RUINAS ALFA - CÁMARAS SELLADAS#5"
+    ]
+  },
+  {
+    "species_id": 1069,
+    "species_name": "Dialga-O",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 98,
+    "sample_trainers": [
+      "RUINAS ALFA - CÁMARAS SELLADAS#6"
+    ]
+  },
+  {
+    "species_id": 1636,
+    "species_name": "Ho-oh-P",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 99,
+    "sample_trainers": [
+      "RUINAS ALFA - CÁMARAS SELLADAS#6"
+    ]
+  },
+  {
+    "species_id": 1070,
+    "species_name": "Palkia-O",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 98,
+    "sample_trainers": [
+      "RUINAS ALFA - CÁMARAS SELLADAS#7"
+    ]
+  },
+  {
+    "species_id": 1637,
+    "species_name": "Lugia-P",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 99,
+    "sample_trainers": [
+      "RUINAS ALFA - CÁMARAS SELLADAS#7"
+    ]
+  },
+  {
+    "species_id": 1642,
+    "species_name": "Kyurem-P",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 98,
+    "sample_trainers": [
+      "RUINAS ALFA - CÁMARAS SELLADAS#8"
+    ]
+  },
+  {
+    "species_id": 1603,
+    "species_name": "Rey Unown",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 99,
+    "sample_trainers": [
+      "RUINAS ALFA - CÁMARAS SELLADAS#9"
+    ]
+  },
+  {
+    "species_id": 1624,
+    "species_name": "Arceus-P",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 100,
+    "sample_trainers": [
+      "RUINAS ALFA - CÁMARAS SELLADAS#10"
+    ]
+  },
+  {
+    "species_id": 1623,
+    "species_name": "O-Dragon",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 100,
+    "sample_trainers": [
+      "RUINAS ALFA - CÁMARAS SELLADAS#10"
+    ]
+  },
+  {
+    "species_id": 1625,
+    "species_name": "???",
+    "usage_count": 2,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 101,
+    "sample_trainers": [
+      "RUINAS ALFA - CÁMARAS SELLADAS#10"
+    ]
+  },
+  {
+    "species_id": 1102,
+    "species_name": "Landorus-T",
+    "usage_count": 2,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 98,
+    "sample_trainers": [
+      "MISIÓN 2 - VÍAS TREN#0"
+    ]
+  },
+  {
+    "species_id": 1622,
+    "species_name": "Dragón Sagrado",
+    "usage_count": 2,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 105,
+    "sample_trainers": [
+      "MISIÓN 3 - RUTA 47#1"
+    ]
+  },
+  {
+    "species_id": 1004,
+    "species_name": "Braviary Hisui",
+    "usage_count": 2,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 95,
+    "sample_trainers": [
+      "INTERIOR TORRE DUN#0"
+    ]
+  },
+  {
+    "species_id": 1618,
+    "species_name": "Madaamu",
+    "usage_count": 2,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 99,
+    "sample_trainers": [
+      "INTERIOR TORRE DUN#0"
+    ]
+  },
+  {
+    "species_id": 1696,
+    "species_name": "Auredian",
+    "usage_count": 2,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 100,
+    "sample_trainers": [
+      "INTERIOR TORRE DUN#1"
+    ]
+  },
+  {
+    "species_id": 1616,
+    "species_name": "Taaban",
+    "usage_count": 2,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 98,
+    "sample_trainers": [
+      "INTERIOR TORRE DUN#2"
+    ]
+  },
+  {
+    "species_id": 1234,
+    "species_name": "Basculegion-F",
+    "usage_count": 2,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 99,
+    "sample_trainers": [
+      "INTERIOR TORRE DUN#2"
+    ]
+  },
+  {
+    "species_id": 997,
+    "species_name": "Typhlosion Hisui",
+    "usage_count": 2,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 99,
+    "sample_trainers": [
+      "INTERIOR TORRE DUN#2"
+    ]
+  },
+  {
+    "species_id": 1585,
+    "species_name": "Delphox-&",
+    "usage_count": 2,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 101,
+    "sample_trainers": [
+      "INTERIOR TORRE DUN#3"
+    ]
+  },
+  {
+    "species_id": 1621,
+    "species_name": "En",
+    "usage_count": 2,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 103,
+    "sample_trainers": [
+      "INTERIOR TORRE DUN#4"
+    ]
+  },
+  {
+    "species_id": 1620,
+    "species_name": "Rai",
+    "usage_count": 2,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 103,
+    "sample_trainers": [
+      "INTERIOR TORRE DUN#4"
+    ]
+  },
+  {
+    "species_id": 1619,
+    "species_name": "Sui",
+    "usage_count": 2,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 103,
+    "sample_trainers": [
+      "INTERIOR TORRE DUN#4"
+    ]
+  },
+  {
+    "species_id": 1424,
+    "species_name": "Ursaluna Luna Carmesí",
+    "usage_count": 2,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 104,
+    "sample_trainers": [
+      "INTERIOR TORRE DUN#4"
+    ]
+  },
+  {
+    "species_id": 348,
+    "species_name": "Armaldo",
+    "usage_count": 2,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 100,
+    "sample_trainers": [
+      "MISIÓN 4 - BASE HOENN#0"
+    ]
+  },
+  {
+    "species_id": 1110,
+    "species_name": "Genesect",
+    "usage_count": 2,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 106,
+    "sample_trainers": [
+      "MISIÓN 9 - TORRE RADIO LAVANDA#1",
+      "MISIÓN 5 - VOLCÁN ISLA CANELA#5"
+    ]
+  },
+  {
+    "species_id": 1578,
+    "species_name": "Feraligatr-&",
+    "usage_count": 2,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 104,
+    "sample_trainers": [
+      "MISIÓN 6 - NEO CENTRAL ENERGÍA & VÍAS TRIGAL-AZAFRÁN#0"
+    ]
+  },
+  {
+    "species_id": 1647,
+    "species_name": "Gorochu",
+    "usage_count": 2,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 104,
+    "sample_trainers": [
+      "MISIÓN 7 - SUBTERRÁNEOS KANTO#1"
+    ]
+  },
+  {
+    "species_id": 966,
+    "species_name": "Persian Alola",
+    "usage_count": 2,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 99,
+    "sample_trainers": [
+      "COMBATE TRIPLE VS MOTORISTAS#2"
+    ]
+  },
+  {
+    "species_id": 1648,
+    "species_name": "Wartillery",
+    "usage_count": 2,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 101,
+    "sample_trainers": [
+      "FINAL MISIÓN SUBTERRÁNEOS#1"
+    ]
+  },
+  {
+    "species_id": 1559,
+    "species_name": "PorygonZ-Y",
+    "usage_count": 2,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 107,
+    "sample_trainers": [
+      "MISIÓN 9 - TORRE RADIO LAVANDA#0"
+    ]
+  },
+  {
+    "species_id": 1558,
+    "species_name": "PorygonZ-X",
+    "usage_count": 2,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 107,
+    "sample_trainers": [
+      "MISIÓN 9 - TORRE RADIO LAVANDA#0"
+    ]
+  },
+  {
+    "species_id": 1668,
+    "species_name": "Yanmteura",
+    "usage_count": 2,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 105,
+    "sample_trainers": [
+      "MISIÓN 9 - TORRE RADIO LAVANDA#1"
+    ]
+  },
+  {
+    "species_id": 1381,
+    "species_name": "Pelarena",
+    "usage_count": 2,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 112,
+    "sample_trainers": [
+      "MISIÓN 2 - CIUDAD MALVALONA#0"
+    ]
+  },
+  {
+    "species_id": 884,
+    "species_name": "Duraludon",
+    "usage_count": 2,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 111,
+    "sample_trainers": [
+      "MISIÓN 2 - CIUDAD MALVALONA#0"
+    ]
+  },
+  {
+    "species_id": 950,
+    "species_name": "Mega Gallade",
+    "usage_count": 2,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 113,
+    "sample_trainers": [
+      "MISIÓN 7 - CALAGUA Y ALGARIA#0"
+    ]
+  },
+  {
+    "species_id": 1651,
+    "species_name": "Armaldo-P",
+    "usage_count": 2,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 120,
+    "sample_trainers": [
+      "MISIÓN 9 - CÁMARA SELLADA#0"
+    ]
+  },
+  {
+    "species_id": 1401,
+    "species_name": "Miraidon",
+    "usage_count": 2,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 124,
+    "sample_trainers": [
+      "MISIÓN 9 - CÁMARA SELLADA#3"
+    ]
+  },
+  {
+    "species_id": 1207,
+    "species_name": "Necrozma Melena Crepuscular",
+    "usage_count": 2,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 125,
+    "sample_trainers": [
+      "MISIÓN 9 - CÁMARA SELLADA#4"
+    ]
+  },
+  {
+    "species_id": 1232,
+    "species_name": "Calyrex Glaciar",
+    "usage_count": 2,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 125,
+    "sample_trainers": [
+      "MISIÓN 9 - CÁMARA SELLADA#4"
+    ]
+  },
+  {
+    "species_id": 1641,
+    "species_name": "Regigigas-P",
+    "usage_count": 2,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 126,
+    "sample_trainers": [
+      "MISIÓN 9 - CÁMARA SELLADA#4"
+    ]
+  },
+  {
+    "species_id": 1398,
+    "species_name": "Bramaluna",
+    "usage_count": 2,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 122,
+    "sample_trainers": [
+      "MISIÓN 9 - CÁMARA SELLADA#5"
+    ]
+  },
+  {
+    "species_id": 1400,
+    "species_name": "Koraidon",
+    "usage_count": 2,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 123,
+    "sample_trainers": [
+      "MISIÓN 9 - CÁMARA SELLADA#5"
+    ]
+  },
+  {
+    "species_id": 1187,
+    "species_name": "Silvally Eléctrico",
+    "usage_count": 2,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 121,
+    "sample_trainers": [
+      "MISIÓN 10 - LABORATORIO OAK#0"
+    ]
+  },
+  {
+    "species_id": 1188,
+    "species_name": "Silvally Psíquico",
+    "usage_count": 2,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 122,
+    "sample_trainers": [
+      "MISIÓN 10 - LABORATORIO OAK#1"
+    ]
+  },
+  {
+    "species_id": 1176,
+    "species_name": "Silvally Lucha",
+    "usage_count": 2,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 122,
+    "sample_trainers": [
+      "MISIÓN 10 - LABORATORIO OAK#2"
+    ]
+  },
+  {
+    "species_id": 1105,
+    "species_name": "Kyurem Negro",
+    "usage_count": 2,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 124,
+    "sample_trainers": [
+      "MISIÓN 10 - LABORATORIO OAK#3"
+    ]
+  },
+  {
+    "species_id": 1080,
+    "species_name": "Arceus Acero",
+    "usage_count": 2,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 125,
+    "sample_trainers": [
+      "MISIÓN 10 - LABORATORIO OAK#3"
+    ]
+  },
+  {
+    "species_id": 1608,
+    "species_name": "Entei-&",
+    "usage_count": 2,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 127,
+    "sample_trainers": [
+      "MISIÓN 10 - LABORATORIO OAK#4"
+    ]
+  },
+  {
+    "species_id": 1607,
+    "species_name": "Raikou-&",
+    "usage_count": 2,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 127,
+    "sample_trainers": [
+      "MISIÓN 10 - LABORATORIO OAK#4"
+    ]
+  },
+  {
+    "species_id": 1656,
+    "species_name": "Porygon 3.1",
+    "usage_count": 2,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 128,
+    "sample_trainers": [
+      "MISIÓN 10 - LABORATORIO OAK#4"
+    ]
+  },
+  {
+    "species_id": 5,
+    "species_name": "Charmeleon",
+    "usage_count": 2,
+    "regions": [
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 39,
+    "sample_trainers": [
+      "CIENTÍFICO FUCSIA - MANSIÓN CANELA - COMBATE TRIPLE#0"
+    ]
+  },
+  {
+    "species_id": 858,
+    "species_name": "Hatterene",
+    "usage_count": 2,
+    "regions": [
+      "archi7-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 69,
+    "sample_trainers": [
+      "ISLA TERA - BOSQUE BAYA - GIMNASIO PSÍQUICO#0"
+    ]
+  },
+  {
+    "species_id": 1583,
+    "species_name": "Hypno-&",
+    "usage_count": 2,
+    "regions": [
+      "archi7-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 72,
+    "sample_trainers": [
+      "ISLA TERA - BOSQUE BAYA - GIMNASIO PSÍQUICO#0"
+    ]
+  },
+  {
+    "species_id": 1064,
+    "species_name": "Rotom Horno",
+    "usage_count": 2,
+    "regions": [
+      "johto-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 90,
+    "sample_trainers": [
+      "SECUNDARIA CARBÓN AZALEA - ANCIANOS PUEBLO CAOBA#0"
+    ]
+  },
+  {
+    "species_id": 1415,
+    "species_name": "Fezandipiti",
+    "usage_count": 2,
+    "regions": [
+      "dlc-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 101,
+    "sample_trainers": [
+      "SECUNDARIA EX CAMPEON VENENO#0"
+    ]
+  },
+  {
+    "species_id": 1359,
+    "species_name": "Glimmora",
+    "usage_count": 2,
+    "regions": [
+      "dlc-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 102,
+    "sample_trainers": [
+      "SECUNDARIA EX CAMPEON VENENO#0"
+    ]
+  },
+  {
+    "species_id": 1596,
+    "species_name": "Goodra-&",
+    "usage_count": 2,
+    "regions": [
+      "dlc-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 103,
+    "sample_trainers": [
+      "SECUNDARIA EX CAMPEON VENENO#0"
+    ]
+  },
+  {
+    "species_id": 1643,
+    "species_name": "Ninetales-&",
+    "usage_count": 2,
+    "regions": [
+      "dlc-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 106,
+    "sample_trainers": [
+      "SECUNDARIA EX CAMPEONA FANTASMA#0"
+    ]
+  },
+  {
+    "species_id": 994,
+    "species_name": "Arcanine Hisui",
+    "usage_count": 2,
+    "regions": [
+      "dlc-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 102,
+    "sample_trainers": [
+      "SECUNDARIA FARO BILL NEO CELESTE#0"
+    ]
+  },
+  {
+    "species_id": 1650,
+    "species_name": "Guardia",
+    "usage_count": 2,
+    "regions": [
+      "hoenn-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 111,
+    "sample_trainers": [
+      "SECUNDARIA FUJI NEO TÚNEL ROCA#1"
+    ]
+  },
+  {
+    "species_id": 591,
+    "species_name": "Amoonguss",
+    "usage_count": 2,
+    "regions": [
+      "hoenn-sec"
+    ],
+    "difficulties": [
+      "f",
+      "n"
+    ],
+    "max_level": 117,
+    "sample_trainers": [
+      "SECUNDARIA CUEVA CARDUMEN-ISLA SUPREMA#0"
+    ]
+  },
+  {
+    "species_id": 63,
+    "species_name": "Abra",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 50,
+    "sample_trainers": [
+      "SABRINA"
+    ]
+  },
+  {
+    "species_id": 75,
+    "species_name": "Graveler",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 35,
+    "sample_trainers": [
+      "TRABAJADOR SILPH"
+    ]
+  },
+  {
+    "species_id": 111,
+    "species_name": "Rhyhorn",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 36,
+    "sample_trainers": [
+      "AZUL (2do encuentro)"
+    ]
+  },
+  {
+    "species_id": 187,
+    "species_name": "Hoppip",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 11,
+    "sample_trainers": [
+      "CONSUL"
+    ]
+  },
+  {
+    "species_id": 205,
+    "species_name": "Forretress",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 46,
+    "sample_trainers": [
+      "KOGA"
+    ]
+  },
+  {
+    "species_id": 207,
+    "species_name": "Gligar",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 31,
+    "sample_trainers": [
+      "EJECUTIVO ROCKET FRANK"
+    ]
+  },
+  {
+    "species_id": 226,
+    "species_name": "Mantine",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 42,
+    "sample_trainers": [
+      "SABIO THOMAS"
+    ]
+  },
+  {
+    "species_id": 288,
+    "species_name": "Vigoroth",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 109,
+    "sample_trainers": [
+      "HIJA DUEÑO CASA PLAYA"
+    ]
+  },
+  {
+    "species_id": 295,
+    "species_name": "Exploud",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 110,
+    "sample_trainers": [
+      "HIJA DUEÑO CASA PLAYA"
+    ]
+  },
+  {
+    "species_id": 329,
+    "species_name": "Vibrava",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 20,
+    "sample_trainers": [
+      "CAPITÁN EDWARD (1er encuentro)"
+    ]
+  },
+  {
+    "species_id": 392,
+    "species_name": "Infernape",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 83,
+    "sample_trainers": [
+      "CABALLERO DUEÑO POKETRÁFICO TRIGAL"
+    ]
+  },
+  {
+    "species_id": 432,
+    "species_name": "Purugly",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 55,
+    "sample_trainers": [
+      "ADMINISTRADOR ROCKET FRANK"
+    ]
+  },
+  {
+    "species_id": 485,
+    "species_name": "Heatran",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 72,
+    "sample_trainers": [
+      "LÍDER MAGMA MAGNO"
+    ]
+  },
+  {
+    "species_id": 609,
+    "species_name": "Chandelure",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 89,
+    "sample_trainers": [
+      "EX ALTO MANDO AGATHA"
+    ]
+  },
+  {
+    "species_id": 647,
+    "species_name": "Keldeo",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 89,
+    "sample_trainers": [
+      "LÍDER ORQUÍDEA ANÍBAL"
+    ]
+  },
+  {
+    "species_id": 658,
+    "species_name": "Greninja",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 59,
+    "sample_trainers": [
+      "CIENTÍFICO COMITÉ"
+    ]
+  },
+  {
+    "species_id": 700,
+    "species_name": "Sylveon",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 72,
+    "sample_trainers": [
+      "ENTRENADORA DALIA"
+    ]
+  },
+  {
+    "species_id": 745,
+    "species_name": "Lycanroc",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 118,
+    "sample_trainers": [
+      "AS DEL FRENTE ANICETO"
+    ]
+  },
+  {
+    "species_id": 746,
+    "species_name": "Wishiwashi",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 73,
+    "sample_trainers": [
+      "LÍDER AQUA AQUILES"
+    ]
+  },
+  {
+    "species_id": 786,
+    "species_name": "Tapu Lele",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 103,
+    "sample_trainers": [
+      "EX CAMPEONA JOHTO FRIDA"
+    ]
+  },
+  {
+    "species_id": 794,
+    "species_name": "Buzzwole",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 99,
+    "sample_trainers": [
+      "ALTO MANDO TORRE DUN - 2do"
+    ]
+  },
+  {
+    "species_id": 795,
+    "species_name": "Pheromosa",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 83,
+    "sample_trainers": [
+      "LÍDER GIMNASIO AZALEA CÉSAR"
+    ]
+  },
+  {
+    "species_id": 799,
+    "species_name": "Guzzlord",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 121,
+    "sample_trainers": [
+      "CRONISTA TRISTANA"
+    ]
+  },
+  {
+    "species_id": 902,
+    "species_name": "Basculegion",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 99,
+    "sample_trainers": [
+      "ALTO MANDO TORRE DUN - 3ro"
+    ]
+  },
+  {
+    "species_id": 964,
+    "species_name": "Palafin",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 73,
+    "sample_trainers": [
+      "LÍDER AQUA AQUILES"
+    ]
+  },
+  {
+    "species_id": 970,
+    "species_name": "Glimmora",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 103,
+    "sample_trainers": [
+      "EX CAMPEÓN JOHTO VENENO"
+    ]
+  },
+  {
+    "species_id": 986,
+    "species_name": "Furioseta",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 119,
+    "sample_trainers": [
+      "AS DEL FRENTE ANICETO"
+    ]
+  },
+  {
+    "species_id": 987,
+    "species_name": "Melenaleteo",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 106,
+    "sample_trainers": [
+      "EX CAMPEONA JOHTO FRIDA"
+    ]
+  },
+  {
+    "species_id": 995,
+    "species_name": "Ferropúas",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 112,
+    "sample_trainers": [
+      "DOCTOR RASMUS MALVALANOVA"
+    ]
+  },
+  {
+    "species_id": 998,
+    "species_name": "Baxcalibur",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 92,
+    "sample_trainers": [
+      "LÍDER CAOBA FREDO"
+    ]
+  },
+  {
+    "species_id": 1005,
+    "species_name": "Bramaluna",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 122,
+    "sample_trainers": [
+      "CRONISTA TRISTANA"
+    ]
+  },
+  {
+    "species_id": 1007,
+    "species_name": "Koraidon",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 123,
+    "sample_trainers": [
+      "CRONISTA TRISTANA"
+    ]
+  },
+  {
+    "species_id": 1008,
+    "species_name": "Miraidon",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 123,
+    "sample_trainers": [
+      "CIENTÍFICO MIGUEL Y DOCTOR RASMUS (COMBATE DOBLE)"
+    ]
+  },
+  {
+    "species_id": 1009,
+    "species_name": "Ondulagua",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 98,
+    "sample_trainers": [
+      "LUGIA PRIMIGENIO"
+    ]
+  },
+  {
+    "species_id": 1010,
+    "species_name": "Ferroverdor",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 114,
+    "sample_trainers": [
+      "ADMINISTRADOR DEVON ESMERALDA"
+    ]
+  },
+  {
+    "species_id": 1016,
+    "species_name": "Fezandipiti",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 101,
+    "sample_trainers": [
+      "EX CAMPEÓN JOHTO VENENO"
+    ]
+  },
+  {
+    "species_id": 1020,
+    "species_name": "Flamariete",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 98,
+    "sample_trainers": [
+      "HO-OH PRIMIGENIO"
+    ]
+  },
+  {
+    "species_id": 1021,
+    "species_name": "Electrofuria",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 98,
+    "sample_trainers": [
+      "REY UNOWN"
+    ]
+  },
+  {
+    "species_id": 1025,
+    "species_name": "Pecharunt",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 103,
+    "sample_trainers": [
+      "EX CAMPEÓN JOHTO VENENO"
+    ]
+  },
+  {
+    "species_id": 1044,
+    "species_name": "Wartillery",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 101,
+    "sample_trainers": [
+      "ADMINISTRADOR PETREL"
+    ]
+  },
+  {
+    "species_id": 1046,
+    "species_name": "Madaamu",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 99,
+    "sample_trainers": [
+      "ALTO MANDO TORRE DUN - 1ro"
+    ]
+  },
+  {
+    "species_id": 1047,
+    "species_name": "Qwoltfish",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 101,
+    "sample_trainers": [
+      "LT.SURGE"
+    ]
+  },
+  {
+    "species_id": 1048,
+    "species_name": "Gorochu",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 104,
+    "sample_trainers": [
+      "LT.SURGE"
+    ]
+  },
+  {
+    "species_id": 1049,
+    "species_name": "Yanmteura",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 105,
+    "sample_trainers": [
+      "CIENTÍFICO MIGUEL"
+    ]
+  },
+  {
+    "species_id": 1050,
+    "species_name": "Auredian",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 100,
+    "sample_trainers": [
+      "ALTO MANDO TORRE DUN - 2do"
+    ]
+  },
+  {
+    "species_id": 1059,
+    "species_name": "Gyarados-Z",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 124,
+    "sample_trainers": [
+      "SIMULADOR NIVEL 8"
+    ]
+  },
+  {
+    "species_id": 1061,
+    "species_name": "Porygon 3.1",
+    "usage_count": 1,
+    "regions": [],
+    "difficulties": [],
+    "max_level": 128,
+    "sample_trainers": [
+      "VIAJERO EUSINE Y COLECCIONISTA BILL (COMBATE DOBLE)"
+    ]
+  },
+  {
+    "species_id": 1669,
+    "species_name": "Zubat Inicial",
+    "usage_count": 1,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 15,
+    "sample_trainers": [
+      "VÍA SUBTERRÁNEA - CIUDAD CARMÍN#0"
+    ]
+  },
+  {
+    "species_id": 102,
+    "species_name": "Exeggcute",
+    "usage_count": 1,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 35,
+    "sample_trainers": [
+      "RUTA 13 - MISIÓN ARTICUNO#0"
+    ]
+  },
+  {
+    "species_id": 1067,
+    "species_name": "Rotom Ventilador",
+    "usage_count": 1,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 57,
+    "sample_trainers": [
+      "MISIÓN COMITÉ LIGA POKÉMON#6"
+    ]
+  },
+  {
+    "species_id": 1487,
+    "species_name": "Pikachu Starter",
+    "usage_count": 1,
+    "regions": [
+      "kanto"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 67,
+    "sample_trainers": [
+      "LIGA POKÉMON DE KANTO#4"
+    ]
+  },
+  {
+    "species_id": 1373,
+    "species_name": "Dudunsparce",
+    "usage_count": 1,
+    "regions": [
+      "archi7"
+    ],
+    "difficulties": [
+      "f"
+    ],
+    "max_level": 72,
+    "sample_trainers": [
+      "SILPH SA - PISOS SUBTERRÁNEOS#1"
+    ]
+  },
+  {
+    "species_id": 768,
+    "species_name": "Golisopod",
+    "usage_count": 1,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 82,
+    "sample_trainers": [
+      "PUEBLO AZALEA#0"
+    ]
+  },
+  {
+    "species_id": 990,
+    "species_name": "Darmanitan",
+    "usage_count": 1,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f"
+    ],
+    "max_level": 91,
+    "sample_trainers": [
+      "PUEBLO CAOBA - GIMNASIO#0"
+    ]
+  },
+  {
+    "species_id": 962,
+    "species_name": "Ninetales Alola",
+    "usage_count": 1,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 90,
+    "sample_trainers": [
+      "PUEBLO CAOBA - GIMNASIO#0"
+    ]
+  },
+  {
+    "species_id": 1093,
+    "species_name": "Darmanitan-G-Zen",
+    "usage_count": 1,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 91,
+    "sample_trainers": [
+      "PUEBLO CAOBA - GIMNASIO#0"
+    ]
+  },
+  {
+    "species_id": 617,
+    "species_name": "Accelgor",
+    "usage_count": 1,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "f"
+    ],
+    "max_level": 93,
+    "sample_trainers": [
+      "RUTA 44#0"
+    ]
+  },
+  {
+    "species_id": 640,
+    "species_name": "Virizion",
+    "usage_count": 1,
+    "regions": [
+      "johto"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 93,
+    "sample_trainers": [
+      "RUTA 44#0"
+    ]
+  },
+  {
+    "species_id": 1006,
+    "species_name": "Goodra Hisui",
+    "usage_count": 1,
+    "regions": [
+      "dlc"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 106,
+    "sample_trainers": [
+      "MISIÓN 9 - TORRE RADIO LAVANDA#1"
+    ]
+  },
+  {
+    "species_id": 1104,
+    "species_name": "Kyurem Blanco",
+    "usage_count": 1,
+    "regions": [
+      "hoenn"
+    ],
+    "difficulties": [
+      "f"
+    ],
+    "max_level": 124,
+    "sample_trainers": [
+      "MISIÓN 10 - LABORATORIO OAK#3"
+    ]
+  },
+  {
+    "species_id": 86,
+    "species_name": "Seel",
+    "usage_count": 1,
+    "regions": [
+      "kanto-sec"
+    ],
+    "difficulties": [
+      "f"
+    ],
+    "max_level": 25,
+    "sample_trainers": [
+      "CIUDAD CARMÍN - ANCIANO Y SU MACHOP#0"
+    ]
+  },
+  {
+    "species_id": 476,
+    "species_name": "Probopass",
+    "usage_count": 1,
+    "regions": [
+      "archi7-sec"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 67,
+    "sample_trainers": [
+      "ISLA PRIMA - CUEVA TESORO#0"
+    ]
+  },
+  {
+    "species_id": 748,
+    "species_name": "Toxapex",
+    "usage_count": 1,
+    "regions": [
+      "dlc-sec"
+    ],
+    "difficulties": [
+      "f"
+    ],
+    "max_level": 100,
+    "sample_trainers": [
+      "SECUNDARIA EX CAMPEON VENENO#0"
+    ]
+  },
+  {
+    "species_id": 793,
+    "species_name": "Nihilego",
+    "usage_count": 1,
+    "regions": [
+      "dlc-sec"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 100,
+    "sample_trainers": [
+      "SECUNDARIA EX CAMPEON VENENO#0"
+    ]
+  },
+  {
+    "species_id": 893,
+    "species_name": "Zarude",
+    "usage_count": 1,
+    "regions": [
+      "dlc-sec"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 101,
+    "sample_trainers": [
+      "SECUNDARIA EX CAMPEON VENENO#0"
+    ]
+  },
+  {
+    "species_id": 1233,
+    "species_name": "Calyrex Espectral",
+    "usage_count": 1,
+    "regions": [
+      "dlc-sec"
+    ],
+    "difficulties": [
+      "n"
+    ],
+    "max_level": 105,
+    "sample_trainers": [
+      "SECUNDARIA EX CAMPEONA FANTASMA#0"
+    ]
+  }
+]

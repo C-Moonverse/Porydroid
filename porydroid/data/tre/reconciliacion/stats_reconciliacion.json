@@ -1,0 +1,247 @@
+{
+ "criterio": "Hackrom del documento CAMBIOS_en_STATS > TREGuia crudo > dex.json (legacy)",
+ "overrides_doc": {
+  "MEGA HOUNDOOM": {
+   "valores": {
+    "hp": 85,
+    "atk": 90,
+    "def": 90,
+    "spa": 145,
+    "spd": 95,
+    "spe": 115
+   },
+   "tre_crudo": [
+    85,
+    80,
+    90,
+    145,
+    95,
+    115
+   ],
+   "fuente": "CAMBIOS_en_STATS (Hackrom), total verificado"
+  },
+  "MEGA ABSOL": {
+   "valores": {
+    "hp": 65,
+    "atk": 150,
+    "def": 90,
+    "spa": 135,
+    "spd": 90,
+    "spe": 115
+   },
+   "tre_crudo": [
+    65,
+    154,
+    75,
+    125,
+    75,
+    151
+   ],
+   "fuente": "CAMBIOS_en_STATS (Hackrom), total verificado"
+  },
+  "MEGA MAGEARNA": {
+   "valores": {
+    "hp": 95,
+    "atk": 95,
+    "def": 115,
+    "spa": 170,
+    "spd": 115,
+    "spe": 110
+   },
+   "tre_crudo": [
+    115,
+    125,
+    115,
+    185,
+    115,
+    95
+   ],
+   "fuente": "CAMBIOS_en_STATS (Hackrom), total verificado"
+  }
+ },
+ "no_existe_en_tre": {
+  "MEGA MAGEARNA ORIGINAL": "confirmado por el usuario; sin registro en TREGuia",
+  "POLTEAGEIST FORMA GENUINA": "confirmado por el usuario; sin registro en TREGuia"
+ },
+ "discrepancias_captura_juego": {
+  "Weezing": {
+   "nota": "Retirada: la captura era de Weezing-Galar (forma reg), no de Weezing base"
+  }
+ },
+ "retirados_por_capturas": {
+  "SANDSLASH": "capturas del juego (formas_capturas_juego.json) contradicen el documento; TREGuia coincide con el juego",
+  "HITMONCHAN": "capturas del juego (formas_capturas_juego.json) contradicen el documento; TREGuia coincide con el juego",
+  "JYNX": "capturas del juego (formas_capturas_juego.json) contradicen el documento; TREGuia coincide con el juego",
+  "ARIADOS": "capturas del juego (formas_capturas_juego.json) contradicen el documento; TREGuia coincide con el juego",
+  "AZELF": "capturas del juego (formas_capturas_juego.json) contradicen el documento; TREGuia coincide con el juego",
+  "BRAVIARY:": "capturas del juego (formas_capturas_juego.json) contradicen el documento; TREGuia coincide con el juego"
+ },
+ "correcciones_treguia": {
+  "Ariados.habilidad[1]": {
+   "treguia": "Francotiradr",
+   "juego": "Francotirador",
+   "fuente": "captura en juego"
+  }
+ },
+ "doc_totales_inconsistentes_resuelto": {
+  "decision": "Confirmado por el usuario: son stats potenciados a propósito (mejor BST). Las capturas del juego coinciden con TREGuia, que es lo que usa el store; el total escrito en el documento no se aplica.",
+  "verificado_contra_capturas": {
+   "LAPRAS": 550,
+   "MEGA SHARPEDO": 640,
+   "LUNATONE": 520,
+   "SOLROCK": 520,
+   "TROPIUS": 520
+  },
+  "original": {
+   "LAPRAS": {
+    "kind": "oficial",
+    "suma": 540,
+    "total_doc": 535
+   },
+   "MEGA SHARPEDO": {
+    "kind": "oficial",
+    "suma": 570,
+    "total_doc": 560
+   },
+   "LUNATONE": {
+    "kind": "hackrom",
+    "suma": 520,
+    "total_doc": 510
+   },
+   "SOLROCK": {
+    "kind": "hackrom",
+    "suma": 520,
+    "total_doc": 510
+   },
+   "TROPIUS": {
+    "kind": "hackrom",
+    "suma": 520,
+    "total_doc": 540
+   }
+  }
+ },
+ "sin_correspondencia_forma_resuelta": {
+  "MEGA CHARIZARD X": [
+   "Charizard",
+   1
+  ],
+  "MEGA CHARIZARD Y": [
+   "Charizard",
+   2
+  ],
+  "SANDSLASH ALOLA": [
+   "Sandslash",
+   1
+  ],
+  "WEEZING-GALAR": [
+   "Weezing",
+   1
+  ],
+  "URSALUNA LUNA CARMESÍ": [
+   "Ursaluna",
+   1
+  ],
+  "DEOXYS NORMAL": [
+   "Deoxys",
+   0
+  ],
+  "DEOXYS-A": [
+   "Deoxys",
+   1
+  ],
+  "DEOXYS-D": [
+   "Deoxys",
+   2
+  ],
+  "DEOXYS-V": [
+   "Deoxys",
+   3
+  ],
+  "HONCHCROW": [
+   "Honchkrow",
+   0
+  ],
+  "GARCHOMP MEGA Z": [
+   "Garchomp",
+   2
+  ],
+  "GIRATINA ORIGEN": [
+   "Giratina",
+   1
+  ],
+  "SHAYMIN CIELO": [
+   "Shaymin",
+   1
+  ],
+  "DARMANITAN ZEN": [
+   "Darmanitan",
+   2
+  ],
+  "DARMANITAN GALAR": [
+   "Darmanitan",
+   1
+  ],
+  "DARMANITAN GALAR ZEN": [
+   "Darmanitan",
+   3
+  ],
+  "BRAVIARY HISUI:": [
+   "Braviary",
+   1
+  ],
+  "KELDEO FORMA BRÍO:": [
+   "Keldeo",
+   1
+  ],
+  "XERNEAS MODO ACTIVO:": [
+   "Xerneas",
+   1
+  ],
+  "VIKABOLT": [
+   "Vikavolt",
+   0
+  ],
+  "SINISTCHA FORMA EXQUISITA": [
+   "Sinistcha",
+   1
+  ],
+  "ZARUDE DADA:": [
+   "Zarude",
+   1
+  ],
+  "MAGEARNA ORIGINAL": "ver formas_usuario_pokemon_data.json",
+  "MEGA MAGEARNA ORIGINAL": "excluida (no existe)",
+  "POLTEAGEIST FORMA GENUINA": [
+   "Polteageist",
+   1
+  ],
+  "MEGA ABSOL Z": "sin forma propia: en el juego la 2ª mega de Absol (Cortante, idx 2) se llama Mega Absol, no Absol-Z; idx 1 (Espejomágico) = Mega Absol del documento"
+ },
+ "rastro": "Rastro solo en Mega Alakazam: confirmado por el usuario (Alakazam base ya no la tiene).",
+ "sin_correspondencia_forma_original": [
+  "MEGA CHARIZARD Y",
+  "MEGA CHARIZARD X",
+  "SANDSLASH ALOLA",
+  "WEEZING-GALAR",
+  "URSALUNA LUNA CARMESÍ",
+  "MEGA ABSOL Z",
+  "DEOXYS NORMAL",
+  "DEOXYS-A",
+  "DEOXYS-D",
+  "DEOXYS-V",
+  "HONCHCROW",
+  "GARCHOMP MEGA Z",
+  "GIRATINA ORIGEN",
+  "SHAYMIN CIELO",
+  "DARMANITAN ZEN",
+  "DARMANITAN GALAR",
+  "DARMANITAN GALAR ZEN",
+  "BRAVIARY HISUI:",
+  "KELDEO FORMA BRÍO:",
+  "XERNEAS MODO ACTIVO:",
+  "VIKABOLT",
+  "MAGEARNA ORIGINAL",
+  "SINISTCHA FORMA EXQUISITA",
+  "ZARUDE DADA:"
+ ]
+}

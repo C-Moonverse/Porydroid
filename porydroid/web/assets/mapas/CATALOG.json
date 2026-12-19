@@ -1,0 +1,706 @@
+{
+  "tile_size_logical": {
+    "cw": 288,
+    "ch": 192
+  },
+  "bundles": [
+    {
+      "index": 0,
+      "file": "m00.webp",
+      "rows": 29,
+      "sheet_size": [
+        576,
+        5568
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 119116
+    },
+    {
+      "index": 1,
+      "file": "m01.webp",
+      "rows": 26,
+      "sheet_size": [
+        576,
+        4992
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 121254
+    },
+    {
+      "index": 2,
+      "file": "m02.webp",
+      "rows": 30,
+      "sheet_size": [
+        576,
+        5760
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 159276
+    },
+    {
+      "index": 3,
+      "file": "m03.webp",
+      "rows": 30,
+      "sheet_size": [
+        576,
+        5760
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 137134
+    },
+    {
+      "index": 4,
+      "file": "m04.webp",
+      "rows": 29,
+      "sheet_size": [
+        576,
+        5568
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 129274
+    },
+    {
+      "index": 5,
+      "file": "m05.webp",
+      "rows": 29,
+      "sheet_size": [
+        576,
+        5568
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 132788
+    },
+    {
+      "index": 6,
+      "file": "m06.webp",
+      "rows": 28,
+      "sheet_size": [
+        576,
+        5376
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 66032
+    },
+    {
+      "index": 7,
+      "file": "m07.webp",
+      "rows": 30,
+      "sheet_size": [
+        576,
+        5760
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 120180
+    },
+    {
+      "index": 8,
+      "file": "m08.webp",
+      "rows": 24,
+      "sheet_size": [
+        576,
+        4608
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 88358
+    },
+    {
+      "index": 9,
+      "file": "m09.webp",
+      "rows": 24,
+      "sheet_size": [
+        576,
+        4608
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 88830
+    },
+    {
+      "index": 10,
+      "file": "m10.webp",
+      "rows": 24,
+      "sheet_size": [
+        576,
+        4608
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 91778
+    },
+    {
+      "index": 11,
+      "file": "m11.webp",
+      "rows": 24,
+      "sheet_size": [
+        576,
+        4608
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 99216
+    },
+    {
+      "index": 12,
+      "file": "m12.webp",
+      "rows": 27,
+      "sheet_size": [
+        576,
+        5184
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 39412
+    },
+    {
+      "index": 13,
+      "file": "m13.webp",
+      "rows": 29,
+      "sheet_size": [
+        576,
+        5568
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 107658
+    },
+    {
+      "index": 14,
+      "file": "m14.webp",
+      "rows": 28,
+      "sheet_size": [
+        576,
+        5376
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 86600
+    },
+    {
+      "index": 15,
+      "file": "m15.webp",
+      "rows": 30,
+      "sheet_size": [
+        576,
+        5760
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 80314
+    },
+    {
+      "index": 16,
+      "file": "m16.webp",
+      "rows": 28,
+      "sheet_size": [
+        576,
+        5376
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 100960
+    },
+    {
+      "index": 17,
+      "file": "m17.webp",
+      "rows": 30,
+      "sheet_size": [
+        576,
+        5760
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 146738
+    },
+    {
+      "index": 18,
+      "file": "m18.webp",
+      "rows": 30,
+      "sheet_size": [
+        576,
+        5760
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 147238
+    },
+    {
+      "index": 19,
+      "file": "m19.webp",
+      "rows": 27,
+      "sheet_size": [
+        576,
+        5184
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 105248
+    },
+    {
+      "index": 20,
+      "file": "m20.webp",
+      "rows": 27,
+      "sheet_size": [
+        576,
+        5184
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 89216
+    },
+    {
+      "index": 21,
+      "file": "m21.webp",
+      "rows": 30,
+      "sheet_size": [
+        576,
+        5760
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 126834
+    },
+    {
+      "index": 22,
+      "file": "m22.webp",
+      "rows": 25,
+      "sheet_size": [
+        576,
+        4800
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 98846
+    },
+    {
+      "index": 23,
+      "file": "m23.webp",
+      "rows": 30,
+      "sheet_size": [
+        576,
+        5760
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 146580
+    },
+    {
+      "index": 24,
+      "file": "m24.webp",
+      "rows": 30,
+      "sheet_size": [
+        576,
+        5760
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 143748
+    },
+    {
+      "index": 25,
+      "file": "m25.webp",
+      "rows": 30,
+      "sheet_size": [
+        576,
+        5760
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 120910
+    },
+    {
+      "index": 26,
+      "file": "m26.webp",
+      "rows": 30,
+      "sheet_size": [
+        576,
+        5760
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 130674
+    },
+    {
+      "index": 27,
+      "file": "m27.webp",
+      "rows": 30,
+      "sheet_size": [
+        576,
+        5760
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 149474
+    },
+    {
+      "index": 28,
+      "file": "m28.webp",
+      "rows": 30,
+      "sheet_size": [
+        576,
+        5760
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 141094
+    },
+    {
+      "index": 29,
+      "file": "m29.webp",
+      "rows": 30,
+      "sheet_size": [
+        576,
+        5760
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 136550
+    },
+    {
+      "index": 30,
+      "file": "m30.webp",
+      "rows": 30,
+      "sheet_size": [
+        576,
+        5760
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 154410
+    },
+    {
+      "index": 31,
+      "file": "m31.webp",
+      "rows": 30,
+      "sheet_size": [
+        576,
+        5760
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 126682
+    },
+    {
+      "index": 32,
+      "file": "m32.webp",
+      "rows": 30,
+      "sheet_size": [
+        576,
+        5760
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 135186
+    },
+    {
+      "index": 33,
+      "file": "m33.webp",
+      "rows": 30,
+      "sheet_size": [
+        576,
+        5760
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 131754
+    },
+    {
+      "index": 34,
+      "file": "m34.webp",
+      "rows": 9,
+      "sheet_size": [
+        576,
+        1728
+      ],
+      "cell_approx": [
+        288,
+        192
+      ],
+      "bytes": 43364
+    }
+  ],
+  "sec_maps": [
+    {
+      "id": "anciana-isla",
+      "file": "sec/anciana-isla.webp",
+      "declared": [
+        928,
+        672
+      ],
+      "actual": [
+        928,
+        672
+      ],
+      "bytes": 14646
+    },
+    {
+      "id": "anciana-cueva",
+      "file": "sec/anciana-cueva.webp",
+      "declared": [
+        716,
+        480
+      ],
+      "actual": [
+        716,
+        480
+      ],
+      "bytes": 10180
+    },
+    {
+      "id": "anciana-roca",
+      "file": "sec/anciana-roca.webp",
+      "declared": [
+        608,
+        832
+      ],
+      "actual": [
+        608,
+        832
+      ],
+      "bytes": 9130
+    },
+    {
+      "id": "anciana-zona",
+      "file": "sec/anciana-zona.webp",
+      "declared": [
+        608,
+        1920
+      ],
+      "actual": [
+        608,
+        1920
+      ],
+      "bytes": 60218
+    },
+    {
+      "id": "estafadores-mar",
+      "file": "sec/estafadores-mar.webp",
+      "declared": [
+        1056,
+        1920
+      ],
+      "actual": [
+        1056,
+        1920
+      ],
+      "bytes": 46554
+    }
+  ],
+  "boards_found": [
+    {
+      "file": "board-kanto.webp",
+      "path": "/dex/board-kanto.webp",
+      "size": [
+        2064,
+        1676
+      ],
+      "bytes": 268524
+    },
+    {
+      "file": "board-kanto-dlc.webp",
+      "path": "/dex/board-kanto-dlc.webp",
+      "size": [
+        2612,
+        1708
+      ],
+      "bytes": 274352
+    },
+    {
+      "file": "board-johto.webp",
+      "path": "/dex/board-johto.webp",
+      "size": [
+        2844,
+        1856
+      ],
+      "bytes": 462608
+    },
+    {
+      "file": "board-hoenn.webp",
+      "path": "/dex/board-hoenn.webp",
+      "size": [
+        3300,
+        1608
+      ],
+      "bytes": 536080
+    },
+    {
+      "file": "board-archi7.webp",
+      "path": "/dex/board-archi7.webp",
+      "size": [
+        3044,
+        1064
+      ],
+      "bytes": 183026
+    }
+  ],
+  "entries_count": 505,
+  "entries_by_prefix": {
+    "o": 323,
+    "mt": 182
+  },
+  "schema": {
+    "entry": {
+      "b": "índice en bundles[] (hoja mXX.webp)",
+      "y": "fila base en la hoja (cada lugar p[i] usa fila y+i)",
+      "m": "meta/flag numérico (casi siempre 0)",
+      "p": "lista de lugares: [tipo, texto, título_corto, col?, texto_entrada?]"
+    },
+    "p_row": "[kind, description, short_title, column_or_flag, enter_hint?]",
+    "mpCell": "UI recorta celda: col 0|1 vía background-position, row vía y"
+  },
+  "entry_samples": {
+    "o:piedrasevolutivas:piedraagua": {
+      "p": [
+        [
+          "s",
+          "A la venta (3.000 $) en Centro Comercial de Ciudad Azulona («P3»). El vendedor es la persona de la casilla marcada.",
+          "Centro Comercial de Ciudad Azulona («P3»)",
+          1,
+          "Se entra por aquí, en Ciudad Azulona (zona oeste)."
+        ],
+        [
+          "s",
+          "A la venta (3.000 $) en Base Profunda (Guarida Rocket), zona norte. El vendedor es la persona de la casilla marcada.",
+          "Base Profunda (Guarida Rocket) · norte",
+          1,
+          "Se entra por aquí, en Ciudad Azulona."
+        ],
+        [
+          "h",
+          "Objeto oculto en Islas Espuma. No se ve: revisa esa casilla con el botón A. El Buscaobjetos te avisa si está cerca.",
+          "Islas Espuma",
+          1,
+          "Se entra por aquí, en Ruta 20."
+        ],
+        [
+          "b",
+          "Objeto de suelo en un edificio de Isla Prima, zona este.",
+          "Edificio de Isla Prima · este",
+          0,
+          ""
+        ],
+        [
+          "b",
+          "Objeto de suelo en Cueva Punteada, zona oeste.",
+          "Cueva Punteada · oeste",
+          0,
+          ""
+        ],
+        [
+          "b",
+          "Objeto de suelo en un edificio de Lago Furia, zona noroeste.",
+          "Edificio de Lago Furia · noroeste",
+          1,
+          "Se entra por aquí, en Lago Furia (zona sureste)."
+        ],
+        [
+          "b",
+          "Objeto de suelo en Nao Abandonada, zona sureste.",
+          "Nao Abandonada · sureste",
+          1,
+          "Se entra por aquí, en Ruta 108 (zona norte)."
+        ]
+      ],
+      "m": 0,
+      "b": 0,
+      "y": 0
+    },
+    "mt:1": {
+      "p": [
+        [
+          "b",
+          "Objeto de suelo en Silph S.A. («P4»).",
+          "Silph S.A. («P4»)",
+          1,
+          "Se entra por aquí, en Ciudad Azafrán."
+        ],
+        [
+          "b",
+          "Objeto de suelo en Ruta 115, zona norte.",
+          "Ruta 115 · norte",
+          0,
+          ""
+        ]
+      ],
+      "m": 0,
+      "b": 27,
+      "y": 2
+    }
+  }
+}

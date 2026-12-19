@@ -1,0 +1,162 @@
+{
+ "criterio": "Solo para habilidades sin texto en abilities_es.json. Prioridad: formas_usuario > abilities_es > esta tabla.",
+ "alias_nombre_tre": {
+  "Foco Interno": "Fuerza Mental",
+  "Esc. Espec": "Escama Especial",
+  "Lodo Líquido": "Viscosecreción",
+  "Francotiradr": "Francotirador",
+  "Prestidigita": "Prestidigitador",
+  "Rizo Rebelde": "Rizos Rebeldes",
+  "Escama Hielo": "Escama de Hielo",
+  "Mar Albor": "Mar del Albor",
+  "Tierra Ocaso": "Tierra del Ocaso",
+  "Bucle Aire": "Esclusa de Aire",
+  "Nebulogénes": "Nebulogénesis",
+  "Guardiametál": "Guardia Metálica",
+  "Unid.Ecuestre": "Unidad Ecuestre"
+ },
+ "descripciones": {
+  "Escama Especial": {
+   "nombre_es": "Escama Especial",
+   "descripcion": "Aumenta un 50% la Defensa del Pokémon si sufre un problema de estado.",
+   "fuente": "pokepc (Champions)"
+  },
+  "Viscosecreción": {
+   "nombre_es": "Viscosecreción",
+   "descripcion": "Si el Pokémon recibe un movimiento que drena PS, el atacante recibe una cantidad de daño equivalente a los PS que habría recuperado.",
+   "fuente": "pokepc (Champions)"
+  },
+  "Esclusa de Aire": {
+   "nombre_es": "Esclusa de Aire",
+   "descripcion": "Anula todos los efectos del tiempo atmosférico.",
+   "fuente": "wikidex (lista de habilidades)"
+  },
+  "Francotirador": {
+   "nombre_es": "Francotirador",
+   "descripcion": "Aumenta un 125% la potencia de los golpes críticos del Pokémon en vez de un 50%.",
+   "fuente": "pokepc (Champions)"
+  },
+  "Multiescamas": {
+   "nombre_es": "Multiescamas",
+   "descripcion": "Reduce a la mitad el daño que recibe el Pokémon cuando sus PS están al máximo.",
+   "fuente": "pokepc (Champions)"
+  },
+  "Prestidigitador": {
+   "nombre_es": "Prestidigitador",
+   "descripcion": "Si el Pokémon no lleva un objeto, roba el del objetivo al que inflige daño con un movimiento.",
+   "fuente": "pokepc (Champions)"
+  },
+  "Rizos Rebeldes": {
+   "nombre_es": "Rizos Rebeldes",
+   "descripcion": "Reduce un nivel la Velocidad del atacante si el Pokémon es alcanzado por un movimiento de contacto.",
+   "fuente": "pokepc (Champions)"
+  },
+  "Aura Protectora": {
+   "nombre_es": "Aura Protectora",
+   "descripcion": "Reduce a la mitad el daño que el Pokémon recibe de movimientos de contacto.",
+   "fuente": "pokepc (Champions)"
+  },
+  "Turbotaladro": {
+   "nombre_es": "Turbotaladro",
+   "descripcion": "Cuando el Pokémon ataca con un movimiento de contacto, es capaz de alcanzar incluso a objetivos que se hayan protegido y les inflige 1/4 del daño original. El resto de los efectos no se ven afectados por esta habilidad y se activarán de forma habitual.",
+   "fuente": "pokepc (Champions)"
+  },
+  "Piel Dragontina": {
+   "nombre_es": "Piel Dragontina",
+   "descripcion": "Convierte los movimientos de tipo Normal del Pokémon en movimientos de tipo Dragón y aumenta un 20% su potencia.",
+   "fuente": "pokepc (Champions)"
+  },
+  "Impulso Anguila": {
+   "nombre_es": "Impulso Anguila",
+   "descripcion": "Hace que el Pokémon flote y deje de estar en contacto con el suelo, lo que impide que le afecten los movimientos de tipo Tierra y los estados Púas, Púas tóxicas y Red Viscosa. Aumenta un nivel la característica más alta del Pokémon cuando debilita a un objetivo con un ataque.",
+   "fuente": "pokepc (Champions)"
+  },
+  "Megasolar": {
+   "nombre_es": "Megasolar",
+   "descripcion": "El Pokémon puede usar movimientos con los mismos resultados que si hiciese sol, aunque realmente ese no sea el tiempo atmosférico actual.",
+   "fuente": "pokepc (Champions)"
+  },
+  "Crin de Fuego": {
+   "nombre_es": "Crin de Fuego",
+   "descripcion": "Aumenta un 50% la potencia de los movimientos de tipo Fuego del Pokémon.",
+   "fuente": "pokepc (Champions)"
+  },
+  "Salpicante": {
+   "nombre_es": "Salpicante",
+   "descripcion": "Si el Pokémon recibe daño de un movimiento, quema al atacante.",
+   "fuente": "pokepc (Champions)"
+  },
+  "Escama de Hielo": {
+   "nombre_es": "Escama de Hielo",
+   "descripcion": "Recibe la mitad del daño de los ataques especiales.",
+   "fuente": "traducción propia desde EN (pokepc: Ice Scales)"
+  },
+  "Cara Hielo": {
+   "nombre_es": "Cara Hielo",
+   "descripcion": "Si es Eiscue, el primer golpe físico que recibe no le causa daño. El efecto se restaura con nieve.",
+   "fuente": "traducción propia desde EN (pokepc: Ice Face)"
+  },
+  "Teraformación 0": {
+   "nombre_es": "Teraformación 0",
+   "descripcion": "Terapagos: al teracristalizarse, termina los efectos del tiempo y del terreno. Una vez por combate.",
+   "fuente": "traducción propia desde EN (pokepc: Teraform Zero)"
+  },
+  "Mar del Albor": {
+   "nombre_es": "Mar del Albor",
+   "descripcion": "Al entrar en combate, invoca lluvia intensa hasta que esta habilidad deje de estar activa.",
+   "fuente": "traducción propia desde EN (pokepc: Primordial Sea)"
+  },
+  "Tierra del Ocaso": {
+   "nombre_es": "Tierra del Ocaso",
+   "descripcion": "Al entrar en combate, invoca sol extremadamente intenso hasta que esta habilidad deje de estar activa.",
+   "fuente": "traducción propia desde EN (pokepc: Desolate Land)"
+  },
+  "Pareja Baile": {
+   "nombre_es": "Pareja Baile",
+   "descripcion": "Tras usar otro Pokémon un movimiento de baile, este Pokémon usa el mismo movimiento.",
+   "fuente": "traducción propia desde EN (pokepc: Dancer)"
+  },
+  "Ultimate Armor": {
+   "nombre_es": "Ultimate Armor",
+   "descripcion": "Recibe solo un 1/3 del daño de los ataques súper eficaces.",
+   "fuente": "usuario (texto proporcionado en la conversación)"
+  },
+  "Armadura Z": {
+   "nombre_es": "Armadura Z",
+   "descripcion": "Recibe un 1/3 menos de daño de los ataques súper eficaces y un 10 % menos de los de tipo Fuego.",
+   "fuente": "usuario (texto proporcionado en la conversación)"
+  },
+  "Guardia Metálica": {
+   "nombre_es": "Guardia Metálica",
+   "descripcion": "Evita bajadas de estadísticas rivales. No puede ser atravesada por Rompemoldes.",
+   "fuente": "usuario (texto proporcionado en la conversación)"
+  },
+  "Ausente": {
+   "nombre_es": "Ausente",
+   "descripcion": "Solo puede atacar un turno de cada dos.",
+   "fuente": "usuario (texto proporcionado en la conversación)"
+  },
+  "Unidad Ecuestre": {
+   "nombre_es": "Unidad Ecuestre",
+   "descripcion": "Combina Nerviosismo con Relincho Blanco o con Relincho Negro, según la forma de Calyrex.",
+   "fuente": "usuario (texto proporcionado en la conversación)"
+  },
+  "Rastro": {
+   "nombre_es": "Rastro",
+   "descripcion": "Al entrar en combate copia la habilidad del rival.",
+   "fuente": "usuario (texto proporcionado en la conversación)"
+  },
+  "Hidrorefuerzo": {
+   "nombre_es": "Hidrorefuerzo",
+   "descripcion": "Si recibe un ataque de tipo Agua, su Defensa sube dos niveles.",
+   "fuente": "usuario (texto proporcionado en la conversación)"
+  }
+ },
+ "sin_fuente_aun": [],
+ "notas_usuario": [
+  "Armadura Z: formas Zapdos-Z, Nidogod y Mewtwo Armadura (en TREGuia la forma 'Mewtwo Arm.').",
+  "Ultimate Armor: forma Ultimate Project (Mewtwo).",
+  "Unidad Ecuestre: solo Calyrex fusionado con Glastrier o Spectrier (formas alt Psíquico/Hielo y Psíquico/Fantasma).",
+  "Rastro: en TREGuia aparece solo en Mega Alakazam. Pendiente confirmar si Alakazam base ya no la tiene."
+ ]
+}

@@ -1,0 +1,6536 @@
+[
+  {
+    "id": "163",
+    "name": "P.Espíritu",
+    "name_en": null,
+    "code": "H146",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "P.Espíritu",
+      "H146",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "164",
+    "name": "Pluma Bella",
+    "name_en": null,
+    "code": "H152",
+    "category": "ball",
+    "flags": [],
+    "raw": [
+      "Pluma Bella",
+      "H152",
+      0,
+      0,
+      20
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "236",
+    "name": "Escama dragón",
+    "name_en": null,
+    "code": "DRAGON_SCALE",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Escama dragón",
+      "DRAGON_SCALE",
+      10,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "237",
+    "name": "Mejora",
+    "name_en": null,
+    "code": "UPGRADE",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Mejora",
+      "UPGRADE",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "238",
+    "name": "Protector",
+    "name_en": null,
+    "code": "H149",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Protector",
+      "H149",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "239",
+    "name": "Electrizador",
+    "name_en": null,
+    "code": "H142",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Electrizador",
+      "H142",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "240",
+    "name": "Magmatizador",
+    "name_en": null,
+    "code": "H148",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Magmatizador",
+      "H148",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "241",
+    "name": "Discoxtraño",
+    "name_en": null,
+    "code": "H143",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Discoxtraño",
+      "H143",
+      0,
+      0,
+      50
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "242",
+    "name": "Telaterrible",
+    "name_en": null,
+    "code": "H135",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Telaterrible",
+      "H135",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "243",
+    "name": "Escama Bella",
+    "name_en": null,
+    "code": "H150",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Escama Bella",
+      "H150",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "246",
+    "name": "Piedra Oval",
+    "name_en": null,
+    "code": "H147",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Piedra Oval",
+      "H147",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "254",
+    "name": "Piedraeterna",
+    "name_en": null,
+    "code": "PREVENT_EVOLVE",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Piedraeterna",
+      "PREVENT_EVOLVE",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "259",
+    "name": "Tabla Llama",
+    "name_en": null,
+    "code": "PLATE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Tabla Llama",
+      "PLATE",
+      30,
+      11,
+      90
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "260",
+    "name": "Tabla Linfa",
+    "name_en": null,
+    "code": "PLATE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Tabla Linfa",
+      "PLATE",
+      30,
+      12,
+      90
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "261",
+    "name": "Tabla Trueno",
+    "name_en": null,
+    "code": "PLATE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Tabla Trueno",
+      "PLATE",
+      30,
+      14,
+      90
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "262",
+    "name": "Tabla Pradal",
+    "name_en": null,
+    "code": "PLATE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Tabla Pradal",
+      "PLATE",
+      30,
+      13,
+      90
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "263",
+    "name": "Tabla Helada",
+    "name_en": null,
+    "code": "PLATE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Tabla Helada",
+      "PLATE",
+      30,
+      16,
+      90
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "264",
+    "name": "Tabla Fuerte",
+    "name_en": null,
+    "code": "PLATE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Tabla Fuerte",
+      "PLATE",
+      30,
+      2,
+      90
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "265",
+    "name": "Tabla Tóxica",
+    "name_en": null,
+    "code": "PLATE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Tabla Tóxica",
+      "PLATE",
+      30,
+      4,
+      90
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "266",
+    "name": "Tabla Terrax",
+    "name_en": null,
+    "code": "PLATE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Tabla Terrax",
+      "PLATE",
+      30,
+      5,
+      90
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "267",
+    "name": "Tabla Cielo",
+    "name_en": null,
+    "code": "PLATE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Tabla Cielo",
+      "PLATE",
+      30,
+      3,
+      90
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "268",
+    "name": "Tabla Mental",
+    "name_en": null,
+    "code": "PLATE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Tabla Mental",
+      "PLATE",
+      30,
+      15,
+      90
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "269",
+    "name": "Tabla Bicho",
+    "name_en": null,
+    "code": "PLATE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Tabla Bicho",
+      "PLATE",
+      30,
+      7,
+      90
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "270",
+    "name": "Tabla Pétrea",
+    "name_en": null,
+    "code": "PLATE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Tabla Pétrea",
+      "PLATE",
+      30,
+      6,
+      90
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "271",
+    "name": "Tabla Terror",
+    "name_en": null,
+    "code": "PLATE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Tabla Terror",
+      "PLATE",
+      30,
+      8,
+      90
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "272",
+    "name": "Tabla Draco",
+    "name_en": null,
+    "code": "PLATE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Tabla Draco",
+      "PLATE",
+      30,
+      17,
+      90
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "273",
+    "name": "Tabla Oscura",
+    "name_en": null,
+    "code": "PLATE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Tabla Oscura",
+      "PLATE",
+      30,
+      18,
+      90
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "274",
+    "name": "Tabla Acero",
+    "name_en": null,
+    "code": "PLATE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Tabla Acero",
+      "PLATE",
+      30,
+      9,
+      90
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "275",
+    "name": "Tabla Duende",
+    "name_en": null,
+    "code": "PLATE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Tabla Duende",
+      "PLATE",
+      30,
+      19,
+      90
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "276",
+    "name": "Hidro Rom",
+    "name_en": null,
+    "code": "DRIVE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Hidro Rom",
+      "DRIVE",
+      0,
+      12,
+      70
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "277",
+    "name": "Fulgo Rom",
+    "name_en": null,
+    "code": "DRIVE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Fulgo Rom",
+      "DRIVE",
+      0,
+      14,
+      70
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "278",
+    "name": "Piro Rom",
+    "name_en": null,
+    "code": "DRIVE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Piro Rom",
+      "DRIVE",
+      0,
+      11,
+      70
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "279",
+    "name": "Crio Rom",
+    "name_en": null,
+    "code": "DRIVE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Crio Rom",
+      "DRIVE",
+      0,
+      16,
+      70
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "280",
+    "name": "Disco Fuego",
+    "name_en": null,
+    "code": "MEMORY",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Disco Fuego",
+      "MEMORY",
+      0,
+      11,
+      50
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "281",
+    "name": "Disco Agua",
+    "name_en": null,
+    "code": "MEMORY",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Disco Agua",
+      "MEMORY",
+      0,
+      12,
+      50
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "282",
+    "name": "Disco Eléct",
+    "name_en": null,
+    "code": "MEMORY",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Disco Eléct",
+      "MEMORY",
+      0,
+      14,
+      50
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "283",
+    "name": "Disco Planta",
+    "name_en": null,
+    "code": "MEMORY",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Disco Planta",
+      "MEMORY",
+      0,
+      13,
+      50
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "284",
+    "name": "Disco Hielo",
+    "name_en": null,
+    "code": "MEMORY",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Disco Hielo",
+      "MEMORY",
+      0,
+      16,
+      50
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "285",
+    "name": "Disco Lucha",
+    "name_en": null,
+    "code": "MEMORY",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Disco Lucha",
+      "MEMORY",
+      0,
+      2,
+      50
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "286",
+    "name": "Disco Veneno",
+    "name_en": null,
+    "code": "MEMORY",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Disco Veneno",
+      "MEMORY",
+      0,
+      4,
+      50
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "287",
+    "name": "Disco Tierra",
+    "name_en": null,
+    "code": "MEMORY",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Disco Tierra",
+      "MEMORY",
+      0,
+      5,
+      50
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "288",
+    "name": "Disco Volador",
+    "name_en": null,
+    "code": "MEMORY",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Disco Volador",
+      "MEMORY",
+      0,
+      3,
+      50
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "289",
+    "name": "Disco Psíquic",
+    "name_en": null,
+    "code": "MEMORY",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Disco Psíquic",
+      "MEMORY",
+      0,
+      15,
+      50
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "290",
+    "name": "Disco Bicho",
+    "name_en": null,
+    "code": "MEMORY",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Disco Bicho",
+      "MEMORY",
+      0,
+      7,
+      50
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "291",
+    "name": "Disco Roca",
+    "name_en": null,
+    "code": "MEMORY",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Disco Roca",
+      "MEMORY",
+      0,
+      6,
+      50
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "292",
+    "name": "Disco Fantasm",
+    "name_en": null,
+    "code": "MEMORY",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Disco Fantasm",
+      "MEMORY",
+      0,
+      8,
+      50
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "293",
+    "name": "Disco Dragón",
+    "name_en": null,
+    "code": "MEMORY",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Disco Dragón",
+      "MEMORY",
+      0,
+      17,
+      50
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "294",
+    "name": "Disco Siniest",
+    "name_en": null,
+    "code": "MEMORY",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Disco Siniest",
+      "MEMORY",
+      0,
+      18,
+      50
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "295",
+    "name": "Disco Acero",
+    "name_en": null,
+    "code": "MEMORY",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Disco Acero",
+      "MEMORY",
+      0,
+      9,
+      50
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "296",
+    "name": "Disco Hada",
+    "name_en": null,
+    "code": "MEMORY",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Disco Hada",
+      "MEMORY",
+      0,
+      19,
+      50
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "299",
+    "name": "Orbe Rojo",
+    "name_en": null,
+    "code": "PRIMAL_ORB",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Orbe Rojo",
+      "PRIMAL_ORB",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "300",
+    "name": "Orbe Azul",
+    "name_en": null,
+    "code": "PRIMAL_ORB",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Orbe Azul",
+      "PRIMAL_ORB",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "301",
+    "name": "Venusaurita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Venusaurita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "302",
+    "name": "CharizarditaX",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "CharizarditaX",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "303",
+    "name": "CharizarditaY",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "CharizarditaY",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "304",
+    "name": "Blastoisenita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Blastoisenita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "305",
+    "name": "Beedrillita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Beedrillita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "306",
+    "name": "Pidgeotita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Pidgeotita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "307",
+    "name": "Alakazita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": "ball",
+    "flags": [],
+    "raw": [
+      "Alakazita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "308",
+    "name": "Slowbronita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Slowbronita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "309",
+    "name": "Gengarita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Gengarita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "310",
+    "name": "Kangaskhanita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Kangaskhanita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "311",
+    "name": "Pinsirita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Pinsirita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "312",
+    "name": "Gyaradosita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Gyaradosita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "313",
+    "name": "Aerodactylita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Aerodactylita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "314",
+    "name": "Mewtwonita X",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Mewtwonita X",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "315",
+    "name": "Mewtwonita Y",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Mewtwonita Y",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "316",
+    "name": "Ampharosita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Ampharosita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "317",
+    "name": "Steelixita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Steelixita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "318",
+    "name": "Scizorita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Scizorita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "319",
+    "name": "Heracronita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Heracronita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "320",
+    "name": "Houndoomita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Houndoomita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "321",
+    "name": "Tyranitarita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Tyranitarita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "322",
+    "name": "Sceptilita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Sceptilita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "323",
+    "name": "Blazikenita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Blazikenita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "324",
+    "name": "Swampertita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Swampertita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "325",
+    "name": "Gardevoirita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Gardevoirita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "326",
+    "name": "Sablenita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Sablenita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "327",
+    "name": "Mawilita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Mawilita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "328",
+    "name": "Aggronita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Aggronita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "329",
+    "name": "Medichamita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Medichamita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "330",
+    "name": "Manectita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Manectita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "331",
+    "name": "Sharpedonita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Sharpedonita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "332",
+    "name": "Cameruptita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Cameruptita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "333",
+    "name": "Altarianita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Altarianita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "334",
+    "name": "Banettita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Banettita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "335",
+    "name": "Absolita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Absolita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "336",
+    "name": "Glalita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Glalita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "337",
+    "name": "Salamencita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": "ball",
+    "flags": [],
+    "raw": [
+      "Salamencita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "338",
+    "name": "Metagrossita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Metagrossita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "339",
+    "name": "Latiasita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Latiasita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "340",
+    "name": "Latiosita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Latiosita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "341",
+    "name": "Lopunnita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Lopunnita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "342",
+    "name": "Garchompita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Garchompita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "343",
+    "name": "Lucarionita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Lucarionita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "344",
+    "name": "Abomasita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Abomasita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "345",
+    "name": "Galladita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Galladita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "346",
+    "name": "Audinita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Audinita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "347",
+    "name": "Diancita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Diancita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "348",
+    "name": "Flygonita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Flygonita",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "349",
+    "name": "Miloticita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Miloticita",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "350",
+    "name": "Starmitita-Y",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Starmitita-Y",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "351",
+    "name": "Butterfrita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Butterfrita",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "352",
+    "name": "Dusknoirita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Dusknoirita",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "353",
+    "name": "Noivernita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Noivernita",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "354",
+    "name": "Toxtricitita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Toxtricitita",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "355",
+    "name": "Porygonita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Porygonita",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "356",
+    "name": "Gema Normal",
+    "name_en": null,
+    "code": "GEMS",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Gema Normal",
+      "GEMS",
+      40,
+      1,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "357",
+    "name": "Gema Fuego",
+    "name_en": null,
+    "code": "GEMS",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Gema Fuego",
+      "GEMS",
+      40,
+      11,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "358",
+    "name": "Gema Agua",
+    "name_en": null,
+    "code": "GEMS",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Gema Agua",
+      "GEMS",
+      40,
+      12,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "359",
+    "name": "Gema Electr",
+    "name_en": null,
+    "code": "GEMS",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Gema Electr",
+      "GEMS",
+      40,
+      14,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "360",
+    "name": "Gema Planta",
+    "name_en": null,
+    "code": "GEMS",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Gema Planta",
+      "GEMS",
+      40,
+      13,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "361",
+    "name": "Gema Hielo",
+    "name_en": null,
+    "code": "GEMS",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Gema Hielo",
+      "GEMS",
+      40,
+      16,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "362",
+    "name": "Gema lucha",
+    "name_en": null,
+    "code": "GEMS",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Gema lucha",
+      "GEMS",
+      40,
+      2,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "363",
+    "name": "Gema Veneno",
+    "name_en": null,
+    "code": "GEMS",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Gema Veneno",
+      "GEMS",
+      40,
+      4,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "364",
+    "name": "Gema Tierra",
+    "name_en": null,
+    "code": "GEMS",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Gema Tierra",
+      "GEMS",
+      40,
+      5,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "365",
+    "name": "Gema Volador",
+    "name_en": null,
+    "code": "GEMS",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Gema Volador",
+      "GEMS",
+      40,
+      3,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "366",
+    "name": "Gema Psíquico",
+    "name_en": null,
+    "code": "GEMS",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Gema Psíquico",
+      "GEMS",
+      40,
+      15,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "367",
+    "name": "Gema Bicho",
+    "name_en": null,
+    "code": "GEMS",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Gema Bicho",
+      "GEMS",
+      40,
+      7,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "368",
+    "name": "Gema Roca",
+    "name_en": null,
+    "code": "GEMS",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Gema Roca",
+      "GEMS",
+      40,
+      6,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "369",
+    "name": "Gema Fantasma",
+    "name_en": null,
+    "code": "GEMS",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Gema Fantasma",
+      "GEMS",
+      40,
+      8,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "370",
+    "name": "Gema Dragón",
+    "name_en": null,
+    "code": "GEMS",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Gema Dragón",
+      "GEMS",
+      40,
+      17,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "371",
+    "name": "Gema Siniest",
+    "name_en": null,
+    "code": "GEMS",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Gema Siniest",
+      "GEMS",
+      40,
+      18,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "372",
+    "name": "Gema Acero",
+    "name_en": null,
+    "code": "GEMS",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Gema Acero",
+      "GEMS",
+      40,
+      9,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "373",
+    "name": "Gema Hada",
+    "name_en": null,
+    "code": "GEMS",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Gema Hada",
+      "GEMS",
+      40,
+      19,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "374",
+    "name": "Normastal Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Normastal Z",
+      "Z_CRYSTAL",
+      0,
+      1,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "375",
+    "name": "Pirostal Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Pirostal Z",
+      "Z_CRYSTAL",
+      0,
+      11,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "376",
+    "name": "Hidrostal Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Hidrostal Z",
+      "Z_CRYSTAL",
+      0,
+      12,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "377",
+    "name": "Electrostal Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Electrostal Z",
+      "Z_CRYSTAL",
+      0,
+      14,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "378",
+    "name": "Fitostal Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Fitostal Z",
+      "Z_CRYSTAL",
+      0,
+      13,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "379",
+    "name": "Criostal Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Criostal Z",
+      "Z_CRYSTAL",
+      0,
+      16,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "380",
+    "name": "Lizastal Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Lizastal Z",
+      "Z_CRYSTAL",
+      0,
+      2,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "381",
+    "name": "Toxistal Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Toxistal Z",
+      "Z_CRYSTAL",
+      0,
+      4,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "382",
+    "name": "Geostal Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Geostal Z",
+      "Z_CRYSTAL",
+      0,
+      5,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "383",
+    "name": "Aerostal Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Aerostal Z",
+      "Z_CRYSTAL",
+      0,
+      3,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "384",
+    "name": "Psicostal Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Psicostal Z",
+      "Z_CRYSTAL",
+      0,
+      15,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "385",
+    "name": "Insectostal Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Insectostal Z",
+      "Z_CRYSTAL",
+      0,
+      7,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "386",
+    "name": "Litostal Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Litostal Z",
+      "Z_CRYSTAL",
+      0,
+      6,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "387",
+    "name": "Espectrstal Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Espectrstal Z",
+      "Z_CRYSTAL",
+      0,
+      8,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "388",
+    "name": "Dracostal Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Dracostal Z",
+      "Z_CRYSTAL",
+      0,
+      17,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "389",
+    "name": "Nictostal Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Nictostal Z",
+      "Z_CRYSTAL",
+      0,
+      18,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "390",
+    "name": "Metalostal Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Metalostal Z",
+      "Z_CRYSTAL",
+      0,
+      9,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "391",
+    "name": "Feeristal Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Feeristal Z",
+      "Z_CRYSTAL",
+      0,
+      19,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "392",
+    "name": "Pikanium Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Pikanium Z",
+      "Z_CRYSTAL",
+      0,
+      255,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "393",
+    "name": "Eevium Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Eevium Z",
+      "Z_CRYSTAL",
+      0,
+      255,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "394",
+    "name": "Snorlium Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Snorlium Z",
+      "Z_CRYSTAL",
+      0,
+      255,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "395",
+    "name": "Mewnium Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Mewnium Z",
+      "Z_CRYSTAL",
+      0,
+      255,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "396",
+    "name": "Decidium Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Decidium Z",
+      "Z_CRYSTAL",
+      0,
+      255,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "397",
+    "name": "Incinium Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Incinium Z",
+      "Z_CRYSTAL",
+      0,
+      255,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "398",
+    "name": "Primarium Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Primarium Z",
+      "Z_CRYSTAL",
+      0,
+      255,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "399",
+    "name": "Lycanium Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Lycanium Z",
+      "Z_CRYSTAL",
+      0,
+      255,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "400",
+    "name": "Mimikium Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Mimikium Z",
+      "Z_CRYSTAL",
+      0,
+      255,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "401",
+    "name": "Kommonium Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Kommonium Z",
+      "Z_CRYSTAL",
+      0,
+      255,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "402",
+    "name": "Tapunium Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Tapunium Z",
+      "Z_CRYSTAL",
+      0,
+      255,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "403",
+    "name": "Solganium Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Solganium Z",
+      "Z_CRYSTAL",
+      0,
+      255,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "404",
+    "name": "Lunalium Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Lunalium Z",
+      "Z_CRYSTAL",
+      0,
+      255,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "405",
+    "name": "Marshadium Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Marshadium Z",
+      "Z_CRYSTAL",
+      0,
+      255,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "406",
+    "name": "Aloraichium Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Aloraichium Z",
+      "Z_CRYSTAL",
+      0,
+      255,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "407",
+    "name": "Pikashunium Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Pikashunium Z",
+      "Z_CRYSTAL",
+      0,
+      255,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "408",
+    "name": "Ultranecrozium Z",
+    "name_en": null,
+    "code": "Z_CRYSTAL",
+    "category": "ball",
+    "flags": [],
+    "raw": [
+      "Ultranecrozium Z",
+      "Z_CRYSTAL",
+      0,
+      255,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "409",
+    "name": "Bolaluminosa",
+    "name_en": null,
+    "code": "LIGHT_BALL",
+    "category": "ball",
+    "flags": [],
+    "raw": [
+      "Bolaluminosa",
+      "LIGHT_BALL",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "410",
+    "name": "Palo",
+    "name_en": null,
+    "code": "LEEK",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Palo",
+      "LEEK",
+      0,
+      0,
+      60
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "411",
+    "name": "Hueso Grueso",
+    "name_en": null,
+    "code": "THICK_CLUB",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Hueso Grueso",
+      "THICK_CLUB",
+      0,
+      0,
+      90
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "412",
+    "name": "Puño Suerte",
+    "name_en": null,
+    "code": "LUCKY_PUNCH",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Puño Suerte",
+      "LUCKY_PUNCH",
+      0,
+      0,
+      40
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "413",
+    "name": "P.Metálico",
+    "name_en": null,
+    "code": "METAL_POWDER",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "P.Metálico",
+      "METAL_POWDER",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "414",
+    "name": "Polvo Veloz",
+    "name_en": null,
+    "code": "QUICK_POWDER",
+    "category": "ball",
+    "flags": [],
+    "raw": [
+      "Polvo Veloz",
+      "QUICK_POWDER",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "415",
+    "name": "Escama Mar.",
+    "name_en": null,
+    "code": "DEEP_SEA_SCALE",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Escama Mar.",
+      "DEEP_SEA_SCALE",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "416",
+    "name": "Diente Mar.",
+    "name_en": null,
+    "code": "DEEP_SEA_TOOTH",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Diente Mar.",
+      "DEEP_SEA_TOOTH",
+      0,
+      0,
+      90
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "417",
+    "name": "Rocío Bondad",
+    "name_en": null,
+    "code": "SOUL_DEW",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Rocío Bondad",
+      "SOUL_DEW",
+      20,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "420",
+    "name": "Griseosfera",
+    "name_en": null,
+    "code": "GRISEOUS_ORB",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Griseosfera",
+      "GRISEOUS_ORB",
+      20,
+      0,
+      60
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "421",
+    "name": "Ala Plateada",
+    "name_en": null,
+    "code": "H134",
+    "category": "ball",
+    "flags": [],
+    "raw": [
+      "Ala Plateada",
+      "H134",
+      0,
+      0,
+      50
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "422",
+    "name": "Ala Arcoiris",
+    "name_en": null,
+    "code": "H138",
+    "category": "ball",
+    "flags": [],
+    "raw": [
+      "Ala Arcoiris",
+      "H138",
+      0,
+      0,
+      50
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "423",
+    "name": "Inc.Mar",
+    "name_en": null,
+    "code": "TYPE_POWER",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Inc.Mar",
+      "TYPE_POWER",
+      20,
+      12,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "424",
+    "name": "Inc.Suave",
+    "name_en": null,
+    "code": "EVASION_UP",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Inc.Suave",
+      "EVASION_UP",
+      10,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "425",
+    "name": "Inc.Raro",
+    "name_en": null,
+    "code": "TYPE_POWER",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Inc.Raro",
+      "TYPE_POWER",
+      20,
+      15,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "426",
+    "name": "Inc.Roca",
+    "name_en": null,
+    "code": "TYPE_POWER",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Inc.Roca",
+      "TYPE_POWER",
+      20,
+      6,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "431",
+    "name": "Inc.Puro",
+    "name_en": null,
+    "code": "REPEL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Inc.Puro",
+      "REPEL",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "437",
+    "name": "Vestidura",
+    "name_en": null,
+    "code": "MACHO_BRACE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Vestidura",
+      "MACHO_BRACE",
+      0,
+      0,
+      60
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "444",
+    "name": "Pañ.Seda",
+    "name_en": null,
+    "code": "TYPE_POWER",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Pañ.Seda",
+      "TYPE_POWER",
+      20,
+      1,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "445",
+    "name": "Carbón",
+    "name_en": null,
+    "code": "TYPE_POWER",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Carbón",
+      "TYPE_POWER",
+      20,
+      11,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "446",
+    "name": "Agua Mística",
+    "name_en": null,
+    "code": "TYPE_POWER",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Agua Mística",
+      "TYPE_POWER",
+      20,
+      12,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "447",
+    "name": "Imán",
+    "name_en": null,
+    "code": "TYPE_POWER",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Imán",
+      "TYPE_POWER",
+      20,
+      14,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "448",
+    "name": "Sem.Milagro",
+    "name_en": null,
+    "code": "TYPE_POWER",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Sem.Milagro",
+      "TYPE_POWER",
+      20,
+      13,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "449",
+    "name": "Antiderretir",
+    "name_en": null,
+    "code": "TYPE_POWER",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Antiderretir",
+      "TYPE_POWER",
+      20,
+      16,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "450",
+    "name": "Cint.Negro",
+    "name_en": null,
+    "code": "TYPE_POWER",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Cint.Negro",
+      "TYPE_POWER",
+      20,
+      2,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "451",
+    "name": "Flecha Ven.",
+    "name_en": null,
+    "code": "TYPE_POWER",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Flecha Ven.",
+      "TYPE_POWER",
+      20,
+      4,
+      70
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "452",
+    "name": "Arena Fina",
+    "name_en": null,
+    "code": "TYPE_POWER",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Arena Fina",
+      "TYPE_POWER",
+      20,
+      5,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "453",
+    "name": "Pico Afilado",
+    "name_en": null,
+    "code": "TYPE_POWER",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Pico Afilado",
+      "TYPE_POWER",
+      20,
+      3,
+      50
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "454",
+    "name": "Cuchara Tor.",
+    "name_en": null,
+    "code": "TYPE_POWER",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Cuchara Tor.",
+      "TYPE_POWER",
+      20,
+      15,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "455",
+    "name": "Polvo Plata",
+    "name_en": null,
+    "code": "TYPE_POWER",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Polvo Plata",
+      "TYPE_POWER",
+      20,
+      7,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "456",
+    "name": "Piedra Dura",
+    "name_en": null,
+    "code": "TYPE_POWER",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Piedra Dura",
+      "TYPE_POWER",
+      20,
+      6,
+      100
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "457",
+    "name": "Hechizo",
+    "name_en": null,
+    "code": "TYPE_POWER",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Hechizo",
+      "TYPE_POWER",
+      20,
+      8,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "458",
+    "name": "Colmillo Dragón",
+    "name_en": null,
+    "code": "TYPE_POWER",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Colmillo Dragón",
+      "TYPE_POWER",
+      20,
+      17,
+      70
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "459",
+    "name": "Gafas de Sol",
+    "name_en": null,
+    "code": "TYPE_POWER",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Gafas de Sol",
+      "TYPE_POWER",
+      20,
+      18,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "460",
+    "name": "Rev. metálico",
+    "name_en": null,
+    "code": "H137",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Rev. metálico",
+      "H137",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "461",
+    "name": "Cinta Elegida",
+    "name_en": null,
+    "code": "CHOICE_BAND",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Cinta Elegida",
+      "CHOICE_BAND",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "462",
+    "name": "Gaf.Elegidas",
+    "name_en": null,
+    "code": "CHOICE_SPECS",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Gaf.Elegidas",
+      "CHOICE_SPECS",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "463",
+    "name": "Pañ.Elegido",
+    "name_en": null,
+    "code": "CHOICE_SCARF",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Pañ.Elegido",
+      "CHOICE_SCARF",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "464",
+    "name": "Llamasfera",
+    "name_en": null,
+    "code": "FLAME_ORB",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Llamasfera",
+      "FLAME_ORB",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "465",
+    "name": "Toxisfera",
+    "name_en": null,
+    "code": "TOXIC_ORB",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Toxisfera",
+      "TOXIC_ORB",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "466",
+    "name": "Roca Lluvia",
+    "name_en": null,
+    "code": "DAMP_ROCK",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Roca Lluvia",
+      "DAMP_ROCK",
+      0,
+      0,
+      60
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "467",
+    "name": "Roca Calor",
+    "name_en": null,
+    "code": "HEAT_ROCK",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Roca Calor",
+      "HEAT_ROCK",
+      0,
+      0,
+      60
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "468",
+    "name": "Roca Suave",
+    "name_en": null,
+    "code": "SMOOTH_ROCK",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Roca Suave",
+      "SMOOTH_ROCK",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "469",
+    "name": "Roca Helada",
+    "name_en": null,
+    "code": "ICY_ROCK",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Roca Helada",
+      "ICY_ROCK",
+      0,
+      0,
+      40
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "470",
+    "name": "Sem.Electro",
+    "name_en": null,
+    "code": "TERRAIN_SEED",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Sem.Electro",
+      "TERRAIN_SEED",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "471",
+    "name": "Sem.Psique",
+    "name_en": null,
+    "code": "TERRAIN_SEED",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Sem.Psique",
+      "TERRAIN_SEED",
+      3,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "472",
+    "name": "Sem.Bruma",
+    "name_en": null,
+    "code": "TERRAIN_SEED",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Sem.Bruma",
+      "TERRAIN_SEED",
+      2,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "473",
+    "name": "Sem.Hierba",
+    "name_en": null,
+    "code": "TERRAIN_SEED",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Sem.Hierba",
+      "TERRAIN_SEED",
+      1,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "474",
+    "name": "Tubérculo",
+    "name_en": null,
+    "code": "ABSORB_BULB",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Tubérculo",
+      "ABSORB_BULB",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "475",
+    "name": "Pila",
+    "name_en": null,
+    "code": "CELL_BATTERY",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Pila",
+      "CELL_BATTERY",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "476",
+    "name": "Musgo Brill",
+    "name_en": null,
+    "code": "LUMINOUS_MOSS",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Musgo Brill",
+      "LUMINOUS_MOSS",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "477",
+    "name": "Bola de Nieve",
+    "name_en": null,
+    "code": "SNOWBALL",
+    "category": "ball",
+    "flags": [],
+    "raw": [
+      "Bola de Nieve",
+      "SNOWBALL",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "480",
+    "name": "Hierba Blanca",
+    "name_en": null,
+    "code": "WHITE_HERB",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Hierba Blanca",
+      "WHITE_HERB",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "481",
+    "name": "Repartir Exp.",
+    "name_en": null,
+    "code": "EXP_SHARE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Repartir Exp.",
+      "EXP_SHARE",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "482",
+    "name": "Garra Rápida",
+    "name_en": null,
+    "code": "QUICK_CLAW",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Garra Rápida",
+      "QUICK_CLAW",
+      20,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "483",
+    "name": "Camp.Alivio",
+    "name_en": null,
+    "code": "FRIENDSHIP_UP",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Camp.Alivio",
+      "FRIENDSHIP_UP",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "484",
+    "name": "Hierba Mental",
+    "name_en": null,
+    "code": "MENTAL_HERB",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Hierba Mental",
+      "MENTAL_HERB",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "485",
+    "name": "Roca del Rey",
+    "name_en": null,
+    "code": "H136",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Roca del Rey",
+      "H136",
+      10,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "486",
+    "name": "Mon.Amuleto",
+    "name_en": null,
+    "code": "DOUBLE_PRIZE",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Mon.Amuleto",
+      "DOUBLE_PRIZE",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "488",
+    "name": "Bola Humo",
+    "name_en": null,
+    "code": "CAN_ALWAYS_RUN",
+    "category": "ball",
+    "flags": [],
+    "raw": [
+      "Bola Humo",
+      "CAN_ALWAYS_RUN",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "489",
+    "name": "Cinta Focus",
+    "name_en": null,
+    "code": "FOCUS_BAND",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Cinta Focus",
+      "FOCUS_BAND",
+      10,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "491",
+    "name": "Periscopio",
+    "name_en": null,
+    "code": "SCOPE_LENS",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Periscopio",
+      "SCOPE_LENS",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "492",
+    "name": "Restos",
+    "name_en": null,
+    "code": "LEFTOVERS",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Restos",
+      "LEFTOVERS",
+      10,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": "Leftovers"
+  },
+  {
+    "id": "493",
+    "name": "Camp.Concha",
+    "name_en": null,
+    "code": "SHELL_BELL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Camp.Concha",
+      "SHELL_BELL",
+      8,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "494",
+    "name": "Lupa",
+    "name_en": null,
+    "code": "WIDE_LENS",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Lupa",
+      "WIDE_LENS",
+      10,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "495",
+    "name": "Cinta Fuerte",
+    "name_en": null,
+    "code": "MUSCLE_BAND",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Cinta Fuerte",
+      "MUSCLE_BAND",
+      10,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "496",
+    "name": "G.Especiales",
+    "name_en": null,
+    "code": "WISE_GLASSES",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "G.Especiales",
+      "WISE_GLASSES",
+      10,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "497",
+    "name": "Cinta Xperto",
+    "name_en": null,
+    "code": "EXPERT_BELT",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Cinta Xperto",
+      "EXPERT_BELT",
+      20,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "498",
+    "name": "Refleluz",
+    "name_en": null,
+    "code": "LIGHT_CLAY",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Refleluz",
+      "LIGHT_CLAY",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "499",
+    "name": "Vidasfera",
+    "name_en": null,
+    "code": "LIFE_ORB",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Vidasfera",
+      "LIFE_ORB",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "500",
+    "name": "Hierba Única",
+    "name_en": null,
+    "code": "POWER_HERB",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Hierba Única",
+      "POWER_HERB",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "501",
+    "name": "Banda Focus",
+    "name_en": null,
+    "code": "FOCUS_SASH",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Banda Focus",
+      "FOCUS_SASH",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": "Focus Sash"
+  },
+  {
+    "id": "502",
+    "name": "Telescopio",
+    "name_en": null,
+    "code": "ZOOM_LENS",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Telescopio",
+      "ZOOM_LENS",
+      20,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "503",
+    "name": "Metrónomo",
+    "name_en": null,
+    "code": "METRONOME",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Metrónomo",
+      "METRONOME",
+      20,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "504",
+    "name": "Bola férrea",
+    "name_en": null,
+    "code": "IRON_BALL",
+    "category": "ball",
+    "flags": [],
+    "raw": [
+      "Bola férrea",
+      "IRON_BALL",
+      0,
+      0,
+      130
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "505",
+    "name": "Cola plúmbea",
+    "name_en": null,
+    "code": "LAGGING_TAIL",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Cola plúmbea",
+      "LAGGING_TAIL",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "507",
+    "name": "Lodo Negro",
+    "name_en": null,
+    "code": "BLACK_SLUDGE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Lodo Negro",
+      "BLACK_SLUDGE",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "508",
+    "name": "Garra Garfio",
+    "name_en": null,
+    "code": "GRIP_CLAW",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Garra Garfio",
+      "GRIP_CLAW",
+      0,
+      0,
+      90
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "511",
+    "name": "Raíz Grande",
+    "name_en": null,
+    "code": "BIG_ROOT",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Raíz Grande",
+      "BIG_ROOT",
+      30,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "512",
+    "name": "Garra Afilada",
+    "name_en": null,
+    "code": "H139",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Garra Afilada",
+      "H139",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "513",
+    "name": "Colm.Agudo",
+    "name_en": null,
+    "code": "H141",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Colm.Agudo",
+      "H141",
+      10,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "514",
+    "name": "Min.Evolutivo",
+    "name_en": null,
+    "code": "EVIOLITE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Min.Evolutivo",
+      "EVIOLITE",
+      50,
+      0,
+      40
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "515",
+    "name": "Piedra Pómez",
+    "name_en": null,
+    "code": "FLOAT_STONE",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Piedra Pómez",
+      "FLOAT_STONE",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "516",
+    "name": "Casco Dentado",
+    "name_en": null,
+    "code": "ROCKY_HELMET",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Casco Dentado",
+      "ROCKY_HELMET",
+      0,
+      0,
+      60
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "517",
+    "name": "Globo Helio",
+    "name_en": null,
+    "code": "AIR_BALLOON",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Globo Helio",
+      "AIR_BALLOON",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "518",
+    "name": "Tarjeta Roja",
+    "name_en": null,
+    "code": "RED_CARD",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Tarjeta Roja",
+      "RED_CARD",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "519",
+    "name": "Blanco",
+    "name_en": null,
+    "code": "RING_TARGET",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Blanco",
+      "RING_TARGET",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "520",
+    "name": "Banda Atadura",
+    "name_en": null,
+    "code": "BINDING_BAND",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Banda Atadura",
+      "BINDING_BAND",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "521",
+    "name": "Botón Escape",
+    "name_en": null,
+    "code": "EJECT_BUTTON",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Botón Escape",
+      "EJECT_BUTTON",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "522",
+    "name": "Seg.Debilidad",
+    "name_en": null,
+    "code": "WEAKNESS_POLICY",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Seg.Debilidad",
+      "WEAKNESS_POLICY",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "523",
+    "name": "Chal.Asalto",
+    "name_en": null,
+    "code": "ASSAULT_VEST",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Chal.Asalto",
+      "ASSAULT_VEST",
+      50,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "524",
+    "name": "G.Protectoras",
+    "name_en": null,
+    "code": "SAFETY_GOGGLES",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "G.Protectoras",
+      "SAFETY_GOGGLES",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "525",
+    "name": "Nerviosfera",
+    "name_en": null,
+    "code": "ADRENALINE_ORB",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Nerviosfera",
+      "ADRENALINE_ORB",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "526",
+    "name": "Cubresuelos",
+    "name_en": null,
+    "code": "TERRAIN_EXTENDER",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Cubresuelos",
+      "TERRAIN_EXTENDER",
+      0,
+      0,
+      60
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "527",
+    "name": "Paracontacto",
+    "name_en": null,
+    "code": "PROTECTIVE_PADS",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Paracontacto",
+      "PROTECTIVE_PADS",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "528",
+    "name": "Spray Bucal",
+    "name_en": null,
+    "code": "THROAT_SPRAY",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Spray Bucal",
+      "THROAT_SPRAY",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "529",
+    "name": "Moch.Escape",
+    "name_en": null,
+    "code": "EJECT_PACK",
+    "category": "tm",
+    "flags": [],
+    "raw": [
+      "Moch.Escape",
+      "EJECT_PACK",
+      0,
+      0,
+      50
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "530",
+    "name": "Botas Gruesas",
+    "name_en": null,
+    "code": "HEAVY_DUTY_BOOTS",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Botas Gruesas",
+      "HEAVY_DUTY_BOOTS",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "531",
+    "name": "Seguro Fallo",
+    "name_en": null,
+    "code": "BLUNDER_POLICY",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Seguro Fallo",
+      "BLUNDER_POLICY",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "532",
+    "name": "Servicio Raro",
+    "name_en": null,
+    "code": "ROOM_SERVICE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Servicio Raro",
+      "ROOM_SERVICE",
+      0,
+      0,
+      100
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "533",
+    "name": "Par.Multiuso",
+    "name_en": null,
+    "code": "UTILITY_UMBRELLA",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Par.Multiuso",
+      "UTILITY_UMBRELLA",
+      0,
+      0,
+      60
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "534",
+    "name": "Baya Zreza",
+    "name_en": null,
+    "code": "CURE_PAR",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Zreza",
+      "CURE_PAR",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "535",
+    "name": "Baya Atania",
+    "name_en": null,
+    "code": "CURE_SLP",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Atania",
+      "CURE_SLP",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "536",
+    "name": "Baya Meloc",
+    "name_en": null,
+    "code": "CURE_PSN",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Meloc",
+      "CURE_PSN",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "537",
+    "name": "Baya Safre",
+    "name_en": null,
+    "code": "CURE_BRN",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Safre",
+      "CURE_BRN",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "538",
+    "name": "Baya Perasi",
+    "name_en": null,
+    "code": "CURE_FRZ",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Perasi",
+      "CURE_FRZ",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "539",
+    "name": "Baya Zanama",
+    "name_en": null,
+    "code": "RESTORE_PP",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Zanama",
+      "RESTORE_PP",
+      10,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "540",
+    "name": "Baya Aranja",
+    "name_en": null,
+    "code": "RESTORE_HP",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Aranja",
+      "RESTORE_HP",
+      10,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": "Oran Berry"
+  },
+  {
+    "id": "541",
+    "name": "Baya Caquic",
+    "name_en": null,
+    "code": "CURE_CONFUSION",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Caquic",
+      "CURE_CONFUSION",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "542",
+    "name": "Baya Ziuela",
+    "name_en": null,
+    "code": "CURE_STATUS",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Ziuela",
+      "CURE_STATUS",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": "Sitrus Berry"
+  },
+  {
+    "id": "543",
+    "name": "Baya Zidra",
+    "name_en": null,
+    "code": "RESTORE_PCT_HP",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Zidra",
+      "RESTORE_PCT_HP",
+      25,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": "Liechi Berry"
+  },
+  {
+    "id": "544",
+    "name": "Baya Higog",
+    "name_en": null,
+    "code": "CONFUSE_SPICY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Higog",
+      "CONFUSE_SPICY",
+      3,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "545",
+    "name": "Baya Wiki",
+    "name_en": null,
+    "code": "CONFUSE_DRY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Wiki",
+      "CONFUSE_DRY",
+      3,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "546",
+    "name": "Baya Ango",
+    "name_en": null,
+    "code": "CONFUSE_SWEET",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Ango",
+      "CONFUSE_SWEET",
+      3,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "547",
+    "name": "Baya Guaya",
+    "name_en": null,
+    "code": "CONFUSE_BITTER",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Guaya",
+      "CONFUSE_BITTER",
+      3,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "548",
+    "name": "Baya Pabaya",
+    "name_en": null,
+    "code": "CONFUSE_SOUR",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Pabaya",
+      "CONFUSE_SOUR",
+      3,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "569",
+    "name": "Baya Chilan",
+    "name_en": null,
+    "code": "RESIST_BERRY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Chilan",
+      "RESIST_BERRY",
+      1,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "570",
+    "name": "Baya Caoca",
+    "name_en": null,
+    "code": "RESIST_BERRY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Caoca",
+      "RESIST_BERRY",
+      11,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "571",
+    "name": "Baya Pasio",
+    "name_en": null,
+    "code": "RESIST_BERRY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Pasio",
+      "RESIST_BERRY",
+      12,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "572",
+    "name": "Baya Gualot",
+    "name_en": null,
+    "code": "RESIST_BERRY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Gualot",
+      "RESIST_BERRY",
+      14,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "573",
+    "name": "Baya Tamar",
+    "name_en": null,
+    "code": "RESIST_BERRY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Tamar",
+      "RESIST_BERRY",
+      13,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "574",
+    "name": "Baya Rimoya",
+    "name_en": null,
+    "code": "RESIST_BERRY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Rimoya",
+      "RESIST_BERRY",
+      16,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "575",
+    "name": "Baya Pomaro",
+    "name_en": null,
+    "code": "RESIST_BERRY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Pomaro",
+      "RESIST_BERRY",
+      2,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "576",
+    "name": "Baya Kebia",
+    "name_en": null,
+    "code": "RESIST_BERRY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Kebia",
+      "RESIST_BERRY",
+      4,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "577",
+    "name": "Baya Acardo",
+    "name_en": null,
+    "code": "RESIST_BERRY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Acardo",
+      "RESIST_BERRY",
+      5,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "578",
+    "name": "Baya Couba",
+    "name_en": null,
+    "code": "RESIST_BERRY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Couba",
+      "RESIST_BERRY",
+      3,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "579",
+    "name": "Baya Payapa",
+    "name_en": null,
+    "code": "RESIST_BERRY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Payapa",
+      "RESIST_BERRY",
+      15,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "580",
+    "name": "Baya Yecana",
+    "name_en": null,
+    "code": "RESIST_BERRY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Yecana",
+      "RESIST_BERRY",
+      7,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "581",
+    "name": "Baya Alcho",
+    "name_en": null,
+    "code": "RESIST_BERRY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Alcho",
+      "RESIST_BERRY",
+      6,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "582",
+    "name": "Baya Drasi",
+    "name_en": null,
+    "code": "RESIST_BERRY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Drasi",
+      "RESIST_BERRY",
+      8,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "583",
+    "name": "Baya Anjiro",
+    "name_en": null,
+    "code": "RESIST_BERRY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Anjiro",
+      "RESIST_BERRY",
+      17,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "584",
+    "name": "Baya Dillo",
+    "name_en": null,
+    "code": "RESIST_BERRY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Dillo",
+      "RESIST_BERRY",
+      18,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "585",
+    "name": "Baya Baribá",
+    "name_en": null,
+    "code": "RESIST_BERRY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Baribá",
+      "RESIST_BERRY",
+      9,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "586",
+    "name": "Baya Roseli",
+    "name_en": null,
+    "code": "RESIST_BERRY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Roseli",
+      "RESIST_BERRY",
+      19,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "587",
+    "name": "Baya Lichi",
+    "name_en": null,
+    "code": "ATTACK_UP",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Lichi",
+      "ATTACK_UP",
+      4,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "588",
+    "name": "Baya Gonlan",
+    "name_en": null,
+    "code": "DEFENSE_UP",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Gonlan",
+      "DEFENSE_UP",
+      4,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "589",
+    "name": "Baya Aslac",
+    "name_en": null,
+    "code": "SPEED_UP",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Aslac",
+      "SPEED_UP",
+      4,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "590",
+    "name": "Baya Yapati",
+    "name_en": null,
+    "code": "SP_ATTACK_UP",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Yapati",
+      "SP_ATTACK_UP",
+      4,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "591",
+    "name": "Baya Aricoc",
+    "name_en": null,
+    "code": "SP_DEFENSE_UP",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Aricoc",
+      "SP_DEFENSE_UP",
+      4,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "592",
+    "name": "Baya Zonlan",
+    "name_en": null,
+    "code": "CRITICAL_UP",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Zonlan",
+      "CRITICAL_UP",
+      4,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "593",
+    "name": "Baya Arabol",
+    "name_en": null,
+    "code": "RANDOM_STAT_UP",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Arabol",
+      "RANDOM_STAT_UP",
+      4,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "594",
+    "name": "Baya Enigma",
+    "name_en": null,
+    "code": "ENIGMA_BERRY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Enigma",
+      "ENIGMA_BERRY",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "595",
+    "name": "Baya Lagro",
+    "name_en": null,
+    "code": "MICLE_BERRY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Lagro",
+      "MICLE_BERRY",
+      4,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "596",
+    "name": "Baya Chiri",
+    "name_en": null,
+    "code": "CUSTAP_BERRY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Chiri",
+      "CUSTAP_BERRY",
+      4,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "597",
+    "name": "Baya Jaboca",
+    "name_en": null,
+    "code": "JABOCA_BERRY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Jaboca",
+      "JABOCA_BERRY",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "598",
+    "name": "Gen loco",
+    "name_en": null,
+    "code": "H140",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Gen loco",
+      "H140",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "599",
+    "name": "Baya Biglia",
+    "name_en": null,
+    "code": "KEE_BERRY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Biglia",
+      "KEE_BERRY",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "600",
+    "name": "Baya Maranga",
+    "name_en": null,
+    "code": "MARANGA_BERRY",
+    "category": "hold",
+    "flags": [],
+    "raw": [
+      "Baya Maranga",
+      "MARANGA_BERRY",
+      0,
+      0,
+      10
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "873",
+    "name": "Escama Roja",
+    "name_en": null,
+    "code": "H132",
+    "category": "evolution",
+    "flags": [],
+    "raw": [
+      "Escama Roja",
+      "H132",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "874",
+    "name": "Cond. Gas",
+    "name_en": null,
+    "code": "H133",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Cond. Gas",
+      "H133",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "944",
+    "name": "Escudo Habilidad",
+    "name_en": null,
+    "code": "ABILITY_SHIELD",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Escudo Habilidad",
+      "ABILITY_SHIELD",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "946",
+    "name": "Guantes Boxeo",
+    "name_en": null,
+    "code": "PUNCHING_GLOVE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Guantes Boxeo",
+      "PUNCHING_GLOVE",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "947",
+    "name": "Capa Furtiva",
+    "name_en": null,
+    "code": "COVERT_CLOAK",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Capa Furtiva",
+      "COVERT_CLOAK",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "948",
+    "name": "Dado Trucado",
+    "name_en": null,
+    "code": "LOADED_DICE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Dado Trucado",
+      "LOADED_DICE",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "950",
+    "name": "En.Potenciadora",
+    "name_en": null,
+    "code": "BOOSTER_ENERGY",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "En.Potenciadora",
+      "BOOSTER_ENERGY",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "981",
+    "name": "Mineral Negro",
+    "name_en": null,
+    "code": "H151",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Mineral Negro",
+      "H151",
+      0,
+      0,
+      30
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1000",
+    "name": "Metal Compuesto",
+    "name_en": null,
+    "code": "TYPE_POWER",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Metal Compuesto",
+      "TYPE_POWER",
+      20,
+      9,
+      70
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1002",
+    "name": "Clefablita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Clefablita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1003",
+    "name": "Victreebelita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Victreebelita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1004",
+    "name": "Starmita-X",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Starmita-X",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1005",
+    "name": "Dragonitita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Dragonitita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1006",
+    "name": "Meganiumita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Meganiumita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1007",
+    "name": "Feraligatrita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Feraligatrita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1008",
+    "name": "Skarmorita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Skarmorita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1009",
+    "name": "Froslassita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Froslassita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1010",
+    "name": "Emboarita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Emboarita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1011",
+    "name": "Excadrillita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Excadrillita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1012",
+    "name": "Scolipedita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Scolipedita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1013",
+    "name": "Scraftita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Scraftita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1014",
+    "name": "Eelektrossita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Eelektrossita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1015",
+    "name": "Chandelurita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Chandelurita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1016",
+    "name": "Chesnaughtita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Chesnaughtita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1017",
+    "name": "Delphoxita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Delphoxita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1018",
+    "name": "Greninjanita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Greninjanita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1019",
+    "name": "Pyroarita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Pyroarita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1020",
+    "name": "Floettita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Floettita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1021",
+    "name": "Malamarita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": "ball",
+    "flags": [],
+    "raw": [
+      "Malamarita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1022",
+    "name": "Barbaraclita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Barbaraclita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1023",
+    "name": "Dragalgita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Dragalgita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1024",
+    "name": "Hawluchanita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Hawluchanita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1025",
+    "name": "Zygardita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Zygardita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1026",
+    "name": "Drampanita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Drampanita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1027",
+    "name": "Falinksita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Falinksita",
+      "MEGA_STONE",
+      0,
+      0,
+      80
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1028",
+    "name": "Heatranita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Heatranita",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1029",
+    "name": "Darkrainita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Darkrainita",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1030",
+    "name": "Zeraoranita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Zeraoranita",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1031",
+    "name": "Raichunita X",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Raichunita X",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1032",
+    "name": "Raichunita Y",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Raichunita Y",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1033",
+    "name": "Chimechita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Chimechita",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1034",
+    "name": "Absolita Z",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Absolita Z",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1035",
+    "name": "Staraptorita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Staraptorita",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1036",
+    "name": "Garchompita Z",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Garchompita Z",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1037",
+    "name": "Lucarita Z",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Lucarita Z",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1038",
+    "name": "Golurkita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Golurkita",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1039",
+    "name": "Meowsticita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Meowsticita",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1040",
+    "name": "Crabominablita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Crabominablita",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1041",
+    "name": "Golisopodita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Golisopodita",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1042",
+    "name": "Magearnita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Magearnita",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1043",
+    "name": "Scovillainita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Scovillainita",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1044",
+    "name": "Baxcaliburita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Baxcaliburita",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1045",
+    "name": "Tatsugirita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Tatsugirita",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1046",
+    "name": "Glimmoranita",
+    "name_en": null,
+    "code": "MEGA_STONE",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Glimmoranita",
+      "MEGA_STONE",
+      0,
+      0,
+      0
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  },
+  {
+    "id": "1048",
+    "name": "Súper Min.Evo.",
+    "name_en": null,
+    "code": "H153",
+    "category": null,
+    "flags": [],
+    "raw": [
+      "Súper Min.Evo.",
+      "H153",
+      50,
+      0,
+      40
+    ],
+    "sprite": null,
+    "sprite_status": "missing",
+    "pory_alias": null
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "nombre": "estrategico",
+  "descripcion": "3 rondas por acción más criterios de estrategia (vivos, ventaja de tipos, velocidad, banquillo). Pesos SIN calibrar con partidas etiquetadas (M4).",
+  "sobre": {
+    "horizonte": 3,
+    "presupuesto_nodos": 8000,
+    "pesos": {
+      "vivos": 0.1,
+      "matchup": 0.15,
+      "velocidad": 0.05,
+      "reserva": 0.1
+    }
+  }
+}
