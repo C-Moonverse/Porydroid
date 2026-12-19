@@ -448,7 +448,11 @@ class Handler(SimpleHTTPRequestHandler):
                 base = _ts.base_form(name)
                 if not base:
                     return _json(self, 404, {"error": "especie TRE no encontrada", "name": name})
-                return _json(self, 200, {"base": base, **_ts.learnset_display(name)})
+                return _json(self, 200, {
+                    "base": base,
+                    "forms": _ts.form_options(name),
+                    **_ts.learnset_display(name),
+                })
 
             if path == "/api/tre/species":
                 from core import tre_store as _ts

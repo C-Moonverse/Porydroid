@@ -679,6 +679,162 @@ nav.bottom .ic{font-size:18px;line-height:1;display:block}
   box-shadow: 0 0 0 2px rgba(61,126,166,.25);
 }
 #rk-moves { gap: 8px; }
+.team-search-shell{
+  position:relative;
+  margin-top:4px;
+}
+.team-search-shell input{
+  width:100%;
+  min-height:42px;
+  padding:10px 12px;
+  border:1px solid #2a3344;
+  border-radius:10px;
+  background:#121820;
+  color:#e8eef7;
+}
+.team-search-results{
+  margin-top:6px;
+  max-height:240px;
+  overflow:auto;
+  border-radius:10px;
+}
+.rk-form-label{
+  display:block;
+  margin-top:8px;
+  font-family:var(--pixel);
+  font-size:8px;
+  line-height:1.45;
+}
+.rk-form-bar{
+  display:flex;
+  gap:6px;
+  align-items:center;
+  overflow-x:auto;
+  padding:8px 2px 10px;
+  margin-top:4px;
+  scroll-snap-type:x proximity;
+  scrollbar-width:thin;
+}
+.rk-form-bar .rk-form-group{
+  flex:0 0 auto;
+  color:#9aa6b5;
+  font-family:var(--pixel);
+  font-size:7px;
+  line-height:1.45;
+  margin-right:2px;
+}
+.rk-form-bar button{
+  flex:0 0 auto;
+  min-height:36px;
+  padding:7px 10px;
+  border:1px solid #3a4a60;
+  border-radius:10px;
+  background:#121820;
+  color:#d8e0f0;
+  font-family:var(--pixel);
+  font-size:7px;
+  line-height:1.45;
+  scroll-snap-align:start;
+}
+.rk-form-bar button.on{
+  border-color:#c49bff;
+  background:#241a33;
+  color:#fff;
+  box-shadow:0 0 0 1px #c49bff;
+}
+
+/* Ranker team: misma ergonomía de slots que Team Builder, pero otro modelo visual */
+#rk-tabs{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  gap:8px;
+  margin:10px 0 12px;
+}
+#rk-tabs button{
+  border:2px solid #3a4a60;
+  background:#121820;
+  color:#d8e0f0;
+  border-radius:10px;
+  padding:10px 12px;
+}
+#rk-tabs button.on{
+  border-color:#c49bff;
+  background:#241a33;
+  color:#fff;
+  box-shadow:0 0 0 1px #c49bff;
+}
+.rk-team-model{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  margin-bottom:10px;
+  padding:9px 11px;
+  border:1px solid #5a3d8a;
+  border-radius:10px;
+  background:linear-gradient(90deg,#241a33,#131820);
+}
+.rk-team-model b{color:#c49bff;font-size:12px;letter-spacing:.5px}
+.rk-team-model span{font-size:12px;color:#b9c2d0}
+#rk-team-slots.slot-bar{
+  display:grid!important;
+  grid-template-columns:repeat(6,minmax(0,1fr))!important;
+  gap:6px;
+}
+#rk-team-slots.slot-bar button.on{
+  border-color:#c49bff;
+  box-shadow:0 0 0 2px #c49bff;
+}
+.rk-team-editor{
+  border:2px solid #5a3d8a;
+  border-radius:12px;
+  background:#10151d;
+  padding:12px;
+}
+.rk-team-editor .rk-editor-title{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px;
+  margin-bottom:8px;
+  color:#c49bff;
+  font-weight:700;
+}
+.rk-team-editor .rk-load-row{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  gap:8px;
+  align-items:end;
+}
+.rk-team-editor .rk-load-row .btn{margin:0;white-space:nowrap}
+.rk-team-editor .rk-move-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:6px;
+  margin-top:8px;
+}
+.rk-team-editor .rk-move-grid select{font-size:14px;padding:8px}
+.rk-team-advanced{
+  margin-top:10px;
+  border:1px solid #3a4a60;
+  border-radius:10px;
+  padding:9px 10px;
+  background:#0d1219;
+}
+.rk-team-advanced summary{cursor:pointer;color:#b9c2d0;font-size:13px}
+#v-ranker h2,
+#v-ranker .rk-editor-title,
+#v-ranker #rk-tabs button,
+#v-ranker .rk-team-model b,
+#v-ranker .rk-team-advanced summary,
+#v-ranker .btn{
+  font-family:var(--pixel);
+}
+#v-ranker #rk-tabs button,
+#v-ranker .rk-team-model b,
+#v-ranker .rk-team-advanced summary{font-size:8px;line-height:1.45}
+#v-ranker .rk-editor-title{font-size:8px;letter-spacing:.4px}
+#v-ranker .btn{font-size:9px;line-height:1.45}
 </style>
 </head>
 <body>
@@ -1050,46 +1206,42 @@ nav.bottom .ic{font-size:18px;line-height:1;display:block}
   <section class="view" id="v-ranker">
     <div class="card">
       <h2 style="margin:0 0 4px">Ranker</h2>
-      <div class="muted" style="font-size:12px">Análisis TRE (TREGuia). Individual = set legal + informe. Equipo = sexteto vs hard.</div>
-      <div id="dex-tabs" style="margin:10px 0 8px">
+      <div class="muted" style="font-size:12px">Ranker-X · coach de estructura. Individual = set legal + informe. Equipo = roles, plan y sinergia.</div>
+      <div id="rk-tabs">
         <button type="button" class="on" id="rk-tab-mon" onclick="rankerSetMode('mon')">Individual</button>
         <button type="button" id="rk-tab-team" onclick="rankerSetMode('team')">Equipo</button>
       </div>
       <div id="rk-mon-panel">
-      <div style="display:flex;gap:6px;margin-top:4px;flex-wrap:wrap">
-        <input id="rk-species" list="rk-species-list" placeholder="Especie (ej. Garchomp)" style="flex:1;min-width:160px"/>
-        <datalist id="rk-species-list"></datalist>
-        <button type="button" class="btn" onclick="rankerLoad()">Cargar</button>
+      <div class="team-search-shell">
+        <input id="rk-species" placeholder="Buscar Pokémon…" oninput="rankerSearchSpecies()" autocomplete="off"/>
       </div>
+      <div id="rk-species-hits" class="team-search-results"></div>
       </div>
       <div id="rk-team-panel" class="hidden">
-        <div class="muted" style="font-size:12px;margin-bottom:8px">Pega un equipo Showdown o rellena hasta 6 miembros. Se simula vs hard de la temporada.</div>
-        <textarea id="rk-team-sd" class="showdown-box" style="min-height:120px" placeholder="Scizor @ Scizorita&#10;Ability: Technician&#10;EVs: 252 Atk / 4 SpD / 252 Spe&#10;Jolly Nature&#10;- Bullet Punch&#10;- U-turn&#10;- Superpower&#10;- Iron Head"></textarea>
-        <div class="row" style="margin-top:8px;gap:8px;flex-wrap:wrap">
-          <label>Temporada
-            <select id="rk-team-season">
-              <option value="">Auto / multi</option>
-              <option value="1">T1 Kanto</option>
-              <option value="2">T2 Sevii</option>
-              <option value="3">T3 Johto</option>
-              <option value="4">T4 Neo Kanto</option>
-              <option value="5">T5 Hoenn</option>
-            </select>
-          </label>
-          <button type="button" class="btn btn-primary" onclick="rankerAnalyzeTeam()">Analizar equipo</button>
+        <div class="rk-team-model">
+          <b>RANKER-X · CONFIGURACIÓN</b>
+          <span>Evalúa estructura, roles y plan</span>
         </div>
+        <div class="slot-bar" id="rk-team-slots"></div>
+        <div id="rk-team-editor" class="rk-team-editor"></div>
+        <div class="sticky-action">
+          <button type="button" class="btn btn-primary" onclick="rankerAnalyzeTeam()">Evaluar equipo Ranker-X</button>
+        </div>
+        <details class="rk-team-advanced">
+          <summary>Importar equipo Showdown</summary>
+          <textarea id="rk-team-sd" class="showdown-box" style="min-height:120px;margin-top:8px" placeholder="Scizor @ Scizorita&#10;Ability: Technician&#10;EVs: 252 Atk / 4 SpD / 252 Spe&#10;Jolly Nature&#10;- Bullet Punch&#10;- U-turn&#10;- Superpower&#10;- Iron Head"></textarea>
+          <button type="button" class="btn btn-secondary" style="margin-top:8px" onclick="rankerAnalyzeTeamText()">Analizar Showdown</button>
+        </details>
       </div>
     </div>
     <div id="rk-info"></div>
     <div id="rk-setup" class="card" style="display:none">
       <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
-        <label>Forma
-          <select id="rk-form" style="min-width:140px">
-            <option value="">Base</option>
-          </select>
-        </label>
+        <div class="rk-form-label">Forma</div>
+        <input id="rk-form" type="hidden" value=""/>
+        <div id="rk-form-bar" class="rk-form-bar" aria-label="Seleccionar forma"></div>
         <label>Nivel <input id="rk-level" type="number" value="100" min="1" max="150" style="width:70px" title="Hasta 150 para movimientos post-100 TRE"/></label>
-        <label style="flex:1;min-width:160px">Objeto <select id="rk-item" onchange="rankerItemInfo()" style="width:100%"></select></label>
+        <label style="flex:1;min-width:160px">Objeto <select id="rk-item" onchange="rankerItemChanged()" style="width:100%"></select></label>
       </div>
       <div id="rk-item-info" class="muted" style="font-size:12px;margin-top:6px"></div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:8px">
@@ -3124,17 +3276,33 @@ function megaStoneFor(name){
 }
 
 function applyMegaItemLock(which){
-  const name = which==='a' ? $('a-name').value : (team[teamIdx]&&team[teamIdx].name);
-  if(!isMegaName(name)) return;
+  const m = team[teamIdx] || null;
+  const name = which==='a' ? $('a-name').value : (m&&(m.form||m.name));
+  if(!isMegaName(name)){
+    if(which==='tm' && m && m.itemLocked){
+      m.item=m.previousItem||'';
+      m.itemLocked=false;
+      m.previousItem='';
+      if($('tm-item')){
+        $('tm-item').value=m.item;
+        $('tm-item').readOnly=false;
+        $('tm-item').title='';
+      }
+    }
+    return;
+  }
   const stone = megaStoneFor(name);
   if(which==='a'){
     $('a-item').value = stone;
     $('a-item').readOnly = true;
     $('a-item').title = 'Mega: objeto fijado';
   } else if($('tm-item')){
+    if(!m.itemLocked) m.previousItem=m.item||'';
+    m.itemLocked=true;
     $('tm-item').value = stone;
     $('tm-item').readOnly = true;
     team[teamIdx].item = stone;
+    $('tm-item').title = 'Mega: objeto fijado';
   }
 }
 
@@ -3769,7 +3937,8 @@ function renderTeamSlots(){
   for(var i=0;i<6;i++){
     var m = team[i];
     var on = (i===teamIdx) ? ' on' : '';
-    var inner = (m && m.name) ? (typeof monSprite==='function' ? monSprite(m.name) : (i+1)) : String(i+1);
+    var selectedName = m && m.name;
+    var inner = selectedName ? (typeof monSprite==='function' ? monSprite(selectedName) : (i+1)) : String(i+1);
     html += '<button type="button" class="'+on+'" data-i="'+i+'" onclick="selectSlot('+i+')">'+(inner||(i+1))+'</button>';
   }
   bar.innerHTML = html;
@@ -3822,9 +3991,11 @@ function renderTeamEditor(){
     var it = (m.item||'').replace(/"/g,'&quot;');
     ed.innerHTML =
       '<div class="muted" style="margin-bottom:6px">Slot '+(teamIdx+1)+'/6</div>'+
-      '<label>Pokémon</label>'+
-      '<input id="tm-name" value="'+nm+'" placeholder="Escribe un nombre…" oninput="teamSearch()" autocomplete="off"/>'+
-      '<div id="tm-hits"></div>'+
+      '<div class="team-search-shell">'+
+        '<label>Pokémon</label>'+
+        '<input id="tm-name" value="'+nm+'" placeholder="Buscar Pokémon…" oninput="teamSearch()" autocomplete="off"/>'+
+      '</div>'+
+      '<div id="tm-hits" class="team-search-results"></div>'+
       '<div class="row">'+
         '<div><label>Nivel</label><input id="tm-level" type="number" value="'+(m.level||50)+'" min="1" max="100" onchange="syncTeamField()"/></div>'+
         '<div><label>Naturaleza</label><select id="tm-nature" onchange="syncTeamField()">'+natOpts+'</select></div>'+
@@ -3883,8 +4054,9 @@ function teamSearch(){
 async function pickTeamMon(name){
   ensureTeam();
   if(!name) return;
-  team[teamIdx] = team[teamIdx] || emptyMon();
-  team[teamIdx].name = name;
+  const idx = teamIdx;
+  team[idx] = team[idx] || emptyMon();
+  team[idx].name = name;
   var hits = document.getElementById('tm-hits');
   if(hits) hits.innerHTML = '';
   try{
@@ -3892,12 +4064,12 @@ async function pickTeamMon(name){
     const dex = (j && j.dex) || {};
     const detail = (j && j.detail) || {};
     const abs = dex.ab || dex.abilities || [];
-    team[teamIdx].ability = abs[0] || team[teamIdx].ability || '';
+    team[idx].ability = abs[0] || team[idx].ability || '';
     const rec = (detail.recommended_coverage||{}).recommended
       || (detail.recommended_coverage||{}).stab
       || [dex.t1, dex.t2].filter(Boolean);
     const typesArr = (typeof TYPES!=='undefined' && TYPES) ? TYPES : [];
-    team[teamIdx].coverage = (rec||[]).map(function(t){
+    team[idx].coverage = (rec||[]).map(function(t){
       return typesArr.find(function(x){ return x.toLowerCase()===String(t).toLowerCase(); }) || t;
     }).slice(0,4);
     try{ currentDex = {dex:dex, detail:detail, name:name}; }catch(_e){}
@@ -3918,7 +4090,10 @@ function toggleTeamCov(el){
 }
 function syncTeamField(){
   const m=team[teamIdx]||emptyMon();
-  m.name=$('tm-name').value.trim();
+  const nextName=$('tm-name').value.trim();
+  if(nextName!==m.name){
+    m.name=nextName;
+  }
   m.level=+$('tm-level').value||50;
   m.nature=$('tm-nature').value;
   m.ability=$('tm-ability').value;
@@ -3928,6 +4103,7 @@ function syncTeamField(){
     sa:+$('tm-ev-sa').value||0,sd:+$('tm-ev-sd').value||0,s:+$('tm-ev-s').value||0,
   };
   team[teamIdx]=m;
+  try{ applyMegaItemLock('tm'); }catch(_e){}
   renderTeamSlots();
 }
 function clearSlot(){ team[teamIdx]=null; renderTeamSlots(); }
@@ -4880,6 +5056,7 @@ document.addEventListener('DOMContentLoaded', function(){
 
 /* ===== RANKER · módulo independiente (datos TRE/TREGuia) ===== */
 let rankerReady=false, rankerCur=null, rankerItems={};
+let rankerTeam=[null,null,null,null,null,null], rankerTeamIdx=0;
 const rkEsc=t=>String(t==null?'':t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function rankerSetMode(mode){
   window._rkMode = mode || 'mon';
@@ -4894,6 +5071,95 @@ function rankerSetMode(mode){
   const setup = document.getElementById('rk-setup');
   if(setup && mode==='team') setup.style.display='none';
   if(mode==='mon'){ /* keep setup if already loaded */ }
+  if(mode==='team'){
+    rankerTeamEnsure();
+    rankerTeamRenderSlots();
+  }
+}
+
+function rkFormBarHtml(forms, baseName, selected, target){
+  const groups = {base:[{name:baseName||'', form_key:'base'}], mega:[], alt:[], other:[]};
+  (forms||[]).forEach(f=>{
+    const name = typeof f==='string'?f:(f&&f.name)||'';
+    if(!name || name===baseName) return;
+    const key = typeof f==='string'?'':(f&&f.form_key)||'';
+    const group = key==='mega'?'mega':(key==='alt'?'alt':'other');
+    groups[group].push({name, key});
+  });
+  if(selected && !groups.base.concat(groups.mega,groups.alt,groups.other).some(f=>f.name===selected)){
+    groups.other.push({name:selected, key:''});
+  }
+  const labels = {base:'Base', mega:'Megas', alt:'Alternativas', other:'Otras'};
+  const handler = target==='team'?'rankerTeamSelectForm':'rankerSelectForm';
+  const render = (group)=>{
+    const entries=groups[group];
+    if(!entries.length) return '';
+    return '<span class="rk-form-group">'+labels[group]+'</span>'+entries.map(f=>{
+      const active=group==='base'?(!selected):(f.name===selected);
+      const safe=String(f.name).replace(/\\/g,'\\\\').replace(/'/g,"\\'");
+      const formArg=group==='base'?'':safe;
+      return '<button type="button" class="'+(active?'on':'')+'" onclick="'+handler+'(\''+formArg+'\')">'+
+        (group==='base'?'Base · ':'')+rkEsc(f.name)+'</button>';
+    }).join('');
+  };
+  return render('base')+render('mega')+render('alt')+render('other');
+}
+
+function rkMegaFormForItem(item, forms){
+  const wanted=_foldName(item||'');
+  if(!wanted) return '';
+  for(const f of (forms||[])){
+    const name=typeof f==='string'?f:(f&&f.name)||'';
+    if(name && _foldName(megaStoneFor(name))===wanted) return name;
+  }
+  return '';
+}
+
+function rankerRenderFormBar(){
+  const bar=document.getElementById('rk-form-bar');
+  if(!bar || !rankerCur) return;
+  bar.innerHTML=rkFormBarHtml(rankerCur.forms||[], rankerCur.base.name, rankerCur.form||'', 'mon');
+}
+
+function rankerApplyMegaItemLock(form, forms){
+  const item=document.getElementById('rk-item');
+  if(!item) return;
+  if(isMegaName(form)){
+    item.value=megaStoneFor(form);
+    item.disabled=true;
+    item.title='Mega: objeto fijado';
+  }else{
+    item.disabled=false;
+    item.title='';
+  }
+  rankerItemInfo();
+}
+
+function rankerSelectForm(form){
+  if(!rankerCur) return;
+  const item=document.getElementById('rk-item');
+  if(!form && item && rkMegaFormForItem(item.value||'', rankerCur.forms||[])){
+    item.value='';
+  }
+  rankerCur.form=form||'';
+  const hidden=document.getElementById('rk-form');
+  if(hidden) hidden.value=rankerCur.form;
+  rankerRenderFormBar();
+  rankerApplyMegaItemLock(rankerCur.form, rankerCur.forms||[]);
+}
+
+function rankerItemChanged(){
+  if(!rankerCur) return;
+  const item=document.getElementById('rk-item');
+  const selected=item?(item.value||''):'';
+  const megaForm=rkMegaFormForItem(selected, rankerCur.forms||[]);
+  if(megaForm){
+    rankerCur.form=megaForm;
+    const hidden=document.getElementById('rk-form');
+    if(hidden) hidden.value=megaForm;
+    rankerRenderFormBar();
+  }
+  rankerApplyMegaItemLock(rankerCur.form, rankerCur.forms||[]);
 }
 
 const RK_ESTADO = {ok:['#2a9d8f','OK'], atencion:['#e9c46a','ATENCIÓN'], problema:['#c44536','PROBLEMA'], sin_datos:['#7d8590','SIN DATOS']};
@@ -5000,31 +5266,286 @@ async function rankerExportPdf(kind){
 }
 
 async function rankerAnalyzeTeam(){
+  rankerTeamSync();
+  const sets=rankerTeam.filter(Boolean).map(rankerTeamSet).filter(s=>s.species);
+  if(!sets.length){
+    const target=document.getElementById('rk-result');
+    if(target) target.innerHTML='<div class="card" style="color:#c44536">Carga al menos un Pokémon en el equipo.</div>';
+    return;
+  }
+  await rankerAnalyzeTeamPayload({sets});
+}
+
+async function rankerAnalyzeTeamText(){
   const target = document.getElementById('rk-result') || (()=>{ const d=document.createElement('div'); d.id='rk-result'; document.getElementById('v-ranker').appendChild(d); return d; })();
   const raw = ((document.getElementById('rk-team-sd')||{}).value || '').trim();
   if(!raw){ target.innerHTML='<div class="card" style="color:#c44536">Pega al menos un miembro (formato Showdown).</div>'; return; }
+  await rankerAnalyzeTeamPayload({text: raw});
+}
+
+async function rankerAnalyzeTeamPayload(payload){
+  const target = document.getElementById('rk-result') || (()=>{ const d=document.createElement('div'); d.id='rk-result'; document.getElementById('v-ranker').appendChild(d); return d; })();
   target.innerHTML = '<div class="card muted">Evaluando equipo…</div>';
+  showLoader('RANKER-X…','Examinando equipo');
   try{
-    const payload = {text: raw};
     const res = await api('/api/ranker/equipo',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
     if(res.error){ target.innerHTML='<div class="card" style="color:#c44536">'+rkEsc(res.detalle||res.error)+'</div>'; return; }
     window.__lastTeamAnalysis = {result: res, payload: payload};
     target.innerHTML = rkRenderEvaluacion(res, 'Equipo', 'team');
   }catch(e){
     target.innerHTML = '<div class="card" style="color:#c44536">'+rkEsc(e.message||String(e))+'</div>';
+  }finally{
+    hideLoader();
   }
 }
 
 async function rankerInit(){
   try{ rankerSetMode(window._rkMode||'mon'); }catch(_e){}
   if(rankerReady) return;
-  const sp=await api('/api/tre/species');
-  document.getElementById('rk-species-list').innerHTML=sp.species.map(s=>'<option value="'+rkEsc(s.name)+'">').join('');
   const it=await api('/api/tre/items');
   rankerItems={}; it.items.forEach(i=>rankerItems[i.name]=i);
   document.getElementById('rk-item').innerHTML='<option value="">— sin objeto —</option>'+
     it.items.map(i=>'<option value="'+rkEsc(i.name)+'">'+rkEsc(i.name)+'</option>').join('');
   rankerReady=true;
+  rankerTeamRenderSlots();
+}
+
+async function rankerRenderSpeciesHits(query, hitsId, handler){
+  const box=document.getElementById(hitsId);
+  if(!box) return;
+  const q=(query||'').trim();
+  if(!q){ box.innerHTML=''; return; }
+  try{
+    const j=await api('/api/search?q='+encodeURIComponent(q)+'&limit=15');
+    const hits=j.results||[];
+    box.innerHTML=hits.length?hits.map(r=>{
+      const name=typeof r==='string'?r:(r.n||r.name||'');
+      if(!name) return '';
+      const safe=String(name).replace(/\\/g,'\\\\').replace(/'/g,"\\'");
+      const sprite=typeof monSprite==='function'?monSprite(name):'';
+      return '<div class="search-hit" onclick="'+handler+'(\''+safe+'\')">'+sprite+'<b>'+rkEsc(name)+'</b></div>';
+    }).join(''):'<div class="muted" style="padding:8px">Sin resultados</div>';
+  }catch(e){
+    box.innerHTML='<div class="muted" style="padding:8px">Error: '+rkEsc(e.message||String(e))+'</div>';
+  }
+}
+
+function rankerSearchSpecies(){
+  clearTimeout(window.rkMonSearchTimer);
+  const input=document.getElementById('rk-species');
+  window.rkMonSearchTimer=setTimeout(()=>{
+    rankerRenderSpeciesHits(input?(input.value||''):'', 'rk-species-hits', 'rankerPickSpecies');
+  },160);
+}
+
+function rankerPickSpecies(name){
+  const input=document.getElementById('rk-species');
+  if(input) input.value=name||'';
+  const box=document.getElementById('rk-species-hits');
+  if(box) box.innerHTML='';
+  rankerLoad(name||'');
+}
+
+function rankerTeamEnsure(){
+  if(!Array.isArray(rankerTeam)||rankerTeam.length!==6) rankerTeam=[null,null,null,null,null,null];
+  if(!Number.isInteger(rankerTeamIdx)||rankerTeamIdx<0||rankerTeamIdx>5) rankerTeamIdx=0;
+}
+function rankerTeamEmpty(){
+  return {species:'', form:'', level:100, nature:'', ability:'', item:'', moves:['','','',''], evs:{hp:0,atk:0,def:0,spa:0,spd:0,spe:0}, details:null};
+}
+function rankerTeamRenderSlots(){
+  rankerTeamEnsure();
+  const bar=document.getElementById('rk-team-slots');
+  if(bar){
+    bar.innerHTML=rankerTeam.map((m,i)=>{
+      const on=i===rankerTeamIdx?' on':'';
+      const selected=m&&(m.form||m.species);
+      const inner=selected&&typeof monSprite==='function'?monSprite(selected):String(i+1);
+      return '<button type="button" class="'+on+'" onclick="rankerTeamSelectSlot('+i+')">'+inner+'</button>';
+    }).join('');
+  }
+  rankerTeamRenderEditor();
+}
+function rankerTeamSelectSlot(i){
+  rankerTeamSync();
+  rankerTeamIdx=Math.max(0,Math.min(5,parseInt(i,10)||0));
+  if(!rankerTeam[rankerTeamIdx]) rankerTeam[rankerTeamIdx]=rankerTeamEmpty();
+  rankerTeamRenderSlots();
+}
+function rankerTeamRenderEditor(){
+  rankerTeamEnsure();
+  const editor=document.getElementById('rk-team-editor');
+  if(!editor) return;
+  if(!rankerTeam[rankerTeamIdx]) rankerTeam[rankerTeamIdx]=rankerTeamEmpty();
+  const m=rankerTeam[rankerTeamIdx];
+  const d=m.details||{};
+  const b=d.base||{};
+  const abilities=(b.abilities||[]);
+  const abilityOptions='<option value="">— sin habilidad —</option>'+
+    abilities.map(a=>'<option value="'+rkEsc(a)+'"'+(m.ability===a?' selected':'')+'>'+rkEsc(a)+'</option>').join('');
+  const formBar=rkFormBarHtml(d.forms||[], b.name||m.species, m.form, 'team');
+  const itemOptions='<option value="">— sin objeto —</option>'+
+    Object.keys(rankerItems).sort().map(n=>'<option value="'+rkEsc(n)+'"'+(m.item===n?' selected':'')+'>'+rkEsc(n)+'</option>').join('');
+  const moveNames=[];
+  const seen=new Set();
+  const groups=[d.level_up||[],d.tm||[],d.egg||[],d.herencia||[]];
+  groups.forEach(g=>g.forEach(x=>{
+    const n=typeof x==='string'?x:(x&&x.name)||'';
+    if(n&&!seen.has(n)){seen.add(n);moveNames.push(n);}
+  }));
+  const moves=(m.moves||[]).concat(['','','','']).slice(0,4);
+  const natureOptions=[
+    ['','— sin naturaleza —'],['Firme','Firme (+Atk −SpA)'],['Audaz','Audaz (+Atk −Spe)'],
+    ['Modesta','Modesta (+SpA −Atk)'],['Afable','Afable (+SpA −Def)'],['Miedosa','Miedosa (+SpA −Spe)'],
+    ['Timida','Tímida (+Spe −Atk)'],['Alegre','Alegre (+Spe −SpA)'],['Activa','Activa (+Spe −Def)'],
+    ['Osada','Osada (+Def −Atk)'],['Agitada','Agitada (+Def −SpA)'],['Floja','Floja (+Def −Spe)'],
+    ['Cauta','Cauta (+SpD −Atk)'],['Amable','Amable (+SpD −Def)'],['Serena','Serena (+SpD −SpA)'],
+    ['Mansa','Mansa (+SpD −Spe)'],['Seria','Seria (neutral)']
+  ].map(x=>'<option value="'+x[0]+'"'+(m.nature===x[0]?' selected':'')+'>'+x[1]+'</option>').join('');
+  editor.innerHTML=
+    '<div class="rk-editor-title"><span>Slot '+(rankerTeamIdx+1)+' / 6</span><span>RANKER-X</span></div>'+
+    '<div class="team-search-shell">'+
+      '<label>Pokémon</label>'+
+      '<input id="rk-team-species" value="'+rkEsc(m.form||m.species)+'" placeholder="Buscar Pokémon…" oninput="rankerTeamSearch()" autocomplete="off"/>'+
+    '</div>'+
+    '<div id="rk-team-hits" class="team-search-results"></div>'+
+    '<div class="rk-form-label">Forma</div>'+
+    '<div id="rk-team-form-bar" class="rk-form-bar" aria-label="Seleccionar forma">'+formBar+'</div>'+
+    '<div class="row">'+
+      '<div><label>Nivel</label><input id="rk-team-level" type="number" min="1" max="150" value="'+(m.level||100)+'" onchange="rankerTeamSync()"/></div>'+
+      '<div><label>Naturaleza</label><select id="rk-team-nature" onchange="rankerTeamSync()">'+natureOptions+'</select></div>'+
+    '</div>'+
+    '<div class="row">'+
+      '<div><label>Habilidad</label><select id="rk-team-ability" onchange="rankerTeamSync()">'+abilityOptions+'</select></div>'+
+      '<div><label>Objeto</label><select id="rk-team-item" onchange="rankerTeamItemChanged()"'+(isMegaName(m.form)?' disabled':'')+'>'+itemOptions+'</select></div>'+
+    '</div>'+
+    '<label>Movimientos (hasta 4)</label>'+
+    '<div class="rk-move-grid">'+moves.map(v=>'<select class="rk-team-move" onchange="rankerTeamSync()">'+
+      '<option value="">— vacío —</option>'+
+      moveNames.map(n=>'<option value="'+rkEsc(n)+'"'+(v===n?' selected':'')+'>'+rkEsc(n)+'</option>').join('')+
+      (v&&!moveNames.includes(v)?'<option value="'+rkEsc(v)+'" selected>'+rkEsc(v)+'</option>':'')+
+      '</select>').join('')+'</div>'+
+    '<div class="muted" style="font-size:11px;margin-top:6px">EVs · máx. 252 por stat / total ≤ 510</div>'+
+    '<div class="row3" style="margin-top:6px">'+
+      ['hp','atk','def','spa','spd','spe'].map(k=>'<div><label>'+({hp:'PS',atk:'Atk',def:'Def',spa:'SpA',spd:'SpD',spe:'Spe'}[k])+'</label>'+
+        '<input id="rk-team-ev-'+k+'" type="number" min="0" max="252" value="'+(m.evs[k]||0)+'" onchange="rankerTeamSync()"/></div>').join('')+
+    '</div>'+
+    '<button type="button" class="btn btn-secondary" style="margin-top:8px" onclick="rankerTeamClear()">Vaciar slot</button>';
+}
+function rankerTeamSync(){
+  rankerTeamEnsure();
+  const species=document.getElementById('rk-team-species');
+  if(!species) return;
+  const m=rankerTeam[rankerTeamIdx]||rankerTeamEmpty();
+  const nextSpecies=species.value.trim();
+  const currentSpecies=m.form||m.species;
+  const speciesChanged=nextSpecies && nextSpecies!==currentSpecies;
+  if(speciesChanged){
+    m.details=null;
+    m.form='';
+    m.species=nextSpecies;
+  }
+  m.level=Math.max(1,Math.min(150,parseInt((document.getElementById('rk-team-level')||{}).value,10)||100));
+  m.nature=((document.getElementById('rk-team-nature')||{}).value||'');
+  m.ability=((document.getElementById('rk-team-ability')||{}).value||'');
+  m.item=((document.getElementById('rk-team-item')||{}).value||'');
+  m.moves=[...document.querySelectorAll('.rk-team-move')].map(s=>s.value).filter(Boolean);
+  m.evs={};
+  ['hp','atk','def','spa','spd','spe'].forEach(k=>{
+    const el=document.getElementById('rk-team-ev-'+k);
+    m.evs[k]=Math.max(0,Math.min(252,parseInt(el&&el.value,10)||0));
+  });
+  rankerTeam[rankerTeamIdx]=m;
+  const bar=document.getElementById('rk-team-slots');
+  if(bar) bar.innerHTML=rankerTeam.map((x,i)=>{
+    const on=i===rankerTeamIdx?' on':'';
+    const selected=x&&(x.form||x.species);
+    const inner=selected&&typeof monSprite==='function'?monSprite(selected):String(i+1);
+    return '<button type="button" class="'+on+'" onclick="rankerTeamSelectSlot('+i+')">'+inner+'</button>';
+  }).join('');
+}
+function rankerTeamSearch(){
+  clearTimeout(window.rkTeamSearchTimer);
+  window.rkTeamSearchTimer=setTimeout(()=>{
+    const input=document.getElementById('rk-team-species');
+    rankerRenderSpeciesHits(input?(input.value||''):'', 'rk-team-hits', 'rankerTeamPickSpecies');
+  },160);
+}
+async function rankerTeamPickSpecies(name){
+  const input=document.getElementById('rk-team-species');
+  if(input) input.value=name||'';
+  await rankerTeamLoadSpecies(name);
+}
+async function rankerTeamLoadSpecies(name){
+  const input=document.getElementById('rk-team-species');
+  name=name||(input?(input.value||'').trim():'');
+  if(!name){ toast('Elige una especie'); return; }
+  try{
+    await rankerInit();
+    const dex=await api('/api/dex?name='+encodeURIComponent(name));
+    const baseName=(dex&&dex.dex&&dex.dex.species)||name;
+    const d=await api('/api/tre/mon?name='+encodeURIComponent(baseName));
+    const m=rankerTeam[rankerTeamIdx]||rankerTeamEmpty();
+    m.species=d.base.name;
+    m.form=name===d.base.name?'':name;
+    m.details=d;
+    if(dex&&dex.dex&&Array.isArray(dex.dex.ab_es)&&dex.dex.ab_es.length){
+      d.base.abilities=dex.dex.ab_es.slice();
+    }
+    m.ability=((dex&&dex.dex&&dex.dex.ab_es)||[])[0]||(d.base.abilities||[])[0]||'';
+    m.moves=[];
+    rankerTeam[rankerTeamIdx]=m;
+    rankerTeamApplyMegaItemLock(m);
+    rankerTeamRenderSlots();
+  }catch(e){ toast(e.message||String(e)); }
+}
+function rankerTeamClear(){
+  rankerTeam[rankerTeamIdx]=null;
+  rankerTeamRenderSlots();
+}
+function rankerTeamSet(m){
+  return {
+    species:m.form||m.species,
+    form:'',
+    level:m.level||100,
+    item:m.item||null,
+    ability:m.ability||null,
+    nature:m.nature||null,
+    moves:(m.moves||[]).slice(0,4),
+    evs:m.evs
+  };
+}
+
+function rankerTeamApplyMegaItemLock(m){
+  if(!m) return;
+  if(isMegaName(m.form)){
+    m.item=megaStoneFor(m.form);
+  }else{
+    const megaForm=rkMegaFormForItem(m.item||'', (m.details&&m.details.forms)||[]);
+    if(megaForm) m.form=megaForm;
+  }
+}
+
+function rankerTeamSelectForm(form){
+  rankerTeamEnsure();
+  const m=rankerTeam[rankerTeamIdx]||rankerTeamEmpty();
+  if(!form && rkMegaFormForItem(m.item||'', (m.details&&m.details.forms)||[])){
+    m.item='';
+  }
+  m.form=form||'';
+  rankerTeamApplyMegaItemLock(m);
+  rankerTeam[rankerTeamIdx]=m;
+  rankerTeamRenderSlots();
+}
+
+function rankerTeamItemChanged(){
+  rankerTeamEnsure();
+  const m=rankerTeam[rankerTeamIdx]||rankerTeamEmpty();
+  const item=document.getElementById('rk-team-item');
+  m.item=item?(item.value||''):'';
+  rankerTeamApplyMegaItemLock(m);
+  rankerTeam[rankerTeamIdx]=m;
+  rankerTeamRenderSlots();
 }
 function rankerItemInfo(){
   const v=document.getElementById('rk-item').value, el=document.getElementById('rk-item-info');
@@ -5036,11 +5557,10 @@ function rankerItemInfo(){
 async function rankerLoad(){
   const name=document.getElementById('rk-species').value.trim();
   if(!name){ toast('Elige una especie'); return; }
-  showLoader('RANKER…', name);
   try{
     await rankerInit();
     const d=await api('/api/tre/mon?name='+encodeURIComponent(name));
-    rankerCur=d; const b=d.base, st=b.base_stats;
+    rankerCur=d; rankerCur.form=''; rankerCur.forms=d.forms||[]; const b=d.base, st=b.base_stats;
     document.getElementById('rk-info').innerHTML='<div class="card"><b>'+rkEsc(b.name)+'</b> '+
       b.types.map(t=>'<span class="tag">'+rkEsc(t)+'</span>').join(' ')+
       '<div class="muted" style="font-size:12px;margin-top:6px">PS '+st.hp+' · At '+st.atk+' · Df '+st.def+' · AtE '+st.spa+' · DfE '+st.spd+' · Vel '+st.spe+
@@ -5060,22 +5580,12 @@ async function rankerLoad(){
       abEl.innerHTML = (abs.length?abs:['']).map((a,i)=>
         '<option value="'+rkEsc(a)+'"'+(i===0?' selected':'')+'>'+rkEsc(a||'—')+'</option>').join('');
     }
-    // Formas (si el mon trae lista; si no, solo base)
-    const formEl = document.getElementById('rk-form');
-    if(formEl){
-      const forms = d.forms || d.form_names || [];
-      const opts = ['<option value="">Base ('+rkEsc(b.name)+')</option>'];
-      (forms||[]).forEach(f=>{
-        const fn = typeof f==='string'?f:(f.name||f.form_name||'');
-        if(fn && fn!==b.name) opts.push('<option value="'+rkEsc(fn)+'">'+rkEsc(fn)+'</option>');
-      });
-      formEl.innerHTML = opts.join('');
-    }
+    rankerRenderFormBar();
+    rankerApplyMegaItemLock('', rankerCur.forms);
     rankerEvTotal();
     document.getElementById('rk-setup').style.display='block';
     document.getElementById('rk-result').innerHTML='';
   }catch(e){ toast(e.message); }
-  finally{ hideLoader(); }
 }
 function rankerEvTotal(){
   const ids=['rk-ev-hp','rk-ev-atk','rk-ev-def','rk-ev-spa','rk-ev-spd','rk-ev-spe'];
@@ -5095,7 +5605,7 @@ async function rankerValidate(){
   const item=document.getElementById('rk-item').value;
   const nature=((document.getElementById('rk-nature')||{}).value||'').trim();
   const ability=((document.getElementById('rk-ability')||{}).value||'').trim();
-  const form=((document.getElementById('rk-form')||{}).value||'').trim();
+  const form=(rankerCur.form||'').trim();
   const evs=rankerReadEvs();
   let name=form||rankerCur.base.name;
   // Si lleva megapiedra, analizar la forma Mega cuando exista
@@ -5108,6 +5618,7 @@ async function rankerValidate(){
   }
   const box=document.getElementById('rk-result');
   box.innerHTML='<div class="card muted">Validando set y generando informe…</div>';
+  showLoader('RANKER…','Examinando set');
   try{
     const r=await api('/api/tre/validate',{method:'POST',headers:{'Content-Type':'application/json'},
       body:JSON.stringify({name:rankerCur.base.name,moves,level})});
@@ -5125,8 +5636,8 @@ async function rankerValidate(){
     if((r.legal||[]).length){
       try{
         const set={
-          species: rankerCur.base.name,
-          form: form||'',
+          species: name,
+          form: '',
           level,
           item: item||null,
           moves: r.legal.slice(0,4),
@@ -5134,8 +5645,6 @@ async function rankerValidate(){
           nature: nature||null,
           evs: evs
         };
-        // Si eligió forma con nombre completo distinto, usarla como species para el ranker
-        if(form) set.species = form;
         const payload = {set};
         const ev=await api('/api/ranker/pokemon',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
         if(ev.error){ html+='<div class="card muted" style="margin-top:8px">'+rkEsc(ev.detalle||ev.error)+'</div>'; }
@@ -5150,6 +5659,8 @@ async function rankerValidate(){
     box.innerHTML=html;
   }catch(e){
     box.innerHTML='<div class="card" style="color:#c44536">'+rkEsc(e.message||String(e))+'</div>';
+  }finally{
+    hideLoader();
   }
 }
 </script>

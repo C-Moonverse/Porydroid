@@ -44,6 +44,13 @@ check("equipo vacío -> sin_equipo", P.ROUTES["/api/ranker/equipo"][1]({"text": 
 check("7 miembros -> demasiados", P.ROUTES["/api/ranker/equipo"][1]({"sets": [{"species": "Garchomp"}] * 7}).get("error") == "demasiados")
 check("pokemon sin especie -> sin_especie", P.ROUTES["/api/ranker/pokemon"][1]({"set": {}}).get("error") == "sin_especie")
 
+# 5. El selector usa el nombre completo de la forma como especie y deja form vacío.
+r3 = P.ROUTES["/api/ranker/pokemon"][1]({"set": {"species": "Mega Charizard X", "form": "",
+                                                 "moves": ["Lanzallamas"], "evs": {}}})
+check("forma completa seleccionada se resuelve", "error" not in r3 and
+      r3["evaluacion"]["sujeto"]["especie"] == "Mega Charizard X",
+      str(r3.get("avisos")) + " / " + str(r3.get("evaluacion", {}).get("sujeto")))
+
 print()
 print("RUTAS OK" if not fallos else f"FALLOS: {fallos}")
 sys.exit(1 if fallos else 0)

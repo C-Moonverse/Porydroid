@@ -279,6 +279,24 @@ def species_list() -> List[Dict[str, Any]]:
     return sorted(out, key=lambda x: x["id"] or 0)
 
 
+def form_options(name: str) -> List[Dict[str, str]]:
+    """Formas alternativas resolubles por nombre para los selectores de UI."""
+    sp = species(name)
+    if not sp:
+        return []
+    out: List[Dict[str, str]] = []
+    for i, f in enumerate(sp.get("forms") or []):
+        if i == 0 or _user_excluded(sp.get("name"), i):
+            continue
+        raw = (f.get("name") or "").strip()
+        if not raw:
+            continue
+        card = form_card(raw)
+        display = card["form_name"] if card else display_form_name(raw)
+        out.append({"name": display, "form_key": f.get("form_key") or ""})
+    return out
+
+
 # ---------------------------------------------------------------------------
 # Formas y tarjeta completa (Dex). Prioridad: capturas del juego > doc > TREGuia.
 # ---------------------------------------------------------------------------

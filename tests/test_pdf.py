@@ -69,12 +69,13 @@ check("solo «Velocidad» queda sin datos (sin rivales concretos, ORDEN §1); el
 # Tras recalibración R-DEF-2, Scizor ya no tiene "Problemas en: Defensa por tipos"
 check("Defensa por tipos aparece en el informe", "Defensa por tipos" in t)
 
-# --- formas: Mega X vs Mega Y con stats propios (criterio de aceptación: Ataque 144 y 104)
+# --- formas: Mega X vs Mega Y con stats y sprites propios (criterio de aceptación: Ataque 144 y 104)
 tx = texto_pdf(pdf_de(P.ROUTES["/api/ranker/pdf/pokemon"][1]({"text": cz("X")})))[1]
 ty = texto_pdf(pdf_de(P.ROUTES["/api/ranker/pdf/pokemon"][1]({"text": cz("Y")})))[1]
 check("Mega Charizard X: nombre y Ataque 144", "Mega Charizard X" in tx and "144" in tx and "Mega Charizard Y" not in tx)
 check("Mega Charizard Y: nombre y Ataque 104 (distinto de X)", "Mega Charizard Y" in ty and "104" in ty and "144" not in ty)
-check("la forma sin sprite propio no usa el de otra forma (dice 'sin imagen')", "sin imagen" in tx)
+check("Mega Charizard X conserva su sprite propio", "sin imagen" not in tx)
+check("Mega Charizard Y conserva su sprite propio", "sin imagen" not in ty)
 
 # Ursaluna Luna Carmesí: el índice de forma debe elegir su sprite propio
 u = P.ROUTES["/api/ranker/pdf/pokemon"][1]({"set": {
@@ -104,6 +105,7 @@ re_ = P.ROUTES["/api/ranker/pdf/equipo"][1](body)
 be = pdf_de(re_); pag, te = texto_pdf(be)
 check("equipo: ruta devuelve PDF válido de varias páginas", re_["filename"] == "ranker_equipo.pdf" and be[:5] == b"%PDF-" and pag >= 2, pag)
 check("equipo: nombra a los 3 miembros", all(n in te for n in ("Scizor", "Garchomp", "Mega Charizard X")))
+check("equipo: conserva los sprites de todas las formas", "sin imagen" not in te)
 _evq = P._ranker_equipo(body)["evaluacion"]["veredicto"]["resumen"]
 check("equipo: veredicto exacto de la evaluación", _evq in te.replace("\n", " ") or _evq in te, _evq)
 ref = P._ranker_equipo(body)["evaluacion"]

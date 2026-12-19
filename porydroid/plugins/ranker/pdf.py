@@ -441,6 +441,14 @@ def _nombre_set(s: Dict[str, Any], ficha: Optional[Dict[str, Any]]) -> str:
     return (ficha or {}).get("nombre") or " ".join(x for x in (s.get("form"), s.get("species")) if x) or "?"
 
 
+def _sprite_lookup(s: Dict[str, Any], ficha: Optional[Dict[str, Any]]) -> tuple[str, str, Optional[int]]:
+    """Resuelve la especie base y el índice TRE usados por el pack de sprites."""
+    species = (ficha or {}).get("especie") or s.get("species", "")
+    form = s.get("form", "") if ficha and ficha.get("nombre") != ficha.get("especie") else ""
+    form_index = ficha.get("form_index") if ficha and ficha.get("form_index") is not None else s.get("form_index")
+    return species, form, form_index
+
+
 def _naturaleza(nombre: str) -> Optional[Dict[str, Any]]:
     if not nombre:
         return None
@@ -481,9 +489,7 @@ def construir_pokemon(set_: Dict[str, Any], evaluacion: Dict[str, Any], explicac
     top = d.y
     alto = 150
     d.caja(M, top - alto, CW, alto, "#FAFAFA", GRIS_CLARO, 6)
-    d.imagen(_sprite_png(set_.get("species", ""), set_.get("form", "") if ficha and ficha["nombre"] != ficha.get("especie") else "",
-                         set_.get("form_index")),
-             M + 8, top - alto + 8, 128, 128)
+    d.imagen(_sprite_png(*_sprite_lookup(set_, ficha)), M + 8, top - alto + 8, 128, 128)
     xt = M + 150
     d.texto(xt, top - 34, nombre, "DV-B", 22, OSCURO)
     d.chips_tipos(xt, top - 56, tipos) if tipos else d.texto(xt, top - 54, "tipos no disponibles en TRE", "DV", 8, GRIS)
@@ -624,8 +630,7 @@ def construir_equipo(sets: Sequence[Dict[str, Any]], evaluacion: Dict[str, Any],
         nivel = (miembros[i].get("nivel") if i < len(miembros) else None) or "sin_datos"
         d.caja(cx, cy, cwm, chm, BLANCO, GRIS_CLARO, 5)
         d.c.setFillColor(ROL_COLOR_NIVEL.get(nivel, GRIS)); d.c.roundRect(cx, cy, 6, chm, 3, stroke=0, fill=1)
-        forma = s.get("form", "") if f and f["nombre"] != f.get("especie") else ""
-        d.imagen(_sprite_png(s.get("species", ""), forma, f.get("form_index")), cx + 10, cy + 12, 68, 68)
+        d.imagen(_sprite_png(*_sprite_lookup(s, f)), cx + 10, cy + 12, 68, 68)
         d.texto(cx + 84, cy + chm - 16, _nombre_set(s, f), "DV-B", 11, OSCURO)
         if f and f["tipos"]:
             d.chips_tipos(cx + 84, cy + chm - 32, f["tipos"], tam=6.5)
