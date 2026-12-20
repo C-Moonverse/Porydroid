@@ -1,0 +1,1797 @@
+{
+  "version": 1,
+  "source": "datos/LISTA_OBTENCION_SPOILER.txt",
+  "policy": {
+    "listed": "no entra en formatos limpios del simulador",
+    "unlisted": "se considera medianamente usable en el simulador de combate"
+  },
+  "counts": {
+    "not_obtainable": 161,
+    "coming_soon": 52,
+    "spoiler": 26,
+    "theoretical": 5
+  },
+  "counts_note": "spoiler cuenta entradas de la sección SPOLIER (pueden solaparse con not_obtainable/coming_soon)",
+  "by_status": {
+    "not_obtainable": [
+      "Paldean Tauros Combat",
+      "Paldean Tauros Blaze",
+      "Paldean Tauros Aqua",
+      "Celebi",
+      "Celebi-P",
+      "Kyogre",
+      "Kyogre Primal",
+      "Groudon",
+      "Groudon Primal",
+      "Rayquaza",
+      "Mega Rayquaza",
+      "Jirachi",
+      "Heat Rotom",
+      "Wash Rotom",
+      "Frost Rotom",
+      "Fan Rotom",
+      "Mow Rotom",
+      "Uxie",
+      "Mesprit",
+      "Azelf",
+      "Dialga",
+      "Origin Dialga",
+      "Palkia",
+      "Origin Palkia",
+      "Heatran",
+      "Regigigas",
+      "Giratina",
+      "Origin Giratina",
+      "Cresselia",
+      "Phione",
+      "Manaphy",
+      "Darkrai",
+      "Shaymin",
+      "Sky Shaymin",
+      "Arceus",
+      "Victini",
+      "Conkeldurr",
+      "Cobalion",
+      "Terrakion",
+      "Virizion",
+      "Tornadus",
+      "Therian Tornadus",
+      "Thundurus",
+      "Therian Thundurus",
+      "Reshiram",
+      "Zekrom",
+      "Landorus",
+      "Therian Landorus",
+      "Kyurem",
+      "White Kyurem",
+      "Black Kyurem",
+      "Keldeo",
+      "Resolute Keldeo",
+      "Meloetta",
+      "Pirouette Meloetta",
+      "Genesect",
+      "Xerneas",
+      "Xerneas activate",
+      "Yveltal",
+      "Zygarde 10%",
+      "Zygarde 50%",
+      "Complete Zygarde",
+      "Hoopa",
+      "Hoopa Unbound",
+      "Volcanion",
+      "Hisuian Decidueye",
+      "Pom Pom Oricorio",
+      "Pa'u Oricorio",
+      "Senso Oricorio",
+      "Pheromosa",
+      "Celesteela",
+      "Dusk Mane Necrozma",
+      "Dawn Wings Necrozma",
+      "Ultra Necrozma",
+      "Magearna",
+      "Zacian",
+      "Crowned Sword Zacian",
+      "Zamazenta",
+      "Crowned Shield Zamazenta",
+      "Eternatus",
+      "Eternatus Eternamax",
+      "Kubfu",
+      "Urshifu",
+      "Rapid Strike Urshifu",
+      "Zarude",
+      "Zarude Dada",
+      "Enamorus",
+      "Therian Enamorus",
+      "Poliwrath&",
+      "Butterfree&",
+      "Feraligatr&",
+      "Rapidash&",
+      "Kingdra&",
+      "Skarmory&",
+      "Eevee&",
+      "Hypno&",
+      "Delphox&",
+      "Rhyperior&",
+      "Volcarona&",
+      "Dragonite&",
+      "Maroghost",
+      "Kabutops Skeleton",
+      "Wrongsparce",
+      "Ghost Primal",
+      "Golden Unown",
+      "Unown King",
+      "Articuno Primal",
+      "Moltres Primal",
+      "Raikou&",
+      "Entei&",
+      "Suicune&",
+      "Sui",
+      "Rai",
+      "En",
+      "Sacred Dragon",
+      "Celebi Primal",
+      "Jirachi Primal",
+      "Victini Primal",
+      "Original Dragon",
+      "Dialgia Primal",
+      "Arceus Primal",
+      "Missigno",
+      "Darkrai Primal",
+      "Ho-Oh Primal",
+      "Kabutops Primal",
+      "Lugia Primal",
+      "Regigigas Primal",
+      "Kyurem Primal",
+      "Crobat& (Andra)",
+      "Mamoswine&",
+      "Ninetales&",
+      "Gyarados Z",
+      "Porygon3.1",
+      "Zapdos Z",
+      "Blastoise Z",
+      "Milotic&",
+      "Jirachi&",
+      "XD-001",
+      "Porygon-Z X",
+      "Porygon-Z Y",
+      "Nidogod",
+      "Aerodactyl Skeleton",
+      "Mewtwo Armor",
+      "Ultimate Proyect",
+      "Rampardos X",
+      "Bastiodon X",
+      "Tyrantrum X",
+      "Archeops X",
+      "Deoxys Velocidad Y",
+      "Genesect X",
+      "Genesect Y",
+      "Goodra&",
+      "Hydreigon&",
+      "Lapras&",
+      "Empoleon&",
+      "Infernape&",
+      "Mesprit&",
+      "Serperior&",
+      "Haxorus&",
+      "Weavile&",
+      "Aegislash&"
+    ],
+    "coming_soon": [
+      "Mega Victreebel: (Victreebelite)",
+      "Mega Chimecho: (Chimechite)",
+      "Mega Lucario Z: (Lucarite-Z)",
+      "Mega Froslass: (Frosslassite)",
+      "Mega Heatran: (Heatranite)",
+      "Mega Darkrai: (Darkraite)",
+      "Mega Scolipede: (Scolipedite)",
+      "Greninja Ash: (Greninjite)",
+      "Mega Zygarde: (Zygardite)",
+      "Mega Crabominable: (Crabominablite)",
+      "Mega Golisopod: (Golisopodite)",
+      "Mega Magearna Asceto: (Magearnite)",
+      "Great Tusk",
+      "Scream Tail",
+      "Brute Bonnet",
+      "Flutter Mane",
+      "Slither Wing",
+      "Sandy Shocks",
+      "Iron Treads",
+      "Iron Bundle",
+      "Iron Hands",
+      "Iron Jugulis",
+      "Iron Moth",
+      "Iron Thorns",
+      "Wo-Chien",
+      "Chien-Pao",
+      "Ting-Lu",
+      "Chi-Yu",
+      "Roaring Moon",
+      "Iron Valiant",
+      "Koraidon",
+      "Miraidon",
+      "Walking Wave",
+      "Iron Leaves",
+      "Dipplin",
+      "Okidogi",
+      "Monkidori",
+      "Ogerpon",
+      "Wellspring Mask Ogerpon",
+      "Heartflame Mask Ogerpon",
+      "Cornerstone Ogerpon",
+      "Gouging Fire",
+      "Raging Bolt",
+      "Iron Boulder",
+      "Iron Crown",
+      "Terapagos",
+      "Terastal Terapagos",
+      "Stellar Terapagos",
+      "Regirock X",
+      "Regice Y",
+      "Registeel Z",
+      "Deoxys Ataque Y"
+    ],
+    "spoiler": [
+      "Rampardos X",
+      "Bastiodon X",
+      "Tyrantrum X",
+      "Archeops X",
+      "Regirock X",
+      "Regice Y",
+      "Magnezone Z",
+      "Charizard Z",
+      "Venusaur Z",
+      "Articuno Z",
+      "Moltres Z",
+      "Registeel Z",
+      "Deoxys Ataque Y",
+      "Deoxys Velocidad Y",
+      "Genesect X",
+      "Genesect Y",
+      "Goodra&",
+      "Hydreigon&",
+      "Lapras&",
+      "Empoleon&",
+      "Infernape&",
+      "Mesprit&",
+      "Serperior&",
+      "Haxorus&",
+      "Weavile&",
+      "Aegislash&"
+    ],
+    "theoretical": [
+      "Magnezone Z",
+      "Charizard Z",
+      "Venusaur Z",
+      "Articuno Z",
+      "Moltres Z"
+    ]
+  },
+  "entries": [
+    {
+      "name": "Mega Victreebel: (Victreebelite)",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Mega Victreebel: (Victreebelite): Coming Soon…",
+      "line": 5
+    },
+    {
+      "name": "Paldean Tauros Combat",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Paldean Tauros Combat: Not Obtainable",
+      "line": 6
+    },
+    {
+      "name": "Paldean Tauros Blaze",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Paldean Tauros Blaze: Not Obtainable",
+      "line": 7
+    },
+    {
+      "name": "Paldean Tauros Aqua",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Paldean Tauros Aqua: Not Obtainable",
+      "line": 8
+    },
+    {
+      "name": "Celebi",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Celebi: Not Obtainable",
+      "line": 9
+    },
+    {
+      "name": "Celebi-P",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Celebi-P: Not Obtainable",
+      "line": 10
+    },
+    {
+      "name": "Mega Chimecho: (Chimechite)",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Mega Chimecho: (Chimechite) Coming Soon…",
+      "line": 11
+    },
+    {
+      "name": "Kyogre",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Kyogre: Not Obtainable",
+      "line": 12
+    },
+    {
+      "name": "Kyogre Primal",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Kyogre Primal: Not Obtainable",
+      "line": 13
+    },
+    {
+      "name": "Groudon",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Groudon: Not Obtainable",
+      "line": 14
+    },
+    {
+      "name": "Groudon Primal",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Groudon Primal: Not Obtainable",
+      "line": 15
+    },
+    {
+      "name": "Rayquaza",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Rayquaza: Not Obtainable",
+      "line": 16
+    },
+    {
+      "name": "Mega Rayquaza",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Mega Rayquaza: Not Obtainable",
+      "line": 17
+    },
+    {
+      "name": "Jirachi",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Jirachi: Not Obtainable",
+      "line": 18
+    },
+    {
+      "name": "Mega Lucario Z: (Lucarite-Z)",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Mega Lucario Z: (Lucarite-Z) Coming Soon…",
+      "line": 19
+    },
+    {
+      "name": "Mega Froslass: (Frosslassite)",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Mega Froslass: (Frosslassite) Coming Soon…",
+      "line": 20
+    },
+    {
+      "name": "Heat Rotom",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Heat Rotom: Not Obtainable",
+      "line": 21
+    },
+    {
+      "name": "Wash Rotom",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Wash Rotom: Not Obtainable",
+      "line": 22
+    },
+    {
+      "name": "Frost Rotom",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Frost Rotom: Not Obtainable",
+      "line": 23
+    },
+    {
+      "name": "Fan Rotom",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Fan Rotom: Not Obtainable",
+      "line": 24
+    },
+    {
+      "name": "Mow Rotom",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Mow Rotom: Not Obtainable",
+      "line": 25
+    },
+    {
+      "name": "Uxie",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Uxie: Not Obtainable",
+      "line": 26
+    },
+    {
+      "name": "Mesprit",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Mesprit: Not Obtainable",
+      "line": 27
+    },
+    {
+      "name": "Azelf",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Azelf: Not Obtainable",
+      "line": 28
+    },
+    {
+      "name": "Dialga",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Dialga: Not Obtainable",
+      "line": 29
+    },
+    {
+      "name": "Origin Dialga",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Origin Dialga: Not Obtainable",
+      "line": 30
+    },
+    {
+      "name": "Palkia",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Palkia: Not Obtainable",
+      "line": 31
+    },
+    {
+      "name": "Origin Palkia",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Origin Palkia: Not Obtainable",
+      "line": 32
+    },
+    {
+      "name": "Heatran",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Heatran: Not Obtainable",
+      "line": 33
+    },
+    {
+      "name": "Mega Heatran: (Heatranite)",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Mega Heatran: (Heatranite) Coming Soon…",
+      "line": 34
+    },
+    {
+      "name": "Regigigas",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Regigigas: Not Obtainable",
+      "line": 35
+    },
+    {
+      "name": "Giratina",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Giratina: Not Obtainable",
+      "line": 36
+    },
+    {
+      "name": "Origin Giratina",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Origin Giratina: Not Obtainable",
+      "line": 37
+    },
+    {
+      "name": "Cresselia",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Cresselia: Not Obtainable",
+      "line": 38
+    },
+    {
+      "name": "Phione",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Phione: Not Obtainable",
+      "line": 39
+    },
+    {
+      "name": "Manaphy",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Manaphy: Not Obtainable",
+      "line": 40
+    },
+    {
+      "name": "Darkrai",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Darkrai: Not Obtainable",
+      "line": 41
+    },
+    {
+      "name": "Mega Darkrai: (Darkraite)",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Mega Darkrai: (Darkraite) Coming Soon…",
+      "line": 42
+    },
+    {
+      "name": "Shaymin",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Shaymin: Not Obtainable",
+      "line": 43
+    },
+    {
+      "name": "Sky Shaymin",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Sky Shaymin: Not Obtainable",
+      "line": 44
+    },
+    {
+      "name": "Arceus",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Arceus: Not Obtainable",
+      "line": 45
+    },
+    {
+      "name": "Victini",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Victini: Not Obtainable",
+      "line": 46
+    },
+    {
+      "name": "Conkeldurr",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Conkeldurr: Not Obtainable",
+      "line": 47
+    },
+    {
+      "name": "Mega Scolipede: (Scolipedite)",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Mega Scolipede: (Scolipedite) Coming Soon…",
+      "line": 48
+    },
+    {
+      "name": "Cobalion",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Cobalion: Not Obtainable",
+      "line": 49
+    },
+    {
+      "name": "Terrakion",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Terrakion: Not Obtainable",
+      "line": 50
+    },
+    {
+      "name": "Virizion",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Virizion: Not Obtainable",
+      "line": 51
+    },
+    {
+      "name": "Tornadus",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Tornadus: Not Obtainable",
+      "line": 52
+    },
+    {
+      "name": "Therian Tornadus",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Therian Tornadus: Not Obtainable",
+      "line": 53
+    },
+    {
+      "name": "Thundurus",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Thundurus: Not Obtainable",
+      "line": 54
+    },
+    {
+      "name": "Therian Thundurus",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Therian Thundurus: Not Obtainable",
+      "line": 55
+    },
+    {
+      "name": "Reshiram",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Reshiram: Not Obtainable",
+      "line": 56
+    },
+    {
+      "name": "Zekrom",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Zekrom: Not Obtainable",
+      "line": 57
+    },
+    {
+      "name": "Landorus",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Landorus: Not Obtainable",
+      "line": 58
+    },
+    {
+      "name": "Therian Landorus",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Therian Landorus: Not Obtainable",
+      "line": 59
+    },
+    {
+      "name": "Kyurem",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Kyurem: Not Obtainable",
+      "line": 60
+    },
+    {
+      "name": "White Kyurem",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "White Kyurem: Not Obtainable",
+      "line": 61
+    },
+    {
+      "name": "Black Kyurem",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Black Kyurem: Not Obtainable",
+      "line": 62
+    },
+    {
+      "name": "Keldeo",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Keldeo: Not Obtainable",
+      "line": 63
+    },
+    {
+      "name": "Resolute Keldeo",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Resolute Keldeo: Not Obtainable",
+      "line": 64
+    },
+    {
+      "name": "Meloetta",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Meloetta: Not Obtainable",
+      "line": 65
+    },
+    {
+      "name": "Pirouette Meloetta",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Pirouette Meloetta: Not Obtainable",
+      "line": 66
+    },
+    {
+      "name": "Genesect",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Genesect: Not Obtainable",
+      "line": 67
+    },
+    {
+      "name": "Greninja Ash: (Greninjite)",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Greninja Ash: (Greninjite) Coming Soon…",
+      "line": 68
+    },
+    {
+      "name": "Xerneas",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Xerneas: Not Obtainable",
+      "line": 69
+    },
+    {
+      "name": "Xerneas activate",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Xerneas activate: Not Obtainable",
+      "line": 70
+    },
+    {
+      "name": "Yveltal",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Yveltal: Not Obtainable",
+      "line": 71
+    },
+    {
+      "name": "Zygarde 10%",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Zygarde 10%: Not Obtainable",
+      "line": 72
+    },
+    {
+      "name": "Zygarde 50%",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Zygarde 50%: Not Obtainable",
+      "line": 73
+    },
+    {
+      "name": "Complete Zygarde",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Complete Zygarde: Not Obtainable",
+      "line": 74
+    },
+    {
+      "name": "Mega Zygarde: (Zygardite)",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Mega Zygarde: (Zygardite) Coming Soon…",
+      "line": 75
+    },
+    {
+      "name": "Hoopa",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Hoopa: Not Obtainable",
+      "line": 76
+    },
+    {
+      "name": "Hoopa Unbound",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Hoopa Unbound: Not Obtainable",
+      "line": 77
+    },
+    {
+      "name": "Volcanion",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Volcanion: Not Obtainable",
+      "line": 78
+    },
+    {
+      "name": "Hisuian Decidueye",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Hisuian Decidueye: Not Obtainable",
+      "line": 79
+    },
+    {
+      "name": "Mega Crabominable: (Crabominablite)",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Mega Crabominable: (Crabominablite) Coming Soon…",
+      "line": 80
+    },
+    {
+      "name": "Pom Pom Oricorio",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Pom Pom Oricorio: Not Obtainable",
+      "line": 81
+    },
+    {
+      "name": "Pa'u Oricorio",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Pa'u Oricorio: Not Obtainable",
+      "line": 82
+    },
+    {
+      "name": "Senso Oricorio",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Senso Oricorio: Not Obtainable",
+      "line": 83
+    },
+    {
+      "name": "Mega Golisopod: (Golisopodite)",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Mega Golisopod: (Golisopodite) Coming Soon…",
+      "line": 84
+    },
+    {
+      "name": "Pheromosa",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Pheromosa: Not Obtainable",
+      "line": 85
+    },
+    {
+      "name": "Celesteela",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Celesteela: Not Obtainable",
+      "line": 86
+    },
+    {
+      "name": "Dusk Mane Necrozma",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Dusk Mane Necrozma: Not Obtainable",
+      "line": 87
+    },
+    {
+      "name": "Dawn Wings Necrozma",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Dawn Wings Necrozma: Not Obtainable",
+      "line": 88
+    },
+    {
+      "name": "Ultra Necrozma",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Ultra Necrozma: Not Obtainable",
+      "line": 89
+    },
+    {
+      "name": "Magearna",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Magearna: Not Obtainable",
+      "line": 90
+    },
+    {
+      "name": "Mega Magearna Asceto: (Magearnite)",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Mega Magearna Asceto: (Magearnite) Coming Soon…",
+      "line": 91
+    },
+    {
+      "name": "Zacian",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Zacian: Not Obtainable",
+      "line": 92
+    },
+    {
+      "name": "Crowned Sword Zacian",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Crowned Sword Zacian: Not Obtainable",
+      "line": 93
+    },
+    {
+      "name": "Zamazenta",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Zamazenta: Not Obtainable",
+      "line": 94
+    },
+    {
+      "name": "Crowned Shield Zamazenta",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Crowned Shield Zamazenta: Not Obtainable",
+      "line": 95
+    },
+    {
+      "name": "Eternatus",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Eternatus: Not Obtainable",
+      "line": 96
+    },
+    {
+      "name": "Eternatus Eternamax",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Eternatus Eternamax: Not Obtainable",
+      "line": 97
+    },
+    {
+      "name": "Kubfu",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Kubfu: Not Obtainable",
+      "line": 98
+    },
+    {
+      "name": "Urshifu",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Urshifu: Not Obtainable",
+      "line": 99
+    },
+    {
+      "name": "Rapid Strike Urshifu",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Rapid Strike Urshifu: Not Obtainable",
+      "line": 100
+    },
+    {
+      "name": "Zarude",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Zarude: Not Obtainable",
+      "line": 101
+    },
+    {
+      "name": "Zarude Dada",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Zarude Dada: Not Obtainable",
+      "line": 102
+    },
+    {
+      "name": "Enamorus",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Enamorus: Not Obtainable",
+      "line": 103
+    },
+    {
+      "name": "Therian Enamorus",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Therian Enamorus: Not Obtainable",
+      "line": 104
+    },
+    {
+      "name": "Great Tusk",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Great Tusk: Coming Soon…",
+      "line": 105
+    },
+    {
+      "name": "Scream Tail",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Scream Tail: Coming Soon…",
+      "line": 106
+    },
+    {
+      "name": "Brute Bonnet",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Brute Bonnet: Coming Soon…",
+      "line": 107
+    },
+    {
+      "name": "Flutter Mane",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Flutter Mane: Coming Soon…",
+      "line": 108
+    },
+    {
+      "name": "Slither Wing",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Slither Wing: Coming Soon…",
+      "line": 109
+    },
+    {
+      "name": "Sandy Shocks",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Sandy Shocks: Coming Soon…",
+      "line": 110
+    },
+    {
+      "name": "Iron Treads",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Iron Treads: Coming Soon…",
+      "line": 111
+    },
+    {
+      "name": "Iron Bundle",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Iron Bundle: Coming Soon…",
+      "line": 112
+    },
+    {
+      "name": "Iron Hands",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Iron Hands: Coming Soon…",
+      "line": 113
+    },
+    {
+      "name": "Iron Jugulis",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Iron Jugulis: Coming Soon…",
+      "line": 114
+    },
+    {
+      "name": "Iron Moth",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Iron Moth: Coming Soon…",
+      "line": 115
+    },
+    {
+      "name": "Iron Thorns",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Iron Thorns: Coming Soon…",
+      "line": 116
+    },
+    {
+      "name": "Wo-Chien",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Wo-Chien: Coming Soon…",
+      "line": 117
+    },
+    {
+      "name": "Chien-Pao",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Chien-Pao: Coming Soon…",
+      "line": 118
+    },
+    {
+      "name": "Ting-Lu",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Ting-Lu: Coming Soon…",
+      "line": 119
+    },
+    {
+      "name": "Chi-Yu",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Chi-Yu: Coming Soon…",
+      "line": 120
+    },
+    {
+      "name": "Roaring Moon",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Roaring Moon: Coming Soon…",
+      "line": 121
+    },
+    {
+      "name": "Iron Valiant",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Iron Valiant: Coming Soon…",
+      "line": 122
+    },
+    {
+      "name": "Koraidon",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Koraidon: Coming Soon…",
+      "line": 123
+    },
+    {
+      "name": "Miraidon",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Miraidon: Coming Soon…",
+      "line": 124
+    },
+    {
+      "name": "Walking Wave",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Walking Wave: Coming Soon…",
+      "line": 125
+    },
+    {
+      "name": "Iron Leaves",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Iron Leaves: Coming Soon…",
+      "line": 126
+    },
+    {
+      "name": "Dipplin",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Dipplin: Coming Soon…",
+      "line": 127
+    },
+    {
+      "name": "Okidogi",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Okidogi: Coming Soon…",
+      "line": 128
+    },
+    {
+      "name": "Monkidori",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Monkidori: Coming Soon…",
+      "line": 129
+    },
+    {
+      "name": "Ogerpon",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Ogerpon: Coming Soon…",
+      "line": 130
+    },
+    {
+      "name": "Wellspring Mask Ogerpon",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Wellspring Mask Ogerpon: Coming Soon…",
+      "line": 131
+    },
+    {
+      "name": "Heartflame Mask Ogerpon",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Heartflame Mask Ogerpon: Coming Soon…",
+      "line": 132
+    },
+    {
+      "name": "Cornerstone Ogerpon",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Cornerstone Ogerpon: Coming Soon…",
+      "line": 133
+    },
+    {
+      "name": "Gouging Fire",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Gouging Fire: Coming Soon…",
+      "line": 134
+    },
+    {
+      "name": "Raging Bolt",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Raging Bolt: Coming Soon…",
+      "line": 135
+    },
+    {
+      "name": "Iron Boulder",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Iron Boulder: Coming Soon…",
+      "line": 136
+    },
+    {
+      "name": "Iron Crown",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Iron Crown: Coming Soon…",
+      "line": 137
+    },
+    {
+      "name": "Terapagos",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Terapagos: Coming Soon…",
+      "line": 138
+    },
+    {
+      "name": "Terastal Terapagos",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Terastal Terapagos: Coming Soon…",
+      "line": 139
+    },
+    {
+      "name": "Stellar Terapagos",
+      "status": "coming_soon",
+      "spoiler": false,
+      "source_line": "Stellar Terapagos: Coming Soon…",
+      "line": 140
+    },
+    {
+      "name": "Poliwrath&",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Poliwrath&: Not Obtainable",
+      "line": 141
+    },
+    {
+      "name": "Butterfree&",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Butterfree&: Not Obtainable",
+      "line": 142
+    },
+    {
+      "name": "Feraligatr&",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Feraligatr&: Not Obtainable",
+      "line": 143
+    },
+    {
+      "name": "Rapidash&",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Rapidash&: Not Obtainable",
+      "line": 144
+    },
+    {
+      "name": "Kingdra&",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Kingdra&: Not Obtainable",
+      "line": 145
+    },
+    {
+      "name": "Skarmory&",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Skarmory&: Not Obtainable",
+      "line": 146
+    },
+    {
+      "name": "Eevee&",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Eevee&: Not Obtainable",
+      "line": 147
+    },
+    {
+      "name": "Hypno&",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Hypno&: Not Obtainable",
+      "line": 148
+    },
+    {
+      "name": "Delphox&",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Delphox&: Not Obtainable",
+      "line": 149
+    },
+    {
+      "name": "Rhyperior&",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Rhyperior&: Not Obtainable",
+      "line": 150
+    },
+    {
+      "name": "Volcarona&",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Volcarona&: Not Obtainable",
+      "line": 151
+    },
+    {
+      "name": "Dragonite&",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Dragonite&: Not Obtainable",
+      "line": 152
+    },
+    {
+      "name": "Maroghost",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Maroghost: Not Obtainable",
+      "line": 153
+    },
+    {
+      "name": "Kabutops Skeleton",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Kabutops Skeleton: Not Obtainable",
+      "line": 154
+    },
+    {
+      "name": "Wrongsparce",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Wrongsparce: Not Obtainable",
+      "line": 155
+    },
+    {
+      "name": "Ghost Primal",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Ghost Primal: Not Obtainable",
+      "line": 156
+    },
+    {
+      "name": "Golden Unown",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Golden Unown: Not Obtainable",
+      "line": 157
+    },
+    {
+      "name": "Unown King",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Unown King: Not Obtainable",
+      "line": 158
+    },
+    {
+      "name": "Articuno Primal",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Articuno Primal: Not Obtainable",
+      "line": 159
+    },
+    {
+      "name": "Moltres Primal",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Moltres Primal: Not Obtainable",
+      "line": 160
+    },
+    {
+      "name": "Raikou&",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Raikou&: Not Obtainable",
+      "line": 161
+    },
+    {
+      "name": "Entei&",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Entei&: Not Obtainable",
+      "line": 162
+    },
+    {
+      "name": "Suicune&",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Suicune&: Not Obtainable",
+      "line": 163
+    },
+    {
+      "name": "Sui",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Sui: Not Obtainable",
+      "line": 164
+    },
+    {
+      "name": "Rai",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Rai: Not Obtainable",
+      "line": 165
+    },
+    {
+      "name": "En",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "En: Not Obtainable",
+      "line": 166
+    },
+    {
+      "name": "Sacred Dragon",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Sacred Dragon: Not Obtainable",
+      "line": 167
+    },
+    {
+      "name": "Celebi Primal",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Celebi Primal: Not Obtainable",
+      "line": 168
+    },
+    {
+      "name": "Jirachi Primal",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Jirachi Primal: Not Obtainable",
+      "line": 169
+    },
+    {
+      "name": "Victini Primal",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Victini Primal: Not Obtainable",
+      "line": 170
+    },
+    {
+      "name": "Original Dragon",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Original Dragon: Not Obtainable",
+      "line": 171
+    },
+    {
+      "name": "Dialgia Primal",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Dialgia Primal: Not Obtainable",
+      "line": 172
+    },
+    {
+      "name": "Arceus Primal",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Arceus Primal: Not Obtainable",
+      "line": 173
+    },
+    {
+      "name": "Missigno",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Missigno: Not Obtainable",
+      "line": 174
+    },
+    {
+      "name": "Darkrai Primal",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Darkrai Primal: Not Obtainable",
+      "line": 175
+    },
+    {
+      "name": "Ho-Oh Primal",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Ho-Oh Primal: Not Obtainable",
+      "line": 176
+    },
+    {
+      "name": "Kabutops Primal",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Kabutops Primal: Not Obtainable",
+      "line": 177
+    },
+    {
+      "name": "Lugia Primal",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Lugia Primal: Not Obtainable",
+      "line": 178
+    },
+    {
+      "name": "Regigigas Primal",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Regigigas Primal: Not Obtainable",
+      "line": 179
+    },
+    {
+      "name": "Kyurem Primal",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Kyurem Primal: Not Obtainable",
+      "line": 180
+    },
+    {
+      "name": "Crobat& (Andra)",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Crobat& (Andra): Not Obtainable",
+      "line": 181
+    },
+    {
+      "name": "Mamoswine&",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Mamoswine&: Not Obtainable",
+      "line": 182
+    },
+    {
+      "name": "Ninetales&",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Ninetales&: Not Obtainable",
+      "line": 183
+    },
+    {
+      "name": "Gyarados Z",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Gyarados Z: Not Obtainable",
+      "line": 184
+    },
+    {
+      "name": "Porygon3.1",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Porygon3.1: Not Obtainable",
+      "line": 185
+    },
+    {
+      "name": "Zapdos Z",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Zapdos Z: Not Obtainable",
+      "line": 186
+    },
+    {
+      "name": "Blastoise Z",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Blastoise Z: Not Obtainable",
+      "line": 187
+    },
+    {
+      "name": "Milotic&",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Milotic&: Not Obtainable",
+      "line": 188
+    },
+    {
+      "name": "Jirachi&",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Jirachi&: Not Obtainable",
+      "line": 189
+    },
+    {
+      "name": "XD-001",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "XD-001: Not Obtainable",
+      "line": 190
+    },
+    {
+      "name": "Porygon-Z X",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Porygon-Z X: Not Obtainable",
+      "line": 191
+    },
+    {
+      "name": "Porygon-Z Y",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Porygon-Z Y: Not Obtainable",
+      "line": 192
+    },
+    {
+      "name": "Nidogod",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Nidogod: Not Obtainable",
+      "line": 193
+    },
+    {
+      "name": "Aerodactyl Skeleton",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Aerodactyl Skeleton: Not Obtainable",
+      "line": 194
+    },
+    {
+      "name": "Mewtwo Armor",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Mewtwo Armor: Not Obtainable",
+      "line": 195
+    },
+    {
+      "name": "Ultimate Proyect",
+      "status": "not_obtainable",
+      "spoiler": false,
+      "source_line": "Ultimate Proyect: Not Obtainable",
+      "line": 196
+    },
+    {
+      "name": "Rampardos X",
+      "status": "not_obtainable",
+      "spoiler": true,
+      "source_line": "Rampardos X: Not Obtainable",
+      "line": 200
+    },
+    {
+      "name": "Bastiodon X",
+      "status": "not_obtainable",
+      "spoiler": true,
+      "source_line": "Bastiodon X: Not Obtainable",
+      "line": 201
+    },
+    {
+      "name": "Tyrantrum X",
+      "status": "not_obtainable",
+      "spoiler": true,
+      "source_line": "Tyrantrum X: Not Obtainable",
+      "line": 202
+    },
+    {
+      "name": "Archeops X",
+      "status": "not_obtainable",
+      "spoiler": true,
+      "source_line": "Archeops X: Not Obtainable",
+      "line": 203
+    },
+    {
+      "name": "Regirock X",
+      "status": "coming_soon",
+      "spoiler": true,
+      "source_line": "Regirock X: Coming Soon…",
+      "line": 204
+    },
+    {
+      "name": "Regice Y",
+      "status": "coming_soon",
+      "spoiler": true,
+      "source_line": "Regice Y: Coming Soon…",
+      "line": 205
+    },
+    {
+      "name": "Magnezone Z",
+      "status": "theoretical",
+      "spoiler": true,
+      "source_line": "Magnezone Z: Theoretical Existence…",
+      "line": 206
+    },
+    {
+      "name": "Charizard Z",
+      "status": "theoretical",
+      "spoiler": true,
+      "source_line": "Charizard Z: Theoretical Existence…",
+      "line": 207
+    },
+    {
+      "name": "Venusaur Z",
+      "status": "theoretical",
+      "spoiler": true,
+      "source_line": "Venusaur Z: Theoretical Existence…",
+      "line": 208
+    },
+    {
+      "name": "Articuno Z",
+      "status": "theoretical",
+      "spoiler": true,
+      "source_line": "Articuno Z: Theoretical Existence…",
+      "line": 209
+    },
+    {
+      "name": "Moltres Z",
+      "status": "theoretical",
+      "spoiler": true,
+      "source_line": "Moltres Z: Theoretical Existence…",
+      "line": 210
+    },
+    {
+      "name": "Registeel Z",
+      "status": "coming_soon",
+      "spoiler": true,
+      "source_line": "Registeel Z: Coming Soon…",
+      "line": 211
+    },
+    {
+      "name": "Deoxys Ataque Y",
+      "status": "coming_soon",
+      "spoiler": true,
+      "source_line": "Deoxys Ataque Y: Coming Soon…",
+      "line": 212
+    },
+    {
+      "name": "Deoxys Velocidad Y",
+      "status": "not_obtainable",
+      "spoiler": true,
+      "source_line": "Deoxys Velocidad Y: Not Obtainable",
+      "line": 213
+    },
+    {
+      "name": "Genesect X",
+      "status": "not_obtainable",
+      "spoiler": true,
+      "source_line": "Genesect X: Not Obtainable",
+      "line": 214
+    },
+    {
+      "name": "Genesect Y",
+      "status": "not_obtainable",
+      "spoiler": true,
+      "source_line": "Genesect Y: Not Obtainable",
+      "line": 215
+    },
+    {
+      "name": "Goodra&",
+      "status": "not_obtainable",
+      "spoiler": true,
+      "source_line": "Goodra&: Not Obtainable",
+      "line": 216
+    },
+    {
+      "name": "Hydreigon&",
+      "status": "not_obtainable",
+      "spoiler": true,
+      "source_line": "Hydreigon&: Not Obtainable",
+      "line": 217
+    },
+    {
+      "name": "Lapras&",
+      "status": "not_obtainable",
+      "spoiler": true,
+      "source_line": "Lapras&: Not Obtainable",
+      "line": 218
+    },
+    {
+      "name": "Empoleon&",
+      "status": "not_obtainable",
+      "spoiler": true,
+      "source_line": "Empoleon&: Not Obtainable",
+      "line": 219
+    },
+    {
+      "name": "Infernape&",
+      "status": "not_obtainable",
+      "spoiler": true,
+      "source_line": "Infernape&: Not Obtainable",
+      "line": 220
+    },
+    {
+      "name": "Mesprit&",
+      "status": "not_obtainable",
+      "spoiler": true,
+      "source_line": "Mesprit&: Not Obtainable",
+      "line": 221
+    },
+    {
+      "name": "Serperior&",
+      "status": "not_obtainable",
+      "spoiler": true,
+      "source_line": "Serperior&: Not Obtainable",
+      "line": 222
+    },
+    {
+      "name": "Haxorus&",
+      "status": "not_obtainable",
+      "spoiler": true,
+      "source_line": "Haxorus&: Not Obtainable",
+      "line": 223
+    },
+    {
+      "name": "Weavile&",
+      "status": "not_obtainable",
+      "spoiler": true,
+      "source_line": "Weavile&: Not Obtainable",
+      "line": 224
+    },
+    {
+      "name": "Aegislash&",
+      "status": "not_obtainable",
+      "spoiler": true,
+      "source_line": "Aegislash&: Not Obtainable",
+      "line": 225
+    }
+  ]
+}

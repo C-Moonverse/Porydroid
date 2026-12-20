@@ -1,0 +1,34 @@
+PASA   C1: diseño declara equipado en set y sin write32
+PASA   C1: Restos existe en catálogo
+PASA   C1: withHeldItem asigna item
+PASA   C1: validate acepta set con Restos
+PASA   C2: facil rechaza item (UnsupportedAction)
+PASA   C2: facil no avanza frames al rechazar
+PASA   C2: facil motivo unificado (mochila bloqueada…)
+PASA   C2: facil unsupportedActions incluye item
+PASA   C2: normal rechaza item (UnsupportedAction)
+PASA   C2: normal no avanza frames al rechazar
+PASA   C2: normal motivo unificado (mochila bloqueada…)
+PASA   C2: normal unsupportedActions incluye item
+PASA   C2: dificil rechaza item (UnsupportedAction)
+PASA   C2: dificil no avanza frames al rechazar
+PASA   C2: dificil motivo unificado (mochila bloqueada…)
+PASA   C2: dificil unsupportedActions incluye item
+PASA   C2: competitivo rechaza item (UnsupportedAction)
+PASA   C2: competitivo no avanza frames al rechazar
+PASA   C2: competitivo motivo unificado (mochila bloqueada…)
+PASA   C2: competitivo unsupportedActions incluye item
+PASA   C2: imposible rechaza item (UnsupportedAction)
+PASA   C2: imposible no avanza frames al rechazar
+PASA   C2: imposible motivo unificado (mochila bloqueada…)
+PASA   C2: imposible unsupportedActions incluye item
+PASA   C2: driver base también lanza UnsupportedAction en item
+   fast capability: {"env":null,"wasm_host_set_speed":false,"wasm_host_set_frameskip":false,"available":false,"note":"WASM actual (tre_core) NO exporta _host_set_speed ni _host_set_frameskip; B3 debe localizarlo o pedir recompilación. El conductor ya ejecuta run(frames, render=false)."}
+PASA   C3: describeFastCapability reporta available=false en WASM actual
+PASA   C3: setFastMode(true) no rompe y applied=false sin export
+PASA   C3: isFastEnabled lee opts.fast
+   tiempo combate corto: normal=1631ms fast_stub=1574ms (stub no debe exigir mejora)
+PASA   C3: combates timed completan
+
+29/29 OK
+EXIT:0

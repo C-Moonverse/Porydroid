@@ -1,0 +1,38 @@
+[vía Python] 10 acciones, 9 turnos, ganador=user, 17 s, no_simulado={'heal': 0, 'switch': 3, 'orden_no_fiable': 1, 'rechazos': [], 'dobles_batallador': 0}
+[2º proceso Python, +1,2 s] 10 acciones, ganador=user
+PASA  el combate completo termina (fase 'ended')
+PASA  log reproducible entre dos procesos Python (>1,1 s de diferencia, sin clock)
+PASA  log no lleva campo clock
+PASA  todos los eventos publicados cumplen el esquema v1
+PASA  battle_start/battle_end presentes; ganador coherente
+PASA  battle_start nombra los 6 del equipo con maxhp > 0
+PASA  hay eventos 'turn' con daño > 0 de ambos bandos
+PASA  replay en el mismo proceso: estado final idéntico
+PASA  log tras el replay == log original
+PASA  replay acepta clock residual en el log
+PASA  [ROM] tras close(): Node terminado
+PASA  [ROM] objeto → UnsupportedAction tipada
+PASA  [ROM] acción ilegal → RomError 'Error' tipada
+PASA  [ROM] tras los rechazos: proceso vivo, mismo pid y emulador sin avanzar
+  tiempos de apply (s): [8.62, 6.31, 1.39, 2.76, 2.71, 2.38]
+PASA  apply normal: mediana entre 0.3 y 3 s
+PASA  [ROM] tras close() (sesión de rechazos): Node terminado
+PASA  [ROM] timeout de 0,05 s → RomTimeout y Node muere
+PASA  [ROM] tras un error dentro de with: Node terminado
+[dobles ROM] arranque…
+PASA  [ROM dobles] start → action, double, 2 actives
+PASA  [ROM dobles] legal_actions con targets
+PASA  [ROM dobles] 1ª apply resolved=False o True (si solo un activo elige)
+PASA  [ROM dobles] 2ª apply resolved=True
+PASA  [ROM dobles] objetivo ilegal → RomError tipado
+[dobles ROM] 11 elecciones, phase=ended, actions=11
+PASA  [ROM dobles] avanza varios turnos o termina
+PASA  [ROM dobles] replay no falla
+PASA  [ROM dobles] Node terminado tras with
+[plugin dobles] turns=4 terminado=False no_simulado={'heal': 0, 'switch': 1, 'orden_no_fiable': 3, 'rechazos': [], 'dobles_batallador': 12}
+PASA  [ROM plugin dobles] juega al menos un turno
+PASA  [ROM plugin dobles] battle_start.double
+PASA  ningún server.js huérfano al terminar
+
+APROBADAS 29 · FALLOS 0
+EXIT:0

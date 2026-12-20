@@ -1,0 +1,353 @@
+{
+ "rom": {
+  "title": "POKEMON EMER",
+  "code": "BPEE01",
+  "sha1": "32d9e438ab791a0477fffe9f1cca750cab5a4a80",
+  "base": "pokeemerald-expansion 1.14.x (modificada)",
+  "maxLevel": 150,
+  "nota": "RAM idéntica a TRE 3.0.8 según la lista del usuario"
+ },
+ "leyenda": {
+  "rom": "tabla leída y validada en la ROM",
+  "disasm": "verificado desensamblando la ROM",
+  "refs": "dirección muy referenciada en el código; confirmar con probe_tre_es31.lua",
+  "plan": "dato del plan sin verificar",
+  "runtime": "confirmado en ejecución (mGBA headless, combate real)"
+ },
+ "romTables": {
+  "gMovesInfo": {
+   "addr": "0x08939A4C",
+   "stride": 60,
+   "count": 935,
+   "status": "rom"
+  },
+  "gSpeciesInfo": {
+   "addr": "0x089758C0",
+   "stride": 168,
+   "count": 1699,
+   "status": "rom"
+  },
+  "gAbilitiesInfo": {
+   "addr": "0x08E65B68",
+   "stride": 28,
+   "count": 320,
+   "status": "rom"
+  },
+  "gItemsInfo": {
+   "addr": "0x088D17EC",
+   "stride": 44,
+   "count": 1049,
+   "status": "rom"
+  },
+  "gExperienceTables": {
+   "addr": "0x08A2A84C",
+   "stride": 604,
+   "count": 6,
+   "status": "rom"
+  },
+  "sSubstructOffsets": {
+   "addr": "0x08975588",
+   "stride": 24,
+   "count": 4,
+   "status": "rom"
+  }
+ },
+ "ram": {
+  "gBattleTypeFlags": {
+   "addr": "0x020000A8",
+   "size": 4,
+   "status": "runtime"
+  },
+  "gBattleStruct": {
+   "addr": "0x020000B0",
+   "size": 4,
+   "status": "refs",
+   "note": "puntero"
+  },
+  "gBattlerAttacker": {
+   "addr": "0x02000120",
+   "size": 1,
+   "status": "refs"
+  },
+  "gBattleOutcome": {
+   "addr": "0x02000122",
+   "size": 1,
+   "status": "runtime"
+  },
+  "gBattleCommunication": {
+   "addr": "0x020001B8",
+   "size": 8,
+   "status": "refs"
+  },
+  "gBattleResources": {
+   "addr": "0x020002A8",
+   "size": 4,
+   "status": "refs",
+   "note": "puntero"
+  },
+  "gBattleControllerExecFlags": {
+   "addr": "0x02000318",
+   "size": 4,
+   "status": "refs"
+  },
+  "gBattlerTarget": {
+   "addr": "0x020003BE",
+   "size": 1,
+   "status": "refs"
+  },
+  "gBattleMons": {
+   "addr": "0x0200055C",
+   "size": 416,
+   "status": "runtime"
+  },
+  "gEnemyParty": {
+   "addr": "0x02039370",
+   "size": 600,
+   "status": "runtime"
+  },
+  "gPlayerParty": {
+   "addr": "0x020395C8",
+   "size": 600,
+   "status": "runtime"
+  },
+  "gBattlerControllerFuncs": {
+   "addr": "0x03002EA8",
+   "size": 16,
+   "status": "refs"
+  },
+  "gBattleMainFunc": {
+   "addr": "0x03002EC0",
+   "size": 4,
+   "status": "refs"
+  },
+  "gLinkPlayers": {
+   "addr": "0x02007E98",
+   "size": 140,
+   "status": "refs",
+   "note": "no tocar: el simulador no activa modo link"
+  },
+  "gMain": {
+   "addr": "0x03005CCC",
+   "status": "disasm+runtime",
+   "note": "callback2 +0x04, savedCallback +0x08, state +0x438, inBattle bit1 de +0x439"
+  },
+  "gBattleEnvironment": {
+   "addr": "0x02000320",
+   "status": "disasm",
+   "note": "u8 (accedido como 0x020002A8+0x78)"
+  },
+  "gAiThinkingStructPtr": {
+   "addr": "0x02000434",
+   "status": "runtime",
+   "note": "puntero; aiFlags u64[4] en +0x14"
+  },
+  "gTrainerBattleParameter": {
+   "addr": "0x02000908",
+   "status": "disasm",
+   "note": "opponentA en +0x02 (u16)"
+  },
+  "gDebugAIFlags": {
+   "addr": "0x02000BA0",
+   "status": "runtime",
+   "note": "u64; se copia a aiFlags[1] y [3] si gIsDebugBattle"
+  },
+  "gIsDebugBattle": {
+   "addr": "0x02000BA8",
+   "status": "runtime",
+   "note": "u8; 1 = no regenerar gEnemyParty"
+  },
+  "gPlayerPartyCount": {
+   "addr": "0x02039369",
+   "status": "disasm",
+   "note": "u8"
+  },
+  "gEnemyPartyCount": {
+   "addr": "0x0203936A",
+   "status": "disasm",
+   "note": "u8"
+  },
+  "gActionSelectionCursor": {
+   "addr": "0x020003D4",
+   "status": "runtime",
+   "note": "u8[4]; 0 Luchar, 1 Mochila, 2 Pokémon, 3 Huir"
+  }
+ },
+ "romFuncs": {
+  "PrepareBufferDataTransfer": {
+   "addr": "0x080585C4",
+   "status": "plan"
+  },
+  "CB2_HandleStartBattle": {
+   "addr": "0x08075C00",
+   "status": "runtime"
+  },
+  "ConstantMod24": {
+   "addr": "0x081C7054",
+   "status": "disasm"
+  },
+  "CB2_InitBattle": {
+   "addr": "0x08079658",
+   "status": "runtime"
+  },
+  "CB2_InitBattleInternal": {
+   "addr": "0x08079318",
+   "status": "disasm"
+  },
+  "SetMainCallback2": {
+   "addr": "0x08138BAC",
+   "status": "disasm"
+  },
+  "HandleInputChooseAction": {
+   "addr": "0x0805500C",
+   "status": "runtime",
+   "note": "valor de gBattlerControllerFuncs[b] con el menú de acción abierto (+1 thumb)"
+  }
+ },
+ "structs": {
+  "Pokemon": {
+   "size": 100,
+   "fields": {
+    "personality": "0x00",
+    "otId": "0x04",
+    "nickname": "0x08 (10 B)",
+    "language_hiddenNature": "0x12",
+    "flags": "0x13 (bit0 isBadEgg, bit1 hasSpecies, bit2 isEgg)",
+    "otName": "0x14 (7 B)",
+    "markings_status": "0x1B",
+    "checksum": "0x1C",
+    "hpLost_shiny": "0x1E",
+    "secure": "0x20 (48 B cifrados)",
+    "status": "0x50",
+    "level": "0x54",
+    "mail": "0x55",
+    "hp": "0x56",
+    "maxHP": "0x58",
+    "attack": "0x5A",
+    "defense": "0x5C",
+    "speed": "0x5E",
+    "spAttack": "0x60",
+    "spDefense": "0x62"
+   }
+  },
+  "Substruct0_TRE": {
+   "status": "disasm",
+   "layout": "u16 species:11|teraType:5; u16 heldItem:11|unused:5; u32 experience:24|nickname11:8; u8 ppBonuses; u8 friendship; u16 pokeball:6|nickname12:8|unused:2",
+   "diferencia_vs_1.14.4": "heldItem 10->11 bits, experience 21->24 bits"
+  },
+  "substructOrder": "sSubstructOffsets[tipo][personality % 24] (tabla en ROM)",
+  "checksum": "suma de las 24 mitades u16 de secure (descifrado), truncada a 16 bits",
+  "cifrado": "cada u32 de secure ^= personality ^ otId",
+  "BattlePokemon": {
+   "size": "0x68",
+   "status": "refs",
+   "fields": {
+    "species": "0x00",
+    "stats": "0x02..0x0B",
+    "moves": "0x0C",
+    "ivs": "0x14",
+    "statStages": "0x18",
+    "ability": "0x20",
+    "types": "0x22",
+    "pp": "0x25",
+    "hp": "0x2A",
+    "level": "0x2C",
+    "maxHP": "0x2E",
+    "item": "0x30",
+    "nickname": "0x32",
+    "personality": "0x4C",
+    "status1": "0x50",
+    "otId": "0x60"
+   }
+  },
+  "MoveInfo_TRE": {
+   "size": "0x3C",
+   "fields": {
+    "name": "0x00 ptr",
+    "description": "0x04 ptr",
+    "effect": "0x08 u16",
+    "type_cat_power": "0x0A u16 (5|2|9)",
+    "acc_target": "0x0C u16 (7|9)",
+    "pp": "0x0E",
+    "zMove": "0x0F",
+    "extra_TRE": "0x10 u32 (desconocido)",
+    "priority_flags": "0x14 u32",
+    "battleAnimScript": "0x38 ptr"
+   }
+  },
+  "BattleResources": {
+   "bufferA": "+0x10 (4 x 0x200)",
+   "bufferB": "+0x810 (4 x 0x200)",
+   "transferBuffer": "+0x1010"
+  },
+  "AiThinkingStruct": {
+   "aiFlags": "+0x14, u64[4]",
+   "status": "runtime"
+  }
+ },
+ "aiFlags": {
+  "CHECK_BAD_MOVE": 0,
+  "TRY_TO_FAINT": 1,
+  "CHECK_VIABILITY": 2,
+  "FORCE_SETUP_FIRST_TURN": 3,
+  "RISKY": 4,
+  "TRY_TO_2HKO": 5,
+  "PREFER_BATON_PASS": 6,
+  "DOUBLE_BATTLE": 7,
+  "HP_AWARE": 8,
+  "POWERFUL_STATUS": 9,
+  "NEGATE_UNAWARE": 10,
+  "WILL_SUICIDE": 11,
+  "PREFER_STATUS_MOVES": 12,
+  "STALL": 13,
+  "SMART_SWITCHING": 14,
+  "ACE_POKEMON": 15,
+  "OMNISCIENT": 16,
+  "SMART_MON_CHOICES": 17,
+  "CONSERVATIVE": 18,
+  "SEQUENCE_SWITCHING": 19,
+  "DOUBLE_ACE_POKEMON": 20,
+  "WEIGH_ABILITY_PREDICTION": 21,
+  "PREFER_HIGHEST_DAMAGE_MOVE": 22,
+  "PREDICT_SWITCH": 23,
+  "PREDICT_INCOMING_MON": 24,
+  "PP_STALL_PREVENTION": 25,
+  "PREDICT_MOVE": 26,
+  "SMART_TERA": 27,
+  "ASSUME_STAB": 28,
+  "ASSUME_STATUS_MOVES": 29,
+  "ATTACKS_PARTNER": 30,
+  "KNOW_OPPONENT_PARTY": 31
+ },
+ "inicioDirecto": "Estado base = pantalla de título (600 frames). Escribir equipos, contadores, gBattleTypeFlags (TRAINER|DOUBLE), gDebugAIFlags, gIsDebugBattle=1 y gMain.callback2=CB2_InitBattle|1, state=0.",
+ "reglas": {
+  "mochila": "bloqueada en normal/dificil/competitivo/imposible filtrando A con el cursor en MOCHILA (B_VAR_NO_BAG_USE no está asignada en TRE)",
+  "clausulas": "Smogon [Gen 9] OU: Species, Nickname, OHKO, Evasion Moves/Items/Abilities, Sleep Moves; banlist Moody, Arena Trap, Shadow Tag, King's Rock, Razor Fang, Baton Pass, Last Respects, Shed Tail, Tera Blast",
+  "efectosProhibidos": [
+   31,
+   32,
+   14,
+   86,
+   261,
+   105,
+   333,
+   330,
+   336,
+   153
+  ],
+  "sueño": "efecto 2 o 308 con argumento 1",
+  "habilidadesProhibidas": [
+   141,
+   71,
+   23,
+   8,
+   81
+  ],
+  "objetosProhibidos": [
+   485,
+   513,
+   478,
+   479,
+   424
+  ]
+ }
+}

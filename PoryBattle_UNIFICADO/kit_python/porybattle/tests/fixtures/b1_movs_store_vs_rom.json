@@ -1,0 +1,39 @@
+{
+ "comparados": 847,
+ "diferencias": [
+  {
+   "name": "Anillo Ígneo",
+   "power": [
+    100,
+    105
+   ],
+   "accuracy": [
+    100,
+    95
+   ]
+  },
+  {
+   "name": "Hidrocañón",
+   "power": [
+    100,
+    105
+   ],
+   "accuracy": [
+    100,
+    95
+   ]
+  },
+  {
+   "name": "Planta Feroz",
+   "power": [
+    100,
+    105
+   ],
+   "accuracy": [
+    100,
+    95
+   ]
+  }
+ ],
+ "nota": "S.move() del store vs catálogo extraído de la ROM por el simulador"
+}

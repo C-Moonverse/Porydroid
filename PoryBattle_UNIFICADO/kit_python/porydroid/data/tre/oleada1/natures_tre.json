@@ -1,0 +1,177 @@
+[
+  {
+    "id": 0,
+    "name": "Fuerte",
+    "plus": null,
+    "minus": null,
+    "is_neutral": true
+  },
+  {
+    "id": 1,
+    "name": "Huraña",
+    "plus": "atk",
+    "minus": "def",
+    "is_neutral": false
+  },
+  {
+    "id": 2,
+    "name": "Audaz",
+    "plus": "atk",
+    "minus": "spe",
+    "is_neutral": false
+  },
+  {
+    "id": 3,
+    "name": "Firme",
+    "plus": "atk",
+    "minus": "spa",
+    "is_neutral": false
+  },
+  {
+    "id": 4,
+    "name": "Pícara",
+    "plus": "atk",
+    "minus": "spd",
+    "is_neutral": false
+  },
+  {
+    "id": 5,
+    "name": "Osada",
+    "plus": "def",
+    "minus": "atk",
+    "is_neutral": false
+  },
+  {
+    "id": 6,
+    "name": "Dócil",
+    "plus": null,
+    "minus": null,
+    "is_neutral": true
+  },
+  {
+    "id": 7,
+    "name": "Plácida",
+    "plus": "def",
+    "minus": "spe",
+    "is_neutral": false
+  },
+  {
+    "id": 8,
+    "name": "Agitada",
+    "plus": "def",
+    "minus": "spa",
+    "is_neutral": false
+  },
+  {
+    "id": 9,
+    "name": "Floja",
+    "plus": "def",
+    "minus": "spd",
+    "is_neutral": false
+  },
+  {
+    "id": 10,
+    "name": "Miedosa",
+    "plus": "spe",
+    "minus": "atk",
+    "is_neutral": false
+  },
+  {
+    "id": 11,
+    "name": "Activa",
+    "plus": "spe",
+    "minus": "def",
+    "is_neutral": false
+  },
+  {
+    "id": 12,
+    "name": "Seria",
+    "plus": null,
+    "minus": null,
+    "is_neutral": true
+  },
+  {
+    "id": 13,
+    "name": "Alegre",
+    "plus": "spe",
+    "minus": "spa",
+    "is_neutral": false
+  },
+  {
+    "id": 14,
+    "name": "Ingenua",
+    "plus": "spe",
+    "minus": "spd",
+    "is_neutral": false
+  },
+  {
+    "id": 15,
+    "name": "Modesta",
+    "plus": "spa",
+    "minus": "atk",
+    "is_neutral": false
+  },
+  {
+    "id": 16,
+    "name": "Afable",
+    "plus": "spa",
+    "minus": "def",
+    "is_neutral": false
+  },
+  {
+    "id": 17,
+    "name": "Mansa",
+    "plus": "spa",
+    "minus": "spe",
+    "is_neutral": false
+  },
+  {
+    "id": 18,
+    "name": "Tímida",
+    "plus": null,
+    "minus": null,
+    "is_neutral": true
+  },
+  {
+    "id": 19,
+    "name": "Alocada",
+    "plus": "spa",
+    "minus": "spd",
+    "is_neutral": false
+  },
+  {
+    "id": 20,
+    "name": "Serena",
+    "plus": "spd",
+    "minus": "atk",
+    "is_neutral": false
+  },
+  {
+    "id": 21,
+    "name": "Amable",
+    "plus": "spd",
+    "minus": "def",
+    "is_neutral": false
+  },
+  {
+    "id": 22,
+    "name": "Grosera",
+    "plus": "spd",
+    "minus": "spe",
+    "is_neutral": false
+  },
+  {
+    "id": 23,
+    "name": "Cauta",
+    "plus": "spd",
+    "minus": "spa",
+    "is_neutral": false
+  },
+  {
+    "id": 24,
+    "name": "Rara",
+    "plus": null,
+    "minus": null,
+    "is_neutral": true
+  }
+]

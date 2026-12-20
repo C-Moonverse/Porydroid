@@ -12,13 +12,16 @@ Cambiar una interfaz exige subir `contratos/compat.json` y reejecutar `integraci
 - Servidor: `/api/battle/start|step|autoplay|log|report`, `/api/maestro/analyze`, `/api/plugins`.
 - Carga de plugins: `plugins/<id>/plugin.json` + `plugin.py`, expuesto como `host.module(id)`.
 
-## PoryBattle 0.2.0 (motor)
+## PoryBattle 0.3.0 (motor)
 - Módulo `porybattle_engine`:
   - `Battle(battle_id, user_set, enemy_set, difficulty, seed, user_team, enemy_team)`.
   - `legal_actions(side)`, `apply(user_action, enemy_action=None)`, `autoplay(policy)`, `clone()`, `log()`.
   - Acciones: `{"kind":"move","name":...}` o `{"kind":"switch","index":i}`.
   - `replay(log)`, `position_value(battle)` en [-1, 1].
-- Plugin: `run(battle_input, publish)`; `register(host)` registra el motor `porybattle` y el lector `analitica`.
+- Plugin: `run(battle_input, publish)`; `register(host)` registra `porybattle`, `porybattle_rom` y el lector `analitica`.
+- Motor ROM: `run_rom_engine(battle_input, publish)` usa Node/WASM y requiere `TRE_ROM`, `TRE_SIM` y el conductor
+  `vendor/porybattle_rom/driver.js`. `PORYBATTLE_DRIVER` permite indicar otro conductor.
+- Extensiones Node opcionales: `node_extensions/{block_exp,evs_over_510,fast_mode,ai_policy,snapshot}.js`.
 - Formato de log (v1): `{"spec": {battle_id, difficulty, seed, user_team, enemy_team}, "actions": [{turn, user, enemy}]}`.
 
 ## Maestro-& 0.2.0 (análisis post-combate)

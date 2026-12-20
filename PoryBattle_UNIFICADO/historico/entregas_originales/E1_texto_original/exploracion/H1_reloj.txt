@@ -1,0 +1,19 @@
+=== H1: evidencia del reloj (regenerada) ===
+-- e05: 3 procesos x 3 repeticiones SIN congelar el reloj (cada línea = un proceso: frames/hp jugador/hp rival)
+frames=1896 hp=125/29 | frames=1896 hp=125/29 | frames=1896 hp=125/29
+frames=1912 hp=119/13 | frames=1912 hp=119/13 | frames=1912 hp=119/13
+frames=1912 hp=121/23 | frames=1912 hp=121/23 | frames=1912 hp=121/23
+-- e05: igual pero con el reloj de Node congelado durante TODO el proceso
+frames=1912 hp=119/19 | frames=1912 hp=119/19 | frames=1912 hp=119/19
+frames=1912 hp=119/19 | frames=1912 hp=119/19 | frames=1912 hp=119/19
+frames=1912 hp=119/19 | frames=1912 hp=119/19 | frames=1912 hp=119/19
+-- e06: ¿en qué momento se lee la hora? (congelada solo durante create / solo durante start / nunca); 3 procesos cada uno
+create  1912/119/19  1912/119/19
+create  1912/119/19  1912/119/19
+create  1912/119/19  1912/119/19
+start   1896/119/35  1896/119/35
+start   1912/120/25  1912/120/25
+start   2072/120/31  2072/120/31
+nada    1896/119/29  1896/119/29
+nada    1912/118/19  1912/118/19
+nada    1880/175/0  1880/175/0

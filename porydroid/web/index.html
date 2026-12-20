@@ -903,6 +903,19 @@ nav.bottom .ic{font-size:18px;line-height:1;display:block}
       <label>Datos</label>
       <button type="button" class="btn btn-secondary" style="width:100%" onclick="openShowdownImportFlow()">Importar (Showdown)</button>
     </div>
+    <div class="set-row">
+      <label>PoryBattle: ROM o save TRE</label>
+      <p class="muted" style="font-size:13px;margin:4px 0 8px">
+        Sube una ROM .gba para usar el motor real, o un save .sav para cargar sus Pokémon.
+      </p>
+      <label for="pb-rom-file">ROM .gba</label>
+      <input type="file" id="pb-rom-file" accept=".gba,application/octet-stream"/>
+      <button type="button" class="btn btn-secondary" style="width:100%;margin-top:6px" onclick="uploadPoryBattleFile('rom')">Subir ROM</button>
+      <label for="pb-save-file">Save .sav</label>
+      <input type="file" id="pb-save-file" accept=".sav,application/octet-stream"/>
+      <button type="button" class="btn btn-secondary" style="width:100%;margin-top:6px" onclick="uploadPoryBattleFile('save')">Subir save</button>
+      <div id="pb-upload-status" class="muted" style="font-size:13px;margin-top:8px">Sin archivos cargados.</div>
+    </div>
     <button type="button" class="btn" style="width:100%;margin-top:8px" onclick="closeSettings()">Cerrar</button>
   </div>
 </div>
@@ -2678,6 +2691,7 @@ function openSettings(){
   if($('set-font')){ $('set-font').value=fs; $('set-font-val').textContent=fs+'%'; }
   if($('set-trans')){ $('set-trans').value=tr; $('set-trans-val').textContent=tr; }
   $('settings-panel').classList.add('show');
+  loadPoryBattleStatus();
 }
 function closeSettings(){ $('settings-panel').classList.remove('show'); }
 function applyFontScale(v){
@@ -2693,6 +2707,46 @@ function applyTransMs(v){
 function applyAccent(c){
   document.documentElement.style.setProperty('--gba', c);
   localStorage.setItem('pory_accent', c);
+}
+
+async function loadPoryBattleStatus(){
+  const out=$('pb-upload-status');
+  if(!out) return;
+  try{
+    const s=await api('/api/porybattle/status');
+    const parts=[];
+    if(s.rom && s.rom.configured) parts.push(`ROM: ${s.rom.name}`);
+    if(s.save && s.save.configured) parts.push(`Save: ${s.save.name} (${s.save.specs} Pokémon)`);
+    out.textContent=parts.length ? parts.join(' · ') : 'Sin archivos cargados.';
+  }catch(e){
+    out.textContent='No se pudo consultar el estado.';
+  }
+}
+
+async function uploadPoryBattleFile(kind){
+  const input=$('pb-'+kind+'-file');
+  const out=$('pb-upload-status');
+  if(!input || !input.files || !input.files[0]){
+    if(out) out.textContent='Elige un archivo primero.';
+    return;
+  }
+  const form=new FormData();
+  form.append('kind',kind);
+  form.append('file',input.files[0]);
+  if(out) out.textContent='Subiendo…';
+  try{
+    const r=await fetch('/api/porybattle/upload',{method:'POST',body:form});
+    const j=await r.json();
+    if(!r.ok) throw new Error(j.error || 'Error al subir');
+    if(kind==='rom'){
+      if(out) out.textContent=`ROM cargada: ${j.name}`;
+    }else{
+      const names=(j.names||[]).slice(0,6).join(', ');
+      if(out) out.textContent=`Save cargado: ${j.specs} Pokémon${names ? ' · '+names : ''}`;
+    }
+  }catch(e){
+    if(out) out.textContent='Error: '+e.message;
+  }
 }
 
 /* ---- Showdown import / export ---- */

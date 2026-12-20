@@ -5,7 +5,7 @@
       "version": "1.1.0"
     },
     "porybattle": {
-      "version": "0.2.0"
+      "version": "0.3.0"
     },
     "maestro": {
       "version": "0.4.0"
@@ -22,7 +22,8 @@
   },
   "contratos": {
     "esquema_eventos": 1,
-    "formato_log": 1
+    "formato_log": 1,
+    "rom_bridge": "0.3"
   },
   "requiere": {
     "porybattle": {
@@ -40,5 +41,9 @@
     "gerente": {
       "porydroid": ">=1.0.0"
     }
+  },
+  "notas": {
+    "porybattle_0_3": "Añade engine:porybattle_rom + node_extensions (EXP, EVs>510, fast, AI, snapshot).",
+    "rom": "Requiere Node + TRE_ROM + TRE_SIM; sin ROM el motor Python sigue disponible."
   }
 }

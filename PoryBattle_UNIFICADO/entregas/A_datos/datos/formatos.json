@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "difficulties": {
+    "facil": {
+      "id": "facil",
+      "label": "Fácil",
+      "rom_value_note": "En conductor/ROM existen 5 valores medidos (Fácil/Normal/Difícil/Competitivo/Imposible). Producto agrupa en 4; Imposible queda fuera del modelo de producto o como alias NO VERIFICADO de competitivo extremo.",
+      "bag": "bloqueada (política dueño)"
+    },
+    "normal": {
+      "id": "normal",
+      "label": "Normal",
+      "bag": "bloqueada"
+    },
+    "dificil": {
+      "id": "dificil",
+      "label": "Difícil",
+      "bag": "bloqueada"
+    },
+    "competitivo": {
+      "id": "competitivo",
+      "label": "Competitivo",
+      "bag": "bloqueada",
+      "subformats": {
+        "au": {
+          "id": "au",
+          "label": "Alternate Universe / Megas permanentes",
+          "notes": "Alta libertad de potencia; formas extremas. FFA (sin reglas) se considera deprecado o fusionado aquí — no es subformato propio.",
+          "banned_species_sources": [
+            "not_obtainable",
+            "coming_soon",
+            "spoiler",
+            "theoretical"
+          ]
+        },
+        "ubers": {
+          "id": "ubers",
+          "label": "Ubers",
+          "notes": "Tier legendario; restricciones moderadas. Listas concretas de ban de especies: solo las de listas_obtencion + las que defina el dueño (vacío de momento salvo obtención).",
+          "banned_species_sources": [
+            "not_obtainable",
+            "coming_soon",
+            "spoiler",
+            "theoretical"
+          ]
+        },
+        "ou": {
+          "id": "ou",
+          "label": "OU / Estándar",
+          "notes": "Cláusulas estándar (Sleep, Species, etc.) NO inventadas aquí — pendiente de definición del dueño. Species ban base = listas de obtención.",
+          "banned_species_sources": [
+            "not_obtainable",
+            "coming_soon",
+            "spoiler",
+            "theoretical"
+          ]
+        },
+        "uu": {
+          "id": "uu",
+          "label": "UU",
+          "notes": "Bloquea lo superior a OU/Ubers cuando el dueño publique tiers; hasta entonces solo listas de obtención.",
+          "banned_species_sources": [
+            "not_obtainable",
+            "coming_soon",
+            "spoiler",
+            "theoretical"
+          ]
+        }
+      }
+    }
+  },
+  "deprecated": {
+    "ffa": "Free-for-all / sin reglas — eliminado como formato propio; si aparece en docs viejos, mapear a au o ignorar.",
+    "imposible": "Quinta dificultad del conductor ROM; no forma parte de las 4 de producto. NO VERIFICADO alias."
+  },
+  "ohko_check": {
+    "method": "catálogo kit/simulador-tre/out/catalogos/moves.json (TRE ES 3.1)",
+    "classic_names_checked": [
+      {
+        "name": "Guillotina",
+        "id": 12,
+        "in_catalog": true,
+        "power": 170,
+        "accuracy": 90,
+        "effect": 1,
+        "description": "Causa estragos en el rival, pero inmoviliza un turno.",
+        "is_ohko": false,
+        "note": "en series principales era OHKO; en TRE ES 3.1 tiene potencia y precisión 90 → NO es KO instantáneo"
+      },
+      {
+        "name": "Perforador",
+        "id": 32,
+        "in_catalog": true,
+        "power": 150,
+        "accuracy": 90,
+        "effect": 343,
+        "description": "Ataque taladro. Daña al usua- rio con 1/2 del daño causado.",
+        "is_ohko": false,
+        "note": "en series principales era OHKO; en TRE ES 3.1 tiene potencia y precisión 90 → NO es KO instantáneo"
+      },
+      {
+        "name": "Fisura",
+        "id": 90,
+        "in_catalog": true,
+        "power": 130,
+        "accuracy": 90,
+        "effect": 1,
+        "description": "Ataque tierra devastador. Baja At y Def del usuario.",
+        "is_ohko": false,
+        "note": "en series principales era OHKO; en TRE ES 3.1 tiene potencia y precisión 90 → NO es KO instantáneo"
+      },
+      {
+        "name": "Frío Absoluto",
+        "in_catalog": false,
+        "is_ohko": false,
+        "note": "no aparece en moves.json de esta ROM"
+      }
+    ],
+    "vanilla_pattern_power0_acc30": [],
+    "conclusion": "No se encontraron movimientos con patrón OHKO clásico (power 0, accuracy 30). Guillotina/Perforador/Fisura existen pero con potencia alta y accuracy 90 (rework). Frío Absoluto no está en el catálogo."
+  },
+  "policy_species": {
+    "default_usable": true,
+    "blocked_if_in": [
+      "not_obtainable",
+      "coming_soon",
+      "spoiler",
+      "theoretical"
+    ],
+    "source": "datos/listas_obtencion.json"
+  },
+  "evs": {
+    "sum_over_510": "válido en debug y rivales difíciles; el Lugia del save de ejemplo es intencional",
+    "per_stat_252_all": "posible en rivales modo difícil/debug — no rechazar en el simulador por esa sola razón"
+  }
+}

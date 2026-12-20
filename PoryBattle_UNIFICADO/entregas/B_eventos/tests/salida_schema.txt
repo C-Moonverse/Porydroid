@@ -1,0 +1,18 @@
+PASA  v1 battle_start
+PASA  v1 turn
+PASA  v1 battle_end
+PASA  v1 validador antiguo acepta battle_start
+PASA  v1 validador antiguo acepta turn
+PASA  v1.1 switch
+PASA  v1.1 heal
+PASA  v1.1 faint
+PASA  v1 estricto rechaza switch
+PASA  version 1.0 rechaza switch
+PASA  turn con battler/target
+PASA  battler inválido
+PASA  actor inválido en switch
+PASA  falta to en switch
+PASA  daño negativo
+PASA  SCHEMA_VERSION
+
+16/16 OK

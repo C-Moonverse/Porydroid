@@ -1,0 +1,28 @@
+{
+  "id": "porybattle",
+  "name": "PoryBattle",
+  "version": "0.3.0",
+  "entry": "plugin.py",
+  "provides": [
+    "engine:porybattle",
+    "engine:porybattle_rom",
+    "reader:analitica",
+    "api:Battle",
+    "api:replay",
+    "api:position_value",
+    "api:RomBattleClient"
+  ],
+  "requires": {
+    "porydroid": ">=1.0.0"
+  },
+  "contratos": {
+    "event_schema": 1,
+    "log_format": 1,
+    "rom_bridge": "0.3"
+  },
+  "env": {
+    "TRE_ROM": "ruta a la ROM .gba (modo ROM)",
+    "TRE_SIM": "ruta a simulador-tre/",
+    "PORYBATTLE_DRIVER": "opcional: driver.js del conductor"
+  }
+}

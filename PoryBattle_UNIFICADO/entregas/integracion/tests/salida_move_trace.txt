@@ -1,0 +1,7 @@
+   moveTrace: [{"frame":1080,"moveId":94,"name":"Psíquico"},{"frame":1544,"moveId":89,"name":"Terremoto"}]
+PASA   moveTrace no vacío
+PASA   aparece Psíquico en traza
+PASA   aparece Terremoto (rival) en traza
+PASA   ADDR documentada
+
+4/4 OK

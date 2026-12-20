@@ -1,0 +1,57 @@
+PASA   decodificar: la introducción real ('¡A luchar contra PKMN TRAINER Debugger!') sin códigos de control
+PASA   decodificar: 0xFE (salto de línea) se convierte en un espacio
+PASA   decodificar: el byte 0x39 ('~' en el charmap) se dibuja como espacio en pantalla y sale como espacio
+PASA   decodificar: FC 06 07 (fuente) se consume entera y no deja códigos
+PASA   decodificar: 0xFB al final cierra la página y en medio separa dos páginas
+PASA   decodificar: un código FC desconocido NO se oculta: queda como {fc:1e} y se informa
+PASA   usar un movimiento + supereficaz (Mew Psíquico vs Machamp): mensajes esperados en orden ["¡Mew usó Psíquico!","¡Es muy eficaz!"]
+PASA   usar un movimiento + supereficaz (Mew Psíquico vs Machamp): lo capturado coincide con el sondeo cuadro a cuadro (0 perdidos, 0 sobrantes, 3 mensajes)
+PASA   usar un movimiento + supereficaz (Mew Psíquico vs Machamp): todos los textos están limpios (sin llaves, sin controles) y no sale nada del menú, del panel de movimientos ni ningún nombre de caja
+PASA   poco eficaz (Pistola Agua vs Blastoise): mensajes esperados en orden ["¡Blastoise usó Pistola Agua!","No es muy eficaz…"]
+PASA   poco eficaz (Pistola Agua vs Blastoise): lo capturado coincide con el sondeo cuadro a cuadro (0 perdidos, 0 sobrantes, 4 mensajes)
+PASA   poco eficaz (Pistola Agua vs Blastoise): todos los textos están limpios (sin llaves, sin controles) y no sale nada del menú, del panel de movimientos ni ningún nombre de caja
+PASA   sin efecto / inmunidad (Placaje vs Gengar): mensajes esperados en orden ["¡Snorlax usó Placaje!","No afecta a Gengar enemigo…"]
+PASA   sin efecto / inmunidad (Placaje vs Gengar): lo capturado coincide con el sondeo cuadro a cuadro (0 perdidos, 0 sobrantes, 4 mensajes)
+PASA   sin efecto / inmunidad (Placaje vs Gengar): todos los textos están limpios (sin llaves, sin controles) y no sale nada del menú, del panel de movimientos ni ningún nombre de caja
+PASA   golpe crítico: existe una semilla (idleFrames) que lo provoca
+PASA   golpe crítico (Cuchillada, idleFrames=0): mensajes esperados en orden ["¡Arcanine usó Cuchillada!","¡Un golpe crítico!"]
+PASA   golpe crítico (Cuchillada, idleFrames=0): lo capturado coincide con el sondeo cuadro a cuadro (0 perdidos, 0 sobrantes, 4 mensajes)
+PASA   golpe crítico (Cuchillada, idleFrames=0): todos los textos están limpios (sin llaves, sin controles) y no sale nada del menú, del panel de movimientos ni ningún nombre de caja
+PASA   fallo de un movimiento con precisión < 100: existe una semilla que lo provoca
+PASA   fallo de Electrocañón (precisión 50, idleFrames=0): mensajes esperados en orden ["¡Mew usó Electrocañón!","¡El ataque de Mew falló!"]
+PASA   fallo de Electrocañón (precisión 50, idleFrames=0): lo capturado coincide con el sondeo cuadro a cuadro (0 perdidos, 0 sobrantes, 4 mensajes)
+PASA   fallo de Electrocañón (precisión 50, idleFrames=0): todos los textos están limpios (sin llaves, sin controles) y no sale nada del menú, del panel de movimientos ni ningún nombre de caja
+PASA   KO del rival (Solgaleo vs Magikarp): mensajes esperados en orden ["¡Solgaleo usó Meteoimpacto!","¡Magikarp enemigo se debilitó!"]
+PASA   KO del rival (Solgaleo vs Magikarp): lo capturado coincide con el sondeo cuadro a cuadro (0 perdidos, 0 sobrantes, 4 mensajes)
+PASA   KO del rival (Solgaleo vs Magikarp): todos los textos están limpios (sin llaves, sin controles) y no sale nada del menú, del panel de movimientos ni ningún nombre de caja
+PASA   KO del jugador + cambio forzado (Magikarp vs Solgaleo, entra Mew): mensajes esperados en orden ["¡Solgaleo enemigo usó Meteoimpacto!","¡Magikarp se debilitó!","¡Adelante, Mew!"]
+PASA   KO del jugador + cambio forzado (Magikarp vs Solgaleo, entra Mew): lo capturado coincide con el sondeo cuadro a cuadro (0 perdidos, 0 sobrantes, 4 mensajes)
+PASA   KO del jugador + cambio forzado (Magikarp vs Solgaleo, entra Mew): todos los textos están limpios (sin llaves, sin controles) y no sale nada del menú, del panel de movimientos ni ningún nombre de caja
+PASA   KO del jugador: tras el KO el conductor pide reemplazo (fase 'party') y el cambio forzado deja solo '¡Adelante, Mew!' en SU lista (no arrastra el KO)
+PASA   cambio voluntario + habilidad al entrar (Mew → Arcanine, Intimidación): mensajes esperados en orden ["¡Ya vale, Mew! ¡Ven aquí!","¡Adelante, Arcanine!","¡Intimidación de Arcanine baja el Ataque de Machamp enemigo!"]
+PASA   cambio voluntario + habilidad al entrar (Mew → Arcanine, Intimidación): lo capturado coincide con el sondeo cuadro a cuadro (0 perdidos, 0 sobrantes, 5 mensajes)
+PASA   cambio voluntario + habilidad al entrar (Mew → Arcanine, Intimidación): todos los textos están limpios (sin llaves, sin controles) y no sale nada del menú, del panel de movimientos ni ningún nombre de caja
+PASA   partida larga (idleFrames=0): 12 applies, todos iguales al sondeo exacto
+PASA   partida larga (idleFrames=7): 12 applies, todos iguales al sondeo exacto
+PASA   en total 24 turnos distintos (>= 10): 0 mensajes perdidos y 0 duplicados/sobrantes en 93 mensajes
+PASA   el 'frame' del mensaje es el primer frame en que el hook lo ve: entre 0 y 13 frames después del instante exacto (<= 16)
+PASA   lo que el filtro descarta (16 textos distintos) son solo avisos del menú, panel de movimientos (tipo, nombres, PP) y nombres de caja de vida
+PASA   no apareció ningún código de control desconocido en las partidas largas
+        textos distintos capturados en las partidas largas (32): ["¡Blissey enemigo usó Cuchillada!","¡Blissey usó Cuchillada!","¡Blissey usó Electrocañón!","¡El ataque de Blissey falló!","¡Blissey usó Doble Patada!","¡Es muy eficaz!","Nº de golpes: 2.","¡Blissey usó Salpicadura!","¡Pero no tuvo ningún efecto!","¡Ya vale, Blissey! ¡Ven aquí!","¡Adelante, Snorlax!","¡Blissey enemigo usó Electrocañón!","¡El ataque de Blissey enemigo falló!","¡Snorlax usó Terremoto!","¡Snorlax usó Placaje!","¡Blissey enemigo se debilitó!","Blissey ha ganado 0 puntos de experiencia adicionales.","Snorlax ha ganado 0 puntos de experiencia adicionales.","¡Blissey es el POKéMON enviado por PKMN TRAINER Debugger!","¡Blissey enemigo usó Doble Patada!","¡Snorlax usó Salpicadura!","¡Snorlax usó Golpe Cuerpo!","¡Ya vale, Snorlax! ¡Ven aquí!","¡Tu puedes, Arcanine!","¡Intimidación de Arcanine baja el Ataque de Blissey enemigo!","¡Arcanine usó Trueno!","¡El ataque de Arcanine falló!","¡Blissey enemigo usó Placaje!","¡Arcanine usó Salpicadura!","¡Snorlax está paralizado! ¡Quizás no se mueva!","¡Un golpe crítico!","¡Blissey enemigo está paralizado! ¡Quizás no se mueva!"]
+PASA   combate completo (2 applies) con y sin attachTextLog: estado final y nº de frames idénticos
+PASA   replay del log CON attachTextLog da el mismo estado final que la partida original SIN él
+PASA   los mensajes (texto y frame) de la repetición coinciden con los de la partida original, apply a apply
+        mensajes del último apply (fin del combate): ["¡Solgaleo usó Meteoimpacto!","¡Blissey enemigo se debilitó!"]
+PASA   messages se reinicia en cada apply: el segundo apply no arrastra los mensajes del primero
+PASA   onMessage avisa de cada mensaje, en el mismo orden y con los mismos datos que messages
+PASA   start() de un combate nuevo vacía messages: no queda nada del combate anterior
+PASA   detach() deja los hooks como estaban y quita onMessage
+PASA   tras detach() ya no se registra nada
+PASA   engancharlo antes o después de start() da los mismos mensajes del apply
+PASA   límite de la introducción: lo que ven los hooks en start() es un subconjunto de lo que ve el sondeo cuadro a cuadro
+LÍMITE  introducción de start() — los hooks ven 1 de 3 mensajes (["¡A luchar contra PKMN TRAINER Debugger!"] frente a ["¡A luchar contra PKMN TRAINER Debugger!","¡Machamp es el Pokémon enviado por PKMN TRAINER Debugger!","¡Adelante, Mew!"]): start() avanza 300+idleFrames y 700 frames sin disparar hooks. NO se garantiza captura de la introducción; los applies sí.
+LÍMITE  dos mensajes iguales seguidos — si el juego mostrara dos veces el MISMO texto sin otro distinto entre medias, la lectura del búfer no cambia y se vería uno solo. NO VERIFICADO si el juego lo hace; no apareció en las partidas probadas.
+LÍMITE  resolución del frame — 'frame' = primer frame en que un hook ve el mensaje; el instante real es anterior en 0 a 16 frames (medido arriba).
+LÍMITE  mensajes tras el fin del combate — el conductor deja de avanzar al detectar el resultado (fase 'ended'); lo que el juego mostraría después no se pulsa ni se captura.
+
+49/49 OK

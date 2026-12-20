@@ -1,0 +1,228 @@
+[
+ {
+  "species": 1584,
+  "nombre": "Dun",
+  "level": 150,
+  "item": 492,
+  "moves": [
+   483,
+   355,
+   586,
+   473
+  ],
+  "abilitySlot": 1,
+  "nature": 15,
+  "nature_por_personalidad": 15,
+  "naturaleza_inferida_de_stats": [
+   15
+  ],
+  "ivs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  },
+  "evs": {
+   "hp": 252,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 252
+  },
+  "habilidad": "Multiescamas",
+  "origen_naturaleza": "verificado",
+  "origen_habilidad": "verificado"
+ },
+ {
+  "species": 151,
+  "nombre": "Mew",
+  "level": 150,
+  "item": 463,
+  "moves": [
+   133,
+   460,
+   791,
+   417
+  ],
+  "abilitySlot": 2,
+  "nature": 0,
+  "nature_por_personalidad": 0,
+  "naturaleza_inferida_de_stats": [
+   0,
+   6,
+   12,
+   18,
+   24
+  ],
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 252,
+   "atk": 0,
+   "def": 252,
+   "spe": 6,
+   "spa": 0,
+   "spd": 0
+  },
+  "habilidad": "Impostor",
+  "origen_naturaleza": "verificado",
+  "origen_habilidad": "verificado"
+ },
+ {
+  "species": 1555,
+  "nombre": "Magmortar-Y",
+  "level": 150,
+  "item": 497,
+  "moves": [
+   463,
+   592,
+   192,
+   411
+  ],
+  "abilitySlot": 1,
+  "nature": 15,
+  "nature_por_personalidad": 15,
+  "naturaleza_inferida_de_stats": [
+   15
+  ],
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 6,
+   "atk": 0,
+   "def": 0,
+   "spe": 252,
+   "spa": 252,
+   "spd": 0
+  },
+  "habilidad": "Indefenso",
+  "origen_naturaleza": "verificado",
+  "origen_habilidad": "verificado"
+ },
+ {
+  "species": 791,
+  "nombre": "Solgaleo",
+  "level": 150,
+  "item": 493,
+  "moves": [
+   667,
+   234,
+   394,
+   756
+  ],
+  "abilitySlot": 1,
+  "nature": 3,
+  "nature_por_personalidad": 3,
+  "naturaleza_inferida_de_stats": [
+   3
+  ],
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 252,
+   "atk": 252,
+   "def": 0,
+   "spe": 6,
+   "spa": 0,
+   "spd": 0
+  },
+  "habilidad": "Absorbefuego",
+  "origen_naturaleza": "verificado",
+  "origen_habilidad": "verificado"
+ },
+ {
+  "species": 1659,
+  "nombre": "Crobat-&",
+  "level": 150,
+  "item": 507,
+  "moves": [
+   403,
+   483,
+   188,
+   95
+  ],
+  "abilitySlot": 0,
+  "nature": 15,
+  "nature_por_personalidad": 15,
+  "naturaleza_inferida_de_stats": [
+   15
+  ],
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 6,
+   "atk": 0,
+   "def": 0,
+   "spe": 252,
+   "spa": 252,
+   "spd": 0
+  },
+  "habilidad": "Ojocompuesto",
+  "origen_naturaleza": "verificado",
+  "origen_habilidad": "verificado"
+ },
+ {
+  "species": 250,
+  "nombre": "Ho-Oh",
+  "level": 150,
+  "item": 492,
+  "moves": [
+   836,
+   105,
+   653,
+   791
+  ],
+  "abilitySlot": 2,
+  "nature": 22,
+  "nature_por_personalidad": 4,
+  "naturaleza_inferida_de_stats": [
+   22
+  ],
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 252,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 252
+  },
+  "habilidad": "Regeneración",
+  "origen_naturaleza": "verificado",
+  "origen_habilidad": "verificado"
+ }
+]

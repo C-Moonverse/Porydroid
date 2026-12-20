@@ -1,0 +1,75 @@
+PASA  init devuelve info del servidor fake
+PASA  start devuelve la fase 'action'
+PASA  state: fase, equipos y HP máx 600 (100+10×nivel50, del fake)
+PASA  legal_actions: 2 movimientos y 1 cambio
+PASA  unsupported_actions lista el objeto
+PASA  apply devuelve phase/events/order/state con daño a ambos
+PASA  log lleva spec y la acción jugada
+PASA  replay en el mismo proceso: estado final idéntico
+PASA  log tras el replay igual al original
+PASA  objeto → UnsupportedAction con ctx de la acción
+PASA  movimiento inexistente → RomError tipo 'Error' (no UnsupportedAction)
+PASA  cambio al activo → RomError tipo 'Error' (no UnsupportedAction)
+PASA  id inexistente → RomError tipo 'Error' (no UnsupportedAction)
+PASA  tras 4 rechazos el proceso sigue vivo, mismo pid, y el estado no avanzó
+PASA  método desconocido → ProtocolError, el proceso sigue
+PASA  una línea que no es JSON no mata el proceso
+PASA  apply sin action → error del servidor, sin morir
+PASA  tras los errores, un apply legal funciona
+PASA  with: al salir, el proceso Node ya no existe
+PASA  close() es idempotente
+PASA  clock pasado a init se ignora (info.clock is None)
+PASA  fake: Date del proceso NO está congelado por el puente (avanza)
+PASA  log ya no lleva campo clock
+PASA  replay acepta log con clock residual (se ignora)
+PASA  dos procesos Python (>1,1 s de diferencia) dan el mismo log (fake determinista)
+PASA  llamar antes de init → ProtocolError y el proceso sigue hasta close
+PASA  si el cliente cierra stdin, el servidor sale solo (código 0)
+PASA  el id de la petición vuelve intacto (también si es texto)
+PASA  llamada lenta → RomTimeout en ~0,5 s (no espera los 4 s)
+PASA  tras el timeout el proceso Node está muerto
+PASA  tras el timeout el cliente queda cerrado y avisa
+PASA  timeout por llamada (parámetro) sobre un proceso colgado, y muere
+PASA  proceso que cae sin responder → RomProcessDied con el código 3
+PASA  …y no queda proceso
+PASA  proceso matado desde fuera (SIGKILL) → RomProcessDied
+PASA  salida corrupta del servidor → ProtocolError y se cierra el proceso
+PASA  Node inexistente → RomProcessDied claro
+PASA  respuesta de 5 MB en una línea
+PASA  excepción dentro de with: el proceso se cierra igualmente
+PASA  si Python muere con SIGKILL, el Node hijo termina solo (sin huérfanos)
+PASA  si Python sale sin close() (atexit), el Node hijo termina
+PASA  run: todos los eventos cumplen el esquema v1 del kit
+PASA  run: battle_start primero y battle_end último con ganador coherente
+PASA  run: cada 'turn' del usuario trae el nombre del movimiento y el del rival None
+PASA  run: log devuelto contiene las acciones jugadas
+PASA  daño total del usuario == HP máximo del rival (600): el rival acabó a 0
+PASA  el daño del rival no supera el HP máx. de los suyos (1200)
+PASA  el último daño del usuario marca ko=True
+PASA  policy manual: juega solo las acciones dadas y no emite battle_end si no terminó
+PASA  policy callable (jugada interactiva): elige el slot 1 mientras tiene PP (10 usos en el fake) y termina el combate
+PASA  run con acción de objeto → UnsupportedAction (propagada) y battle_start ya publicado
+PASA  run no deja procesos Node tras el rechazo
+PASA  mapeo: daños en el orden de 'order' (primero el rival), actor = bando contrario
+PASA  mapeo: orden_fiable True cuando 'order' coincide con los daños
+PASA  mapeo: si 'order' no coincide (p. ej. un cambio parece daño) → orden_fiable False
+PASA  mapeo: heal y faint sin daño no generan eventos 'turn' (no hay equivalente)
+PASA  mapeo: daño que deja a 0 → ko True y target_hp_pct 0.0
+PASA  mapeo: una acción de cambio no atribuye nombre de movimiento
+PASA  ganador por HP y código: coherente / incoherente
+PASA  register registra el motor 'porybattle_rom'
+PASA  PENDIENTE kit_python no está junto a la entrega
+PASA  al terminar, ningún server.js huérfano
+PASA  dobles: start → action, double=True, 2 actives
+PASA  dobles: chooser empieza en 0
+PASA  dobles: movimientos traen targets
+PASA  dobles: apply 1ª → resolved=False
+PASA  dobles: apply 2ª → resolved=True
+PASA  dobles: daño tras el turno
+PASA  dobles: apply_turn resuelve
+PASA  dobles: objetivo ilegal → RomError, vivo
+PASA  dobles: combate avanza o termina
+PASA  plugin fake dobles juega turnos
+PASA  plugin fake dobles: battle_start.double
+
+APROBADAS 73 · FALLOS 0

@@ -1,0 +1,138 @@
+01_usar_y_supereficaz  (idle=0)  turnos: attachTextLog == lo que termina de escribirse en pantalla: true
+   [introducción de start(): pantalla 3 mensajes, attachTextLog 1]
+    1. (intro) ¡A luchar contra PKMN TRAINER Debugger!
+    2. (intro) ¡Machamp es el Pokémon enviado por PKMN TRAINER Debugger!
+    3. (intro) ¡Adelante, Mew!
+    4. ¡Mew usó Psíquico!
+    5. ¡Es muy eficaz!
+    6. ¡Machamp enemigo usó Terremoto!
+02_poco_eficaz  (idle=0)  turnos: attachTextLog == lo que termina de escribirse en pantalla: true
+   [introducción de start(): pantalla 3 mensajes, attachTextLog 1]
+    7. (intro) ¡A luchar contra PKMN TRAINER Debugger!
+    8. (intro) ¡Blastoise es el Pokémon enviado por PKMN TRAINER Debugger!
+    9. (intro) ¡Adelante, Blastoise!
+   10. ¡Blastoise usó Pistola Agua!
+   11. No es muy eficaz…
+   12. ¡Blastoise enemigo usó Salpicadura!
+   13. ¡Pero no tuvo ningún efecto!
+03_sin_efecto  (idle=0)  turnos: attachTextLog == lo que termina de escribirse en pantalla: true
+   [introducción de start(): pantalla 3 mensajes, attachTextLog 1]
+   14. (intro) ¡A luchar contra PKMN TRAINER Debugger!
+   15. (intro) ¡Gengar es el Pokémon enviado por PKMN TRAINER Debugger!
+   16. (intro) ¡Adelante, Snorlax!
+   17. ¡Gengar enemigo usó Salpicadura!
+   18. ¡Pero no tuvo ningún efecto!
+   19. ¡Snorlax usó Placaje!
+   20. No afecta a Gengar enemigo…
+-> capturas/hoja_A.png (20 tiras)
+
+04_critico  (idle=0)  turnos: attachTextLog == lo que termina de escribirse en pantalla: true
+   [introducción de start(): pantalla 4 mensajes, attachTextLog 1]
+    1. (intro) ¡A luchar contra PKMN TRAINER Debugger!
+    2. (intro) ¡Blissey es el Pokémon enviado por PKMN TRAINER Debugger!
+    3. (intro) ¡Adelante, Arcanine!
+    4. (intro) ¡Intimidación de Arcanine baja el Ataque de Blissey enemigo!
+    5. ¡Blissey enemigo usó Salpicadura!
+    6. ¡Pero no tuvo ningún efecto!
+    7. ¡Arcanine usó Cuchillada!
+    8. ¡Un golpe crítico!
+05_fallo  (idle=0)  turnos: attachTextLog == lo que termina de escribirse en pantalla: true
+   [introducción de start(): pantalla 3 mensajes, attachTextLog 1]
+    9. (intro) ¡A luchar contra PKMN TRAINER Debugger!
+   10. (intro) ¡Blissey es el Pokémon enviado por PKMN TRAINER Debugger!
+   11. (intro) ¡Adelante, Mew!
+   12. ¡Blissey enemigo usó Salpicadura!
+   13. ¡Pero no tuvo ningún efecto!
+   14. ¡Mew usó Electrocañón!
+   15. ¡El ataque de Mew falló!
+06_ko_rival  (idle=0)  turnos: attachTextLog == lo que termina de escribirse en pantalla: true
+   [introducción de start(): pantalla 3 mensajes, attachTextLog 1]
+   16. (intro) ¡A luchar contra PKMN TRAINER Debugger!
+   17. (intro) ¡Magikarp es el Pokémon enviado por PKMN TRAINER Debugger!
+   18. (intro) ¡Adelante, Solgaleo!
+   19. ¡Solgaleo usó Meteoimpacto!
+   20. No es muy eficaz…
+   21. ¡Magikarp enemigo se debilitó!
+   22. ¡Blissey es el POKéMON enviado por PKMN TRAINER Debugger!
+-> capturas/hoja_B.png (22 tiras)
+
+07_ko_jugador_y_forzado  (idle=0)  turnos: attachTextLog == lo que termina de escribirse en pantalla: true
+   [introducción de start(): pantalla 3 mensajes, attachTextLog 1]
+    1. (intro) ¡A luchar contra PKMN TRAINER Debugger!
+    2. (intro) ¡Solgaleo es el Pokémon enviado por PKMN TRAINER Debugger!
+    3. (intro) ¡Adelante, Magikarp!
+    4. ¡Solgaleo enemigo usó Meteoimpacto!
+    5. No es muy eficaz…
+    6. ¡Magikarp se debilitó!
+    7. ¡Adelante, Mew!
+08_cambio_voluntario_e_intimidacion  (idle=0)  turnos: attachTextLog == lo que termina de escribirse en pantalla: true
+   [introducción de start(): pantalla 3 mensajes, attachTextLog 1]
+    8. (intro) ¡A luchar contra PKMN TRAINER Debugger!
+    9. (intro) ¡Machamp es el Pokémon enviado por PKMN TRAINER Debugger!
+   10. (intro) ¡Adelante, Mew!
+   11. ¡Ya vale, Mew! ¡Ven aquí!
+   12. ¡Adelante, Arcanine!
+   13. ¡Intimidación de Arcanine baja el Ataque de Machamp enemigo!
+   14. ¡Machamp enemigo usó Terremoto!
+   15. ¡Es muy eficaz!
+-> capturas/hoja_C.png (15 tiras)
+
+PARTIDA LARGA (idle=0): 12 applies, 45 mensajes; attachTextLog == pantalla: true
+  turno 1:
+    4. ¡Blissey enemigo usó Cuchillada!
+    5. ¡Blissey usó Cuchillada!
+  turno 2:
+    6. ¡Blissey usó Electrocañón!
+    7. ¡El ataque de Blissey falló!
+    8. ¡Blissey enemigo usó Cuchillada!
+  turno 3:
+    9. ¡Blissey usó Doble Patada!
+   10. ¡Es muy eficaz!
+   11. Nº de golpes: 2.
+   12. ¡Blissey enemigo usó Cuchillada!
+  turno 4:
+   13. ¡Blissey usó Salpicadura!
+   14. ¡Pero no tuvo ningún efecto!
+   15. ¡Blissey enemigo usó Cuchillada!
+  turno 5:
+   16. ¡Ya vale, Blissey! ¡Ven aquí!
+   17. ¡Adelante, Snorlax!
+   18. ¡Blissey enemigo usó Cuchillada!
+  turno 6:
+   19. ¡Blissey enemigo usó Electrocañón!
+   20. ¡El ataque de Blissey enemigo falló!
+   21. ¡Snorlax usó Terremoto!
+  turno 7:
+   22. ¡Blissey enemigo usó Electrocañón!
+   23. ¡El ataque de Blissey enemigo falló!
+   24. ¡Snorlax usó Placaje!
+   25. ¡Blissey enemigo se debilitó!
+   26. Blissey ha ganado 0 puntos de experiencia adicionales.
+   27. Snorlax ha ganado 0 puntos de experiencia adicionales.
+   28. ¡Blissey es el POKéMON enviado por PKMN TRAINER Debugger!
+  turno 8:
+   29. ¡Blissey enemigo usó Doble Patada!
+   30. ¡Es muy eficaz!
+   31. Nº de golpes: 2.
+   32. ¡Snorlax usó Salpicadura!
+   33. ¡Pero no tuvo ningún efecto!
+  turno 9:
+   34. ¡Blissey enemigo usó Doble Patada!
+   35. ¡Es muy eficaz!
+   36. Nº de golpes: 2.
+   37. ¡Snorlax usó Golpe Cuerpo!
+  turno 10:
+   38. ¡Ya vale, Snorlax! ¡Ven aquí!
+   39. ¡Tu puedes, Arcanine!
+   40. ¡Intimidación de Arcanine baja el Ataque de Blissey enemigo!
+   41. ¡Blissey enemigo usó Doble Patada!
+   42. Nº de golpes: 2.
+  turno 11:
+   43. ¡Arcanine usó Trueno!
+   44. ¡El ataque de Arcanine falló!
+   45. ¡Blissey enemigo usó Placaje!
+  turno 12:
+   46. ¡Arcanine usó Salpicadura!
+   47. ¡Pero no tuvo ningún efecto!
+   48. ¡Blissey enemigo usó Placaje!
+-> capturas/hoja_D1.png (tiras 1-24), hoja_D2.png (25-48); las 3 primeras son la introducción de start()

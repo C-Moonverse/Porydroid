@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#16161d">
+<title>Simulador de combate TRE ES 3.1</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Simulador de combate <span>TRE ES 3.1</span></h1>
+  <span id="status" role="status"></span>
+</header>
+
+<!-- 1. Carga de la ROM -->
+<section id="view-rom" class="view">
+  <div class="card narrow">
+    <h2>Carga tu ROM</h2>
+    <p>Selecciona <b>PkmnTeamRocket.gba</b> (Pokémon Team Rocket Edition Español 3.1). Se comprueba su SHA-1 antes de usarla y no sale de tu dispositivo.</p>
+    <label class="btn primary file">Elegir archivo .gba<input id="rom-input" type="file" accept=".gba,application/octet-stream"></label>
+    <p id="rom-msg" class="msg"></p>
+  </div>
+</section>
+
+<!-- 2. Configuración y teambuilder -->
+<section id="view-setup" class="view" hidden>
+  <div class="toolbar">
+    <label>Formato
+      <select id="format"><option value="1">1 vs 1 (individual)</option><option value="2">2 vs 2 (doble)</option></select>
+    </label>
+    <label>Dificultad
+      <select id="difficulty">
+        <option value="facil">Fácil</option><option value="normal" selected>Normal</option>
+        <option value="dificil">Difícil</option><option value="competitivo">Competitivo</option>
+        <option value="imposible">Imposible</option>
+      </select>
+    </label>
+    <p id="difficulty-info" class="hint"></p>
+    <button id="btn-start" class="btn primary">Iniciar Combate</button>
+  </div>
+  <p id="setup-msg" class="msg"></p>
+  <div class="teams">
+    <div class="team" data-side="player"></div>
+    <div class="team" data-side="enemy"></div>
+  </div>
+</section>
+
+<!-- 3. Combate -->
+<section id="view-battle" class="view" hidden>
+  <div class="battle">
+    <canvas id="screen" width="240" height="160"></canvas>
+    <div class="battle-actions">
+      <button id="btn-restart" class="btn">Reiniciar Batalla</button>
+      <button id="btn-edit" class="btn">Editar Equipos</button>
+    </div>
+    <div id="pad" class="pad" aria-label="Controles táctiles">
+      <div class="shoulders"><button data-key="L">L</button><button data-key="R">R</button></div>
+      <div class="dpad">
+        <button data-key="UP" class="up">▲</button><button data-key="LEFT" class="left">◀</button>
+        <button data-key="RIGHT" class="right">▶</button><button data-key="DOWN" class="down">▼</button>
+      </div>
+      <div class="ab"><button data-key="B" class="b">B</button><button data-key="A" class="a">A</button></div>
+    </div>
+    <p class="hint keys">Teclado: flechas · X = A · Z = B · A = L · S = R</p>
+  </div>
+  <div id="summary" class="card summary" hidden></div>
+</section>
+
+<template id="tpl-team">
+  <div class="team-head">
+    <h2></h2>
+    <div class="team-tools">
+      <button class="btn small add">+ Pokémon</button>
+      <button class="btn small import">Importar Showdown</button>
+      <button class="btn small export">Exportar</button>
+    </div>
+  </div>
+  <div class="io" hidden>
+    <textarea rows="10" spellcheck="false" placeholder="Pega el equipo en formato Showdown (nombres en español, como en el juego)"></textarea>
+    <div><button class="btn small primary apply">Aplicar</button> <button class="btn small close">Cerrar</button></div>
+  </div>
+  <div class="mons"></div>
+</template>
+
+<template id="tpl-mon">
+  <div class="mon card">
+    <div class="row">
+      <label class="grow">Especie<input class="species" list="dl-species" autocomplete="off"></label>
+      <button class="btn small remove" title="Quitar">✕</button>
+    </div>
+    <div class="row">
+      <label>Mote<input class="nickname" maxlength="12"></label>
+      <label>Nivel<input class="level" type="number" min="1" max="150"></label>
+      <label>Género<select class="gender"><option value="">—</option><option value="M">♂</option><option value="F">♀</option></select></label>
+      <label class="check"><input class="shiny" type="checkbox">Shiny</label>
+    </div>
+    <div class="row">
+      <label class="grow">Objeto<input class="item" list="dl-items" autocomplete="off" placeholder="(ninguno)"></label>
+      <label class="grow">Habilidad<select class="ability"></select></label>
+      <label>Naturaleza<select class="nature"></select></label>
+    </div>
+    <div class="moves"></div>
+    <details><summary>EVs / IVs</summary><div class="stats"></div></details>
+  </div>
+</template>
+
+<datalist id="dl-species"></datalist>
+<datalist id="dl-items"></datalist>
+
+<script src="tre_core.js"></script>
+<script src="bridge.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

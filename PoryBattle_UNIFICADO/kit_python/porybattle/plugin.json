@@ -1,0 +1,8 @@
+{
+  "id": "porybattle",
+  "name": "PoryBattle",
+  "version": "0.2.0",
+  "entry": "plugin.py",
+  "provides": ["engine:porybattle", "reader:analitica", "api:Battle", "api:replay", "api:position_value"],
+  "requires": {"porydroid": ">=1.0.0", "event_schema": 1, "log_format": 1}
+}

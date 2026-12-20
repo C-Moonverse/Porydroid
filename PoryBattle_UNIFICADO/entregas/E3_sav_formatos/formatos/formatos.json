@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "estado_de_las_listas": "VACÍAS. Las listas de bans las define la persona dueña del proyecto; este archivo no contiene ninguna lista inventada.",
+  "formatos": [
+    {
+      "id": "ffa",
+      "nombre": "FFA",
+      "usa_clausulas_smogon": false,
+      "especies_prohibidas": [],
+      "especies_permitidas": null,
+      "habilidades_prohibidas": [],
+      "objetos_prohibidos": [],
+      "movimientos_prohibidos": [],
+      "dificultad_motor": "dificil",
+      "notas": "Sin cláusulas de Smogon: el equipo puede traer Hipnosis, especies repetidas, etc. Como las cláusulas del WASM van atadas a la dificultad, este formato solo puede jugarse con la IA 'dificil' (la IA 'competitivo' exigiría cláusulas). Limitación del WASM, no de este validador."
+    },
+    {
+      "id": "au",
+      "nombre": "AU",
+      "usa_clausulas_smogon": true,
+      "especies_prohibidas": [],
+      "especies_permitidas": null,
+      "habilidades_prohibidas": [],
+      "objetos_prohibidos": [],
+      "movimientos_prohibidos": [],
+      "dificultad_motor": "competitivo",
+      "notas": "Cláusulas del WASM (Smogon Gen 9 OU), atadas a la dificultad: no se pueden activar, quitar ni cambiar por formato. Medido en este simulador: prohíbe 15 movimientos, 5 objetos y 5 habilidades (ver LISTAS.md) y exige especies no repetidas; no prohíbe ninguna especie. Las diferencias de AU respecto a OU salen solo de las listas de este formato (hoy vacías)."
+    },
+    {
+      "id": "ubers",
+      "nombre": "Ubers",
+      "usa_clausulas_smogon": true,
+      "especies_prohibidas": [],
+      "especies_permitidas": null,
+      "habilidades_prohibidas": [],
+      "objetos_prohibidos": [],
+      "movimientos_prohibidos": [],
+      "dificultad_motor": "competitivo",
+      "notas": "Cláusulas del WASM (Smogon Gen 9 OU), atadas a la dificultad: no se pueden activar, quitar ni cambiar por formato. Medido en este simulador: prohíbe 15 movimientos, 5 objetos y 5 habilidades (ver LISTAS.md) y exige especies no repetidas; no prohíbe ninguna especie. Si Ubers debiera tener cláusulas distintas a OU, hoy es imposible: el WASM solo trae las de OU."
+    },
+    {
+      "id": "ou",
+      "nombre": "OU",
+      "usa_clausulas_smogon": true,
+      "especies_prohibidas": [],
+      "especies_permitidas": null,
+      "habilidades_prohibidas": [],
+      "objetos_prohibidos": [],
+      "movimientos_prohibidos": [],
+      "dificultad_motor": "competitivo",
+      "notas": "Cláusulas del WASM (Smogon Gen 9 OU), atadas a la dificultad: no se pueden activar, quitar ni cambiar por formato. Medido en este simulador: prohíbe 15 movimientos, 5 objetos y 5 habilidades (ver LISTAS.md) y exige especies no repetidas; no prohíbe ninguna especie."
+    },
+    {
+      "id": "uu",
+      "nombre": "UU",
+      "usa_clausulas_smogon": true,
+      "especies_prohibidas": [],
+      "especies_permitidas": null,
+      "habilidades_prohibidas": [],
+      "objetos_prohibidos": [],
+      "movimientos_prohibidos": [],
+      "dificultad_motor": "competitivo",
+      "notas": "Cláusulas del WASM (Smogon Gen 9 OU), atadas a la dificultad: no se pueden activar, quitar ni cambiar por formato. Medido en este simulador: prohíbe 15 movimientos, 5 objetos y 5 habilidades (ver LISTAS.md) y exige especies no repetidas; no prohíbe ninguna especie. Las diferencias de UU respecto a OU salen solo de las listas de este formato (hoy vacías)."
+    }
+  ]
+}

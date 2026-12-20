@@ -1,0 +1,4567 @@
+{
+ "casos": 120,
+ "con_diferencia": 0,
+ "detalle": [
+  {
+   "especie": "Garchomp",
+   "nivel": 50,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 183,
+    "atk": 150,
+    "def": 115,
+    "spa": 100,
+    "spd": 105,
+    "spe": 122
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Garchomp",
+   "nivel": 50,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 184,
+    "atk": 182,
+    "def": 115,
+    "spa": 90,
+    "spd": 105,
+    "spe": 169
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Garchomp",
+   "nivel": 50,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 180,
+    "atk": 137,
+    "def": 120,
+    "spa": 113,
+    "spd": 97,
+    "spe": 114
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Garchomp",
+   "nivel": 100,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 357,
+    "atk": 296,
+    "def": 226,
+    "spa": 196,
+    "spd": 206,
+    "spe": 240
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Garchomp",
+   "nivel": 100,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 358,
+    "atk": 359,
+    "def": 226,
+    "spa": 176,
+    "spd": 206,
+    "spe": 333
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Garchomp",
+   "nivel": 100,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 351,
+    "atk": 271,
+    "def": 235,
+    "spa": 221,
+    "spd": 189,
+    "spe": 224
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Charizard",
+   "nivel": 50,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 153,
+    "atk": 119,
+    "def": 98,
+    "spa": 129,
+    "spd": 105,
+    "spe": 120
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Charizard",
+   "nivel": 50,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 154,
+    "atk": 151,
+    "def": 98,
+    "spa": 116,
+    "spd": 105,
+    "spe": 167
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Charizard",
+   "nivel": 50,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 150,
+    "atk": 109,
+    "def": 103,
+    "spa": 145,
+    "spd": 97,
+    "spe": 112
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Charizard",
+   "nivel": 100,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 297,
+    "atk": 234,
+    "def": 192,
+    "spa": 254,
+    "spd": 206,
+    "spe": 236
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Charizard",
+   "nivel": 100,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 298,
+    "atk": 297,
+    "def": 192,
+    "spa": 228,
+    "spd": 206,
+    "spe": 328
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Charizard",
+   "nivel": 100,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 291,
+    "atk": 216,
+    "def": 201,
+    "spa": 284,
+    "spd": 189,
+    "spe": 220
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Blastoise",
+   "nivel": 50,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 174,
+    "atk": 103,
+    "def": 140,
+    "spa": 105,
+    "spd": 125,
+    "spe": 78
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Blastoise",
+   "nivel": 50,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 175,
+    "atk": 135,
+    "def": 140,
+    "spa": 94,
+    "spd": 125,
+    "spe": 121
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Blastoise",
+   "nivel": 50,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 171,
+    "atk": 95,
+    "def": 145,
+    "spa": 118,
+    "spd": 117,
+    "spe": 70
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Blastoise",
+   "nivel": 100,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 339,
+    "atk": 202,
+    "def": 276,
+    "spa": 206,
+    "spd": 246,
+    "spe": 152
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Blastoise",
+   "nivel": 100,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 340,
+    "atk": 265,
+    "def": 276,
+    "spa": 185,
+    "spd": 246,
+    "spe": 236
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Blastoise",
+   "nivel": 100,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 333,
+    "atk": 187,
+    "def": 285,
+    "spa": 232,
+    "spd": 229,
+    "spe": 136
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Venusaur",
+   "nivel": 50,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 165,
+    "atk": 105,
+    "def": 113,
+    "spa": 130,
+    "spd": 130,
+    "spe": 80
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Venusaur",
+   "nivel": 50,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 166,
+    "atk": 137,
+    "def": 113,
+    "spa": 117,
+    "spd": 130,
+    "spe": 123
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Venusaur",
+   "nivel": 50,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 162,
+    "atk": 97,
+    "def": 118,
+    "spa": 146,
+    "spd": 122,
+    "spe": 72
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Venusaur",
+   "nivel": 100,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 321,
+    "atk": 206,
+    "def": 222,
+    "spa": 256,
+    "spd": 256,
+    "spe": 156
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Venusaur",
+   "nivel": 100,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 322,
+    "atk": 269,
+    "def": 222,
+    "spa": 230,
+    "spd": 256,
+    "spe": 240
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Venusaur",
+   "nivel": 100,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 315,
+    "atk": 190,
+    "def": 231,
+    "spa": 287,
+    "spd": 239,
+    "spe": 140
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Pikachu",
+   "nivel": 50,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 110,
+    "atk": 75,
+    "def": 60,
+    "spa": 70,
+    "spd": 70,
+    "spe": 110
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Pikachu",
+   "nivel": 50,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 111,
+    "atk": 107,
+    "def": 60,
+    "spa": 63,
+    "spd": 70,
+    "spe": 156
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Pikachu",
+   "nivel": 50,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 107,
+    "atk": 70,
+    "def": 65,
+    "spa": 80,
+    "spd": 62,
+    "spe": 102
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Pikachu",
+   "nivel": 100,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 211,
+    "atk": 146,
+    "def": 116,
+    "spa": 136,
+    "spd": 136,
+    "spe": 216
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Pikachu",
+   "nivel": 100,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 212,
+    "atk": 209,
+    "def": 116,
+    "spa": 122,
+    "spd": 136,
+    "spe": 306
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Pikachu",
+   "nivel": 100,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 205,
+    "atk": 136,
+    "def": 125,
+    "spa": 155,
+    "spd": 119,
+    "spe": 200
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Gengar",
+   "nivel": 50,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 145,
+    "atk": 95,
+    "def": 80,
+    "spa": 160,
+    "spd": 117,
+    "spe": 130
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Gengar",
+   "nivel": 50,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 146,
+    "atk": 127,
+    "def": 80,
+    "spa": 144,
+    "spd": 117,
+    "spe": 178
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Gengar",
+   "nivel": 50,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 142,
+    "atk": 88,
+    "def": 85,
+    "spa": 179,
+    "spd": 109,
+    "spe": 122
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Gengar",
+   "nivel": 100,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 281,
+    "atk": 186,
+    "def": 156,
+    "spa": 316,
+    "spd": 230,
+    "spe": 256
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Gengar",
+   "nivel": 100,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 282,
+    "atk": 249,
+    "def": 156,
+    "spa": 284,
+    "spd": 230,
+    "spe": 350
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Gengar",
+   "nivel": 100,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 275,
+    "atk": 172,
+    "def": 165,
+    "spa": 353,
+    "spd": 213,
+    "spe": 240
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Alakazam",
+   "nivel": 50,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 130,
+    "atk": 70,
+    "def": 65,
+    "spa": 155,
+    "spd": 115,
+    "spe": 140
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Alakazam",
+   "nivel": 50,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 131,
+    "atk": 102,
+    "def": 65,
+    "spa": 139,
+    "spd": 115,
+    "spe": 189
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Alakazam",
+   "nivel": 50,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 127,
+    "atk": 65,
+    "def": 70,
+    "spa": 173,
+    "spd": 107,
+    "spe": 132
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Alakazam",
+   "nivel": 100,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 251,
+    "atk": 136,
+    "def": 126,
+    "spa": 306,
+    "spd": 226,
+    "spe": 276
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Alakazam",
+   "nivel": 100,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 252,
+    "atk": 199,
+    "def": 126,
+    "spa": 275,
+    "spd": 226,
+    "spe": 372
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Alakazam",
+   "nivel": 100,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 245,
+    "atk": 127,
+    "def": 135,
+    "spa": 342,
+    "spd": 209,
+    "spe": 260
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Machamp",
+   "nivel": 50,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 175,
+    "atk": 156,
+    "def": 130,
+    "spa": 85,
+    "spd": 105,
+    "spe": 75
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Machamp",
+   "nivel": 50,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 176,
+    "atk": 188,
+    "def": 130,
+    "spa": 76,
+    "spd": 105,
+    "spe": 117
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Machamp",
+   "nivel": 50,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 172,
+    "atk": 143,
+    "def": 135,
+    "spa": 96,
+    "spd": 97,
+    "spe": 67
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Machamp",
+   "nivel": 100,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 341,
+    "atk": 308,
+    "def": 256,
+    "spa": 166,
+    "spd": 206,
+    "spe": 146
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Machamp",
+   "nivel": 100,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 342,
+    "atk": 371,
+    "def": 256,
+    "spa": 149,
+    "spd": 206,
+    "spe": 229
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Machamp",
+   "nivel": 100,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 335,
+    "atk": 282,
+    "def": 265,
+    "spa": 188,
+    "spd": 189,
+    "spe": 130
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Gyarados",
+   "nivel": 50,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 170,
+    "atk": 145,
+    "def": 99,
+    "spa": 80,
+    "spd": 120,
+    "spe": 101
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Gyarados",
+   "nivel": 50,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 171,
+    "atk": 177,
+    "def": 99,
+    "spa": 72,
+    "spd": 120,
+    "spe": 146
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Gyarados",
+   "nivel": 50,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 167,
+    "atk": 133,
+    "def": 104,
+    "spa": 91,
+    "spd": 112,
+    "spe": 93
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Gyarados",
+   "nivel": 100,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 331,
+    "atk": 286,
+    "def": 194,
+    "spa": 156,
+    "spd": 236,
+    "spe": 198
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Gyarados",
+   "nivel": 100,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 332,
+    "atk": 349,
+    "def": 194,
+    "spa": 140,
+    "spd": 236,
+    "spe": 287
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Gyarados",
+   "nivel": 100,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 325,
+    "atk": 262,
+    "def": 203,
+    "spa": 177,
+    "spd": 219,
+    "spe": 182
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Dragonite",
+   "nivel": 50,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 166,
+    "atk": 154,
+    "def": 115,
+    "spa": 120,
+    "spd": 120,
+    "spe": 100
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Dragonite",
+   "nivel": 50,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 167,
+    "atk": 186,
+    "def": 115,
+    "spa": 108,
+    "spd": 120,
+    "spe": 145
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Dragonite",
+   "nivel": 50,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 163,
+    "atk": 141,
+    "def": 120,
+    "spa": 135,
+    "spd": 112,
+    "spe": 92
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Dragonite",
+   "nivel": 100,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 323,
+    "atk": 304,
+    "def": 226,
+    "spa": 236,
+    "spd": 236,
+    "spe": 196
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Dragonite",
+   "nivel": 100,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 324,
+    "atk": 367,
+    "def": 226,
+    "spa": 212,
+    "spd": 236,
+    "spe": 284
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Dragonite",
+   "nivel": 100,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 317,
+    "atk": 279,
+    "def": 235,
+    "spa": 265,
+    "spd": 219,
+    "spe": 180
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Tyranitar",
+   "nivel": 50,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 175,
+    "atk": 154,
+    "def": 130,
+    "spa": 115,
+    "spd": 120,
+    "spe": 81
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Tyranitar",
+   "nivel": 50,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 176,
+    "atk": 186,
+    "def": 130,
+    "spa": 103,
+    "spd": 120,
+    "spe": 124
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Tyranitar",
+   "nivel": 50,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 172,
+    "atk": 141,
+    "def": 135,
+    "spa": 129,
+    "spd": 112,
+    "spe": 73
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Tyranitar",
+   "nivel": 100,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 341,
+    "atk": 304,
+    "def": 256,
+    "spa": 226,
+    "spd": 236,
+    "spe": 158
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Tyranitar",
+   "nivel": 100,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 342,
+    "atk": 367,
+    "def": 256,
+    "spa": 203,
+    "spd": 236,
+    "spe": 243
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Tyranitar",
+   "nivel": 100,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 335,
+    "atk": 279,
+    "def": 265,
+    "spa": 254,
+    "spd": 219,
+    "spe": 142
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Metagross",
+   "nivel": 50,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 155,
+    "atk": 155,
+    "def": 150,
+    "spa": 115,
+    "spd": 110,
+    "spe": 90
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Metagross",
+   "nivel": 50,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 156,
+    "atk": 187,
+    "def": 150,
+    "spa": 103,
+    "spd": 110,
+    "spe": 134
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Metagross",
+   "nivel": 50,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 152,
+    "atk": 142,
+    "def": 155,
+    "spa": 129,
+    "spd": 102,
+    "spe": 82
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Metagross",
+   "nivel": 100,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 301,
+    "atk": 306,
+    "def": 296,
+    "spa": 226,
+    "spd": 216,
+    "spe": 176
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Metagross",
+   "nivel": 100,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 302,
+    "atk": 369,
+    "def": 296,
+    "spa": 203,
+    "spd": 216,
+    "spe": 262
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Metagross",
+   "nivel": 100,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 295,
+    "atk": 280,
+    "def": 305,
+    "spa": 254,
+    "spd": 199,
+    "spe": 160
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Snorlax",
+   "nivel": 50,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 235,
+    "atk": 130,
+    "def": 85,
+    "spa": 85,
+    "spd": 130,
+    "spe": 50
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Snorlax",
+   "nivel": 50,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 236,
+    "atk": 162,
+    "def": 85,
+    "spa": 76,
+    "spd": 130,
+    "spe": 90
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Snorlax",
+   "nivel": 50,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 232,
+    "atk": 119,
+    "def": 90,
+    "spa": 96,
+    "spd": 122,
+    "spe": 42
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Snorlax",
+   "nivel": 100,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 461,
+    "atk": 256,
+    "def": 166,
+    "spa": 166,
+    "spd": 256,
+    "spe": 96
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Snorlax",
+   "nivel": 100,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 462,
+    "atk": 319,
+    "def": 166,
+    "spa": 149,
+    "spd": 256,
+    "spe": 174
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Snorlax",
+   "nivel": 100,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 455,
+    "atk": 235,
+    "def": 175,
+    "spa": 188,
+    "spd": 239,
+    "spe": 80
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Lucario",
+   "nivel": 50,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 145,
+    "atk": 130,
+    "def": 90,
+    "spa": 135,
+    "spd": 90,
+    "spe": 110
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Lucario",
+   "nivel": 50,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 146,
+    "atk": 162,
+    "def": 90,
+    "spa": 121,
+    "spd": 90,
+    "spe": 156
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Lucario",
+   "nivel": 50,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 142,
+    "atk": 119,
+    "def": 95,
+    "spa": 151,
+    "spd": 82,
+    "spe": 102
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Lucario",
+   "nivel": 100,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 281,
+    "atk": 256,
+    "def": 176,
+    "spa": 266,
+    "spd": 176,
+    "spe": 216
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Lucario",
+   "nivel": 100,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 282,
+    "atk": 319,
+    "def": 176,
+    "spa": 239,
+    "spd": 176,
+    "spe": 306
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Lucario",
+   "nivel": 100,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 275,
+    "atk": 235,
+    "def": 185,
+    "spa": 298,
+    "spd": 159,
+    "spe": 200
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Salamence",
+   "nivel": 50,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 170,
+    "atk": 155,
+    "def": 100,
+    "spa": 130,
+    "spd": 100,
+    "spe": 120
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Salamence",
+   "nivel": 50,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 171,
+    "atk": 187,
+    "def": 100,
+    "spa": 117,
+    "spd": 100,
+    "spe": 167
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Salamence",
+   "nivel": 50,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 167,
+    "atk": 142,
+    "def": 105,
+    "spa": 146,
+    "spd": 92,
+    "spe": 112
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Salamence",
+   "nivel": 100,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 331,
+    "atk": 306,
+    "def": 196,
+    "spa": 256,
+    "spd": 196,
+    "spe": 236
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Salamence",
+   "nivel": 100,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 332,
+    "atk": 369,
+    "def": 196,
+    "spa": 230,
+    "spd": 196,
+    "spe": 328
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Salamence",
+   "nivel": 100,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 325,
+    "atk": 280,
+    "def": 205,
+    "spa": 287,
+    "spd": 179,
+    "spe": 220
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Scizor",
+   "nivel": 50,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 155,
+    "atk": 150,
+    "def": 120,
+    "spa": 75,
+    "spd": 110,
+    "spe": 95
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Scizor",
+   "nivel": 50,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 156,
+    "atk": 182,
+    "def": 120,
+    "spa": 67,
+    "spd": 110,
+    "spe": 139
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Scizor",
+   "nivel": 50,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 152,
+    "atk": 137,
+    "def": 125,
+    "spa": 85,
+    "spd": 102,
+    "spe": 87
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Scizor",
+   "nivel": 100,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 301,
+    "atk": 296,
+    "def": 236,
+    "spa": 146,
+    "spd": 216,
+    "spe": 186
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Scizor",
+   "nivel": 100,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 302,
+    "atk": 359,
+    "def": 236,
+    "spa": 131,
+    "spd": 216,
+    "spe": 273
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Scizor",
+   "nivel": 100,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 295,
+    "atk": 271,
+    "def": 245,
+    "spa": 166,
+    "spd": 199,
+    "spe": 170
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Blissey",
+   "nivel": 50,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 330,
+    "atk": 30,
+    "def": 30,
+    "spa": 95,
+    "spd": 155,
+    "spe": 75
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Blissey",
+   "nivel": 50,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 331,
+    "atk": 62,
+    "def": 30,
+    "spa": 85,
+    "spd": 155,
+    "spe": 117
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Blissey",
+   "nivel": 50,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 327,
+    "atk": 29,
+    "def": 35,
+    "spa": 107,
+    "spd": 147,
+    "spe": 67
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Blissey",
+   "nivel": 100,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 651,
+    "atk": 56,
+    "def": 56,
+    "spa": 186,
+    "spd": 306,
+    "spe": 146
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Blissey",
+   "nivel": 100,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 652,
+    "atk": 119,
+    "def": 56,
+    "spa": 167,
+    "spd": 306,
+    "spe": 229
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Blissey",
+   "nivel": 100,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 645,
+    "atk": 55,
+    "def": 65,
+    "spa": 210,
+    "spd": 289,
+    "spe": 130
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Skarmory",
+   "nivel": 50,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 140,
+    "atk": 100,
+    "def": 160,
+    "spa": 60,
+    "spd": 90,
+    "spe": 90
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Skarmory",
+   "nivel": 50,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 141,
+    "atk": 132,
+    "def": 160,
+    "spa": 54,
+    "spd": 90,
+    "spe": 134
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Skarmory",
+   "nivel": 50,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 137,
+    "atk": 92,
+    "def": 165,
+    "spa": 69,
+    "spd": 82,
+    "spe": 82
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Skarmory",
+   "nivel": 100,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 271,
+    "atk": 196,
+    "def": 316,
+    "spa": 116,
+    "spd": 176,
+    "spe": 176
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Skarmory",
+   "nivel": 100,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 272,
+    "atk": 259,
+    "def": 316,
+    "spa": 104,
+    "spd": 176,
+    "spe": 262
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Skarmory",
+   "nivel": 100,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 265,
+    "atk": 181,
+    "def": 325,
+    "spa": 133,
+    "spd": 159,
+    "spe": 160
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Gardevoir",
+   "nivel": 50,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 143,
+    "atk": 85,
+    "def": 85,
+    "spa": 145,
+    "spd": 135,
+    "spe": 100
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Gardevoir",
+   "nivel": 50,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 144,
+    "atk": 117,
+    "def": 85,
+    "spa": 130,
+    "spd": 135,
+    "spe": 145
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Gardevoir",
+   "nivel": 50,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 140,
+    "atk": 79,
+    "def": 90,
+    "spa": 162,
+    "spd": 127,
+    "spe": 92
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Gardevoir",
+   "nivel": 100,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 277,
+    "atk": 166,
+    "def": 166,
+    "spa": 286,
+    "spd": 266,
+    "spe": 196
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Gardevoir",
+   "nivel": 100,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 278,
+    "atk": 229,
+    "def": 166,
+    "spa": 257,
+    "spd": 266,
+    "spe": 284
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Gardevoir",
+   "nivel": 100,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 271,
+    "atk": 154,
+    "def": 175,
+    "spa": 320,
+    "spd": 249,
+    "spe": 180
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Jolteon",
+   "nivel": 50,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 140,
+    "atk": 85,
+    "def": 80,
+    "spa": 130,
+    "spd": 115,
+    "spe": 150
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Jolteon",
+   "nivel": 50,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 141,
+    "atk": 117,
+    "def": 80,
+    "spa": 117,
+    "spd": 115,
+    "spe": 200
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Jolteon",
+   "nivel": 50,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 137,
+    "atk": 79,
+    "def": 85,
+    "spa": 146,
+    "spd": 107,
+    "spe": 142
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Jolteon",
+   "nivel": 100,
+   "cfg": "A_neutro_iv31_ev0",
+   "naturaleza": 0,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spe": 0,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 271,
+    "atk": 166,
+    "def": 156,
+    "spa": 256,
+    "spd": 226,
+    "spe": 296
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Jolteon",
+   "nivel": 100,
+   "cfg": "B_jolly_252atk252spe",
+   "naturaleza": 13,
+   "ivs": {
+    "hp": 31,
+    "atk": 31,
+    "def": 31,
+    "spe": 31,
+    "spa": 31,
+    "spd": 31
+   },
+   "evs": {
+    "hp": 4,
+    "atk": 252,
+    "def": 0,
+    "spe": 252,
+    "spa": 0,
+    "spd": 0
+   },
+   "ram": {
+    "hp": 272,
+    "atk": 229,
+    "def": 156,
+    "spa": 230,
+    "spd": 226,
+    "spe": 394
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  },
+  {
+   "especie": "Jolteon",
+   "nivel": 100,
+   "cfg": "C_modest_iv_mixtos",
+   "naturaleza": 15,
+   "ivs": {
+    "hp": 0,
+    "atk": 17,
+    "def": 25,
+    "spe": 5,
+    "spa": 31,
+    "spd": 12
+   },
+   "evs": {
+    "hp": 100,
+    "atk": 80,
+    "def": 60,
+    "spe": 40,
+    "spa": 20,
+    "spd": 10
+   },
+   "ram": {
+    "hp": 265,
+    "atk": 154,
+    "def": 165,
+    "spa": 287,
+    "spd": 209,
+    "spe": 280
+   },
+   "dif": {
+    "hp": 0,
+    "atk": 0,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 0
+   }
+  }
+ ],
+ "nota": "ram = stats leídos de gPlayerParty/gEnemyParty tras iniciar el combate; los escribe el bridge del simulador, no CalculateMonStats de la ROM"
+}

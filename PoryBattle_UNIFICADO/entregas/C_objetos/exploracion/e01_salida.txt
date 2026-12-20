@@ -1,0 +1,17 @@
+DESIGN {
+  "equipped_in_set": true,
+  "field": "item",
+  "written_at": "bridge._writeSpecs: DataView setUint16(o+4, m.item||0)",
+  "applied_at": "host_start / host_validate (WASM)",
+  "bag_in_battle": false,
+  "mid_battle_change_via_api": false,
+  "reason_no_mid_battle": "tre_core exporta _host_read32 pero NO _host_write32; cambiar objeto en RAM a mitad de combate no está expuesto",
+  "debug_owner_note": "En modo debug de la ROM los objetos eran cambiables; para replicarlo haría falta export de escritura RAM o menú de debug en el WASM (petición a coordinador / B)"
+}
+Restos id 492
+validate sin objeto: null
+validate con Restos: null
+start con Restos: phase action frames 1004
+apply move ok phase action frames 1736 outcome undefined
+host exports: _host_alloc, _host_catalog, _host_error, _host_framebuffer, _host_free, _host_init, _host_make_base, _host_outcome, _host_read32, _host_run, _host_set_keys, _host_spec_size, _host_start, _host_summary, _host_validate
+has _host_write32: false

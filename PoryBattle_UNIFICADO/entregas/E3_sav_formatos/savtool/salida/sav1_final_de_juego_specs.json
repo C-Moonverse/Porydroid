@@ -1,0 +1,3397 @@
+[
+ {
+  "species": 1584,
+  "level": 150,
+  "item": 492,
+  "moves": [
+   483,
+   355,
+   586,
+   473
+  ],
+  "abilitySlot": 1,
+  "nature": 15,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 255,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  },
+  "evs": {
+   "hp": 252,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 252
+  }
+ },
+ {
+  "species": 151,
+  "level": 150,
+  "item": 463,
+  "moves": [
+   133,
+   460,
+   791,
+   417
+  ],
+  "abilitySlot": 2,
+  "nature": 0,
+  "shiny": false,
+  "gender": "",
+  "nickname": "Maniacc",
+  "friendship": 255,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 252,
+   "atk": 0,
+   "def": 252,
+   "spe": 6,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 1555,
+  "level": 150,
+  "item": 497,
+  "moves": [
+   463,
+   592,
+   192,
+   411
+  ],
+  "abilitySlot": 1,
+  "nature": 15,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "Vodka",
+  "friendship": 255,
+  "ppBonuses": 240,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 6,
+   "atk": 0,
+   "def": 0,
+   "spe": 252,
+   "spa": 252,
+   "spd": 0
+  }
+ },
+ {
+  "species": 791,
+  "level": 150,
+  "item": 493,
+  "moves": [
+   667,
+   234,
+   394,
+   756
+  ],
+  "abilitySlot": 1,
+  "nature": 3,
+  "shiny": false,
+  "gender": "",
+  "nickname": "",
+  "friendship": 9,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 252,
+   "atk": 252,
+   "def": 0,
+   "spe": 6,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 1659,
+  "level": 150,
+  "item": 507,
+  "moves": [
+   403,
+   483,
+   188,
+   95
+  ],
+  "abilitySlot": 0,
+  "nature": 15,
+  "shiny": false,
+  "gender": "",
+  "nickname": "",
+  "friendship": 78,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 6,
+   "atk": 0,
+   "def": 0,
+   "spe": 252,
+   "spa": 252,
+   "spd": 0
+  }
+ },
+ {
+  "species": 250,
+  "level": 150,
+  "item": 492,
+  "moves": [
+   836,
+   105,
+   653,
+   791
+  ],
+  "abilitySlot": 2,
+  "nature": 22,
+  "shiny": false,
+  "gender": "",
+  "nickname": "",
+  "friendship": 255,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 252,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 252
+  }
+ },
+ {
+  "species": 240,
+  "level": 5,
+  "item": 0,
+  "moves": [
+   43,
+   123,
+   52,
+   0
+  ],
+  "abilitySlot": 0,
+  "nature": 2,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 10,
+   "atk": 7,
+   "def": 21,
+   "spe": 4,
+   "spa": 14,
+   "spd": 10
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 1556,
+  "level": 105,
+  "item": 0,
+  "moves": [
+   40,
+   10,
+   39,
+   154
+  ],
+  "abilitySlot": 0,
+  "nature": 11,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "",
+  "friendship": 233,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 133,
+  "level": 5,
+  "item": 0,
+  "moves": [
+   45,
+   33,
+   39,
+   28
+  ],
+  "abilitySlot": 1,
+  "nature": 16,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 16,
+   "atk": 24,
+   "def": 4,
+   "spe": 27,
+   "spa": 23,
+   "spd": 21
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 133,
+  "level": 5,
+  "item": 0,
+  "moves": [
+   45,
+   33,
+   39,
+   28
+  ],
+  "abilitySlot": 0,
+  "nature": 23,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 9,
+   "atk": 26,
+   "def": 17,
+   "spe": 29,
+   "spa": 6,
+   "spd": 7
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 133,
+  "level": 5,
+  "item": 0,
+  "moves": [
+   45,
+   33,
+   39,
+   28
+  ],
+  "abilitySlot": 1,
+  "nature": 17,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 18,
+   "atk": 20,
+   "def": 4,
+   "spe": 28,
+   "spa": 9,
+   "spd": 0
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 243,
+  "level": 105,
+  "item": 0,
+  "moves": [
+   192,
+   115,
+   241,
+   113
+  ],
+  "abilitySlot": 2,
+  "nature": 13,
+  "shiny": false,
+  "gender": "",
+  "nickname": "Suzuka",
+  "friendship": 255,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 4,
+   "atk": 2,
+   "def": 0,
+   "spe": 252,
+   "spa": 252,
+   "spd": 0
+  }
+ },
+ {
+  "species": 236,
+  "level": 6,
+  "item": 0,
+  "moves": [
+   33,
+   252,
+   193,
+   0
+  ],
+  "abilitySlot": 1,
+  "nature": 20,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 10,
+   "atk": 0,
+   "def": 12,
+   "spe": 7,
+   "spa": 28,
+   "spd": 16
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 106,
+  "level": 20,
+  "item": 0,
+  "moves": [
+   96,
+   27,
+   26,
+   280
+  ],
+  "abilitySlot": 1,
+  "nature": 11,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 200,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 29,
+   "atk": 24,
+   "def": 17,
+   "spe": 6,
+   "spa": 30,
+   "spd": 13
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 2,
+   "def": 0,
+   "spe": 2,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 1550,
+  "level": 108,
+  "item": 0,
+  "moves": [
+   94,
+   357,
+   375,
+   248
+  ],
+  "abilitySlot": 0,
+  "nature": 8,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 201,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 138,
+  "level": 30,
+  "item": 0,
+  "moves": [
+   205,
+   43,
+   341,
+   362
+  ],
+  "abilitySlot": 1,
+  "nature": 7,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 6,
+   "atk": 20,
+   "def": 12,
+   "spe": 28,
+   "spa": 17,
+   "spd": 26
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 1,
+  "level": 15,
+  "item": 0,
+  "moves": [
+   22,
+   77,
+   79,
+   36
+  ],
+  "abilitySlot": 1,
+  "nature": 3,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 3,
+   "atk": 24,
+   "def": 14,
+   "spe": 31,
+   "spa": 3,
+   "spd": 3
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 1615,
+  "level": 15,
+  "item": 0,
+  "moves": [
+   421,
+   69,
+   106,
+   279
+  ],
+  "abilitySlot": 0,
+  "nature": 18,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 10,
+   "atk": 5,
+   "def": 14,
+   "spe": 15,
+   "spa": 2,
+   "spd": 3
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 233,
+  "level": 40,
+  "item": 0,
+  "moves": [
+   176,
+   97,
+   105,
+   435
+  ],
+  "abilitySlot": 0,
+  "nature": 16,
+  "shiny": false,
+  "gender": "",
+  "nickname": "",
+  "friendship": 51,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 0,
+   "atk": 31,
+   "def": 17,
+   "spe": 2,
+   "spa": 30,
+   "spd": 27
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 144,
+  "level": 60,
+  "item": 0,
+  "moves": [
+   58,
+   809,
+   542,
+   114
+  ],
+  "abilitySlot": 0,
+  "nature": 13,
+  "shiny": false,
+  "gender": "",
+  "nickname": "",
+  "friendship": 35,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 7,
+   "atk": 31,
+   "def": 13,
+   "spe": 12,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 161,
+  "level": 6,
+  "item": 0,
+  "moves": [
+   10,
+   193,
+   57,
+   111
+  ],
+  "abilitySlot": 1,
+  "nature": 18,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "",
+  "friendship": 255,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 8,
+   "atk": 30,
+   "def": 6,
+   "spe": 27,
+   "spa": 10,
+   "spd": 4
+  },
+  "evs": {
+   "hp": 1,
+   "atk": 0,
+   "def": 0,
+   "spe": 1,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 406,
+  "level": 15,
+  "item": 0,
+  "moves": [
+   74,
+   346,
+   78,
+   72
+  ],
+  "abilitySlot": 1,
+  "nature": 2,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 24,
+   "atk": 13,
+   "def": 22,
+   "spe": 27,
+   "spa": 16,
+   "spd": 27
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 107,
+  "level": 37,
+  "item": 0,
+  "moves": [
+   501,
+   9,
+   8,
+   7
+  ],
+  "abilitySlot": 1,
+  "nature": 7,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 6,
+   "atk": 8,
+   "def": 9,
+   "spe": 17,
+   "spa": 3,
+   "spd": 9
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 143,
+  "level": 30,
+  "item": 0,
+  "moves": [
+   214,
+   156,
+   242,
+   34
+  ],
+  "abilitySlot": 0,
+  "nature": 18,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 11,
+   "atk": 30,
+   "def": 7,
+   "spe": 31,
+   "spa": 18,
+   "spd": 16
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 133,
+  "level": 25,
+  "item": 226,
+  "moves": [
+   44,
+   129,
+   608,
+   36
+  ],
+  "abilitySlot": 1,
+  "nature": 16,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 0,
+   "atk": 6,
+   "def": 24,
+   "spe": 13,
+   "spa": 0,
+   "spd": 8
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 133,
+  "level": 25,
+  "item": 222,
+  "moves": [
+   44,
+   129,
+   608,
+   36
+  ],
+  "abilitySlot": 0,
+  "nature": 12,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 14,
+   "atk": 7,
+   "def": 23,
+   "spe": 20,
+   "spa": 21,
+   "spd": 19
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 133,
+  "level": 25,
+  "item": 220,
+  "moves": [
+   44,
+   129,
+   608,
+   36
+  ],
+  "abilitySlot": 0,
+  "nature": 4,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 4,
+   "atk": 25,
+   "def": 25,
+   "spe": 25,
+   "spa": 21,
+   "spd": 14
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 133,
+  "level": 25,
+  "item": 221,
+  "moves": [
+   44,
+   129,
+   608,
+   36
+  ],
+  "abilitySlot": 1,
+  "nature": 5,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 10,
+   "atk": 13,
+   "def": 7,
+   "spe": 8,
+   "spa": 17,
+   "spd": 24
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 133,
+  "level": 25,
+  "item": 225,
+  "moves": [
+   44,
+   129,
+   608,
+   36
+  ],
+  "abilitySlot": 1,
+  "nature": 10,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 25,
+   "atk": 0,
+   "def": 23,
+   "spe": 17,
+   "spa": 20,
+   "spd": 3
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 129,
+  "level": 5,
+  "item": 0,
+  "moves": [
+   150,
+   0,
+   0,
+   0
+  ],
+  "abilitySlot": 0,
+  "nature": 10,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 18,
+   "atk": 3,
+   "def": 15,
+   "spe": 24,
+   "spa": 8,
+   "spd": 20
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 145,
+  "level": 60,
+  "item": 0,
+  "moves": [
+   268,
+   97,
+   435,
+   240
+  ],
+  "abilitySlot": 1,
+  "nature": 14,
+  "shiny": false,
+  "gender": "",
+  "nickname": "",
+  "friendship": 35,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 18,
+   "atk": 14,
+   "def": 31,
+   "spe": 15,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 146,
+  "level": 60,
+  "item": 0,
+  "moves": [
+   53,
+   219,
+   403,
+   241
+  ],
+  "abilitySlot": 1,
+  "nature": 14,
+  "shiny": false,
+  "gender": "",
+  "nickname": "",
+  "friendship": 35,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 23,
+   "def": 31,
+   "spe": 12,
+   "spa": 31,
+   "spd": 6
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 1002,
+  "level": 50,
+  "item": 0,
+  "moves": [
+   97,
+   373,
+   386,
+   417
+  ],
+  "abilitySlot": 0,
+  "nature": 10,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 5,
+   "atk": 5,
+   "def": 8,
+   "spe": 30,
+   "spa": 19,
+   "spd": 23
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 1617,
+  "level": 60,
+  "item": 0,
+  "moves": [
+   36,
+   291,
+   401,
+   58
+  ],
+  "abilitySlot": 0,
+  "nature": 13,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 70,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 22,
+   "atk": 31,
+   "def": 25,
+   "spe": 23,
+   "spa": 30,
+   "spd": 6
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 857,
+  "level": 46,
+  "item": 0,
+  "moves": [
+   505,
+   605,
+   347,
+   94
+  ],
+  "abilitySlot": 0,
+  "nature": 6,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 5,
+   "atk": 23,
+   "def": 14,
+   "spe": 26,
+   "spa": 2,
+   "spd": 26
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 793,
+  "level": 50,
+  "item": 0,
+  "moves": [
+   219,
+   408,
+   243,
+   491
+  ],
+  "abilitySlot": 0,
+  "nature": 6,
+  "shiny": false,
+  "gender": "",
+  "nickname": "",
+  "friendship": 0,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 30,
+   "atk": 31,
+   "def": 22,
+   "spe": 9,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 653,
+  "level": 15,
+  "item": 0,
+  "moves": [
+   10,
+   52,
+   336,
+   488
+  ],
+  "abilitySlot": 0,
+  "nature": 5,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 8,
+   "atk": 24,
+   "def": 24,
+   "spe": 2,
+   "spa": 9,
+   "spd": 11
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 874,
+  "level": 55,
+  "item": 0,
+  "moves": [
+   157,
+   34,
+   469,
+   484
+  ],
+  "abilitySlot": 0,
+  "nature": 12,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 18,
+   "atk": 24,
+   "def": 31,
+   "spe": 6,
+   "spa": 0,
+   "spd": 18
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 805,
+  "level": 70,
+  "item": 0,
+  "moves": [
+   442,
+   350,
+   469,
+   38
+  ],
+  "abilitySlot": 1,
+  "nature": 4,
+  "shiny": false,
+  "gender": "",
+  "nickname": "",
+  "friendship": 0,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 21,
+   "spe": 31,
+   "spa": 8,
+   "spd": 26
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 884,
+  "level": 50,
+  "item": 0,
+  "moves": [
+   525,
+   334,
+   116,
+   337
+  ],
+  "abilitySlot": 1,
+  "nature": 8,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 18,
+   "atk": 14,
+   "def": 31,
+   "spe": 26,
+   "spa": 24,
+   "spd": 15
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 636,
+  "level": 50,
+  "item": 0,
+  "moves": [
+   103,
+   141,
+   450,
+   38
+  ],
+  "abilitySlot": 0,
+  "nature": 17,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 10,
+   "atk": 5,
+   "def": 13,
+   "spe": 18,
+   "spa": 20,
+   "spd": 6
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 1659,
+  "level": 150,
+  "item": 0,
+  "moves": [
+   441,
+   742,
+   483,
+   95
+  ],
+  "abilitySlot": 2,
+  "nature": 14,
+  "shiny": false,
+  "gender": "",
+  "nickname": "Haru Urara",
+  "friendship": 255,
+  "ppBonuses": 3,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 2,
+   "atk": 252,
+   "def": 2,
+   "spe": 252,
+   "spa": 2,
+   "spd": 0
+  }
+ },
+ {
+  "species": 244,
+  "level": 70,
+  "item": 0,
+  "moves": [
+   207,
+   424,
+   436,
+   326
+  ],
+  "abilitySlot": 1,
+  "nature": 19,
+  "shiny": false,
+  "gender": "",
+  "nickname": "",
+  "friendship": 35,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 3,
+   "atk": 22,
+   "def": 31,
+   "spe": 31,
+   "spa": 7,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 245,
+  "level": 70,
+  "item": 0,
+  "moves": [
+   243,
+   423,
+   366,
+   326
+  ],
+  "abilitySlot": 1,
+  "nature": 12,
+  "shiny": false,
+  "gender": "",
+  "nickname": "",
+  "friendship": 35,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 23,
+   "def": 22,
+   "spe": 3,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 627,
+  "level": 25,
+  "item": 0,
+  "moves": [
+   17,
+   468,
+   184,
+   332
+  ],
+  "abilitySlot": 0,
+  "nature": 12,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 13,
+   "atk": 28,
+   "def": 23,
+   "spe": 1,
+   "spa": 9,
+   "spd": 1
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 736,
+  "level": 25,
+  "item": 0,
+  "moves": [
+   209,
+   512,
+   242,
+   404
+  ],
+  "abilitySlot": 0,
+  "nature": 10,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 16,
+   "atk": 1,
+   "def": 9,
+   "spe": 25,
+   "spa": 10,
+   "spd": 30
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 629,
+  "level": 25,
+  "item": 0,
+  "moves": [
+   31,
+   365,
+   260,
+   185
+  ],
+  "abilitySlot": 1,
+  "nature": 17,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "",
+  "friendship": 35,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 30,
+   "atk": 20,
+   "def": 5,
+   "spe": 12,
+   "spa": 14,
+   "spd": 29
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 447,
+  "level": 25,
+  "item": 0,
+  "moves": [
+   68,
+   526,
+   249,
+   410
+  ],
+  "abilitySlot": 1,
+  "nature": 13,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 10,
+   "atk": 21,
+   "def": 31,
+   "spe": 2,
+   "spa": 24,
+   "spd": 28
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 287,
+  "level": 15,
+  "item": 0,
+  "moves": [
+   281,
+   227,
+   303,
+   185
+  ],
+  "abilitySlot": 0,
+  "nature": 2,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 14,
+   "atk": 15,
+   "def": 28,
+   "spe": 19,
+   "spa": 1,
+   "spd": 15
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 759,
+  "level": 25,
+  "item": 0,
+  "moves": [
+   608,
+   656,
+   175,
+   371
+  ],
+  "abilitySlot": 1,
+  "nature": 16,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 23,
+   "atk": 15,
+   "def": 20,
+   "spe": 31,
+   "spa": 17,
+   "spd": 26
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 377,
+  "level": 75,
+  "item": 0,
+  "moves": [
+   199,
+   192,
+   276,
+   63
+  ],
+  "abilitySlot": 0,
+  "nature": 6,
+  "shiny": false,
+  "gender": "",
+  "nickname": "",
+  "friendship": 35,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 11,
+   "def": 31,
+   "spe": 31,
+   "spa": 14,
+   "spd": 17
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 379,
+  "level": 75,
+  "item": 0,
+  "moves": [
+   192,
+   276,
+   63,
+   484
+  ],
+  "abilitySlot": 1,
+  "nature": 24,
+  "shiny": false,
+  "gender": "",
+  "nickname": "",
+  "friendship": 35,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 20,
+   "atk": 26,
+   "def": 20,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 378,
+  "level": 75,
+  "item": 0,
+  "moves": [
+   199,
+   192,
+   276,
+   63
+  ],
+  "abilitySlot": 1,
+  "nature": 16,
+  "shiny": false,
+  "gender": "",
+  "nickname": "",
+  "friendship": 35,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 26,
+   "def": 21,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 390,
+  "level": 15,
+  "item": 0,
+  "moves": [
+   43,
+   52,
+   269,
+   154
+  ],
+  "abilitySlot": 0,
+  "nature": 5,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 21,
+   "atk": 1,
+   "def": 11,
+   "spe": 15,
+   "spa": 27,
+   "spd": 23
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 564,
+  "level": 30,
+  "item": 0,
+  "moves": [
+   246,
+   242,
+   469,
+   362
+  ],
+  "abilitySlot": 0,
+  "nature": 0,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 21,
+   "atk": 29,
+   "def": 26,
+   "spe": 20,
+   "spa": 12,
+   "spd": 23
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 566,
+  "level": 35,
+  "item": 0,
+  "moves": [
+   501,
+   512,
+   225,
+   242
+  ],
+  "abilitySlot": 0,
+  "nature": 16,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 29,
+   "atk": 23,
+   "def": 31,
+   "spe": 17,
+   "spa": 20,
+   "spd": 22
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 1388,
+  "level": 25,
+  "item": 0,
+  "moves": [
+   525,
+   196,
+   225,
+   44
+  ],
+  "abilitySlot": 0,
+  "nature": 11,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 28,
+   "atk": 16,
+   "def": 9,
+   "spe": 28,
+   "spa": 29,
+   "spd": 20
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 669,
+  "level": 25,
+  "item": 0,
+  "moves": [
+   75,
+   273,
+   345,
+   580
+  ],
+  "abilitySlot": 0,
+  "nature": 13,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 4,
+   "atk": 12,
+   "def": 30,
+   "spe": 23,
+   "spa": 29,
+   "spd": 12
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 714,
+  "level": 25,
+  "item": 0,
+  "moves": [
+   44,
+   17,
+   97,
+   314
+  ],
+  "abilitySlot": 1,
+  "nature": 18,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 13,
+   "atk": 18,
+   "def": 16,
+   "spe": 28,
+   "spa": 14,
+   "spd": 23
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 148,
+  "level": 53,
+  "item": 0,
+  "moves": [
+   525,
+   401,
+   407,
+   219
+  ],
+  "abilitySlot": 0,
+  "nature": 15,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "",
+  "friendship": 35,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 8,
+   "atk": 22,
+   "def": 19,
+   "spe": 30,
+   "spa": 16,
+   "spd": 20
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 320,
+  "level": 50,
+  "item": 0,
+  "moves": [
+   133,
+   291,
+   340,
+   56
+  ],
+  "abilitySlot": 0,
+  "nature": 22,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 26,
+   "atk": 7,
+   "def": 22,
+   "spe": 23,
+   "spa": 5,
+   "spd": 7
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 1424,
+  "level": 150,
+  "item": 0,
+  "moves": [
+   829,
+   281,
+   414,
+   668
+  ],
+  "abilitySlot": 0,
+  "nature": 7,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 255,
+  "ppBonuses": 255,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 252,
+   "atk": 0,
+   "def": 252,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 351,
+  "level": 50,
+  "item": 0,
+  "moves": [
+   56,
+   126,
+   59,
+   542
+  ],
+  "abilitySlot": 0,
+  "nature": 19,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 28,
+   "atk": 11,
+   "def": 28,
+   "spe": 11,
+   "spa": 5,
+   "spd": 30
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 194,
+  "level": 46,
+  "item": 0,
+  "moves": [
+   89,
+   240,
+   54,
+   114
+  ],
+  "abilitySlot": 1,
+  "nature": 16,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 23,
+   "atk": 30,
+   "def": 11,
+   "spe": 13,
+   "spa": 20,
+   "spd": 16
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 371,
+  "level": 52,
+  "item": 0,
+  "moves": [
+   428,
+   116,
+   53,
+   200
+  ],
+  "abilitySlot": 0,
+  "nature": 5,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 35,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 25,
+   "atk": 19,
+   "def": 15,
+   "spe": 5,
+   "spa": 1,
+   "spd": 19
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 885,
+  "level": 25,
+  "item": 0,
+  "moves": [
+   44,
+   98,
+   310,
+   611
+  ],
+  "abilitySlot": 1,
+  "nature": 7,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 22,
+   "atk": 9,
+   "def": 10,
+   "spe": 19,
+   "spa": 31,
+   "spd": 15
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 725,
+  "level": 15,
+  "item": 0,
+  "moves": [
+   10,
+   52,
+   122,
+   424
+  ],
+  "abilitySlot": 0,
+  "nature": 18,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 30,
+   "atk": 26,
+   "def": 15,
+   "spe": 8,
+   "spa": 19,
+   "spd": 19
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 1618,
+  "level": 70,
+  "item": 0,
+  "moves": [
+   364,
+   206,
+   403,
+   413
+  ],
+  "abilitySlot": 0,
+  "nature": 13,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 70,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 29,
+   "atk": 17,
+   "def": 31,
+   "spe": 27,
+   "spa": 31,
+   "spd": 17
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 498,
+  "level": 15,
+  "item": 0,
+  "moves": [
+   52,
+   203,
+   111,
+   488
+  ],
+  "abilitySlot": 0,
+  "nature": 15,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 20,
+   "atk": 6,
+   "def": 26,
+   "spe": 21,
+   "spa": 25,
+   "spd": 2
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 1108,
+  "level": 90,
+  "item": 276,
+  "moves": [
+   192,
+   63,
+   120,
+   546
+  ],
+  "abilitySlot": 0,
+  "nature": 23,
+  "shiny": false,
+  "gender": "",
+  "nickname": "",
+  "friendship": 0,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 11,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 11,
+   "spd": 26
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 773,
+  "level": 90,
+  "item": 0,
+  "moves": [
+   161,
+   38,
+   575,
+   844
+  ],
+  "abilitySlot": 0,
+  "nature": 2,
+  "shiny": false,
+  "gender": "",
+  "nickname": "",
+  "friendship": 0,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 6,
+   "atk": 31,
+   "def": 31,
+   "spe": 11,
+   "spa": 0,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 1554,
+  "level": 130,
+  "item": 0,
+  "moves": [
+   351,
+   86,
+   103,
+   9
+  ],
+  "abilitySlot": 0,
+  "nature": 8,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 255,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 25,
+   "atk": 4,
+   "def": 3,
+   "spe": 21,
+   "spa": 0,
+   "spd": 3
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 1055,
+  "level": 130,
+  "item": 0,
+  "moves": [
+   94,
+   115,
+   113,
+   105
+  ],
+  "abilitySlot": 0,
+  "nature": 5,
+  "shiny": true,
+  "gender": "",
+  "nickname": "Kaazy",
+  "friendship": 255,
+  "ppBonuses": 255,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 252,
+   "atk": 0,
+   "def": 138,
+   "spe": 0,
+   "spa": 0,
+   "spd": 120
+  }
+ },
+ {
+  "species": 150,
+  "level": 131,
+  "item": 314,
+  "moves": [
+   427,
+   409,
+   105,
+   339
+  ],
+  "abilitySlot": 2,
+  "nature": 15,
+  "shiny": false,
+  "gender": "",
+  "nickname": "Just",
+  "friendship": 255,
+  "ppBonuses": 207,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 11,
+   "atk": 11,
+   "def": 5,
+   "spe": 252,
+   "spa": 211,
+   "spd": 5
+  }
+ },
+ {
+  "species": 1233,
+  "level": 131,
+  "item": 0,
+  "moves": [
+   202,
+   753,
+   226,
+   575
+  ],
+  "abilitySlot": 0,
+  "nature": 11,
+  "shiny": false,
+  "gender": "",
+  "nickname": "",
+  "friendship": 255,
+  "ppBonuses": 255,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 0,
+   "spe": 31,
+   "spa": 1,
+   "spd": 20
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 252,
+   "spa": 252,
+   "spd": 0
+  }
+ },
+ {
+  "species": 65,
+  "level": 126,
+  "item": 482,
+  "moves": [
+   433,
+   295,
+   605,
+   686
+  ],
+  "abilitySlot": 2,
+  "nature": 15,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "Rice Shower",
+  "friendship": 255,
+  "ppBonuses": 255,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 3,
+   "def": 0,
+   "spe": 252,
+   "spa": 252,
+   "spd": 0
+  }
+ },
+ {
+  "species": 213,
+  "level": 127,
+  "item": 0,
+  "moves": [
+   504,
+   471,
+   622,
+   704
+  ],
+  "abilitySlot": 2,
+  "nature": 22,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "Twin C.B.",
+  "friendship": 255,
+  "ppBonuses": 255,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 3,
+   "atk": 0,
+   "def": 252,
+   "spe": 0,
+   "spa": 3,
+   "spd": 252
+  }
+ },
+ {
+  "species": 141,
+  "level": 126,
+  "item": 501,
+  "moves": [
+   664,
+   141,
+   504,
+   444
+  ],
+  "abilitySlot": 2,
+  "nature": 3,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "Hayahide",
+  "friendship": 255,
+  "ppBonuses": 255,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 252,
+   "def": 0,
+   "spe": 252,
+   "spa": 3,
+   "spd": 3
+  }
+ },
+ {
+  "species": 1487,
+  "level": 126,
+  "item": 409,
+  "moves": [
+   677,
+   252,
+   245,
+   679
+  ],
+  "abilitySlot": 2,
+  "nature": 1,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "Smart Falcon",
+  "friendship": 255,
+  "ppBonuses": 255,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 252,
+   "def": 4,
+   "spe": 252,
+   "spa": 2,
+   "spd": 0
+  }
+ },
+ {
+  "species": 217,
+  "level": 128,
+  "item": 514,
+  "moves": [
+   409,
+   400,
+   37,
+   339
+  ],
+  "abilitySlot": 0,
+  "nature": 3,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "Gold Barden",
+  "friendship": 255,
+  "ppBonuses": 255,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 252,
+   "atk": 252,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 206,
+  "level": 127,
+  "item": 0,
+  "moves": [
+   407,
+   489,
+   529,
+   355
+  ],
+  "abilitySlot": 0,
+  "nature": 22,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "Oguri Cap",
+  "friendship": 255,
+  "ppBonuses": 255,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 252,
+   "atk": 3,
+   "def": 133,
+   "spe": 1,
+   "spa": 1,
+   "spd": 120
+  }
+ },
+ {
+  "species": 1551,
+  "level": 105,
+  "item": 0,
+  "moves": [
+   192,
+   149,
+   410,
+   787
+  ],
+  "abilitySlot": 0,
+  "nature": 0,
+  "shiny": false,
+  "gender": "",
+  "nickname": "",
+  "friendship": 73,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 719,
+  "level": 100,
+  "item": 368,
+  "moves": [
+   219,
+   473,
+   705,
+   457
+  ],
+  "abilitySlot": 1,
+  "nature": 16,
+  "shiny": false,
+  "gender": "",
+  "nickname": "",
+  "friendship": 50,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 23,
+   "def": 31,
+   "spe": 6,
+   "spa": 13,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 105,
+  "level": 125,
+  "item": 411,
+  "moves": [
+   99,
+   29,
+   662,
+   116
+  ],
+  "abilitySlot": 2,
+  "nature": 3,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "",
+  "friendship": 255,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ },
+ {
+  "species": 1658,
+  "level": 131,
+  "item": 496,
+  "moves": [
+   296,
+   585,
+   112,
+   684
+  ],
+  "abilitySlot": 1,
+  "nature": 16,
+  "shiny": false,
+  "gender": "",
+  "nickname": "DustFall",
+  "friendship": 255,
+  "ppBonuses": 207,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 1,
+   "atk": 2,
+   "def": 2,
+   "spe": 252,
+   "spa": 252,
+   "spd": 1
+  }
+ },
+ {
+  "species": 658,
+  "level": 100,
+  "item": 0,
+  "moves": [
+   594,
+   290,
+   326,
+   59
+  ],
+  "abilitySlot": 2,
+  "nature": 10,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "Twin Turbo",
+  "friendship": 255,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 2,
+   "def": 4,
+   "spe": 252,
+   "spa": 252,
+   "spd": 0
+  }
+ },
+ {
+  "species": 1605,
+  "level": 130,
+  "item": 0,
+  "moves": [
+   750,
+   115,
+   177,
+   192
+  ],
+  "abilitySlot": 1,
+  "nature": 15,
+  "shiny": false,
+  "gender": "",
+  "nickname": "AndreGo",
+  "friendship": 255,
+  "ppBonuses": 195,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 4,
+   "def": 0,
+   "spe": 252,
+   "spa": 252,
+   "spd": 2
+  }
+ },
+ {
+  "species": 121,
+  "level": 90,
+  "item": 0,
+  "moves": [
+   56,
+   94,
+   728,
+   59
+  ],
+  "abilitySlot": 0,
+  "nature": 10,
+  "shiny": false,
+  "gender": "",
+  "nickname": "Super Creek",
+  "friendship": 255,
+  "ppBonuses": 255,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 252,
+   "spa": 252,
+   "spd": 6
+  }
+ },
+ {
+  "species": 94,
+  "level": 89,
+  "item": 0,
+  "moves": [
+   247,
+   188,
+   202,
+   506
+  ],
+  "abilitySlot": 0,
+  "nature": 16,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "Gentildonna",
+  "friendship": 255,
+  "ppBonuses": 207,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 2,
+   "atk": 0,
+   "def": 2,
+   "spe": 252,
+   "spa": 252,
+   "spd": 2
+  }
+ },
+ {
+  "species": 6,
+  "level": 79,
+  "item": 0,
+  "moves": [
+   126,
+   76,
+   349,
+   406
+  ],
+  "abilitySlot": 2,
+  "nature": 15,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "Tokai Teio",
+  "friendship": 255,
+  "ppBonuses": 207,
+  "seed": 0,
+  "ivs": {
+   "hp": 14,
+   "atk": 19,
+   "def": 21,
+   "spe": 18,
+   "spa": 15,
+   "spd": 27
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 6,
+   "def": 0,
+   "spe": 252,
+   "spa": 252,
+   "spd": 0
+  }
+ },
+ {
+  "species": 248,
+  "level": 106,
+  "item": 321,
+  "moves": [
+   157,
+   334,
+   104,
+   349
+  ],
+  "abilitySlot": 0,
+  "nature": 3,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "Meisho Doto",
+  "friendship": 255,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 252,
+   "def": 121,
+   "spe": 3,
+   "spa": 0,
+   "spd": 134
+  }
+ },
+ {
+  "species": 135,
+  "level": 79,
+  "item": 0,
+  "moves": [
+   87,
+   113,
+   241,
+   226
+  ],
+  "abilitySlot": 2,
+  "nature": 15,
+  "shiny": false,
+  "gender": "M",
+  "nickname": "Goldship",
+  "friendship": 255,
+  "ppBonuses": 15,
+  "seed": 0,
+  "ivs": {
+   "hp": 19,
+   "atk": 27,
+   "def": 3,
+   "spe": 13,
+   "spa": 30,
+   "spd": 2
+  },
+  "evs": {
+   "hp": 1,
+   "atk": 2,
+   "def": 1,
+   "spe": 252,
+   "spa": 252,
+   "spd": 2
+  }
+ },
+ {
+  "species": 229,
+  "level": 45,
+  "item": 0,
+  "moves": [
+   492,
+   68,
+   336,
+   53
+  ],
+  "abilitySlot": 1,
+  "nature": 15,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "Opera O",
+  "friendship": 255,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 24,
+   "atk": 7,
+   "def": 20,
+   "spe": 18,
+   "spa": 4,
+   "spd": 7
+  },
+  "evs": {
+   "hp": 5,
+   "atk": 44,
+   "def": 9,
+   "spe": 55,
+   "spa": 50,
+   "spd": 1
+  }
+ },
+ {
+  "species": 232,
+  "level": 41,
+  "item": 0,
+  "moves": [
+   205,
+   222,
+   70,
+   175
+  ],
+  "abilitySlot": 1,
+  "nature": 2,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "Mambo",
+  "friendship": 255,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 22,
+   "atk": 28,
+   "def": 25,
+   "spe": 24,
+   "spa": 10,
+   "spd": 10
+  },
+  "evs": {
+   "hp": 69,
+   "atk": 45,
+   "def": 29,
+   "spe": 103,
+   "spa": 69,
+   "spd": 14
+  }
+ },
+ {
+  "species": 1648,
+  "level": 48,
+  "item": 0,
+  "moves": [
+   190,
+   331,
+   60,
+   58
+  ],
+  "abilitySlot": 0,
+  "nature": 15,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "Rudolf",
+  "friendship": 255,
+  "ppBonuses": 0,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 14,
+   "def": 26,
+   "spe": 19,
+   "spa": 9,
+   "spd": 17
+  },
+  "evs": {
+   "hp": 59,
+   "atk": 56,
+   "def": 83,
+   "spe": 105,
+   "spa": 62,
+   "spd": 30
+  }
+ },
+ {
+  "species": 1657,
+  "level": 150,
+  "item": 0,
+  "moves": [
+   70,
+   200,
+   349,
+   242
+  ],
+  "abilitySlot": 1,
+  "nature": 3,
+  "shiny": false,
+  "gender": "F",
+  "nickname": "Condor Pasa",
+  "friendship": 255,
+  "ppBonuses": 192,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 31,
+   "spa": 31,
+   "spd": 31
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 252,
+   "def": 3,
+   "spe": 252,
+   "spa": 3,
+   "spd": 0
+  }
+ },
+ {
+  "species": 897,
+  "level": 130,
+  "item": 0,
+  "moves": [
+   33,
+   753,
+   575,
+   417
+  ],
+  "abilitySlot": 0,
+  "nature": 6,
+  "shiny": false,
+  "gender": "",
+  "nickname": "",
+  "friendship": 255,
+  "ppBonuses": 1,
+  "seed": 0,
+  "ivs": {
+   "hp": 31,
+   "atk": 31,
+   "def": 31,
+   "spe": 27,
+   "spa": 6,
+   "spd": 24
+  },
+  "evs": {
+   "hp": 0,
+   "atk": 0,
+   "def": 0,
+   "spe": 0,
+   "spa": 0,
+   "spd": 0
+  }
+ }
+]

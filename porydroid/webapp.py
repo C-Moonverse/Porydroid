@@ -8,9 +8,13 @@ Luego abre en el navegador la URL que imprime (en Pydroid: el mismo dispositivo)
 from __future__ import annotations
 
 import json
+import os
 import re
 import sys
 import traceback
+import tempfile
+from email import policy
+from email.parser import BytesParser
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlparse, parse_qs, unquote
@@ -18,6 +22,14 @@ from urllib.parse import urlparse, parse_qs, unquote
 ROOT = Path(__file__).resolve().parent
 WEB = ROOT / "web"
 sys.path.insert(0, str(ROOT))
+
+os.environ.setdefault("PORYDROID_HOME", str(ROOT))
+os.environ.setdefault("TRE_SIM", str(ROOT / "vendor" / "simulador-tre"))
+os.environ.setdefault("PORYBATTLE_DRIVER", str(ROOT / "vendor" / "porybattle_rom" / "driver.js"))
+
+UPLOAD_DIR = ROOT / "uploads" / "porybattle"
+UPLOAD_CONFIG = UPLOAD_DIR / "config.json"
+MAX_UPLOAD_BODY = 33 * 1024 * 1024
 
 from core import dex_detalle as tre_api  # noqa: E402  (ficha de la Dex, base)
 from core.hidden_mons import is_hidden  # noqa: E402
@@ -126,6 +138,207 @@ def _read_json(handler):
         return {}
 
 
+class UploadError(ValueError):
+    pass
+
+
+def _load_upload_config():
+    if not UPLOAD_CONFIG.exists():
+        return {}
+    try:
+        data = json.loads(UPLOAD_CONFIG.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        raise UploadError("configuración de archivos inválida") from exc
+    return data if isinstance(data, dict) else {}
+
+
+def _write_json_atomic(path: Path, data: dict):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp = tempfile.mkstemp(prefix=path.name + ".", dir=path.parent)
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as out:
+            json.dump(data, out, ensure_ascii=False, indent=2)
+            out.flush()
+            os.fsync(out.fileno())
+        os.replace(tmp, path)
+    except OSError:
+        try:
+            os.unlink(tmp)
+        except OSError:
+            pass
+        raise
+
+
+def _write_upload_atomic(path: Path, data: bytes):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fd, tmp = tempfile.mkstemp(prefix=path.name + ".", dir=path.parent)
+    try:
+        with os.fdopen(fd, "wb") as out:
+            out.write(data)
+            out.flush()
+            os.fsync(out.fileno())
+        os.replace(tmp, path)
+    except OSError:
+        try:
+            os.unlink(tmp)
+        except OSError:
+            pass
+        raise
+
+
+def _rehydrate_porybattle_files():
+    try:
+        config = _load_upload_config()
+    except (OSError, UploadError):
+        return
+    rom = config.get("rom") or {}
+    rom_path = rom.get("path")
+    if rom_path and Path(rom_path).is_file():
+        os.environ["TRE_ROM"] = str(rom_path)
+
+
+_rehydrate_porybattle_files()
+
+
+def _read_multipart(handler):
+    content_type = handler.headers.get("Content-Type") or ""
+    if not content_type.lower().startswith("multipart/form-data"):
+        raise UploadError("se requiere multipart/form-data")
+    try:
+        length = int(handler.headers.get("Content-Length") or 0)
+    except ValueError as exc:
+        raise UploadError("Content-Length inválido") from exc
+    if length <= 0:
+        raise UploadError("archivo vacío")
+    if length > MAX_UPLOAD_BODY:
+        raise UploadError("archivo demasiado grande")
+    raw = handler.rfile.read(length)
+    if len(raw) != length:
+        raise UploadError("carga incompleta")
+    mime = (
+        b"Content-Type: " + content_type.encode("ascii") +
+        b"\r\nMIME-Version: 1.0\r\n\r\n" + raw
+    )
+    msg = BytesParser(policy=policy.default).parsebytes(mime)
+    if not msg.is_multipart():
+        raise UploadError("multipart inválido")
+    fields = {}
+    uploaded = None
+    filename = ""
+    for part in msg.iter_parts():
+        name = part.get_param("name", header="content-disposition")
+        payload = part.get_payload(decode=True)
+        if name == "kind":
+            fields[name] = (payload or b"").decode("utf-8", errors="strict")
+        elif name == "file":
+            filename = part.get_filename() or ""
+            uploaded = payload
+    if uploaded is None:
+        raise UploadError("falta el archivo")
+    return fields, filename, uploaded
+
+
+def _safe_upload_name(name: str) -> str:
+    base = name.replace("\\", "/").rsplit("/", 1)[-1]
+    safe = re.sub(r"[^A-Za-z0-9_.-]+", "_", base).strip("._")
+    return safe[:80] or "archivo"
+
+
+def _parse_tre_save(path: Path):
+    import importlib.util
+
+    savtool_path = ROOT / "tools" / "savtool.py"
+    catalogos = ROOT / "vendor" / "simulador-tre" / "out" / "catalogos"
+    charmap = ROOT / "vendor" / "simulador-tre" / "tools" / "charmap_es.txt"
+    if not savtool_path.is_file() or not catalogos.is_dir() or not charmap.is_file():
+        raise UploadError("faltan los catálogos TRE para leer el save")
+    spec = importlib.util.spec_from_file_location("_porybattle_savtool", savtool_path)
+    if spec is None or spec.loader is None:
+        raise UploadError("no se pudo cargar el lector de saves")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    cat = mod.Catalogos(str(catalogos))
+    result = mod.leer_save(str(path), cat, mod.cargar_charmap(str(charmap)))
+    specs = [p["spec"] for p in result.get("pokemon", []) if p.get("spec")]
+    names = [
+        (cat.species.get(s.get("species")) or {}).get("name") or str(s.get("species"))
+        for s in specs
+    ]
+    return result, specs, names
+
+
+def _porybattle_status():
+    config = _load_upload_config()
+    rom = config.get("rom") or {}
+    save = config.get("save") or {}
+    rom_path = Path(rom.get("path") or os.environ.get("TRE_ROM") or "")
+    save_path = Path(save.get("path") or "")
+    return {
+        "rom": {
+            "configured": rom_path.is_file(),
+            "name": rom.get("name") or rom_path.name,
+            "size": rom.get("size"),
+        },
+        "save": {
+            "configured": save_path.is_file(),
+            "name": save.get("name") or save_path.name,
+            "size": save.get("size"),
+            "specs": save.get("specs", 0),
+            "names": save.get("names", []),
+        },
+        "tre_sim": bool(os.environ.get("TRE_SIM")),
+        "porybattle_driver": bool(os.environ.get("PORYBATTLE_DRIVER")),
+    }
+
+
+def _handle_porybattle_upload(handler):
+    try:
+        fields, filename, data = _read_multipart(handler)
+        kind = fields.get("kind", "")
+        safe_name = _safe_upload_name(filename)
+        if kind == "rom":
+            if Path(safe_name).suffix.lower() != ".gba":
+                raise UploadError("la ROM debe tener extensión .gba")
+            if not 8 * 1024 * 1024 <= len(data) <= 32 * 1024 * 1024:
+                raise UploadError("la ROM debe medir entre 8 MiB y 32 MiB")
+            target = UPLOAD_DIR / "rom.gba"
+            _write_upload_atomic(target, data)
+            os.environ["TRE_ROM"] = str(target)
+            config = _load_upload_config()
+            config["rom"] = {"path": str(target), "name": safe_name, "size": len(data)}
+            _write_json_atomic(UPLOAD_CONFIG, config)
+            return _json(handler, 200, {
+                "ok": True, "kind": "rom", "name": safe_name,
+                "size": len(data), "configured": True,
+            })
+        if kind == "save":
+            if Path(safe_name).suffix.lower() != ".sav":
+                raise UploadError("el save debe tener extensión .sav")
+            if len(data) not in (0x20000, 0x20010):
+                raise UploadError("el save debe medir 131072 o 131088 bytes")
+            target = UPLOAD_DIR / "save.sav"
+            _write_upload_atomic(target, data)
+            result, specs, names = _parse_tre_save(target)
+            _write_json_atomic(UPLOAD_DIR / "save_full.json", result)
+            _write_json_atomic(UPLOAD_DIR / "save_specs.json", {"specs": specs})
+            config = _load_upload_config()
+            config["save"] = {
+                "path": str(target), "name": safe_name, "size": len(data),
+                "specs": len(specs), "names": names,
+            }
+            _write_json_atomic(UPLOAD_CONFIG, config)
+            return _json(handler, 200, {
+                "ok": True, "kind": "save", "name": safe_name,
+                "size": len(data), "specs": len(specs), "names": names,
+                "summary": result.get("resumen") or {},
+            })
+        raise UploadError("tipo de carga inválido")
+    except UploadError as exc:
+        return _json(handler, 400, {"error": str(exc)})
+    except (OSError, UnicodeDecodeError, KeyError, ValueError) as exc:
+        return _json(handler, 422, {"error": "no se pudo procesar el archivo", "detalle": str(exc)})
+
+
 def _analisis_mod():
     """Módulo del plugin de Analista-Y (análisis individual y de equipo). Lanza error si no está instalado."""
     from core.plugins.host import get_host
@@ -197,6 +410,11 @@ class Handler(SimpleHTTPRequestHandler):
         parsed = urlparse(self.path)
         path = parsed.path
         qs = parse_qs(parsed.query)
+        if path == "/api/porybattle/status":
+            try:
+                return _json(self, 200, _porybattle_status())
+            except (OSError, UploadError) as exc:
+                return _json(self, 500, {"error": "estado_porybattle", "detalle": str(exc)})
         if path == "/api/salud":
             return _json(self, 200, _salud_dex())
         if _dispatch_plugin_route(self, "GET", path, {}):
@@ -1017,6 +1235,8 @@ class Handler(SimpleHTTPRequestHandler):
     def do_POST(self):
         parsed = urlparse(self.path)
         path = parsed.path
+        if path == "/api/porybattle/upload":
+            return _handle_porybattle_upload(self)
         data = _read_json(self)
         if _dispatch_plugin_route(self, "POST", path, data):
             return

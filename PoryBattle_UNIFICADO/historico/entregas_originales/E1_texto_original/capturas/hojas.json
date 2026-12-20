@@ -1,0 +1,401 @@
+[
+ {
+  "n": 1,
+  "escenario": "01_usar_y_supereficaz",
+  "idle": 0,
+  "intro": true,
+  "texto": "¡A luchar contra PKMN TRAINER Debugger!"
+ },
+ {
+  "n": 2,
+  "escenario": "01_usar_y_supereficaz",
+  "idle": 0,
+  "intro": true,
+  "texto": "¡Machamp es el Pokémon enviado por PKMN TRAINER Debugger!"
+ },
+ {
+  "n": 3,
+  "escenario": "01_usar_y_supereficaz",
+  "idle": 0,
+  "intro": true,
+  "texto": "¡Adelante, Mew!"
+ },
+ {
+  "n": 4,
+  "escenario": "01_usar_y_supereficaz",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Mew usó Psíquico!"
+ },
+ {
+  "n": 5,
+  "escenario": "01_usar_y_supereficaz",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Es muy eficaz!"
+ },
+ {
+  "n": 6,
+  "escenario": "01_usar_y_supereficaz",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Machamp enemigo usó Terremoto!"
+ },
+ {
+  "n": 7,
+  "escenario": "02_poco_eficaz",
+  "idle": 0,
+  "intro": true,
+  "texto": "¡A luchar contra PKMN TRAINER Debugger!"
+ },
+ {
+  "n": 8,
+  "escenario": "02_poco_eficaz",
+  "idle": 0,
+  "intro": true,
+  "texto": "¡Blastoise es el Pokémon enviado por PKMN TRAINER Debugger!"
+ },
+ {
+  "n": 9,
+  "escenario": "02_poco_eficaz",
+  "idle": 0,
+  "intro": true,
+  "texto": "¡Adelante, Blastoise!"
+ },
+ {
+  "n": 10,
+  "escenario": "02_poco_eficaz",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Blastoise usó Pistola Agua!"
+ },
+ {
+  "n": 11,
+  "escenario": "02_poco_eficaz",
+  "idle": 0,
+  "intro": false,
+  "texto": "No es muy eficaz…"
+ },
+ {
+  "n": 12,
+  "escenario": "02_poco_eficaz",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Blastoise enemigo usó Salpicadura!"
+ },
+ {
+  "n": 13,
+  "escenario": "02_poco_eficaz",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Pero no tuvo ningún efecto!"
+ },
+ {
+  "n": 14,
+  "escenario": "03_sin_efecto",
+  "idle": 0,
+  "intro": true,
+  "texto": "¡A luchar contra PKMN TRAINER Debugger!"
+ },
+ {
+  "n": 15,
+  "escenario": "03_sin_efecto",
+  "idle": 0,
+  "intro": true,
+  "texto": "¡Gengar es el Pokémon enviado por PKMN TRAINER Debugger!"
+ },
+ {
+  "n": 16,
+  "escenario": "03_sin_efecto",
+  "idle": 0,
+  "intro": true,
+  "texto": "¡Adelante, Snorlax!"
+ },
+ {
+  "n": 17,
+  "escenario": "03_sin_efecto",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Gengar enemigo usó Salpicadura!"
+ },
+ {
+  "n": 18,
+  "escenario": "03_sin_efecto",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Pero no tuvo ningún efecto!"
+ },
+ {
+  "n": 19,
+  "escenario": "03_sin_efecto",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Snorlax usó Placaje!"
+ },
+ {
+  "n": 20,
+  "escenario": "03_sin_efecto",
+  "idle": 0,
+  "intro": false,
+  "texto": "No afecta a Gengar enemigo…"
+ },
+ {
+  "n": 1,
+  "escenario": "04_critico",
+  "idle": 0,
+  "intro": true,
+  "texto": "¡A luchar contra PKMN TRAINER Debugger!"
+ },
+ {
+  "n": 2,
+  "escenario": "04_critico",
+  "idle": 0,
+  "intro": true,
+  "texto": "¡Blissey es el Pokémon enviado por PKMN TRAINER Debugger!"
+ },
+ {
+  "n": 3,
+  "escenario": "04_critico",
+  "idle": 0,
+  "intro": true,
+  "texto": "¡Adelante, Arcanine!"
+ },
+ {
+  "n": 4,
+  "escenario": "04_critico",
+  "idle": 0,
+  "intro": true,
+  "texto": "¡Intimidación de Arcanine baja el Ataque de Blissey enemigo!"
+ },
+ {
+  "n": 5,
+  "escenario": "04_critico",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Blissey enemigo usó Salpicadura!"
+ },
+ {
+  "n": 6,
+  "escenario": "04_critico",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Pero no tuvo ningún efecto!"
+ },
+ {
+  "n": 7,
+  "escenario": "04_critico",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Arcanine usó Cuchillada!"
+ },
+ {
+  "n": 8,
+  "escenario": "04_critico",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Un golpe crítico!"
+ },
+ {
+  "n": 9,
+  "escenario": "05_fallo",
+  "idle": 0,
+  "intro": true,
+  "texto": "¡A luchar contra PKMN TRAINER Debugger!"
+ },
+ {
+  "n": 10,
+  "escenario": "05_fallo",
+  "idle": 0,
+  "intro": true,
+  "texto": "¡Blissey es el Pokémon enviado por PKMN TRAINER Debugger!"
+ },
+ {
+  "n": 11,
+  "escenario": "05_fallo",
+  "idle": 0,
+  "intro": true,
+  "texto": "¡Adelante, Mew!"
+ },
+ {
+  "n": 12,
+  "escenario": "05_fallo",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Blissey enemigo usó Salpicadura!"
+ },
+ {
+  "n": 13,
+  "escenario": "05_fallo",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Pero no tuvo ningún efecto!"
+ },
+ {
+  "n": 14,
+  "escenario": "05_fallo",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Mew usó Electrocañón!"
+ },
+ {
+  "n": 15,
+  "escenario": "05_fallo",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡El ataque de Mew falló!"
+ },
+ {
+  "n": 16,
+  "escenario": "06_ko_rival",
+  "idle": 0,
+  "intro": true,
+  "texto": "¡A luchar contra PKMN TRAINER Debugger!"
+ },
+ {
+  "n": 17,
+  "escenario": "06_ko_rival",
+  "idle": 0,
+  "intro": true,
+  "texto": "¡Magikarp es el Pokémon enviado por PKMN TRAINER Debugger!"
+ },
+ {
+  "n": 18,
+  "escenario": "06_ko_rival",
+  "idle": 0,
+  "intro": true,
+  "texto": "¡Adelante, Solgaleo!"
+ },
+ {
+  "n": 19,
+  "escenario": "06_ko_rival",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Solgaleo usó Meteoimpacto!"
+ },
+ {
+  "n": 20,
+  "escenario": "06_ko_rival",
+  "idle": 0,
+  "intro": false,
+  "texto": "No es muy eficaz…"
+ },
+ {
+  "n": 21,
+  "escenario": "06_ko_rival",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Magikarp enemigo se debilitó!"
+ },
+ {
+  "n": 22,
+  "escenario": "06_ko_rival",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Blissey es el POKéMON enviado por PKMN TRAINER Debugger!"
+ },
+ {
+  "n": 1,
+  "escenario": "07_ko_jugador_y_forzado",
+  "idle": 0,
+  "intro": true,
+  "texto": "¡A luchar contra PKMN TRAINER Debugger!"
+ },
+ {
+  "n": 2,
+  "escenario": "07_ko_jugador_y_forzado",
+  "idle": 0,
+  "intro": true,
+  "texto": "¡Solgaleo es el Pokémon enviado por PKMN TRAINER Debugger!"
+ },
+ {
+  "n": 3,
+  "escenario": "07_ko_jugador_y_forzado",
+  "idle": 0,
+  "intro": true,
+  "texto": "¡Adelante, Magikarp!"
+ },
+ {
+  "n": 4,
+  "escenario": "07_ko_jugador_y_forzado",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Solgaleo enemigo usó Meteoimpacto!"
+ },
+ {
+  "n": 5,
+  "escenario": "07_ko_jugador_y_forzado",
+  "idle": 0,
+  "intro": false,
+  "texto": "No es muy eficaz…"
+ },
+ {
+  "n": 6,
+  "escenario": "07_ko_jugador_y_forzado",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Magikarp se debilitó!"
+ },
+ {
+  "n": 7,
+  "escenario": "07_ko_jugador_y_forzado",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Adelante, Mew!"
+ },
+ {
+  "n": 8,
+  "escenario": "08_cambio_voluntario_e_intimidacion",
+  "idle": 0,
+  "intro": true,
+  "texto": "¡A luchar contra PKMN TRAINER Debugger!"
+ },
+ {
+  "n": 9,
+  "escenario": "08_cambio_voluntario_e_intimidacion",
+  "idle": 0,
+  "intro": true,
+  "texto": "¡Machamp es el Pokémon enviado por PKMN TRAINER Debugger!"
+ },
+ {
+  "n": 10,
+  "escenario": "08_cambio_voluntario_e_intimidacion",
+  "idle": 0,
+  "intro": true,
+  "texto": "¡Adelante, Mew!"
+ },
+ {
+  "n": 11,
+  "escenario": "08_cambio_voluntario_e_intimidacion",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Ya vale, Mew! ¡Ven aquí!"
+ },
+ {
+  "n": 12,
+  "escenario": "08_cambio_voluntario_e_intimidacion",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Adelante, Arcanine!"
+ },
+ {
+  "n": 13,
+  "escenario": "08_cambio_voluntario_e_intimidacion",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Intimidación de Arcanine baja el Ataque de Machamp enemigo!"
+ },
+ {
+  "n": 14,
+  "escenario": "08_cambio_voluntario_e_intimidacion",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Machamp enemigo usó Terremoto!"
+ },
+ {
+  "n": 15,
+  "escenario": "08_cambio_voluntario_e_intimidacion",
+  "idle": 0,
+  "intro": false,
+  "texto": "¡Es muy eficaz!"
+ }
+]

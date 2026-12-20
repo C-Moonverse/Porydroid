@@ -1,0 +1,17 @@
+   control: Mew ha ganado 31 puntos de experiencia adicionales.
+PASA   control L50 gana EXP > 0
+   bloqueado: [
+  'Mew ha ganado 0 puntos de experiencia adicionales.',
+  'Mew ha ganado 0 puntos de experiencia adicionales.'
+]
+PASA   L50 con block_exp: 0 puntos de experiencia
+PASA   combate termina o sigue en action/ended
+   L30 bloqueado: [
+  'Mew ha ganado 0 puntos de experiencia adicionales.',
+  'Mew ha ganado 0 puntos de experiencia adicionales.',
+  'Mew ha ganado 0 puntos de experiencia adicionales.'
+]
+PASA   L30 con block_exp: 0 EXP
+
+4/4 OK
+EXIT:0

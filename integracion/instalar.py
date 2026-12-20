@@ -4,6 +4,7 @@ Instala los plugins PoryBattle y Maestro-& dentro de un Porydroid:
   porydroid/plugins/maestro/     <- maestro/
   porydroid/plugins/analisis/    <- analisis/   (cuando exista en el workspace)
   porydroid/plugins/ranker/      <- ranker/     (cuando exista en el workspace)
+  porydroid/vendor/porybattle_rom/ <- vendor/porybattle_rom/
 Uso: python3 integracion/instalar.py [ruta_porydroid]   (por defecto ../porydroid)
 """
 import shutil
@@ -39,6 +40,14 @@ def instalar(porydroid: Path) -> list:
             shutil.rmtree(dst)
         shutil.copytree(src, dst, ignore=shutil.ignore_patterns(*EXCL))
         instalados.append(str(dst))
+    vendor_src = WS / "vendor" / "porybattle_rom"
+    if vendor_src.exists():
+        vendor_dst = porydroid / "vendor" / "porybattle_rom"
+        vendor_dst.parent.mkdir(parents=True, exist_ok=True)
+        if vendor_dst.exists():
+            shutil.rmtree(vendor_dst)
+        shutil.copytree(vendor_src, vendor_dst)
+        instalados.append(str(vendor_dst))
     return instalados
 
 

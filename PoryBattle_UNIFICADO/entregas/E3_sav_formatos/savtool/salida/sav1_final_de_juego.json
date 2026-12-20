@@ -1,0 +1,9017 @@
+{
+ "savtool": "1.0",
+ "archivo": "sav1_final_de_juego.sav",
+ "sha1": "8e4643327cde86d3d265e8684e59f6f33587b628",
+ "sectores": [
+  {
+   "id": 0,
+   "fisico": 8,
+   "contador": 92,
+   "checksum": 18607,
+   "checksum_ok": true,
+   "vacio": false,
+   "presente": true
+  },
+  {
+   "id": 1,
+   "fisico": 9,
+   "contador": 92,
+   "checksum": 6945,
+   "checksum_ok": true,
+   "vacio": false,
+   "presente": true
+  },
+  {
+   "id": 2,
+   "fisico": 10,
+   "contador": 92,
+   "checksum": 56404,
+   "checksum_ok": true,
+   "vacio": false,
+   "presente": true
+  },
+  {
+   "id": 3,
+   "fisico": 11,
+   "contador": 92,
+   "checksum": 21276,
+   "checksum_ok": true,
+   "vacio": false,
+   "presente": true
+  },
+  {
+   "id": 4,
+   "fisico": 12,
+   "contador": 92,
+   "checksum": 46022,
+   "checksum_ok": true,
+   "vacio": false,
+   "presente": true
+  },
+  {
+   "id": 5,
+   "fisico": 13,
+   "contador": 92,
+   "checksum": 16024,
+   "checksum_ok": true,
+   "vacio": false,
+   "presente": true
+  },
+  {
+   "id": 6,
+   "fisico": 14,
+   "contador": 92,
+   "checksum": 35587,
+   "checksum_ok": true,
+   "vacio": false,
+   "presente": true
+  },
+  {
+   "id": 7,
+   "fisico": 15,
+   "contador": 92,
+   "checksum": 0,
+   "checksum_ok": true,
+   "vacio": true,
+   "presente": true
+  },
+  {
+   "id": 8,
+   "fisico": 16,
+   "contador": 92,
+   "checksum": 0,
+   "checksum_ok": true,
+   "vacio": true,
+   "presente": true
+  },
+  {
+   "id": 9,
+   "fisico": 17,
+   "contador": 92,
+   "checksum": 0,
+   "checksum_ok": true,
+   "vacio": true,
+   "presente": true
+  },
+  {
+   "id": 10,
+   "fisico": 18,
+   "contador": 92,
+   "checksum": 0,
+   "checksum_ok": true,
+   "vacio": true,
+   "presente": true
+  },
+  {
+   "id": 11,
+   "fisico": 19,
+   "contador": 92,
+   "checksum": 0,
+   "checksum_ok": true,
+   "vacio": true,
+   "presente": true
+  },
+  {
+   "id": 12,
+   "fisico": 20,
+   "contador": 92,
+   "checksum": 0,
+   "checksum_ok": true,
+   "vacio": true,
+   "presente": true
+  },
+  {
+   "id": 13,
+   "fisico": 21,
+   "contador": 92,
+   "checksum": 19739,
+   "checksum_ok": true,
+   "vacio": false,
+   "presente": true
+  },
+  {
+   "id": 14,
+   "fisico": 22,
+   "contador": 92,
+   "checksum": 49933,
+   "checksum_ok": true,
+   "vacio": false,
+   "presente": true
+  },
+  {
+   "id": 15,
+   "fisico": 23,
+   "contador": 92,
+   "checksum": 0,
+   "checksum_ok": true,
+   "vacio": true,
+   "presente": true
+  },
+  {
+   "id": 16,
+   "fisico": 24,
+   "contador": 92,
+   "checksum": 13937,
+   "checksum_ok": true,
+   "vacio": false,
+   "presente": true
+  },
+  {
+   "id": 17,
+   "fisico": 25,
+   "contador": 92,
+   "checksum": 0,
+   "checksum_ok": true,
+   "vacio": true,
+   "presente": true
+  },
+  {
+   "id": 18,
+   "fisico": 26,
+   "contador": 92,
+   "checksum": 0,
+   "checksum_ok": true,
+   "vacio": true,
+   "presente": true
+  },
+  {
+   "id": 19,
+   "fisico": 27,
+   "contador": 92,
+   "checksum": 62119,
+   "checksum_ok": true,
+   "vacio": false,
+   "presente": true
+  },
+  {
+   "id": 20,
+   "fisico": 0,
+   "contador": 92,
+   "checksum": 0,
+   "checksum_ok": true,
+   "vacio": true,
+   "presente": true
+  },
+  {
+   "id": 21,
+   "fisico": 1,
+   "contador": 92,
+   "checksum": 0,
+   "checksum_ok": true,
+   "vacio": true,
+   "presente": true
+  },
+  {
+   "id": 22,
+   "fisico": 2,
+   "contador": 92,
+   "checksum": 0,
+   "checksum_ok": true,
+   "vacio": true,
+   "presente": true
+  },
+  {
+   "id": 23,
+   "fisico": 3,
+   "contador": 92,
+   "checksum": 0,
+   "checksum_ok": true,
+   "vacio": true,
+   "presente": true
+  },
+  {
+   "id": 24,
+   "fisico": 4,
+   "contador": 92,
+   "checksum": 0,
+   "checksum_ok": true,
+   "vacio": true,
+   "presente": true
+  },
+  {
+   "id": 25,
+   "fisico": 5,
+   "contador": 92,
+   "checksum": 0,
+   "checksum_ok": true,
+   "vacio": true,
+   "presente": true
+  },
+  {
+   "id": 26,
+   "fisico": 6,
+   "contador": 92,
+   "checksum": 0,
+   "checksum_ok": true,
+   "vacio": true,
+   "presente": true
+  },
+  {
+   "id": 27,
+   "fisico": 7,
+   "contador": 92,
+   "checksum": 0,
+   "checksum_ok": true,
+   "vacio": true,
+   "presente": true
+  }
+ ],
+ "advertencias": [],
+ "resumen": {
+  "equipo": 6,
+  "cajas_validos": 89,
+  "extras_validos": 2,
+  "slots_vacios": 419,
+  "no_validos": 2,
+  "exportables": 97,
+  "caja_actual": 16,
+  "cajas": 17,
+  "slots_por_caja": 30
+ },
+ "pokemon": [
+  {
+   "ubicacion": {
+    "tipo": "equipo",
+    "posicion": 0
+   },
+   "estado": "valido",
+   "nombre": "Dun",
+   "especie_id": 1584,
+   "apodo": "Dun",
+   "spec": {
+    "species": 1584,
+    "level": 150,
+    "item": 492,
+    "moves": [
+     483,
+     355,
+     586,
+     473
+    ],
+    "abilitySlot": 1,
+    "nature": 15,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 255,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    },
+    "evs": {
+     "hp": 252,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 252
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "equipo"
+   },
+   "naturaleza": {
+    "indice": 15,
+    "nombre": "Modesta",
+    "personalidad": 15,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "por_stats": [
+     15
+    ],
+    "contraste_stats": "coincide"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 136,
+    "nombre": "Multiescamas",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 371198965,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 15,
+    "exp": 3375000,
+    "objeto": "Restos",
+    "movimientos": [
+     "Danza Aleteo",
+     "Respiro",
+     "Estruendo",
+     "Psicocarga"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 22099,
+    "stats_guardados": {
+     "hp": 713,
+     "atk": 123,
+     "def": 203,
+     "spe": 302,
+     "spa": 391,
+     "spd": 465
+    },
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "equipo",
+    "posicion": 1
+   },
+   "estado": "valido",
+   "nombre": "Mew",
+   "especie_id": 151,
+   "apodo": "Maniacc",
+   "spec": {
+    "species": 151,
+    "level": 150,
+    "item": 463,
+    "moves": [
+     133,
+     460,
+     791,
+     417
+    ],
+    "abilitySlot": 2,
+    "nature": 0,
+    "shiny": false,
+    "gender": "",
+    "nickname": "Maniacc",
+    "friendship": 255,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 252,
+     "atk": 0,
+     "def": 252,
+     "spe": 6,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "equipo"
+   },
+   "naturaleza": {
+    "indice": 0,
+    "nombre": "Fuerte",
+    "personalidad": 0,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "por_stats": [
+     0,
+     6,
+     12,
+     18,
+     24
+    ],
+    "contraste_stats": "coincide (ambigua: varias naturalezas dan los mismos stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 2,
+    "slot_efectivo": 2,
+    "id": 150,
+    "nombre": "Impostor",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 1545248200,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 15,
+    "exp": 3727360,
+    "objeto": "Pañ.Elegido",
+    "movimientos": [
+     "Amnesia",
+     "Corte Vacío",
+     "Plegaria Vital",
+     "Maquinación"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 35412,
+    "stats_guardados": {
+     "hp": 601,
+     "atk": 201,
+     "def": 446,
+     "spe": 353,
+     "spa": 426,
+     "spd": 426
+    },
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "equipo",
+    "posicion": 2
+   },
+   "estado": "valido",
+   "nombre": "Magmortar-Y",
+   "especie_id": 1555,
+   "apodo": "Vodka",
+   "spec": {
+    "species": 1555,
+    "level": 150,
+    "item": 497,
+    "moves": [
+     463,
+     592,
+     192,
+     411
+    ],
+    "abilitySlot": 1,
+    "nature": 15,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "Vodka",
+    "friendship": 255,
+    "ppBonuses": 240,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 6,
+     "atk": 0,
+     "def": 0,
+     "spe": 252,
+     "spa": 252,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "equipo"
+   },
+   "naturaleza": {
+    "indice": 15,
+    "nombre": "Modesta",
+    "personalidad": 15,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "por_stats": [
+     15
+    ],
+    "contraste_stats": "coincide"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 99,
+    "nombre": "Indefenso",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 3462145715,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 11,
+    "exp": 3375000,
+    "objeto": "Cinta Xperto",
+    "movimientos": [
+     "Lluvia Ígnea",
+     "Chorro Vapor",
+     "Electrocañón",
+     "Onda Certera"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 41833,
+    "stats_guardados": {
+     "hp": 433,
+     "atk": 302,
+     "def": 342,
+     "spe": 455,
+     "spa": 705,
+     "spd": 366
+    },
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "equipo",
+    "posicion": 3
+   },
+   "estado": "valido",
+   "nombre": "Solgaleo",
+   "especie_id": 791,
+   "apodo": "Solgaleo",
+   "spec": {
+    "species": 791,
+    "level": 150,
+    "item": 493,
+    "moves": [
+     667,
+     234,
+     394,
+     756
+    ],
+    "abilitySlot": 1,
+    "nature": 3,
+    "shiny": false,
+    "gender": "",
+    "nickname": "",
+    "friendship": 9,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 252,
+     "atk": 252,
+     "def": 0,
+     "spe": 6,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "equipo"
+   },
+   "naturaleza": {
+    "indice": 3,
+    "nombre": "Firme",
+    "personalidad": 3,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "por_stats": [
+     3
+    ],
+    "contraste_stats": "coincide"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 18,
+    "nombre": "Absorbefuego",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 687166553,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 9,
+    "exp": 4218750,
+    "objeto": "Camp.Concha",
+    "movimientos": [
+     "Meteoimpacto",
+     "Sol Matinal",
+     "Envite Ígneo",
+     "Asalto Barrera"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 14122,
+    "stats_guardados": {
+     "hp": 712,
+     "atk": 612,
+     "def": 372,
+     "spe": 344,
+     "spa": 351,
+     "spd": 318
+    },
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "equipo",
+    "posicion": 4
+   },
+   "estado": "valido",
+   "nombre": "Crobat-&",
+   "especie_id": 1659,
+   "apodo": "Crobat-&",
+   "spec": {
+    "species": 1659,
+    "level": 150,
+    "item": 507,
+    "moves": [
+     403,
+     483,
+     188,
+     95
+    ],
+    "abilitySlot": 0,
+    "nature": 15,
+    "shiny": false,
+    "gender": "",
+    "nickname": "",
+    "friendship": 78,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 6,
+     "atk": 0,
+     "def": 0,
+     "spe": 252,
+     "spa": 252,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "equipo"
+   },
+   "naturaleza": {
+    "indice": 15,
+    "nombre": "Modesta",
+    "personalidad": 15,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "por_stats": [
+     15
+    ],
+    "contraste_stats": "coincide"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 14,
+    "nombre": "Ojocompuesto",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 872752190,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 4,
+    "exp": 3375000,
+    "objeto": "Lodo Negro",
+    "movimientos": [
+     "Tajo Aéreo",
+     "Danza Aleteo",
+     "Bomba Lodo",
+     "Hipnosis"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 23485,
+    "stats_guardados": {
+     "hp": 493,
+     "atk": 369,
+     "def": 336,
+     "spe": 626,
+     "spa": 441,
+     "spd": 366
+    },
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "equipo",
+    "posicion": 5
+   },
+   "estado": "valido",
+   "nombre": "Ho-Oh",
+   "especie_id": 250,
+   "apodo": "Ho-Oh",
+   "spec": {
+    "species": 250,
+    "level": 150,
+    "item": 492,
+    "moves": [
+     836,
+     105,
+     653,
+     791
+    ],
+    "abilitySlot": 2,
+    "nature": 22,
+    "shiny": false,
+    "gender": "",
+    "nickname": "",
+    "friendship": 255,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 252,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 252
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "equipo"
+   },
+   "naturaleza": {
+    "indice": 22,
+    "nombre": "Grosera",
+    "personalidad": 4,
+    "modificador": 18,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "por_stats": [
+     22
+    ],
+    "contraste_stats": "coincide"
+   },
+   "habilidad": {
+    "slot_guardado": 2,
+    "slot_efectivo": 2,
+    "id": 144,
+    "nombre": "Regeneración",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 1759205129,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 3,
+    "exp": 4218750,
+    "objeto": "Restos",
+    "movimientos": [
+     "Llama Protectora",
+     "Recuperación",
+     "Pico Cañón",
+     "Plegaria Vital"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 29780,
+    "stats_guardados": {
+     "hp": 619,
+     "atk": 441,
+     "def": 321,
+     "spe": 288,
+     "spa": 381,
+     "spd": 668
+    },
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 1,
+    "offset_flujo": 20424
+   },
+   "estado": "valido",
+   "nombre": "Magby",
+   "especie_id": 240,
+   "apodo": "Magby",
+   "spec": {
+    "species": 240,
+    "level": 5,
+    "item": 0,
+    "moves": [
+     43,
+     123,
+     52,
+     0
+    ],
+    "abilitySlot": 0,
+    "nature": 2,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 10,
+     "atk": 7,
+     "def": 21,
+     "spe": 4,
+     "spa": 14,
+     "spd": 10
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 2,
+    "nombre": "Audaz",
+    "personalidad": 2,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 49,
+    "nombre": "Cuerpo Llama",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 1042400727,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 11,
+    "exp": 125,
+    "objeto": null,
+    "movimientos": [
+     "Malicioso",
+     "Polución",
+     "Ascuas"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 45168,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 2,
+    "offset_flujo": 20504
+   },
+   "estado": "valido",
+   "nombre": "Nidoqueen-Y",
+   "especie_id": 1556,
+   "apodo": "Nidoqueen-Y",
+   "spec": {
+    "species": 1556,
+    "level": 105,
+    "item": 0,
+    "moves": [
+     40,
+     10,
+     39,
+     154
+    ],
+    "abilitySlot": 0,
+    "nature": 11,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "",
+    "friendship": 233,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 11,
+    "nombre": "Activa",
+    "personalidad": 11,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 38,
+    "nombre": "Punto Tóxico",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 4127720886,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 4,
+    "exp": 1262035,
+    "objeto": null,
+    "movimientos": [
+     "Picotazo Ven",
+     "Arañazo",
+     "Látigo",
+     "Golpes Furia"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 47160,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 3,
+    "offset_flujo": 20584
+   },
+   "estado": "valido",
+   "nombre": "Eevee",
+   "especie_id": 133,
+   "apodo": "Eevee",
+   "spec": {
+    "species": 133,
+    "level": 5,
+    "item": 0,
+    "moves": [
+     45,
+     33,
+     39,
+     28
+    ],
+    "abilitySlot": 1,
+    "nature": 16,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 16,
+     "atk": 24,
+     "def": 4,
+     "spe": 27,
+     "spa": 23,
+     "spd": 21
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 16,
+    "nombre": "Afable",
+    "personalidad": 16,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 91,
+    "nombre": "Adaptable",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 1578752191,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 1,
+    "exp": 125,
+    "objeto": null,
+    "movimientos": [
+     "Gruñido",
+     "Placaje",
+     "Látigo",
+     "Ataque Arena"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 52512,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 4,
+    "offset_flujo": 20664
+   },
+   "estado": "valido",
+   "nombre": "Eevee",
+   "especie_id": 133,
+   "apodo": "Eevee",
+   "spec": {
+    "species": 133,
+    "level": 5,
+    "item": 0,
+    "moves": [
+     45,
+     33,
+     39,
+     28
+    ],
+    "abilitySlot": 0,
+    "nature": 23,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 9,
+     "atk": 26,
+     "def": 17,
+     "spe": 29,
+     "spa": 6,
+     "spd": 7
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 23,
+    "nombre": "Cauta",
+    "personalidad": 23,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 50,
+    "nombre": "Fuga",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 647525048,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 1,
+    "exp": 125,
+    "objeto": null,
+    "movimientos": [
+     "Gruñido",
+     "Placaje",
+     "Látigo",
+     "Ataque Arena"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 8102,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 5,
+    "offset_flujo": 20744
+   },
+   "estado": "valido",
+   "nombre": "Eevee",
+   "especie_id": 133,
+   "apodo": "Eevee",
+   "spec": {
+    "species": 133,
+    "level": 5,
+    "item": 0,
+    "moves": [
+     45,
+     33,
+     39,
+     28
+    ],
+    "abilitySlot": 1,
+    "nature": 17,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 18,
+     "atk": 20,
+     "def": 4,
+     "spe": 28,
+     "spa": 9,
+     "spd": 0
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 17,
+    "nombre": "Mansa",
+    "personalidad": 17,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 91,
+    "nombre": "Adaptable",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 257478517,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 1,
+    "exp": 125,
+    "objeto": null,
+    "movimientos": [
+     "Gruñido",
+     "Placaje",
+     "Látigo",
+     "Ataque Arena"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 35755,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 6,
+    "offset_flujo": 20824
+   },
+   "estado": "valido",
+   "nombre": "Raikou",
+   "especie_id": 243,
+   "apodo": "Suzuka",
+   "spec": {
+    "species": 243,
+    "level": 105,
+    "item": 0,
+    "moves": [
+     192,
+     115,
+     241,
+     113
+    ],
+    "abilitySlot": 2,
+    "nature": 13,
+    "shiny": false,
+    "gender": "",
+    "nickname": "Suzuka",
+    "friendship": 255,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 4,
+     "atk": 2,
+     "def": 0,
+     "spe": 252,
+     "spa": 252,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 13,
+    "nombre": "Alegre",
+    "personalidad": 6,
+    "modificador": 11,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 2,
+    "slot_efectivo": 2,
+    "id": 125,
+    "nombre": "Potencia Bruta",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 2403740456,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 14,
+    "exp": 1450617,
+    "objeto": null,
+    "movimientos": [
+     "Electrocañón",
+     "Reflejo",
+     "Día Soleado",
+     "Pantalla Luz"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 61416,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 7,
+    "offset_flujo": 20904
+   },
+   "estado": "valido",
+   "nombre": "Tyrogue",
+   "especie_id": 236,
+   "apodo": "Tyrogue",
+   "spec": {
+    "species": 236,
+    "level": 6,
+    "item": 0,
+    "moves": [
+     33,
+     252,
+     193,
+     0
+    ],
+    "abilitySlot": 1,
+    "nature": 20,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 10,
+     "atk": 0,
+     "def": 12,
+     "spe": 7,
+     "spa": 28,
+     "spd": 16
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 20,
+    "nombre": "Serena",
+    "personalidad": 20,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 80,
+    "nombre": "Impasible",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 3881890245,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 2,
+    "exp": 216,
+    "objeto": null,
+    "movimientos": [
+     "Placaje",
+     "Sorpresa",
+     "Profecía"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 23843,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 8,
+    "offset_flujo": 20984
+   },
+   "estado": "valido",
+   "nombre": "Hitmonlee",
+   "especie_id": 106,
+   "apodo": "Hitmonlee",
+   "spec": {
+    "species": 106,
+    "level": 20,
+    "item": 0,
+    "moves": [
+     96,
+     27,
+     26,
+     280
+    ],
+    "abilitySlot": 1,
+    "nature": 11,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 200,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 29,
+     "atk": 24,
+     "def": 17,
+     "spe": 6,
+     "spa": 30,
+     "spd": 13
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 2,
+     "def": 0,
+     "spe": 2,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 11,
+    "nombre": "Activa",
+    "personalidad": 11,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 120,
+    "nombre": "Audaz",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 3912529561,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 2,
+    "exp": 8577,
+    "objeto": null,
+    "movimientos": [
+     "Meditación",
+     "Patada Giro",
+     "Patada Salto",
+     "Demolición"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 54315,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 10,
+    "offset_flujo": 21144
+   },
+   "estado": "valido",
+   "nombre": "Trxatu",
+   "especie_id": 1550,
+   "apodo": "Trxatu",
+   "spec": {
+    "species": 1550,
+    "level": 108,
+    "item": 0,
+    "moves": [
+     94,
+     357,
+     375,
+     248
+    ],
+    "abilitySlot": 0,
+    "nature": 8,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 201,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 8,
+    "nombre": "Agitada",
+    "personalidad": 8,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 156,
+    "nombre": "Espejomágico",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 876631758,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 15,
+    "exp": 1295000,
+    "objeto": null,
+    "movimientos": [
+     "Psíquico",
+     "Gran Ojo",
+     "Psicocambio",
+     "Premonición"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 10504,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 11,
+    "offset_flujo": 21224
+   },
+   "estado": "valido",
+   "nombre": "Omanyte",
+   "especie_id": 138,
+   "apodo": "Omanyte",
+   "spec": {
+    "species": 138,
+    "level": 30,
+    "item": 0,
+    "moves": [
+     205,
+     43,
+     341,
+     362
+    ],
+    "abilitySlot": 1,
+    "nature": 7,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 6,
+     "atk": 20,
+     "def": 12,
+     "spe": 28,
+     "spa": 17,
+     "spd": 26
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 7,
+    "nombre": "Plácida",
+    "personalidad": 7,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 75,
+    "nombre": "Caparazón",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 635338307,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 12,
+    "exp": 27000,
+    "objeto": null,
+    "movimientos": [
+     "Rodar",
+     "Malicioso",
+     "Disparo Lodo",
+     "Salmuera"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 4123,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 12,
+    "offset_flujo": 21304
+   },
+   "estado": "valido",
+   "nombre": "Bulbasaur",
+   "especie_id": 1,
+   "apodo": "Bulbasaur",
+   "spec": {
+    "species": 1,
+    "level": 15,
+    "item": 0,
+    "moves": [
+     22,
+     77,
+     79,
+     36
+    ],
+    "abilitySlot": 1,
+    "nature": 3,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 3,
+     "atk": 24,
+     "def": 14,
+     "spe": 31,
+     "spa": 3,
+     "spd": 3
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 3,
+    "nombre": "Firme",
+    "personalidad": 3,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 47,
+    "nombre": "Sebo",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 870081153,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 4,
+    "exp": 2035,
+    "objeto": null,
+    "movimientos": [
+     "Látigo Cepa",
+     "Polvo Veneno",
+     "Somnífero",
+     "Derribo"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 6875,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 13,
+    "offset_flujo": 21384
+   },
+   "estado": "valido",
+   "nombre": "Purakkusu",
+   "especie_id": 1615,
+   "apodo": "Purakkusu",
+   "spec": {
+    "species": 1615,
+    "level": 15,
+    "item": 0,
+    "moves": [
+     421,
+     69,
+     106,
+     279
+    ],
+    "abilitySlot": 0,
+    "nature": 18,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 10,
+     "atk": 5,
+     "def": 14,
+     "spe": 15,
+     "spa": 2,
+     "spd": 3
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 18,
+    "nombre": "Tímida",
+    "personalidad": 18,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 22,
+    "nombre": "Intimidación",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 2715993918,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 7,
+    "exp": 4218,
+    "objeto": null,
+    "movimientos": [
+     "Garra Umbría",
+     "Mov.Sísmico",
+     "Fortaleza",
+     "Desquite"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 11610,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 14,
+    "offset_flujo": 21464
+   },
+   "estado": "valido",
+   "nombre": "Porygon2",
+   "especie_id": 233,
+   "apodo": "Porygon2",
+   "spec": {
+    "species": 233,
+    "level": 40,
+    "item": 0,
+    "moves": [
+     176,
+     97,
+     105,
+     435
+    ],
+    "abilitySlot": 0,
+    "nature": 16,
+    "shiny": false,
+    "gender": "",
+    "nickname": "",
+    "friendship": 51,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 0,
+     "atk": 31,
+     "def": 17,
+     "spe": 2,
+     "spa": 30,
+     "spd": 27
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 16,
+    "nombre": "Afable",
+    "personalidad": 16,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 36,
+    "nombre": "Rastro",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 3635152366,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 1,
+    "exp": 64000,
+    "objeto": null,
+    "movimientos": [
+     "Conversión2",
+     "Agilidad",
+     "Recuperación",
+     "Chispazo"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 38596,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 15,
+    "offset_flujo": 21544
+   },
+   "estado": "valido",
+   "nombre": "Articuno",
+   "especie_id": 144,
+   "apodo": "Articuno",
+   "spec": {
+    "species": 144,
+    "level": 60,
+    "item": 0,
+    "moves": [
+     58,
+     809,
+     542,
+     114
+    ],
+    "abilitySlot": 0,
+    "nature": 13,
+    "shiny": false,
+    "gender": "",
+    "nickname": "",
+    "friendship": 35,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 7,
+     "atk": 31,
+     "def": 13,
+     "spe": 12,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 13,
+    "nombre": "Alegre",
+    "personalidad": 13,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 99,
+    "nombre": "Indefenso",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 3212576038,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 16,
+    "exp": 270000,
+    "objeto": null,
+    "movimientos": [
+     "Rayo Hielo",
+     "Paisaje Nevado",
+     "Vendaval",
+     "Niebla"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 61916,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 16,
+    "offset_flujo": 21624
+   },
+   "estado": "valido",
+   "nombre": "Sentret",
+   "especie_id": 161,
+   "apodo": "Sentret",
+   "spec": {
+    "species": 161,
+    "level": 6,
+    "item": 0,
+    "moves": [
+     10,
+     193,
+     57,
+     111
+    ],
+    "abilitySlot": 1,
+    "nature": 18,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "",
+    "friendship": 255,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 8,
+     "atk": 30,
+     "def": 6,
+     "spe": 27,
+     "spa": 10,
+     "spd": 4
+    },
+    "evs": {
+     "hp": 1,
+     "atk": 0,
+     "def": 0,
+     "spe": 1,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 18,
+    "nombre": "Tímida",
+    "personalidad": 18,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 51,
+    "nombre": "Vista Lince",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 2494267443,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 1,
+    "exp": 248,
+    "objeto": null,
+    "movimientos": [
+     "Arañazo",
+     "Profecía",
+     "Surf",
+     "Rizo Defensa"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 24350,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 17,
+    "offset_flujo": 21704
+   },
+   "estado": "valido",
+   "nombre": "Budew",
+   "especie_id": 406,
+   "apodo": "Budew",
+   "spec": {
+    "species": 406,
+    "level": 15,
+    "item": 0,
+    "moves": [
+     74,
+     346,
+     78,
+     72
+    ],
+    "abilitySlot": 1,
+    "nature": 2,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 24,
+     "atk": 13,
+     "def": 22,
+     "spe": 27,
+     "spa": 16,
+     "spd": 27
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 2,
+    "nombre": "Audaz",
+    "personalidad": 2,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 38,
+    "nombre": "Punto Tóxico",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 1745470977,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 4,
+    "exp": 2035,
+    "objeto": null,
+    "movimientos": [
+     "Desarrollo",
+     "Hidrochorro",
+     "Paralizador",
+     "Megaagotar"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 58766,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 18,
+    "offset_flujo": 21784
+   },
+   "estado": "valido",
+   "nombre": "Hitmonchan",
+   "especie_id": 107,
+   "apodo": "Hitmonchan",
+   "spec": {
+    "species": 107,
+    "level": 37,
+    "item": 0,
+    "moves": [
+     501,
+     9,
+     8,
+     7
+    ],
+    "abilitySlot": 1,
+    "nature": 7,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 6,
+     "atk": 8,
+     "def": 9,
+     "spe": 17,
+     "spa": 3,
+     "spd": 9
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 7,
+    "nombre": "Plácida",
+    "personalidad": 7,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 89,
+    "nombre": "Puño Férreo",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 1689352007,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 2,
+    "exp": 50653,
+    "objeto": null,
+    "movimientos": [
+     "Anticipo",
+     "Puño Trueno",
+     "Puño Hielo",
+     "Puño Fuego"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 22640,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 19,
+    "offset_flujo": 21864
+   },
+   "estado": "valido",
+   "nombre": "Snorlax",
+   "especie_id": 143,
+   "apodo": "Snorlax",
+   "spec": {
+    "species": 143,
+    "level": 30,
+    "item": 0,
+    "moves": [
+     214,
+     156,
+     242,
+     34
+    ],
+    "abilitySlot": 0,
+    "nature": 18,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 11,
+     "atk": 30,
+     "def": 7,
+     "spe": 31,
+     "spa": 18,
+     "spd": 16
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 18,
+    "nombre": "Tímida",
+    "personalidad": 18,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 17,
+    "nombre": "Inmunidad",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 1182840668,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 1,
+    "exp": 33750,
+    "objeto": null,
+    "movimientos": [
+     "Sonámbulo",
+     "Descanso",
+     "Triturar",
+     "Golpe Cuerpo"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 47706,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 20,
+    "offset_flujo": 21944
+   },
+   "estado": "valido",
+   "nombre": "Eevee",
+   "especie_id": 133,
+   "apodo": "Eevee",
+   "spec": {
+    "species": 133,
+    "level": 25,
+    "item": 226,
+    "moves": [
+     44,
+     129,
+     608,
+     36
+    ],
+    "abilitySlot": 1,
+    "nature": 16,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 0,
+     "atk": 6,
+     "def": 24,
+     "spe": 13,
+     "spa": 0,
+     "spd": 8
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 16,
+    "nombre": "Afable",
+    "personalidad": 16,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 91,
+    "nombre": "Adaptable",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 2773282541,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 1,
+    "exp": 15625,
+    "objeto": "Piedra Lunar",
+    "movimientos": [
+     "Mordisco",
+     "Rapidez",
+     "Ojitos Tier.",
+     "Derribo"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 39,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 21,
+    "offset_flujo": 22024
+   },
+   "estado": "valido",
+   "nombre": "Eevee",
+   "especie_id": 133,
+   "apodo": "Eevee",
+   "spec": {
+    "species": 133,
+    "level": 25,
+    "item": 222,
+    "moves": [
+     44,
+     129,
+     608,
+     36
+    ],
+    "abilitySlot": 0,
+    "nature": 12,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 14,
+     "atk": 7,
+     "def": 23,
+     "spe": 20,
+     "spa": 21,
+     "spd": 19
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 12,
+    "nombre": "Seria",
+    "personalidad": 12,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 50,
+    "nombre": "Fuga",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 1770109012,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 1,
+    "exp": 15625,
+    "objeto": "Piedra Trueno",
+    "movimientos": [
+     "Mordisco",
+     "Rapidez",
+     "Ojitos Tier.",
+     "Derribo"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 39507,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 22,
+    "offset_flujo": 22104
+   },
+   "estado": "valido",
+   "nombre": "Eevee",
+   "especie_id": 133,
+   "apodo": "Eevee",
+   "spec": {
+    "species": 133,
+    "level": 25,
+    "item": 220,
+    "moves": [
+     44,
+     129,
+     608,
+     36
+    ],
+    "abilitySlot": 0,
+    "nature": 4,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 4,
+     "atk": 25,
+     "def": 25,
+     "spe": 25,
+     "spa": 21,
+     "spd": 14
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 4,
+    "nombre": "Pícara",
+    "personalidad": 4,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 50,
+    "nombre": "Fuga",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 3253879754,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 1,
+    "exp": 15625,
+    "objeto": "Piedra Fuego",
+    "movimientos": [
+     "Mordisco",
+     "Rapidez",
+     "Ojitos Tier.",
+     "Derribo"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 51646,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 23,
+    "offset_flujo": 22184
+   },
+   "estado": "valido",
+   "nombre": "Eevee",
+   "especie_id": 133,
+   "apodo": "Eevee",
+   "spec": {
+    "species": 133,
+    "level": 25,
+    "item": 221,
+    "moves": [
+     44,
+     129,
+     608,
+     36
+    ],
+    "abilitySlot": 1,
+    "nature": 5,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 10,
+     "atk": 13,
+     "def": 7,
+     "spe": 8,
+     "spa": 17,
+     "spd": 24
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 5,
+    "nombre": "Osada",
+    "personalidad": 5,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 91,
+    "nombre": "Adaptable",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 2408821405,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 1,
+    "exp": 15625,
+    "objeto": "Piedra Agua",
+    "movimientos": [
+     "Mordisco",
+     "Rapidez",
+     "Ojitos Tier.",
+     "Derribo"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 30344,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 24,
+    "offset_flujo": 22264
+   },
+   "estado": "valido",
+   "nombre": "Eevee",
+   "especie_id": 133,
+   "apodo": "Eevee",
+   "spec": {
+    "species": 133,
+    "level": 25,
+    "item": 225,
+    "moves": [
+     44,
+     129,
+     608,
+     36
+    ],
+    "abilitySlot": 1,
+    "nature": 10,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 25,
+     "atk": 0,
+     "def": 23,
+     "spe": 17,
+     "spa": 20,
+     "spd": 3
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 10,
+    "nombre": "Miedosa",
+    "personalidad": 10,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 91,
+    "nombre": "Adaptable",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 3687972985,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 1,
+    "exp": 15625,
+    "objeto": "Piedra Solar",
+    "movimientos": [
+     "Mordisco",
+     "Rapidez",
+     "Ojitos Tier.",
+     "Derribo"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 36909,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 25,
+    "offset_flujo": 22344
+   },
+   "estado": "valido",
+   "nombre": "Magikarp",
+   "especie_id": 129,
+   "apodo": "Magikarp",
+   "spec": {
+    "species": 129,
+    "level": 5,
+    "item": 0,
+    "moves": [
+     150,
+     0,
+     0,
+     0
+    ],
+    "abilitySlot": 0,
+    "nature": 10,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 18,
+     "atk": 3,
+     "def": 15,
+     "spe": 24,
+     "spa": 8,
+     "spd": 20
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 10,
+    "nombre": "Miedosa",
+    "personalidad": 10,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 33,
+    "nombre": "Nado Rápido",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 2428313160,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 12,
+    "exp": 156,
+    "objeto": null,
+    "movimientos": [
+     "Salpicadura"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 50547,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 26,
+    "offset_flujo": 22424
+   },
+   "estado": "valido",
+   "nombre": "Zapdos",
+   "especie_id": 145,
+   "apodo": "Zapdos",
+   "spec": {
+    "species": 145,
+    "level": 60,
+    "item": 0,
+    "moves": [
+     268,
+     97,
+     435,
+     240
+    ],
+    "abilitySlot": 1,
+    "nature": 14,
+    "shiny": false,
+    "gender": "",
+    "nickname": "",
+    "friendship": 35,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 18,
+     "atk": 14,
+     "def": 31,
+     "spe": 15,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 14,
+    "nombre": "Ingenua",
+    "personalidad": 14,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 2,
+    "nombre": "Llovizna",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 3209340089,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 3,
+    "exp": 270000,
+    "objeto": null,
+    "movimientos": [
+     "Carga",
+     "Agilidad",
+     "Chispazo",
+     "Danza Lluvia"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 20597,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 27,
+    "offset_flujo": 22504
+   },
+   "estado": "valido",
+   "nombre": "Moltres",
+   "especie_id": 146,
+   "apodo": "Moltres",
+   "spec": {
+    "species": 146,
+    "level": 60,
+    "item": 0,
+    "moves": [
+     53,
+     219,
+     403,
+     241
+    ],
+    "abilitySlot": 1,
+    "nature": 14,
+    "shiny": false,
+    "gender": "",
+    "nickname": "",
+    "friendship": 35,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 23,
+     "def": 31,
+     "spe": 12,
+     "spa": 31,
+     "spd": 6
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 14,
+    "nombre": "Ingenua",
+    "personalidad": 14,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 70,
+    "nombre": "Sequía",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 3197135989,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 3,
+    "exp": 270000,
+    "objeto": null,
+    "movimientos": [
+     "Lanzallamas",
+     "Velo Sagrado",
+     "Tajo Aéreo",
+     "Día Soleado"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 39267,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 28,
+    "offset_flujo": 22584
+   },
+   "estado": "valido",
+   "nombre": "Zorua",
+   "especie_id": 1002,
+   "apodo": "Zorua",
+   "spec": {
+    "species": 1002,
+    "level": 50,
+    "item": 0,
+    "moves": [
+     97,
+     373,
+     386,
+     417
+    ],
+    "abilitySlot": 0,
+    "nature": 10,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 5,
+     "atk": 5,
+     "def": 8,
+     "spe": 30,
+     "spa": 19,
+     "spd": 23
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 10,
+    "nombre": "Miedosa",
+    "personalidad": 10,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 149,
+    "nombre": "Ilusión",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 757109210,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 1,
+    "exp": 117360,
+    "objeto": null,
+    "movimientos": [
+     "Agilidad",
+     "Embargo",
+     "Castigo",
+     "Maquinación"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 63356,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 29,
+    "offset_flujo": 22664
+   },
+   "estado": "valido",
+   "nombre": "Bomushikaa",
+   "especie_id": 1617,
+   "apodo": "Bomushikaa",
+   "spec": {
+    "species": 1617,
+    "level": 60,
+    "item": 0,
+    "moves": [
+     36,
+     291,
+     401,
+     58
+    ],
+    "abilitySlot": 0,
+    "nature": 13,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 70,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 22,
+     "atk": 31,
+     "def": 25,
+     "spe": 23,
+     "spa": 30,
+     "spd": 6
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 13,
+    "nombre": "Alegre",
+    "personalidad": 13,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 11,
+    "nombre": "Absorbe Agua",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 4260878538,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 12,
+    "exp": 216000,
+    "objeto": null,
+    "movimientos": [
+     "Derribo",
+     "Buceo",
+     "Acua Cola",
+     "Rayo Hielo"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 28347,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 1,
+    "slot": 30,
+    "offset_flujo": 22744
+   },
+   "estado": "valido",
+   "nombre": "Hattrem",
+   "especie_id": 857,
+   "apodo": "Hattrem",
+   "spec": {
+    "species": 857,
+    "level": 46,
+    "item": 0,
+    "moves": [
+     505,
+     605,
+     347,
+     94
+    ],
+    "abilitySlot": 0,
+    "nature": 6,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 5,
+     "atk": 23,
+     "def": 14,
+     "spe": 26,
+     "spa": 2,
+     "spd": 26
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 6,
+    "nombre": "Dócil",
+    "personalidad": 6,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 131,
+    "nombre": "Alma Cura",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 3401400606,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 15,
+    "exp": 121670,
+    "objeto": null,
+    "movimientos": [
+     "Pulso Cura",
+     "Brillomágico",
+     "Paz Mental",
+     "Psíquico"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 49189,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 1,
+    "offset_flujo": 22824
+   },
+   "estado": "valido",
+   "nombre": "Nihilego",
+   "especie_id": 793,
+   "apodo": "Nihilego",
+   "spec": {
+    "species": 793,
+    "level": 50,
+    "item": 0,
+    "moves": [
+     219,
+     408,
+     243,
+     491
+    ],
+    "abilitySlot": 0,
+    "nature": 6,
+    "shiny": false,
+    "gender": "",
+    "nickname": "",
+    "friendship": 0,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 30,
+     "atk": 31,
+     "def": 22,
+     "spe": 9,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 6,
+    "nombre": "Dócil",
+    "personalidad": 6,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 224,
+    "nombre": "Ultraimpulso",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 874436356,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 6,
+    "exp": 156250,
+    "objeto": null,
+    "movimientos": [
+     "Velo Sagrado",
+     "Joya de Luz",
+     "Manto Espejo",
+     "Bomba Ácida"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 43164,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 2,
+    "offset_flujo": 22904
+   },
+   "estado": "valido",
+   "nombre": "Fennekin",
+   "especie_id": 653,
+   "apodo": "Fennekin",
+   "spec": {
+    "species": 653,
+    "level": 15,
+    "item": 0,
+    "moves": [
+     10,
+     52,
+     336,
+     488
+    ],
+    "abilitySlot": 0,
+    "nature": 5,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 8,
+     "atk": 24,
+     "def": 24,
+     "spe": 2,
+     "spa": 9,
+     "spd": 11
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 5,
+    "nombre": "Osada",
+    "personalidad": 5,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 0,
+    "id": 66,
+    "nombre": "Mar Llamas",
+    "vacio_cae_al_0": true
+   },
+   "meta": {
+    "personalidad": 2781779755,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 11,
+    "exp": 2035,
+    "objeto": null,
+    "movimientos": [
+     "Arañazo",
+     "Ascuas",
+     "Aullido",
+     "Nitrocarga"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 31075,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 3,
+    "offset_flujo": 22984
+   },
+   "estado": "valido",
+   "nombre": "Stonjourner",
+   "especie_id": 874,
+   "apodo": "Stonjourner",
+   "spec": {
+    "species": 874,
+    "level": 55,
+    "item": 0,
+    "moves": [
+     157,
+     34,
+     469,
+     484
+    ],
+    "abilitySlot": 0,
+    "nature": 12,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 18,
+     "atk": 24,
+     "def": 31,
+     "spe": 6,
+     "spa": 0,
+     "spd": 18
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 12,
+    "nombre": "Seria",
+    "personalidad": 12,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 249,
+    "nombre": "Fuente Energía",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 2062702887,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 6,
+    "exp": 207968,
+    "objeto": null,
+    "movimientos": [
+     "Avalancha",
+     "Golpe Cuerpo",
+     "Vastaguardia",
+     "Cuerpopesado"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 26707,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 4,
+    "offset_flujo": 23064
+   },
+   "estado": "valido",
+   "nombre": "Stakataka",
+   "especie_id": 805,
+   "apodo": "Stakataka",
+   "spec": {
+    "species": 805,
+    "level": 70,
+    "item": 0,
+    "moves": [
+     442,
+     350,
+     469,
+     38
+    ],
+    "abilitySlot": 1,
+    "nature": 4,
+    "shiny": false,
+    "gender": "",
+    "nickname": "",
+    "friendship": 0,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 21,
+     "spe": 31,
+     "spa": 8,
+     "spd": 26
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 4,
+    "nombre": "Pícara",
+    "personalidad": 4,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 116,
+    "nombre": "Roca Sólida",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 2087243679,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 9,
+    "exp": 428750,
+    "objeto": null,
+    "movimientos": [
+     "Cabezahierro",
+     "Pedrada",
+     "Vastaguardia",
+     "Doble Filo"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 63601,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 5,
+    "offset_flujo": 23144
+   },
+   "estado": "valido",
+   "nombre": "Duraludon",
+   "especie_id": 884,
+   "apodo": "Duraludon",
+   "spec": {
+    "species": 884,
+    "level": 50,
+    "item": 0,
+    "moves": [
+     525,
+     334,
+     116,
+     337
+    ],
+    "abilitySlot": 1,
+    "nature": 8,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 18,
+     "atk": 14,
+     "def": 31,
+     "spe": 26,
+     "spa": 24,
+     "spd": 15
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 8,
+    "nombre": "Agitada",
+    "personalidad": 8,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 134,
+    "nombre": "Metal Pesado",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 1182164333,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 17,
+    "exp": 125000,
+    "objeto": null,
+    "movimientos": [
+     "Cola Dragón",
+     "Def. Férrea",
+     "Foco Energía",
+     "Garra Dragón"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 26781,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 7,
+    "offset_flujo": 23304
+   },
+   "estado": "valido",
+   "nombre": "Larvesta",
+   "especie_id": 636,
+   "apodo": "Larvesta",
+   "spec": {
+    "species": 636,
+    "level": 50,
+    "item": 0,
+    "moves": [
+     103,
+     141,
+     450,
+     38
+    ],
+    "abilitySlot": 0,
+    "nature": 17,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 10,
+     "atk": 5,
+     "def": 13,
+     "spe": 18,
+     "spa": 20,
+     "spd": 6
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 17,
+    "nombre": "Mansa",
+    "personalidad": 17,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 0,
+    "id": 49,
+    "nombre": "Cuerpo Llama",
+    "vacio_cae_al_0": true
+   },
+   "meta": {
+    "personalidad": 2945158217,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 11,
+    "exp": 156250,
+    "objeto": null,
+    "movimientos": [
+     "Chirrido",
+     "Chupavidas",
+     "Picadura",
+     "Doble Filo"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 26692,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 8,
+    "offset_flujo": 23384
+   },
+   "estado": "valido",
+   "nombre": "Crobat-&",
+   "especie_id": 1659,
+   "apodo": "Haru Urara",
+   "spec": {
+    "species": 1659,
+    "level": 150,
+    "item": 0,
+    "moves": [
+     441,
+     742,
+     483,
+     95
+    ],
+    "abilitySlot": 2,
+    "nature": 14,
+    "shiny": false,
+    "gender": "",
+    "nickname": "Haru Urara",
+    "friendship": 255,
+    "ppBonuses": 3,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 2,
+     "atk": 252,
+     "def": 2,
+     "spe": 252,
+     "spa": 2,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 14,
+    "nombre": "Ingenua",
+    "personalidad": 8,
+    "modificador": 6,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 2,
+    "slot_efectivo": 2,
+    "id": 110,
+    "nombre": "Cromolente",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 2032995458,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 4,
+    "exp": 3375000,
+    "objeto": null,
+    "movimientos": [
+     "Lanzamugre",
+     "Ala Bis",
+     "Danza Aleteo",
+     "Hipnosis"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 15913,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 9,
+    "offset_flujo": 23464
+   },
+   "estado": "valido",
+   "nombre": "Entei",
+   "especie_id": 244,
+   "apodo": "Entei",
+   "spec": {
+    "species": 244,
+    "level": 70,
+    "item": 0,
+    "moves": [
+     207,
+     424,
+     436,
+     326
+    ],
+    "abilitySlot": 1,
+    "nature": 19,
+    "shiny": false,
+    "gender": "",
+    "nickname": "",
+    "friendship": 35,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 3,
+     "atk": 22,
+     "def": 31,
+     "spe": 31,
+     "spa": 7,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 19,
+    "nombre": "Alocada",
+    "personalidad": 19,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 39,
+    "nombre": "Foco Interno",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 1466809769,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 11,
+    "exp": 428750,
+    "objeto": null,
+    "movimientos": [
+     "Contoneo",
+     "Colm. Ígneo",
+     "Humareda",
+     "Paranormal"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 41282,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 10,
+    "offset_flujo": 23544
+   },
+   "estado": "valido",
+   "nombre": "Suicune",
+   "especie_id": 245,
+   "apodo": "Suicune",
+   "spec": {
+    "species": 245,
+    "level": 70,
+    "item": 0,
+    "moves": [
+     243,
+     423,
+     366,
+     326
+    ],
+    "abilitySlot": 1,
+    "nature": 12,
+    "shiny": false,
+    "gender": "",
+    "nickname": "",
+    "friendship": 35,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 23,
+     "def": 22,
+     "spe": 3,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 12,
+    "nombre": "Seria",
+    "personalidad": 12,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 39,
+    "nombre": "Foco Interno",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 1227910087,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 12,
+    "exp": 428750,
+    "objeto": null,
+    "movimientos": [
+     "Manto Espejo",
+     "Colm. Hielo",
+     "Viento Afín",
+     "Paranormal"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 26993,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 11,
+    "offset_flujo": 23624
+   },
+   "estado": "valido",
+   "nombre": "Rufflet",
+   "especie_id": 627,
+   "apodo": "Rufflet",
+   "spec": {
+    "species": 627,
+    "level": 25,
+    "item": 0,
+    "moves": [
+     17,
+     468,
+     184,
+     332
+    ],
+    "abilitySlot": 0,
+    "nature": 12,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 13,
+     "atk": 28,
+     "def": 23,
+     "spe": 1,
+     "spa": 9,
+     "spd": 1
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 12,
+    "nombre": "Seria",
+    "personalidad": 12,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 51,
+    "nombre": "Vista Lince",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 2966308712,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 1,
+    "exp": 19531,
+    "objeto": null,
+    "movimientos": [
+     "Ataque Ala",
+     "Afilagarras",
+     "Cara Susto",
+     "Golpe Aéreo"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 48160,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 12,
+    "offset_flujo": 23704
+   },
+   "estado": "valido",
+   "nombre": "Grubbin",
+   "especie_id": 736,
+   "apodo": "Grubbin",
+   "spec": {
+    "species": 736,
+    "level": 25,
+    "item": 0,
+    "moves": [
+     209,
+     512,
+     242,
+     404
+    ],
+    "abilitySlot": 0,
+    "nature": 10,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 16,
+     "atk": 1,
+     "def": 9,
+     "spe": 25,
+     "spa": 10,
+     "spd": 30
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 10,
+    "nombre": "Miedosa",
+    "personalidad": 10,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 68,
+    "nombre": "Enjambre",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 2099517960,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 7,
+    "exp": 15625,
+    "objeto": null,
+    "movimientos": [
+     "Chispa",
+     "Acróbata",
+     "Triturar",
+     "Tijera X"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 11434,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 13,
+    "offset_flujo": 23784
+   },
+   "estado": "valido",
+   "nombre": "Vullaby",
+   "especie_id": 629,
+   "apodo": "Vullaby",
+   "spec": {
+    "species": 629,
+    "level": 25,
+    "item": 0,
+    "moves": [
+     31,
+     365,
+     260,
+     185
+    ],
+    "abilitySlot": 1,
+    "nature": 17,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "",
+    "friendship": 35,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 30,
+     "atk": 20,
+     "def": 5,
+     "spe": 12,
+     "spa": 14,
+     "spd": 29
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 17,
+    "nombre": "Mansa",
+    "personalidad": 17,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 142,
+    "nombre": "Funda",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 4180047517,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 3,
+    "exp": 19531,
+    "objeto": null,
+    "movimientos": [
+     "Ataque Furia",
+     "Picoteo",
+     "Camelo",
+     "Finta"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 50237,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 14,
+    "offset_flujo": 23864
+   },
+   "estado": "valido",
+   "nombre": "Riolu",
+   "especie_id": 447,
+   "apodo": "Riolu",
+   "spec": {
+    "species": 447,
+    "level": 25,
+    "item": 0,
+    "moves": [
+     68,
+     526,
+     249,
+     410
+    ],
+    "abilitySlot": 1,
+    "nature": 13,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 10,
+     "atk": 21,
+     "def": 31,
+     "spe": 2,
+     "spa": 24,
+     "spd": 28
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 13,
+    "nombre": "Alegre",
+    "personalidad": 13,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 39,
+    "nombre": "Foco Interno",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 139884313,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 2,
+    "exp": 11735,
+    "objeto": null,
+    "movimientos": [
+     "Contraataque",
+     "Avivar",
+     "Golpe Roca",
+     "Onda Vacío"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 13513,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 15,
+    "offset_flujo": 23944
+   },
+   "estado": "valido",
+   "nombre": "Slakoth",
+   "especie_id": 287,
+   "apodo": "Slakoth",
+   "spec": {
+    "species": 287,
+    "level": 15,
+    "item": 0,
+    "moves": [
+     281,
+     227,
+     303,
+     185
+    ],
+    "abilitySlot": 0,
+    "nature": 2,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 14,
+     "atk": 15,
+     "def": 28,
+     "spe": 19,
+     "spa": 1,
+     "spd": 15
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 2,
+    "nombre": "Audaz",
+    "personalidad": 2,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 54,
+    "nombre": "Ausente",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 612015352,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 1,
+    "exp": 4218,
+    "objeto": null,
+    "movimientos": [
+     "Bostezo",
+     "Otra Vez",
+     "Relajo",
+     "Finta"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 62212,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 16,
+    "offset_flujo": 24024
+   },
+   "estado": "valido",
+   "nombre": "Stufful",
+   "especie_id": 759,
+   "apodo": "Stufful",
+   "spec": {
+    "species": 759,
+    "level": 25,
+    "item": 0,
+    "moves": [
+     608,
+     656,
+     175,
+     371
+    ],
+    "abilitySlot": 1,
+    "nature": 16,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 23,
+     "atk": 15,
+     "def": 20,
+     "spe": 31,
+     "spa": 17,
+     "spd": 26
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 16,
+    "nombre": "Afable",
+    "personalidad": 16,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 103,
+    "nombre": "Zoquete",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 3558150241,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 2,
+    "exp": 15625,
+    "objeto": null,
+    "movimientos": [
+     "Ojitos Tier.",
+     "Giro Vil",
+     "Azote",
+     "Vendetta"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 36850,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 17,
+    "offset_flujo": 24104
+   },
+   "estado": "valido",
+   "nombre": "Regirock",
+   "especie_id": 377,
+   "apodo": "Regirock",
+   "spec": {
+    "species": 377,
+    "level": 75,
+    "item": 0,
+    "moves": [
+     199,
+     192,
+     276,
+     63
+    ],
+    "abilitySlot": 0,
+    "nature": 6,
+    "shiny": false,
+    "gender": "",
+    "nickname": "",
+    "friendship": 35,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 11,
+     "def": 31,
+     "spe": 31,
+     "spa": 14,
+     "spd": 17
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 6,
+    "nombre": "Dócil",
+    "personalidad": 6,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 29,
+    "nombre": "Cuerpo Puro",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 684641006,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 6,
+    "exp": 527343,
+    "objeto": null,
+    "movimientos": [
+     "Fijar Blanco",
+     "Electrocañón",
+     "Fuerza Bruta",
+     "Hiperrayo"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 43430,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 18,
+    "offset_flujo": 24184
+   },
+   "estado": "valido",
+   "nombre": "Registeel",
+   "especie_id": 379,
+   "apodo": "Registeel",
+   "spec": {
+    "species": 379,
+    "level": 75,
+    "item": 0,
+    "moves": [
+     192,
+     276,
+     63,
+     484
+    ],
+    "abilitySlot": 1,
+    "nature": 24,
+    "shiny": false,
+    "gender": "",
+    "nickname": "",
+    "friendship": 35,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 20,
+     "atk": 26,
+     "def": 20,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 24,
+    "nombre": "Rara",
+    "personalidad": 24,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 135,
+    "nombre": "Metal Liviano",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 1360400599,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 9,
+    "exp": 527343,
+    "objeto": null,
+    "movimientos": [
+     "Electrocañón",
+     "Fuerza Bruta",
+     "Hiperrayo",
+     "Cuerpopesado"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 2631,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 19,
+    "offset_flujo": 24264
+   },
+   "estado": "valido",
+   "nombre": "Regice",
+   "especie_id": 378,
+   "apodo": "Regice",
+   "spec": {
+    "species": 378,
+    "level": 75,
+    "item": 0,
+    "moves": [
+     199,
+     192,
+     276,
+     63
+    ],
+    "abilitySlot": 1,
+    "nature": 16,
+    "shiny": false,
+    "gender": "",
+    "nickname": "",
+    "friendship": 35,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 26,
+     "def": 21,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 16,
+    "nombre": "Afable",
+    "personalidad": 16,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 115,
+    "nombre": "Gélido",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 2516060941,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 16,
+    "exp": 527343,
+    "objeto": null,
+    "movimientos": [
+     "Fijar Blanco",
+     "Electrocañón",
+     "Fuerza Bruta",
+     "Hiperrayo"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 54643,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 20,
+    "offset_flujo": 24344
+   },
+   "estado": "valido",
+   "nombre": "Chimchar",
+   "especie_id": 390,
+   "apodo": "Chimchar",
+   "spec": {
+    "species": 390,
+    "level": 15,
+    "item": 0,
+    "moves": [
+     43,
+     52,
+     269,
+     154
+    ],
+    "abilitySlot": 0,
+    "nature": 5,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 21,
+     "atk": 1,
+     "def": 11,
+     "spe": 15,
+     "spa": 27,
+     "spd": 23
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 5,
+    "nombre": "Osada",
+    "personalidad": 5,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 66,
+    "nombre": "Mar Llamas",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 345510880,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 11,
+    "exp": 2035,
+    "objeto": null,
+    "movimientos": [
+     "Malicioso",
+     "Ascuas",
+     "Mofa",
+     "Golpes Furia"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 19710,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 21,
+    "offset_flujo": 24424
+   },
+   "estado": "valido",
+   "nombre": "Tirtouga",
+   "especie_id": 564,
+   "apodo": "Tirtouga",
+   "spec": {
+    "species": 564,
+    "level": 30,
+    "item": 0,
+    "moves": [
+     246,
+     242,
+     469,
+     362
+    ],
+    "abilitySlot": 0,
+    "nature": 0,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 21,
+     "atk": 29,
+     "def": 26,
+     "spe": 20,
+     "spa": 12,
+     "spd": 23
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 0,
+    "nombre": "Fuerte",
+    "personalidad": 0,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 116,
+    "nombre": "Roca Sólida",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 2405130100,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 12,
+    "exp": 27000,
+    "objeto": null,
+    "movimientos": [
+     "Poder Pasado",
+     "Triturar",
+     "Vastaguardia",
+     "Salmuera"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 39849,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 22,
+    "offset_flujo": 24504
+   },
+   "estado": "valido",
+   "nombre": "Archen",
+   "especie_id": 566,
+   "apodo": "Archen",
+   "spec": {
+    "species": 566,
+    "level": 35,
+    "item": 0,
+    "moves": [
+     501,
+     512,
+     225,
+     242
+    ],
+    "abilitySlot": 0,
+    "nature": 16,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 29,
+     "atk": 23,
+     "def": 31,
+     "spe": 17,
+     "spa": 20,
+     "spd": 22
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 16,
+    "nombre": "Afable",
+    "personalidad": 16,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 129,
+    "nombre": "Flaqueza",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 1659515716,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 6,
+    "exp": 42875,
+    "objeto": null,
+    "movimientos": [
+     "Anticipo",
+     "Acróbata",
+     "Dragoaliento",
+     "Triturar"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 6696,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 23,
+    "offset_flujo": 24584
+   },
+   "estado": "valido",
+   "nombre": "Frigibax",
+   "especie_id": 1388,
+   "apodo": "Frigibax",
+   "spec": {
+    "species": 1388,
+    "level": 25,
+    "item": 0,
+    "moves": [
+     525,
+     196,
+     225,
+     44
+    ],
+    "abilitySlot": 0,
+    "nature": 11,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 28,
+     "atk": 16,
+     "def": 9,
+     "spe": 28,
+     "spa": 29,
+     "spd": 20
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 11,
+    "nombre": "Activa",
+    "personalidad": 11,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 0,
+    "id": 270,
+    "nombre": "Termoconversión",
+    "vacio_cae_al_0": true
+   },
+   "meta": {
+    "personalidad": 758624261,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 16,
+    "exp": 19531,
+    "objeto": null,
+    "movimientos": [
+     "Cola Dragón",
+     "Viento Hielo",
+     "Dragoaliento",
+     "Mordisco"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 54964,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 24,
+    "offset_flujo": 24664
+   },
+   "estado": "valido",
+   "nombre": "Flabébé",
+   "especie_id": 669,
+   "apodo": "Flabébé",
+   "spec": {
+    "species": 669,
+    "level": 25,
+    "item": 0,
+    "moves": [
+     75,
+     273,
+     345,
+     580
+    ],
+    "abilitySlot": 0,
+    "nature": 13,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 4,
+     "atk": 12,
+     "def": 30,
+     "spe": 23,
+     "spa": 29,
+     "spd": 12
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 13,
+    "nombre": "Alegre",
+    "personalidad": 13,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 0,
+    "id": 166,
+    "nombre": "Velo Flor",
+    "vacio_cae_al_0": true
+   },
+   "meta": {
+    "personalidad": 1200737563,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 19,
+    "exp": 15625,
+    "objeto": null,
+    "movimientos": [
+     "Hoja Afilada",
+     "Deseo",
+     "Hoja Mágica",
+     "Campo Hierba"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 49420,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 25,
+    "offset_flujo": 24744
+   },
+   "estado": "valido",
+   "nombre": "Noibat",
+   "especie_id": 714,
+   "apodo": "Noibat",
+   "spec": {
+    "species": 714,
+    "level": 25,
+    "item": 0,
+    "moves": [
+     44,
+     17,
+     97,
+     314
+    ],
+    "abilitySlot": 1,
+    "nature": 18,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 13,
+     "atk": 18,
+     "def": 16,
+     "spe": 28,
+     "spa": 14,
+     "spd": 23
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 18,
+    "nombre": "Tímida",
+    "personalidad": 18,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 151,
+    "nombre": "Allanamiento",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 2644872093,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 17,
+    "exp": 15625,
+    "objeto": null,
+    "movimientos": [
+     "Mordisco",
+     "Ataque Ala",
+     "Agilidad",
+     "Aire Afilado"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 23998,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 26,
+    "offset_flujo": 24824
+   },
+   "estado": "valido",
+   "nombre": "Dragonair",
+   "especie_id": 148,
+   "apodo": "Dragonair",
+   "spec": {
+    "species": 148,
+    "level": 53,
+    "item": 0,
+    "moves": [
+     525,
+     401,
+     407,
+     219
+    ],
+    "abilitySlot": 0,
+    "nature": 15,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "",
+    "friendship": 35,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 8,
+     "atk": 22,
+     "def": 19,
+     "spe": 30,
+     "spa": 16,
+     "spd": 20
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 15,
+    "nombre": "Modesta",
+    "personalidad": 15,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 61,
+    "nombre": "Mudar",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 3113985590,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 17,
+    "exp": 186096,
+    "objeto": null,
+    "movimientos": [
+     "Cola Dragón",
+     "Acua Cola",
+     "Carga Dragón",
+     "Velo Sagrado"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 21547,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 27,
+    "offset_flujo": 24904
+   },
+   "estado": "valido",
+   "nombre": "Wailmer",
+   "especie_id": 320,
+   "apodo": "Wailmer",
+   "spec": {
+    "species": 320,
+    "level": 50,
+    "item": 0,
+    "moves": [
+     133,
+     291,
+     340,
+     56
+    ],
+    "abilitySlot": 0,
+    "nature": 22,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 26,
+     "atk": 7,
+     "def": 22,
+     "spe": 23,
+     "spa": 5,
+     "spd": 7
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 22,
+    "nombre": "Grosera",
+    "personalidad": 22,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 41,
+    "nombre": "Velo Agua",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 4228431622,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 12,
+    "exp": 142500,
+    "objeto": null,
+    "movimientos": [
+     "Amnesia",
+     "Buceo",
+     "Bote",
+     "Hidrobomba"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 2184,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 28,
+    "offset_flujo": 24984
+   },
+   "estado": "valido",
+   "nombre": "Ursaluna",
+   "especie_id": 1424,
+   "apodo": "Ursaluna",
+   "spec": {
+    "species": 1424,
+    "level": 150,
+    "item": 0,
+    "moves": [
+     829,
+     281,
+     414,
+     668
+    ],
+    "abilitySlot": 0,
+    "nature": 7,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 255,
+    "ppBonuses": 255,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 252,
+     "atk": 0,
+     "def": 252,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 7,
+    "nombre": "Plácida",
+    "personalidad": 3,
+    "modificador": 4,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 300,
+    "nombre": "Ojo Mental",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 3208795228,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 5,
+    "exp": 3375000,
+    "objeto": null,
+    "movimientos": [
+     "Luna Roja",
+     "Bostezo",
+     "Tierra Viva",
+     "Rayo Umbrío"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 41112,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 29,
+    "offset_flujo": 25064
+   },
+   "estado": "valido",
+   "nombre": "Castform",
+   "especie_id": 351,
+   "apodo": "Castform",
+   "spec": {
+    "species": 351,
+    "level": 50,
+    "item": 0,
+    "moves": [
+     56,
+     126,
+     59,
+     542
+    ],
+    "abilitySlot": 0,
+    "nature": 19,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 28,
+     "atk": 11,
+     "def": 28,
+     "spe": 11,
+     "spa": 5,
+     "spd": 30
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 19,
+    "nombre": "Alocada",
+    "personalidad": 19,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 0,
+    "id": 59,
+    "nombre": "Predicción",
+    "vacio_cae_al_0": true
+   },
+   "meta": {
+    "personalidad": 1140387519,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 1,
+    "exp": 125000,
+    "objeto": null,
+    "movimientos": [
+     "Hidrobomba",
+     "Llamarada",
+     "Ventisca",
+     "Vendaval"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 59073,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 2,
+    "slot": 30,
+    "offset_flujo": 25144
+   },
+   "estado": "valido",
+   "nombre": "Wooper",
+   "especie_id": 194,
+   "apodo": "Wooper",
+   "spec": {
+    "species": 194,
+    "level": 46,
+    "item": 0,
+    "moves": [
+     89,
+     240,
+     54,
+     114
+    ],
+    "abilitySlot": 1,
+    "nature": 16,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 23,
+     "atk": 30,
+     "def": 11,
+     "spe": 13,
+     "spa": 20,
+     "spd": 16
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 16,
+    "nombre": "Afable",
+    "personalidad": 16,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 11,
+    "nombre": "Absorbe Agua",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 2246958891,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 5,
+    "exp": 97336,
+    "objeto": null,
+    "movimientos": [
+     "Terremoto",
+     "Danza Lluvia",
+     "Neblina",
+     "Niebla"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 4416,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 3,
+    "slot": 1,
+    "offset_flujo": 25224
+   },
+   "estado": "valido",
+   "nombre": "Bagon",
+   "especie_id": 371,
+   "apodo": "Bagon",
+   "spec": {
+    "species": 371,
+    "level": 52,
+    "item": 0,
+    "moves": [
+     428,
+     116,
+     53,
+     200
+    ],
+    "abilitySlot": 0,
+    "nature": 5,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 35,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 25,
+     "atk": 19,
+     "def": 15,
+     "spe": 5,
+     "spa": 1,
+     "spd": 19
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 5,
+    "nombre": "Osada",
+    "personalidad": 5,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 69,
+    "nombre": "Cabeza Roca",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 3782317280,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 17,
+    "exp": 175760,
+    "objeto": null,
+    "movimientos": [
+     "Cabezazo Zen",
+     "Foco Energía",
+     "Lanzallamas",
+     "Enfado"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 15895,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 3,
+    "slot": 2,
+    "offset_flujo": 25304
+   },
+   "estado": "valido",
+   "nombre": "Dreepy",
+   "especie_id": 885,
+   "apodo": "Dreepy",
+   "spec": {
+    "species": 885,
+    "level": 25,
+    "item": 0,
+    "moves": [
+     44,
+     98,
+     310,
+     611
+    ],
+    "abilitySlot": 1,
+    "nature": 7,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 22,
+     "atk": 9,
+     "def": 10,
+     "spe": 19,
+     "spa": 31,
+     "spd": 15
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 7,
+    "nombre": "Plácida",
+    "personalidad": 7,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 151,
+    "nombre": "Allanamiento",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 2879629607,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 8,
+    "exp": 19531,
+    "objeto": null,
+    "movimientos": [
+     "Mordisco",
+     "At. Rápido",
+     "Impresionar",
+     "Acoso"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 18690,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 3,
+    "slot": 4,
+    "offset_flujo": 25464
+   },
+   "estado": "valido",
+   "nombre": "Litten",
+   "especie_id": 725,
+   "apodo": "Litten",
+   "spec": {
+    "species": 725,
+    "level": 15,
+    "item": 0,
+    "moves": [
+     10,
+     52,
+     122,
+     424
+    ],
+    "abilitySlot": 0,
+    "nature": 18,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 30,
+     "atk": 26,
+     "def": 15,
+     "spe": 8,
+     "spa": 19,
+     "spd": 19
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 18,
+    "nombre": "Tímida",
+    "personalidad": 18,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 66,
+    "nombre": "Mar Llamas",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 919314368,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 11,
+    "exp": 2035,
+    "objeto": null,
+    "movimientos": [
+     "Arañazo",
+     "Ascuas",
+     "Lengüetazo",
+     "Colm. Ígneo"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 57997,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 3,
+    "slot": 5,
+    "offset_flujo": 25544
+   },
+   "estado": "valido",
+   "nombre": "Madaamu",
+   "especie_id": 1618,
+   "apodo": "Madaamu",
+   "spec": {
+    "species": 1618,
+    "level": 70,
+    "item": 0,
+    "moves": [
+     364,
+     206,
+     403,
+     413
+    ],
+    "abilitySlot": 0,
+    "nature": 13,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 70,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 29,
+     "atk": 17,
+     "def": 31,
+     "spe": 27,
+     "spa": 31,
+     "spd": 17
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 13,
+    "nombre": "Alegre",
+    "personalidad": 13,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 22,
+    "nombre": "Intimidación",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 1817813388,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 13,
+    "exp": 343000,
+    "objeto": null,
+    "movimientos": [
+     "Amago",
+     "Falsotortazo",
+     "Tajo Aéreo",
+     "Pájaro Osado"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 34387,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 3,
+    "slot": 6,
+    "offset_flujo": 25624
+   },
+   "estado": "valido",
+   "nombre": "Tepig",
+   "especie_id": 498,
+   "apodo": "Tepig",
+   "spec": {
+    "species": 498,
+    "level": 15,
+    "item": 0,
+    "moves": [
+     52,
+     203,
+     111,
+     488
+    ],
+    "abilitySlot": 0,
+    "nature": 15,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 20,
+     "atk": 6,
+     "def": 26,
+     "spe": 21,
+     "spa": 25,
+     "spd": 2
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 15,
+    "nombre": "Modesta",
+    "personalidad": 15,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 0,
+    "id": 66,
+    "nombre": "Mar Llamas",
+    "vacio_cae_al_0": true
+   },
+   "meta": {
+    "personalidad": 1257417715,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 11,
+    "exp": 2035,
+    "objeto": null,
+    "movimientos": [
+     "Ascuas",
+     "Aguante",
+     "Rizo Defensa",
+     "Nitrocarga"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 43655,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 3,
+    "slot": 7,
+    "offset_flujo": 25704
+   },
+   "estado": "valido",
+   "nombre": "Genesect",
+   "especie_id": 1108,
+   "apodo": "Genesect",
+   "spec": {
+    "species": 1108,
+    "level": 90,
+    "item": 276,
+    "moves": [
+     192,
+     63,
+     120,
+     546
+    ],
+    "abilitySlot": 0,
+    "nature": 23,
+    "shiny": false,
+    "gender": "",
+    "nickname": "",
+    "friendship": 0,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 11,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 11,
+     "spd": 26
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 23,
+    "nombre": "Cauta",
+    "personalidad": 23,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 88,
+    "nombre": "Descarga",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 3979588898,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 7,
+    "exp": 911250,
+    "objeto": "Hidro Rom",
+    "movimientos": [
+     "Electrocañón",
+     "Hiperrayo",
+     "Autodestruc",
+     "Tecno Shock"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 5015,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 3,
+    "slot": 8,
+    "offset_flujo": 25784
+   },
+   "estado": "valido",
+   "nombre": "Silvally",
+   "especie_id": 773,
+   "apodo": "Silvally",
+   "spec": {
+    "species": 773,
+    "level": 90,
+    "item": 0,
+    "moves": [
+     161,
+     38,
+     575,
+     844
+    ],
+    "abilitySlot": 0,
+    "nature": 2,
+    "shiny": false,
+    "gender": "",
+    "nickname": "",
+    "friendship": 0,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 6,
+     "atk": 31,
+     "def": 31,
+     "spe": 11,
+     "spa": 0,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 2,
+    "nombre": "Audaz",
+    "personalidad": 2,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 225,
+    "nombre": "Sistema Alfa",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 2944525552,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 1,
+    "exp": 911250,
+    "objeto": null,
+    "movimientos": [
+     "Triataque",
+     "Doble Filo",
+     "Últ. Palabra",
+     "Plancha Voltaica"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 247,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 3,
+    "slot": 9,
+    "offset_flujo": 25864
+   },
+   "estado": "valido",
+   "nombre": "Electivire-X",
+   "especie_id": 1554,
+   "apodo": "Electivire-X",
+   "spec": {
+    "species": 1554,
+    "level": 130,
+    "item": 0,
+    "moves": [
+     351,
+     86,
+     103,
+     9
+    ],
+    "abilitySlot": 0,
+    "nature": 8,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 255,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 25,
+     "atk": 4,
+     "def": 3,
+     "spe": 21,
+     "spa": 0,
+     "spd": 3
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 8,
+    "nombre": "Agitada",
+    "personalidad": 8,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 78,
+    "nombre": "Electromotor",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 3687269008,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 14,
+    "exp": 2217000,
+    "objeto": null,
+    "movimientos": [
+     "Onda Voltio",
+     "Onda Trueno",
+     "Chirrido",
+     "Puño Trueno"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 53969,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 16,
+    "slot": 1,
+    "offset_flujo": 56424
+   },
+   "estado": "valido",
+   "nombre": "Deoxys",
+   "especie_id": 1055,
+   "apodo": "Kaazy",
+   "spec": {
+    "species": 1055,
+    "level": 130,
+    "item": 0,
+    "moves": [
+     94,
+     115,
+     113,
+     105
+    ],
+    "abilitySlot": 0,
+    "nature": 5,
+    "shiny": true,
+    "gender": "",
+    "nickname": "Kaazy",
+    "friendship": 255,
+    "ppBonuses": 255,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 252,
+     "atk": 0,
+     "def": 138,
+     "spe": 0,
+     "spa": 0,
+     "spd": 120
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 5,
+    "nombre": "Osada",
+    "personalidad": 15,
+    "modificador": 10,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 156,
+    "nombre": "Espejomágico",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 460823890,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 15,
+    "exp": 2763363,
+    "objeto": null,
+    "movimientos": [
+     "Psíquico",
+     "Reflejo",
+     "Pantalla Luz",
+     "Recuperación"
+    ],
+    "shiny_modificador": true,
+    "valor_shiny": 52643,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 16,
+    "slot": 3,
+    "offset_flujo": 56584
+   },
+   "estado": "valido",
+   "nombre": "Mewtwo",
+   "especie_id": 150,
+   "apodo": "Just",
+   "spec": {
+    "species": 150,
+    "level": 131,
+    "item": 314,
+    "moves": [
+     427,
+     409,
+     105,
+     339
+    ],
+    "abilitySlot": 2,
+    "nature": 15,
+    "shiny": false,
+    "gender": "",
+    "nickname": "Just",
+    "friendship": 255,
+    "ppBonuses": 207,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 11,
+     "atk": 11,
+     "def": 5,
+     "spe": 252,
+     "spa": 211,
+     "spd": 5
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 15,
+    "nombre": "Modesta",
+    "personalidad": 3,
+    "modificador": 12,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 2,
+    "slot_efectivo": 2,
+    "id": 98,
+    "nombre": "Muro Mágico",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 1421887953,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 15,
+    "exp": 2820357,
+    "objeto": "Mewtwonita X",
+    "movimientos": [
+     "Psicocorte",
+     "Puño Drenaje",
+     "Recuperación",
+     "Corpulencia"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 22167,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 16,
+    "slot": 4,
+    "offset_flujo": 56664
+   },
+   "estado": "valido",
+   "nombre": "Calyrex",
+   "especie_id": 1233,
+   "apodo": "Calyrex",
+   "spec": {
+    "species": 1233,
+    "level": 131,
+    "item": 0,
+    "moves": [
+     202,
+     753,
+     226,
+     575
+    ],
+    "abilitySlot": 0,
+    "nature": 11,
+    "shiny": false,
+    "gender": "",
+    "nickname": "",
+    "friendship": 255,
+    "ppBonuses": 255,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 0,
+     "spe": 31,
+     "spa": 1,
+     "spd": 20
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 252,
+     "spa": 252,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 11,
+    "nombre": "Activa",
+    "personalidad": 11,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 0,
+    "id": 267,
+    "nombre": "Unid.Ecuestre",
+    "vacio_cae_al_0": true
+   },
+   "meta": {
+    "personalidad": 865498361,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 13,
+    "exp": 2869956,
+    "objeto": null,
+    "movimientos": [
+     "Gigadrenado",
+     "Orbes Espec.",
+     "Relevo",
+     "Últ. Palabra"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 3305,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 16,
+    "slot": 7,
+    "offset_flujo": 56904
+   },
+   "estado": "valido",
+   "nombre": "Alakazam",
+   "especie_id": 65,
+   "apodo": "Rice Shower",
+   "spec": {
+    "species": 65,
+    "level": 126,
+    "item": 482,
+    "moves": [
+     433,
+     295,
+     605,
+     686
+    ],
+    "abilitySlot": 2,
+    "nature": 15,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "Rice Shower",
+    "friendship": 255,
+    "ppBonuses": 255,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 3,
+     "def": 0,
+     "spe": 252,
+     "spa": 252,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 15,
+    "nombre": "Modesta",
+    "personalidad": 12,
+    "modificador": 3,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 2,
+    "slot_efectivo": 2,
+    "id": 98,
+    "nombre": "Muro Mágico",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 379510437,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 15,
+    "exp": 2178920,
+    "objeto": "Garra Rápida",
+    "movimientos": [
+     "Espacio Raro",
+     "Resplandor",
+     "Brillomágico",
+     "Glaceoprisma"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 33725,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 16,
+    "slot": 8,
+    "offset_flujo": 56984
+   },
+   "estado": "valido",
+   "nombre": "Shuckle",
+   "especie_id": 213,
+   "apodo": "Twin C.B.",
+   "spec": {
+    "species": 213,
+    "level": 127,
+    "item": 0,
+    "moves": [
+     504,
+     471,
+     622,
+     704
+    ],
+    "abilitySlot": 2,
+    "nature": 22,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "Twin C.B.",
+    "friendship": 255,
+    "ppBonuses": 255,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 3,
+     "atk": 0,
+     "def": 252,
+     "spe": 0,
+     "spa": 3,
+     "spd": 252
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 22,
+    "nombre": "Grosera",
+    "personalidad": 9,
+    "modificador": 31,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 2,
+    "slot_efectivo": 2,
+    "id": 126,
+    "nombre": "Respondón",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 3859784009,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 6,
+    "exp": 2274352,
+    "objeto": null,
+    "movimientos": [
+     "Rompecoraza",
+     "Isofuerza",
+     "Recogearena",
+     "Pl. Corporal"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 3264,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 16,
+    "slot": 9,
+    "offset_flujo": 57064
+   },
+   "estado": "valido",
+   "nombre": "Kabutops",
+   "especie_id": 141,
+   "apodo": "Hayahide",
+   "spec": {
+    "species": 141,
+    "level": 126,
+    "item": 501,
+    "moves": [
+     664,
+     141,
+     504,
+     444
+    ],
+    "abilitySlot": 2,
+    "nature": 3,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "Hayahide",
+    "friendship": 255,
+    "ppBonuses": 255,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 252,
+     "def": 0,
+     "spe": 252,
+     "spa": 3,
+     "spd": 3
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 3,
+    "nombre": "Firme",
+    "personalidad": 23,
+    "modificador": 20,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 2,
+    "slot_efectivo": 2,
+    "id": 133,
+    "nombre": "Armadura Frágil",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 2389409348,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 6,
+    "exp": 2012318,
+    "objeto": "Banda Focus",
+    "movimientos": [
+     "Hidroariete",
+     "Chupavidas",
+     "Rompecoraza",
+     "Roca Afilada"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 48041,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 16,
+    "slot": 10,
+    "offset_flujo": 57144
+   },
+   "estado": "valido",
+   "nombre": "Pikachu",
+   "especie_id": 1487,
+   "apodo": "Smart Falcon",
+   "spec": {
+    "species": 1487,
+    "level": 126,
+    "item": 409,
+    "moves": [
+     677,
+     252,
+     245,
+     679
+    ],
+    "abilitySlot": 2,
+    "nature": 1,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "Smart Falcon",
+    "friendship": 255,
+    "ppBonuses": 255,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 252,
+     "def": 4,
+     "spe": 252,
+     "spa": 2,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 1,
+    "nombre": "Huraña",
+    "personalidad": 1,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 2,
+    "slot_efectivo": 2,
+    "id": 206,
+    "nombre": "Piel Eléctrica",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 3984208251,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 15,
+    "exp": 2006284,
+    "objeto": "Bolaluminosa",
+    "movimientos": [
+     "Salpikasurf",
+     "Sorpresa",
+     "Vel. Extrema",
+     "Pikatormenta"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 38791,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 16,
+    "slot": 11,
+    "offset_flujo": 57224
+   },
+   "estado": "valido",
+   "nombre": "Ursaring",
+   "especie_id": 217,
+   "apodo": "Gold Barden",
+   "spec": {
+    "species": 217,
+    "level": 128,
+    "item": 514,
+    "moves": [
+     409,
+     400,
+     37,
+     339
+    ],
+    "abilitySlot": 0,
+    "nature": 3,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "Gold Barden",
+    "friendship": 255,
+    "ppBonuses": 255,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 252,
+     "atk": 252,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 3,
+    "nombre": "Firme",
+    "personalidad": 11,
+    "modificador": 8,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 62,
+    "nombre": "Agallas",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 2168906561,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 1,
+    "exp": 2130216,
+    "objeto": "Min.Evolutivo",
+    "movimientos": [
+     "Puño Drenaje",
+     "Tajo Umbrío",
+     "Golpe",
+     "Corpulencia"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 10625,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 16,
+    "slot": 12,
+    "offset_flujo": 57304
+   },
+   "estado": "valido",
+   "nombre": "Dunsparce",
+   "especie_id": 206,
+   "apodo": "Oguri Cap",
+   "spec": {
+    "species": 206,
+    "level": 127,
+    "item": 0,
+    "moves": [
+     407,
+     489,
+     529,
+     355
+    ],
+    "abilitySlot": 0,
+    "nature": 22,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "Oguri Cap",
+    "friendship": 255,
+    "ppBonuses": 255,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 252,
+     "atk": 3,
+     "def": 133,
+     "spe": 1,
+     "spa": 1,
+     "spd": 120
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 22,
+    "nombre": "Grosera",
+    "personalidad": 10,
+    "modificador": 28,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 32,
+    "nombre": "Dicha",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 4191981885,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 1,
+    "exp": 2048959,
+    "objeto": null,
+    "movimientos": [
+     "Carga Dragón",
+     "Enrosque",
+     "Taladradora",
+     "Respiro"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 9063,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 16,
+    "slot": 13,
+    "offset_flujo": 57384
+   },
+   "estado": "valido",
+   "nombre": "Electrode-Y",
+   "especie_id": 1551,
+   "apodo": "Electrode-Y",
+   "spec": {
+    "species": 1551,
+    "level": 105,
+    "item": 0,
+    "moves": [
+     192,
+     149,
+     410,
+     787
+    ],
+    "abilitySlot": 0,
+    "nature": 0,
+    "shiny": false,
+    "gender": "",
+    "nickname": "",
+    "friendship": 73,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 0,
+    "nombre": "Fuerte",
+    "personalidad": 0,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 9,
+    "nombre": "Elec. Estática",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 1898375725,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 9,
+    "exp": 1157625,
+    "objeto": null,
+    "movimientos": [
+     "Electrocañón",
+     "Psicoonda",
+     "Onda Vacío",
+     "Quemarrueda"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 53389,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 17,
+    "slot": 1,
+    "offset_flujo": 58824
+   },
+   "estado": "valido",
+   "nombre": "Diancie",
+   "especie_id": 719,
+   "apodo": "Diancie",
+   "spec": {
+    "species": 719,
+    "level": 100,
+    "item": 368,
+    "moves": [
+     219,
+     473,
+     705,
+     457
+    ],
+    "abilitySlot": 1,
+    "nature": 16,
+    "shiny": false,
+    "gender": "",
+    "nickname": "",
+    "friendship": 50,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 23,
+     "def": 31,
+     "spe": 6,
+     "spa": 13,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 16,
+    "nombre": "Afable",
+    "personalidad": 16,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 26,
+    "nombre": "Levitación",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 2744223141,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 19,
+    "exp": 1250000,
+    "objeto": "Gema Roca",
+    "movimientos": [
+     "Velo Sagrado",
+     "Psicocarga",
+     "Decoración",
+     "Testarazo"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 28082,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 17,
+    "slot": 17,
+    "offset_flujo": 60104
+   },
+   "estado": "valido",
+   "nombre": "Marowak",
+   "especie_id": 105,
+   "apodo": "Marowak",
+   "spec": {
+    "species": 105,
+    "level": 125,
+    "item": 411,
+    "moves": [
+     99,
+     29,
+     662,
+     116
+    ],
+    "abilitySlot": 2,
+    "nature": 3,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "",
+    "friendship": 255,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 3,
+    "nombre": "Firme",
+    "personalidad": 7,
+    "modificador": 4,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 2,
+    "slot_efectivo": 2,
+    "id": 4,
+    "nombre": "Armadura Batalla",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 3297079757,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 5,
+    "exp": 1958000,
+    "objeto": "Hueso Grueso",
+    "movimientos": [
+     "Furia",
+     "Golpe Cabeza",
+     "Huesosombrío",
+     "Foco Energía"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 65230,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 17,
+    "slot": 18,
+    "offset_flujo": 60184
+   },
+   "estado": "valido",
+   "nombre": "Ghost-P",
+   "especie_id": 1658,
+   "apodo": "DustFall",
+   "spec": {
+    "species": 1658,
+    "level": 131,
+    "item": 496,
+    "moves": [
+     296,
+     585,
+     112,
+     684
+    ],
+    "abilitySlot": 1,
+    "nature": 16,
+    "shiny": false,
+    "gender": "",
+    "nickname": "DustFall",
+    "friendship": 255,
+    "ppBonuses": 207,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 1,
+     "atk": 2,
+     "def": 2,
+     "spe": 252,
+     "spa": 252,
+     "spd": 1
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 16,
+    "nombre": "Afable",
+    "personalidad": 11,
+    "modificador": 27,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 186,
+    "nombre": "Aura Oscura",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 2564173811,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 1,
+    "exp": 2488381,
+    "objeto": "G.Especiales",
+    "movimientos": [
+     "Bola Neblina",
+     "Fuerza Lunar",
+     "Barrera",
+     "Umbreozona"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 64675,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 17,
+    "slot": 20,
+    "offset_flujo": 60344
+   },
+   "estado": "valido",
+   "nombre": "Greninja",
+   "especie_id": 658,
+   "apodo": "Twin Turbo",
+   "spec": {
+    "species": 658,
+    "level": 100,
+    "item": 0,
+    "moves": [
+     594,
+     290,
+     326,
+     59
+    ],
+    "abilitySlot": 2,
+    "nature": 10,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "Twin Turbo",
+    "friendship": 255,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 2,
+     "def": 4,
+     "spe": 252,
+     "spa": 252,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 10,
+    "nombre": "Miedosa",
+    "personalidad": 6,
+    "modificador": 12,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 2,
+    "slot_efectivo": 2,
+    "id": 168,
+    "nombre": "Mutatipo",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 3424433706,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 12,
+    "exp": 1064843,
+    "objeto": null,
+    "movimientos": [
+     "Shurikenagua",
+     "Daño Secreto",
+     "Paranormal",
+     "Ventisca"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 12720,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 17,
+    "slot": 21,
+    "offset_flujo": 60424
+   },
+   "estado": "valido",
+   "nombre": "Zapdos-P",
+   "especie_id": 1605,
+   "apodo": "AndreGo",
+   "spec": {
+    "species": 1605,
+    "level": 130,
+    "item": 0,
+    "moves": [
+     750,
+     115,
+     177,
+     192
+    ],
+    "abilitySlot": 1,
+    "nature": 15,
+    "shiny": false,
+    "gender": "",
+    "nickname": "AndreGo",
+    "friendship": 255,
+    "ppBonuses": 195,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 4,
+     "def": 0,
+     "spe": 252,
+     "spa": 252,
+     "spd": 2
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 15,
+    "nombre": "Modesta",
+    "personalidad": 24,
+    "modificador": 23,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 26,
+    "nombre": "Levitación",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 1194313824,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 14,
+    "exp": 2771406,
+    "objeto": null,
+    "movimientos": [
+     "Furia Cand.",
+     "Reflejo",
+     "Aerochorro",
+     "Electrocañón"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 50377,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 17,
+    "slot": 22,
+    "offset_flujo": 60504
+   },
+   "estado": "valido",
+   "nombre": "Starmie",
+   "especie_id": 121,
+   "apodo": "Super Creek",
+   "spec": {
+    "species": 121,
+    "level": 90,
+    "item": 0,
+    "moves": [
+     56,
+     94,
+     728,
+     59
+    ],
+    "abilitySlot": 0,
+    "nature": 10,
+    "shiny": false,
+    "gender": "",
+    "nickname": "Super Creek",
+    "friendship": 255,
+    "ppBonuses": 255,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 252,
+     "spa": 252,
+     "spd": 6
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 10,
+    "nombre": "Miedosa",
+    "personalidad": 8,
+    "modificador": 2,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 35,
+    "nombre": "Iluminación",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 2598038458,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 12,
+    "exp": 921781,
+    "objeto": null,
+    "movimientos": [
+     "Hidrobomba",
+     "Psíquico",
+     "Rayo Meteórico",
+     "Ventisca"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 15078,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 17,
+    "slot": 23,
+    "offset_flujo": 60584
+   },
+   "estado": "valido",
+   "nombre": "Gengar",
+   "especie_id": 94,
+   "apodo": "Gentildonna",
+   "spec": {
+    "species": 94,
+    "level": 89,
+    "item": 0,
+    "moves": [
+     247,
+     188,
+     202,
+     506
+    ],
+    "abilitySlot": 0,
+    "nature": 16,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "Gentildonna",
+    "friendship": 255,
+    "ppBonuses": 207,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 2,
+     "atk": 0,
+     "def": 2,
+     "spe": 252,
+     "spa": 252,
+     "spd": 2
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 16,
+    "nombre": "Afable",
+    "personalidad": 16,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 26,
+    "nombre": "Levitación",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 4143233866,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 8,
+    "exp": 738874,
+    "objeto": null,
+    "movimientos": [
+     "Bola Sombra",
+     "Bomba Lodo",
+     "Gigadrenado",
+     "Infortunio"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 1592,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 17,
+    "slot": 24,
+    "offset_flujo": 60664
+   },
+   "estado": "valido",
+   "nombre": "Charizard",
+   "especie_id": 6,
+   "apodo": "Tokai Teio",
+   "spec": {
+    "species": 6,
+    "level": 79,
+    "item": 0,
+    "moves": [
+     126,
+     76,
+     349,
+     406
+    ],
+    "abilitySlot": 2,
+    "nature": 15,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "Tokai Teio",
+    "friendship": 255,
+    "ppBonuses": 207,
+    "seed": 0,
+    "ivs": {
+     "hp": 14,
+     "atk": 19,
+     "def": 21,
+     "spe": 18,
+     "spa": 15,
+     "spd": 27
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 6,
+     "def": 0,
+     "spe": 252,
+     "spa": 252,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 15,
+    "nombre": "Modesta",
+    "personalidad": 13,
+    "modificador": 2,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 2,
+    "slot_efectivo": 2,
+    "id": 94,
+    "nombre": "Poder Solar",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 463813838,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 11,
+    "exp": 512554,
+    "objeto": null,
+    "movimientos": [
+     "Llamarada",
+     "Rayo Solar",
+     "Danza Dragón",
+     "Pulso Dragón"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 27885,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 17,
+    "slot": 25,
+    "offset_flujo": 60744
+   },
+   "estado": "valido",
+   "nombre": "Tyranitar",
+   "especie_id": 248,
+   "apodo": "Meisho Doto",
+   "spec": {
+    "species": 248,
+    "level": 106,
+    "item": 321,
+    "moves": [
+     157,
+     334,
+     104,
+     349
+    ],
+    "abilitySlot": 0,
+    "nature": 3,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "Meisho Doto",
+    "friendship": 255,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 252,
+     "def": 121,
+     "spe": 3,
+     "spa": 0,
+     "spd": 134
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 3,
+    "nombre": "Firme",
+    "personalidad": 14,
+    "modificador": 13,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 45,
+    "nombre": "Chorro Arena",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 580085014,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 6,
+    "exp": 1512806,
+    "objeto": "Tyranitarita",
+    "movimientos": [
+     "Avalancha",
+     "Def. Férrea",
+     "Doble Equipo",
+     "Danza Dragón"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 3075,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 17,
+    "slot": 26,
+    "offset_flujo": 60824
+   },
+   "estado": "valido",
+   "nombre": "Jolteon",
+   "especie_id": 135,
+   "apodo": "Goldship",
+   "spec": {
+    "species": 135,
+    "level": 79,
+    "item": 0,
+    "moves": [
+     87,
+     113,
+     241,
+     226
+    ],
+    "abilitySlot": 2,
+    "nature": 15,
+    "shiny": false,
+    "gender": "M",
+    "nickname": "Goldship",
+    "friendship": 255,
+    "ppBonuses": 15,
+    "seed": 0,
+    "ivs": {
+     "hp": 19,
+     "atk": 27,
+     "def": 3,
+     "spe": 13,
+     "spa": 30,
+     "spd": 2
+    },
+    "evs": {
+     "hp": 1,
+     "atk": 2,
+     "def": 1,
+     "spe": 252,
+     "spa": 252,
+     "spd": 2
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 15,
+    "nombre": "Modesta",
+    "personalidad": 18,
+    "modificador": 29,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 2,
+    "slot_efectivo": 2,
+    "id": 95,
+    "nombre": "Pies Rápidos",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 775645243,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 1,
+    "exp": 497382,
+    "objeto": null,
+    "movimientos": [
+     "Trueno",
+     "Pantalla Luz",
+     "Día Soleado",
+     "Relevo"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 3462,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 17,
+    "slot": 27,
+    "offset_flujo": 60904
+   },
+   "estado": "valido",
+   "nombre": "Houndoom",
+   "especie_id": 229,
+   "apodo": "Opera O",
+   "spec": {
+    "species": 229,
+    "level": 45,
+    "item": 0,
+    "moves": [
+     492,
+     68,
+     336,
+     53
+    ],
+    "abilitySlot": 1,
+    "nature": 15,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "Opera O",
+    "friendship": 255,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 24,
+     "atk": 7,
+     "def": 20,
+     "spe": 18,
+     "spa": 4,
+     "spd": 7
+    },
+    "evs": {
+     "hp": 5,
+     "atk": 44,
+     "def": 9,
+     "spe": 55,
+     "spa": 50,
+     "spd": 1
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 15,
+    "nombre": "Modesta",
+    "personalidad": 21,
+    "modificador": 26,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 125,
+    "nombre": "Potencia Bruta",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 3701630996,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 18,
+    "exp": 118047,
+    "objeto": null,
+    "movimientos": [
+     "Juego Sucio",
+     "Contraataque",
+     "Aullido",
+     "Lanzallamas"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 65328,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 17,
+    "slot": 28,
+    "offset_flujo": 60984
+   },
+   "estado": "valido",
+   "nombre": "Donphan",
+   "especie_id": 232,
+   "apodo": "Mambo",
+   "spec": {
+    "species": 232,
+    "level": 41,
+    "item": 0,
+    "moves": [
+     205,
+     222,
+     70,
+     175
+    ],
+    "abilitySlot": 1,
+    "nature": 2,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "Mambo",
+    "friendship": 255,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 22,
+     "atk": 28,
+     "def": 25,
+     "spe": 24,
+     "spa": 10,
+     "spd": 10
+    },
+    "evs": {
+     "hp": 69,
+     "atk": 45,
+     "def": 29,
+     "spe": 103,
+     "spa": 69,
+     "spd": 14
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 2,
+    "nombre": "Audaz",
+    "personalidad": 23,
+    "modificador": 21,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 276,
+    "nombre": "Transportarrocas",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 2519126823,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 5,
+    "exp": 69561,
+    "objeto": null,
+    "movimientos": [
+     "Rodar",
+     "Magnitud",
+     "Fuerza",
+     "Azote"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 3719,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 17,
+    "slot": 29,
+    "offset_flujo": 61064
+   },
+   "estado": "valido",
+   "nombre": "Wartillery",
+   "especie_id": 1648,
+   "apodo": "Rudolf",
+   "spec": {
+    "species": 1648,
+    "level": 48,
+    "item": 0,
+    "moves": [
+     190,
+     331,
+     60,
+     58
+    ],
+    "abilitySlot": 0,
+    "nature": 15,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "Rudolf",
+    "friendship": 255,
+    "ppBonuses": 0,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 14,
+     "def": 26,
+     "spe": 19,
+     "spa": 9,
+     "spd": 17
+    },
+    "evs": {
+     "hp": 59,
+     "atk": 56,
+     "def": 83,
+     "spe": 105,
+     "spa": 62,
+     "spd": 30
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 15,
+    "nombre": "Modesta",
+    "personalidad": 1,
+    "modificador": 14,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 97,
+    "nombre": "Francotiradr",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 3632485426,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 12,
+    "exp": 114618,
+    "objeto": null,
+    "movimientos": [
+     "Pulpocañón",
+     "Recurrente",
+     "Psicorrayo",
+     "Rayo Hielo"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 50999,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "extra",
+    "sector_id": 16,
+    "offset_sector": 840,
+    "offset_flujo": 66184,
+    "formato": "box_80B",
+    "nota": "ubicación no identificada (¿guardería u otra estructura?): NO VERIFICADO"
+   },
+   "estado": "valido",
+   "nombre": "Aerodactyl-P",
+   "especie_id": 1657,
+   "apodo": "Condor Pasa",
+   "spec": {
+    "species": 1657,
+    "level": 150,
+    "item": 0,
+    "moves": [
+     70,
+     200,
+     349,
+     242
+    ],
+    "abilitySlot": 1,
+    "nature": 3,
+    "shiny": false,
+    "gender": "F",
+    "nickname": "Condor Pasa",
+    "friendship": 255,
+    "ppBonuses": 192,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 252,
+     "def": 3,
+     "spe": 252,
+     "spa": 3,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 3,
+    "nombre": "Firme",
+    "personalidad": 6,
+    "modificador": 5,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 181,
+    "nombre": "Garra Dura",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 1535968531,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 3,
+    "exp": 4218750,
+    "objeto": null,
+    "movimientos": [
+     "Fuerza",
+     "Enfado",
+     "Danza Dragón",
+     "Triturar"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 5400,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  },
+  {
+   "ubicacion": {
+    "tipo": "extra",
+    "sector_id": 19,
+    "offset_sector": 968,
+    "offset_flujo": 78564,
+    "formato": "equipo_100B",
+    "nota": "ubicación no identificada (¿guardería u otra estructura?): NO VERIFICADO"
+   },
+   "estado": "valido",
+   "nombre": "Spectrier",
+   "especie_id": 897,
+   "apodo": "Spectrier",
+   "spec": {
+    "species": 897,
+    "level": 130,
+    "item": 0,
+    "moves": [
+     33,
+     753,
+     575,
+     417
+    ],
+    "abilitySlot": 0,
+    "nature": 6,
+    "shiny": false,
+    "gender": "",
+    "nickname": "",
+    "friendship": 255,
+    "ppBonuses": 1,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 27,
+     "spa": 6,
+     "spd": 24
+    },
+    "evs": {
+     "hp": 0,
+     "atk": 0,
+     "def": 0,
+     "spe": 0,
+     "spa": 0,
+     "spd": 0
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "equipo"
+   },
+   "naturaleza": {
+    "indice": 6,
+    "nombre": "Dócil",
+    "personalidad": 6,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "por_stats": [
+     0,
+     6,
+     12,
+     18,
+     24
+    ],
+    "contraste_stats": "coincide (ambigua: varias naturalezas dan los mismos stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 0,
+    "slot_efectivo": 0,
+    "id": 265,
+    "nombre": "Relincho Negro",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 3851732356,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 8,
+    "exp": 2746250,
+    "objeto": null,
+    "movimientos": [
+     "Placaje",
+     "Orbes Espec.",
+     "Últ. Palabra",
+     "Maquinación"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 27542,
+    "stats_guardados": {
+     "hp": 440,
+     "atk": 214,
+     "def": 201,
+     "spe": 378,
+     "spa": 389,
+     "spd": 244
+    },
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": []
+  }
+ ],
+ "no_validos": [
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 3,
+    "slot": 3,
+    "offset_flujo": 25384
+   },
+   "estado": "huevo",
+   "nombre": "Kurusu",
+   "especie_id": 1610,
+   "apodo": "タíゴ",
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 10,
+    "nombre": "Miedosa",
+    "personalidad": 10,
+    "modificador": 0,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 1,
+    "slot_efectivo": 1,
+    "id": 173,
+    "nombre": "Mandíbula Fuerte",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 1440713535,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 1,
+    "tera": 12,
+    "exp": 1,
+    "objeto": null,
+    "movimientos": [
+     "Burbuja"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 38246,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [],
+   "advertencias": [],
+   "motivo": "es un huevo: no puede combatir, no se exporta como spec"
+  },
+  {
+   "ubicacion": {
+    "tipo": "caja",
+    "caja": 16,
+    "slot": 2,
+    "offset_flujo": 56504
+   },
+   "estado": "datos_invalidos",
+   "nombre": "Lugia",
+   "especie_id": 249,
+   "apodo": "Ale",
+   "spec": {
+    "species": 249,
+    "level": 150,
+    "item": 0,
+    "moves": [
+     768,
+     355,
+     347,
+     177
+    ],
+    "abilitySlot": 2,
+    "nature": 20,
+    "shiny": false,
+    "gender": "",
+    "nickname": "Ale",
+    "friendship": 255,
+    "ppBonuses": 252,
+    "seed": 0,
+    "ivs": {
+     "hp": 31,
+     "atk": 31,
+     "def": 31,
+     "spe": 31,
+     "spa": 31,
+     "spd": 31
+    },
+    "evs": {
+     "hp": 125,
+     "atk": 0,
+     "def": 252,
+     "spe": 10,
+     "spa": 0,
+     "spd": 252
+    }
+   },
+   "origen": {
+    "naturaleza": "verificado",
+    "habilidad": "verificado",
+    "nivel": "experiencia"
+   },
+   "naturaleza": {
+    "indice": 20,
+    "nombre": "Serena",
+    "personalidad": 17,
+    "modificador": 5,
+    "formula": "(pid%25) XOR (byte0x12>>3)",
+    "contraste_stats": "no_disponible (el box mon no guarda stats)"
+   },
+   "habilidad": {
+    "slot_guardado": 2,
+    "slot_efectivo": 2,
+    "id": 136,
+    "nombre": "Multiescamas",
+    "vacio_cae_al_0": false
+   },
+   "meta": {
+    "personalidad": 2977533642,
+    "id_entrenador": 2284241824,
+    "ot": "Moon",
+    "idioma": 7,
+    "tera": 15,
+    "exp": 4218750,
+    "objeto": null,
+    "movimientos": [
+     "Ala Aural",
+     "Respiro",
+     "Paz Mental",
+     "Aerochorro"
+    ],
+    "shiny_modificador": false,
+    "valor_shiny": 29749,
+    "stats_guardados": null,
+    "checksum_ok": true
+   },
+   "problemas": [
+    "EVs suman 639 (>510)"
+   ],
+   "advertencias": []
+  }
+ ]
+}

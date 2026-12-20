@@ -1,0 +1,28 @@
+[vía Python, clock fijo] 10 acciones, 8 turnos, ganador=user, 16 s, no_simulado={'heal': 0, 'switch': 3, 'orden_no_fiable': 5, 'rechazos': []}
+[Node directo, clock fijo, 2,5 s después] 10 acciones, outcome=1 · log idéntico: True
+PASA  el combate completo termina (fase 'ended')
+PASA  log desde Python IDÉNTICO al de Node directo arrancado en otro momento (clock fijo)
+PASA  el log guarda el clock usado
+PASA  estado final desde Python idéntico al de Node directo
+PASA  todos los eventos publicados cumplen el esquema v1
+PASA  battle_start/battle_end presentes; ganador == ganador por código de resultado de la ROM
+PASA  el ganador coincide con el outcome de Node directo (1→user, 2→enemy)
+PASA  battle_start nombra los 6 del equipo con maxhp > 0
+PASA  hay eventos 'turn' con daño > 0 de ambos bandos
+PASA  replay con un log de otro clock → ValueError claro (no reproducible)
+PASA  replay en el mismo proceso del puente: estado final idéntico al del combate original
+PASA  log tras el replay == log original
+PASA  [ROM] tras close(): Node terminado
+PASA  segundo proceso Python con el mismo clock: log idéntico (reproducible entre procesos)
+PASA  [ROM] objeto → UnsupportedAction tipada
+PASA  [ROM] acción ilegal → RomError 'Error' tipada
+PASA  [ROM] tras los rechazos: proceso vivo, mismo pid y emulador sin avanzar (frames iguales)
+  tiempos de apply (s): [2.62, 1.69, 0.36, 1.57, 1.65, 1.68]
+PASA  apply normal: mediana entre 0.3 y 3 s (objetivo ~1–2 s)
+PASA  [ROM] tras close() (sesión de rechazos): Node terminado
+PASA  [ROM] timeout de 0,05 s en un apply real → RomTimeout y el proceso Node muere
+PASA  [ROM] tras un error dentro de with: Node terminado
+PASA  ningún server.js huérfano al terminar
+
+APROBADAS 22 · FALLOS 0
+rc=0

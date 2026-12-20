@@ -1,0 +1,18 @@
+PASA  emite turn
+PASA  emite faint por KO
+PASA  turn actor user (daño a enemy)
+PASA  turn move del jugador
+PASA  turn ko True
+PASA  turn battler del dañado
+PASA  todos válidos v1.1
+PASA  daño rival → actor enemy
+PASA  move rival desconocido
+PASA  emite switch
+PASA  switch válido
+PASA  emite heal
+PASA  heal válido
+PASA  dobles: target desde action
+PASA  dobles: battler desde orderBattlers
+PASA  v1.0 solo turn
+
+16/16 OK

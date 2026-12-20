@@ -1,4 +1,9 @@
 {
     "python-envs.defaultEnvManager": "ms-python.python:venv",
-    "chat.editing.autoAcceptDelay": 2
+    "chat.editing.autoAcceptDelay": 2,
+    "terminal.integrated.env.linux": {
+        "PORYDROID_HOME": "/workspaces/Porydroid/porydroid",
+        "TRE_SIM": "/workspaces/Porydroid/porydroid/vendor/simulador-tre",
+        "PORYBATTLE_DRIVER": "/workspaces/Porydroid/porydroid/vendor/porybattle_rom/driver.js"
+    }
 }

@@ -1,0 +1,27 @@
+PASA   dobles: introMessages tras start tiene ≥2 mensajes
+PASA   dobles: intro menciona dos enviados o Adelante
+PASA   dobles: 1ª apply resolved=false
+PASA   dobles: result.messages definido en 1ª (puede vacío si aún no hubo texto)
+PASA   dobles: 2ª apply resolved=true
+   mensajes turno1: [
+  '¡Scizor enemigo usó Puño Bala!',
+  'No es muy eficaz…',
+  '¡Metagross usó Puño Bala!',
+  '¡Salamence enemigo usó Garra Dragón!',
+  '¡Tyranitar usó Triturar!',
+  'La tormenta de arena arrecia…',
+  '¡Tormenta Arena zarandea a Salamence enemigo!'
+]
+PASA   dobles: en un turno resuelto aparecen ≥2 de los 4 Pokémon en mensajes
+PASA   dobles: no solo un par (si hay ≥3 mensajes, ≥2 nombres distintos)
+PASA   dobles: 7 turnos vs oráculo — 0 perdidos y 0 sobrantes (44 msgs)
+PASA   individual: introMessages ≥3 con conductor ≥1.1
+PASA   result.messages es array con el apply
+PASA   result.messages coincide con battle.messages
+PASA   exportLog tiene introMessages y messages
+PASA   exportLog incluye actions del conductor
+PASA   tras replay con hooks: messages del último apply no vacíos o combate corto
+PASA   dobles: replay con attachTextLog = mismo estado que sin él
+LÍMITE  experiencia '0 puntos adicionales' — aparece en dobles/individual tras KO; significado exacto del 'adicionales' NO VERIFICADO (posible redondeo o flag de batalla; no se investigó en E1b).
+
+15/15 OK

@@ -1,0 +1,1 @@
+{"applies":5,"ms":3146,"ms_per_apply":629.2,"note":"headless run(render=false); sin control de speed en WASM"}

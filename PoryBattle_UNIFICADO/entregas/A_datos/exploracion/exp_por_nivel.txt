@@ -1,0 +1,14 @@
+=== EXP por nivel del atacante (mensajes de batalla, idleFrames=0, reloj fijado) ===
+ROM PkmnTeamRocket.gba SHA-1 32d9e438… · attachTextLog E1b · Mew vs Magikarp Nv5
+
+L50  msgs: ¡Mew usó Psíquico! | ¡Magikarp enemigo se debilitó! | Mew ha ganado 31 puntos de experiencia adicionales.
+L100 msgs: … debilitó … | Mew ha ganado 0 puntos de experiencia adicionales.  (duplicado de texto visto; valor 0)
+L150 msgs: … debilitó … | (sin línea de experiencia)
+
+Conclusión VERIFICADA por mensaje:
+- Por debajo de 100 se gana EXP (>0).
+- A nivel 100 el juego reporta 0 puntos adicionales.
+- A nivel 150 no aparece mensaje de EXP.
+
+Flag RAM exacta de "no ganar EXP": NO VERIFICADA en este encargo.
+Implementación práctica en simulador: usar equipos a nivel ≥100 (como ya hacen tests B3) ⇒ EXP efectiva 0 sin tocar WASM.

@@ -1,0 +1,41 @@
+PASA  listas_obtencion.json carga
+PASA  categoría not_obtainable presente
+PASA  categoría coming_soon presente
+PASA  categoría spoiler presente
+PASA  categoría theoretical presente
+PASA  conteos coherentes con by_status
+PASA  hay entradas
+PASA  control not_obtainable: Celebi
+PASA  control not_obtainable: Kyogre
+PASA  control not_obtainable: Arceus
+PASA  control not_obtainable: Mewtwo Armor
+PASA  control not_obtainable: Missigno
+PASA  control coming_soon: Great Tusk
+PASA  control coming_soon: Koraidon
+PASA  control coming_soon: Miraidon
+PASA  control coming_soon: Ogerpon
+PASA  control coming_soon: Iron Valiant
+PASA  control spoiler: Rampardos X
+PASA  control spoiler: Bastiodon X
+PASA  control spoiler: Tyrantrum X
+PASA  control spoiler: Archeops X
+PASA  control spoiler: Genesect X
+PASA  control theoretical: Magnezone Z
+PASA  control theoretical: Charizard Z
+PASA  control theoretical: Venusaur Z
+PASA  control theoretical: Articuno Z
+PASA  control theoretical: Moltres Z
+PASA  Celebi bloqueado
+PASA  Mew NO bloqueado (no está en lista)
+PASA  blocked_reasons Celebi
+PASA  4 dificultades de producto
+PASA  subformatos competitivo
+PASA  FFA deprecado documentado
+PASA  ohko_check presente
+PASA  0 patrones OHKO vanilla
+PASA  Guillotina no es OHKO en catálogo
+PASA  Perforador no es OHKO en catálogo
+PASA  Fisura no es OHKO en catálogo
+PASA  política EVs documentada
+
+39/39 OK

@@ -1,0 +1,1922 @@
+[
+ {
+  "id": 0,
+  "name": "-------",
+  "description": "No special ability.",
+  "aiRating": 0
+ },
+ {
+  "id": 1,
+  "name": "Hedor",
+  "description": "Aleja a Pokémon salvajes.",
+  "aiRating": 1
+ },
+ {
+  "id": 2,
+  "name": "Llovizna",
+  "description": "Hace que llueva en combate.",
+  "aiRating": 9
+ },
+ {
+  "id": 3,
+  "name": "Impulso",
+  "description": "Cada turno sube un nivel la Velocidad.",
+  "aiRating": 9
+ },
+ {
+  "id": 4,
+  "name": "Armadura Batalla",
+  "description": "Bloquea críticos. -10% de daño directo.",
+  "aiRating": 2
+ },
+ {
+  "id": 5,
+  "name": "Robustez",
+  "description": "Anula golpes fulminantes.",
+  "aiRating": 6
+ },
+ {
+  "id": 6,
+  "name": "Humedad",
+  "description": "Evita la autodestrucción.",
+  "aiRating": 2
+ },
+ {
+  "id": 7,
+  "name": "Flexibilidad",
+  "description": "Evita la parálisis.",
+  "aiRating": 3
+ },
+ {
+  "id": 8,
+  "name": "Velo Arena",
+  "description": "Más evasión en Tormenta Arena.",
+  "aiRating": 3
+ },
+ {
+  "id": 9,
+  "name": "Elec. Estática",
+  "description": "Paraliza al mínimo contacto (33%).",
+  "aiRating": 4
+ },
+ {
+  "id": 10,
+  "name": "Absorbe Elec",
+  "description": "Cambia electricidad por PS.",
+  "aiRating": 7
+ },
+ {
+  "id": 11,
+  "name": "Absorbe Agua",
+  "description": "Convierte el agua en PS.",
+  "aiRating": 7
+ },
+ {
+  "id": 12,
+  "name": "Despiste",
+  "description": "Evita la atracción.",
+  "aiRating": 2
+ },
+ {
+  "id": 13,
+  "name": "Aclimatación",
+  "description": "Anula los efectos del clima.",
+  "aiRating": 5
+ },
+ {
+  "id": 14,
+  "name": "Ojocompuesto",
+  "description": "Aumenta la Precisión un 30%.",
+  "aiRating": 7
+ },
+ {
+  "id": 15,
+  "name": "Insomnio",
+  "description": "Evita el quedarse dormido.",
+  "aiRating": 4
+ },
+ {
+  "id": 16,
+  "name": "Cambio Color",
+  "description": "Toma el tipo del movimiento rival.",
+  "aiRating": 2
+ },
+ {
+  "id": 17,
+  "name": "Inmunidad",
+  "description": "Evita el envenenamiento.",
+  "aiRating": 4
+ },
+ {
+  "id": 18,
+  "name": "Absorbefuego",
+  "description": "Se carga si recibe Fuego. Inmunidad.",
+  "aiRating": 6
+ },
+ {
+  "id": 19,
+  "name": "Polvo Escudo",
+  "description": "Evita efectos secundarios.",
+  "aiRating": 5
+ },
+ {
+  "id": 20,
+  "name": "Ritmo Propio",
+  "description": "Evita la confusión.",
+  "aiRating": 3
+ },
+ {
+  "id": 21,
+  "name": "Ventosas",
+  "description": "Fija el cuerpo con firmeza.",
+  "aiRating": 2
+ },
+ {
+  "id": 22,
+  "name": "Intimidación",
+  "description": "Baja el Ataque del rival.",
+  "aiRating": 7
+ },
+ {
+  "id": 23,
+  "name": "Sombratrampa",
+  "description": "Evita que el enemigo huya o sea cambiado.",
+  "aiRating": 10
+ },
+ {
+  "id": 24,
+  "name": "Piel Tosca",
+  "description": "Resta un 12,5% si es tocado.",
+  "aiRating": 6
+ },
+ {
+  "id": 25,
+  "name": "Superguarda",
+  "description": "Solo dañado por climas y superefectivos.",
+  "aiRating": 10
+ },
+ {
+  "id": 26,
+  "name": "Levitación",
+  "description": "No sufre ataques tipo Tierra.",
+  "aiRating": 7
+ },
+ {
+  "id": 27,
+  "name": "Efectoespora",
+  "description": "Deja esporas al contacto (33%).",
+  "aiRating": 4
+ },
+ {
+  "id": 28,
+  "name": "Sincronía",
+  "description": "Transmite problemas de estado.",
+  "aiRating": 4
+ },
+ {
+  "id": 29,
+  "name": "Cuerpo Puro",
+  "description": "Evita bajadas de stats.",
+  "aiRating": 4
+ },
+ {
+  "id": 30,
+  "name": "Cura Natural",
+  "description": "Se cura al salir.",
+  "aiRating": 7
+ },
+ {
+  "id": 31,
+  "name": "Pararrayos",
+  "description": "Frena ataques eléctricos.",
+  "aiRating": 7
+ },
+ {
+  "id": 32,
+  "name": "Dicha",
+  "description": "Añade efectos secundarios.",
+  "aiRating": 8
+ },
+ {
+  "id": 33,
+  "name": "Nado Rápido",
+  "description": "Con lluvia, duplica la Velocidad.",
+  "aiRating": 6
+ },
+ {
+  "id": 34,
+  "name": "Clorofila",
+  "description": "Con sol, duplica la Velocidad.",
+  "aiRating": 6
+ },
+ {
+  "id": 35,
+  "name": "Iluminación",
+  "description": "Aumenta en un 20% la precisión.",
+  "aiRating": 0
+ },
+ {
+  "id": 36,
+  "name": "Rastro",
+  "description": "Copia habilidad especial.",
+  "aiRating": 6
+ },
+ {
+  "id": 37,
+  "name": "Potencia",
+  "description": "Duplica el Ataque del usuario.",
+  "aiRating": 10
+ },
+ {
+  "id": 38,
+  "name": "Punto Tóxico",
+  "description": "Envenena al mínimo contacto (33%).",
+  "aiRating": 4
+ },
+ {
+  "id": 39,
+  "name": "Foco Interno",
+  "description": "Evita el retroceso y ser intimidado.",
+  "aiRating": 2
+ },
+ {
+  "id": 40,
+  "name": "Escudo Magma",
+  "description": "Evita el congelamiento.",
+  "aiRating": 1
+ },
+ {
+  "id": 41,
+  "name": "Velo Agua",
+  "description": "Evita las quemaduras.",
+  "aiRating": 4
+ },
+ {
+  "id": 42,
+  "name": "Imán",
+  "description": "Atrapa Pokémon de Acero.",
+  "aiRating": 9
+ },
+ {
+  "id": 43,
+  "name": "Insonorizar",
+  "description": "Evita ataques de sonido.",
+  "aiRating": 4
+ },
+ {
+  "id": 44,
+  "name": "Cura Lluvia",
+  "description": "Sube PS (+6,25%) cuando llueve.",
+  "aiRating": 3
+ },
+ {
+  "id": 45,
+  "name": "Chorro Arena",
+  "description": "Crea una Tormenta de Arena.",
+  "aiRating": 9
+ },
+ {
+  "id": 46,
+  "name": "Presión",
+  "description": "Baja los PP del enemigo.",
+  "aiRating": 5
+ },
+ {
+  "id": 47,
+  "name": "Sebo",
+  "description": "Protege del frío y calor.",
+  "aiRating": 7
+ },
+ {
+  "id": 48,
+  "name": "Madrugar",
+  "description": "Despierta rápido al Pkmn.",
+  "aiRating": 4
+ },
+ {
+  "id": 49,
+  "name": "Cuerpo Llama",
+  "description": "Quema al mínimo contacto (33%).",
+  "aiRating": 4
+ },
+ {
+  "id": 50,
+  "name": "Fuga",
+  "description": "Facilita la huida.",
+  "aiRating": 0
+ },
+ {
+  "id": 51,
+  "name": "Vista Lince",
+  "description": "Evita que baje precisión.",
+  "aiRating": 1
+ },
+ {
+  "id": 52,
+  "name": "Corte Fuerte",
+  "description": "Evita que baje el ataque.",
+  "aiRating": 3
+ },
+ {
+  "id": 53,
+  "name": "Recogida",
+  "description": "Puede tomar objetos.",
+  "aiRating": 1
+ },
+ {
+  "id": 54,
+  "name": "Ausente",
+  "description": "Interviene cada 2 rondas.",
+  "aiRating": -2
+ },
+ {
+  "id": 55,
+  "name": "Entusiasmo",
+  "description": "+50% Ataque, x0,8 precisión.",
+  "aiRating": 7
+ },
+ {
+  "id": 56,
+  "name": "Gran Encanto",
+  "description": "Emboba al mínimo contacto.",
+  "aiRating": 2
+ },
+ {
+  "id": 57,
+  "name": "Más",
+  "description": "Mejora con habilidad Menos.",
+  "aiRating": 0
+ },
+ {
+  "id": 58,
+  "name": "Menos",
+  "description": "Mejora con habilidad Más.",
+  "aiRating": 0
+ },
+ {
+  "id": 59,
+  "name": "Predicción",
+  "description": "Cambia con el clima.",
+  "aiRating": 6
+ },
+ {
+  "id": 60,
+  "name": "Viscosidad",
+  "description": "Evita el robo de objetos.",
+  "aiRating": 3
+ },
+ {
+  "id": 61,
+  "name": "Mudar",
+  "description": "Se cura mudando la piel.",
+  "aiRating": 7
+ },
+ {
+  "id": 62,
+  "name": "Agallas",
+  "description": "+50% Ataque con cambios de estado.",
+  "aiRating": 6
+ },
+ {
+  "id": 63,
+  "name": "Esc. Espec",
+  "description": "+50% Defensa con cambios de estado.",
+  "aiRating": 5
+ },
+ {
+  "id": 64,
+  "name": "Lodo Líquido",
+  "description": "Si se le absorbe salud, resta al rival.",
+  "aiRating": 3
+ },
+ {
+  "id": 65,
+  "name": "Espesura",
+  "description": "+50% movimientos planta con -33% PS.",
+  "aiRating": 5
+ },
+ {
+  "id": 66,
+  "name": "Mar Llamas",
+  "description": "+50% movimientos fuego con -33% PS.",
+  "aiRating": 5
+ },
+ {
+  "id": 67,
+  "name": "Torrente",
+  "description": "+50% movimientos agua con -33% PS.",
+  "aiRating": 5
+ },
+ {
+  "id": 68,
+  "name": "Enjambre",
+  "description": "+50% movimientos bicho con -33% PS.",
+  "aiRating": 5
+ },
+ {
+  "id": 69,
+  "name": "Cabeza Roca",
+  "description": "Evita volver a ser golpeado.",
+  "aiRating": 5
+ },
+ {
+  "id": 70,
+  "name": "Sequía",
+  "description": "Convoca el clima soleado.",
+  "aiRating": 9
+ },
+ {
+  "id": 71,
+  "name": "Trampa Arena",
+  "description": "Evita la huida.",
+  "aiRating": 9
+ },
+ {
+  "id": 72,
+  "name": "Espíritu Vital",
+  "description": "Evita quedarse dormido.",
+  "aiRating": 4
+ },
+ {
+  "id": 73,
+  "name": "Humo Blanco",
+  "description": "Evita que bajen stats.",
+  "aiRating": 4
+ },
+ {
+  "id": 74,
+  "name": "Energía Pura",
+  "description": "Duplica el Ataque del usuario.",
+  "aiRating": 10
+ },
+ {
+  "id": 75,
+  "name": "Caparazón",
+  "description": "Bloquea críticos. -10% de daño directo.",
+  "aiRating": 2
+ },
+ {
+  "id": 76,
+  "name": "Bucle Aire",
+  "description": "Anula los efectos del clima.",
+  "aiRating": 5
+ },
+ {
+  "id": 77,
+  "name": "Tumbos",
+  "description": "Sube Evasión estando confuso.",
+  "aiRating": 2
+ },
+ {
+  "id": 78,
+  "name": "Electromotor",
+  "description": "Sube Velocidad con ataques eléctricos.",
+  "aiRating": 6
+ },
+ {
+  "id": 79,
+  "name": "Rivalidad",
+  "description": "+25% Ataque mismo sexo. -25% opuesto.",
+  "aiRating": 1
+ },
+ {
+  "id": 80,
+  "name": "Impasible",
+  "description": "Retroceder aumenta la Velocidad.",
+  "aiRating": 2
+ },
+ {
+  "id": 81,
+  "name": "Manto Níveo",
+  "description": "Sube la Evasión con Granizo.",
+  "aiRating": 3
+ },
+ {
+  "id": 82,
+  "name": "Gula",
+  "description": "Come bayas más pronto.",
+  "aiRating": 3
+ },
+ {
+  "id": 83,
+  "name": "Irascible",
+  "description": "Si recibe golpe crítico, sube +6 su Ataque.",
+  "aiRating": 4
+ },
+ {
+  "id": 84,
+  "name": "Liviano",
+  "description": "Si usa su objeto, duplica Velocidad.",
+  "aiRating": 7
+ },
+ {
+  "id": 85,
+  "name": "Ignífugo",
+  "description": "Resiste 1/2 calor y quemaduras.",
+  "aiRating": 5
+ },
+ {
+  "id": 86,
+  "name": "Simple",
+  "description": "Duplica cambios en los stats.",
+  "aiRating": 8
+ },
+ {
+  "id": 87,
+  "name": "Piel Seca",
+  "description": "Inmune a agua. +1/8 PS en lluvia, - en sol.",
+  "aiRating": 6
+ },
+ {
+  "id": 88,
+  "name": "Descarga",
+  "description": "At/At.Esp sube según Df/Df.Esp rival.",
+  "aiRating": 7
+ },
+ {
+  "id": 89,
+  "name": "Puño Férreo",
+  "description": "Sube un 20% la potencia de sus puñetazos.",
+  "aiRating": 6
+ },
+ {
+  "id": 90,
+  "name": "Antídoto",
+  "description": "Recupera 1/8 PS cada turno envenenado.",
+  "aiRating": 8
+ },
+ {
+  "id": 91,
+  "name": "Adaptable",
+  "description": "+50% daño en movimientos del mismo tipo.",
+  "aiRating": 8
+ },
+ {
+  "id": 92,
+  "name": "Encadenado",
+  "description": "Golpea el máximo nº de veces posible.",
+  "aiRating": 7
+ },
+ {
+  "id": 93,
+  "name": "Hidratación",
+  "description": "Cura estado si llueve.",
+  "aiRating": 4
+ },
+ {
+  "id": 94,
+  "name": "Poder Solar",
+  "description": "+50% At.Esp con sol. -1/8 PS por turno.",
+  "aiRating": 3
+ },
+ {
+  "id": 95,
+  "name": "Pies Rápidos",
+  "description": "+50% velocidad si cambia de estado.",
+  "aiRating": 5
+ },
+ {
+  "id": 96,
+  "name": "Normalidad",
+  "description": "Transforma todo a tipo Normal y x1.2.",
+  "aiRating": -1
+ },
+ {
+  "id": 97,
+  "name": "Francotiradr",
+  "description": "x2,25 daño en movimientos críticos.",
+  "aiRating": 3
+ },
+ {
+  "id": 98,
+  "name": "Muro Mágico",
+  "description": "Solo es afectado por daño directo.",
+  "aiRating": 9
+ },
+ {
+  "id": 99,
+  "name": "Indefenso",
+  "description": "Todos los movimientos aciertan.",
+  "aiRating": 8
+ },
+ {
+  "id": 100,
+  "name": "Rezagado",
+  "description": "Ejecuta movimiento tras demás.",
+  "aiRating": -1
+ },
+ {
+  "id": 101,
+  "name": "Experto",
+  "description": "Los ataques débiles se potencian.",
+  "aiRating": 8
+ },
+ {
+  "id": 102,
+  "name": "Defensa Hoja",
+  "description": "Evita cambios de estado con sol.",
+  "aiRating": 2
+ },
+ {
+  "id": 103,
+  "name": "Zoquete",
+  "description": "No puede usar su objeto.",
+  "aiRating": -1
+ },
+ {
+  "id": 104,
+  "name": "Rompemoldes",
+  "description": "Suprime habilidad rival.",
+  "aiRating": 7
+ },
+ {
+  "id": 105,
+  "name": "Afortunado",
+  "description": "Los críticos aciertan más.",
+  "aiRating": 3
+ },
+ {
+  "id": 106,
+  "name": "Detonación",
+  "description": "Ser vencido resta el 25% de PS al rival.",
+  "aiRating": 5
+ },
+ {
+  "id": 107,
+  "name": "Anticipación",
+  "description": "Prevé movimientos peligrosos.",
+  "aiRating": 2
+ },
+ {
+  "id": 108,
+  "name": "Alerta",
+  "description": "Detecta el ataque más fuerte del rival.",
+  "aiRating": 2
+ },
+ {
+  "id": 109,
+  "name": "Ignorante",
+  "description": "Ignora cambios de estado.",
+  "aiRating": 6
+ },
+ {
+  "id": 110,
+  "name": "Cromolente",
+  "description": "Duplica el daño de movimientos no eficaces.",
+  "aiRating": 7
+ },
+ {
+  "id": 111,
+  "name": "Filtro",
+  "description": "Mitiga 1/4 movimientos supereficaces.",
+  "aiRating": 6
+ },
+ {
+  "id": 112,
+  "name": "Inicio Lento",
+  "description": "Tarda poco en prepararse.",
+  "aiRating": -2
+ },
+ {
+  "id": 113,
+  "name": "Intrépido",
+  "description": "Inmune a intimidación. Golpea a fantasmas.",
+  "aiRating": 6
+ },
+ {
+  "id": 114,
+  "name": "Colector",
+  "description": "Atrae movimientos de Agua.",
+  "aiRating": 7
+ },
+ {
+  "id": 115,
+  "name": "Gélido",
+  "description": "Recupera 6,25% PS por turno con Granizo.",
+  "aiRating": 3
+ },
+ {
+  "id": 116,
+  "name": "Roca Sólida",
+  "description": "Mitiga 1/4 movimientos supereficaces.",
+  "aiRating": 6
+ },
+ {
+  "id": 117,
+  "name": "Nevada",
+  "description": "Invoca Granizo al entrar.",
+  "aiRating": 8
+ },
+ {
+  "id": 118,
+  "name": "Recogemiel",
+  "description": "Puede encontrar miel.",
+  "aiRating": 0
+ },
+ {
+  "id": 119,
+  "name": "Cacheo",
+  "description": "Puede ver el objeto rival.",
+  "aiRating": 3
+ },
+ {
+  "id": 120,
+  "name": "Audaz",
+  "description": "+20% poder en movimientos con retroceso.",
+  "aiRating": 6
+ },
+ {
+  "id": 121,
+  "name": "Multitipo",
+  "description": "Cambia el tipo según la tabla equipada.",
+  "aiRating": 8
+ },
+ {
+  "id": 122,
+  "name": "Don Floral",
+  "description": "Se transforma con sol.",
+  "aiRating": 4
+ },
+ {
+  "id": 123,
+  "name": "Mal Sueño",
+  "description": "Daña al rival dormido. -1/8 PS por turno.",
+  "aiRating": 4
+ },
+ {
+  "id": 124,
+  "name": "Hurto",
+  "description": "Roba el objeto al rival.",
+  "aiRating": 3
+ },
+ {
+  "id": 125,
+  "name": "Potencia Bruta",
+  "description": "Cambia efecto secundario por +30% daño.",
+  "aiRating": 8
+ },
+ {
+  "id": 126,
+  "name": "Respondón",
+  "description": "Invierte cambios de estadísticas.",
+  "aiRating": 8
+ },
+ {
+  "id": 127,
+  "name": "Nerviosismo",
+  "description": "El rival no puede comer bayas.",
+  "aiRating": 3
+ },
+ {
+  "id": 128,
+  "name": "Competitivo",
+  "description": "+2 en Ataque si le bajan stats.",
+  "aiRating": 5
+ },
+ {
+  "id": 129,
+  "name": "Flaqueza",
+  "description": "A -50% PS, x0,5 en ambos ataques.",
+  "aiRating": -1
+ },
+ {
+  "id": 130,
+  "name": "Cuerpo Maldito",
+  "description": "Desactiva movimientos al contacto.",
+  "aiRating": 4
+ },
+ {
+  "id": 131,
+  "name": "Alma Cura",
+  "description": "Cura estado del aliado.",
+  "aiRating": 0
+ },
+ {
+  "id": 132,
+  "name": "Compiescolta",
+  "description": "Reduce el daño a aliados.",
+  "aiRating": 0
+ },
+ {
+  "id": 133,
+  "name": "Armadura Frágil",
+  "description": "Si recibe ataque físico, +2 Vel y -1 Def.",
+  "aiRating": 2
+ },
+ {
+  "id": 134,
+  "name": "Metal Pesado",
+  "description": "Duplica su peso.",
+  "aiRating": -1
+ },
+ {
+  "id": 135,
+  "name": "Metal Liviano",
+  "description": "Reduce a la mitad su peso.",
+  "aiRating": 2
+ },
+ {
+  "id": 136,
+  "name": "Multiescamas",
+  "description": "Si está al 100% de PS, recibe 1/2 de daño.",
+  "aiRating": 8
+ },
+ {
+  "id": 137,
+  "name": "Ímpetu Tóxico",
+  "description": "Sube Ataque si es envenenado.",
+  "aiRating": 6
+ },
+ {
+  "id": 138,
+  "name": "Ímpetu Ardiente",
+  "description": "Sube At.Esp si está quemado.",
+  "aiRating": 5
+ },
+ {
+  "id": 139,
+  "name": "Cosecha",
+  "description": "Puede reutilizar bayas.",
+  "aiRating": 5
+ },
+ {
+  "id": 140,
+  "name": "Telepatía",
+  "description": "Elude los ataques aliados.",
+  "aiRating": 0
+ },
+ {
+  "id": 141,
+  "name": "Veleta",
+  "description": "Las estadísticas suben gradualmente.",
+  "aiRating": 10
+ },
+ {
+  "id": 142,
+  "name": "Funda",
+  "description": "Bloquea daños del clima y polvos.",
+  "aiRating": 5
+ },
+ {
+  "id": 143,
+  "name": "Toque Tóxico",
+  "description": "Envenena al mínimo contacto.",
+  "aiRating": 4
+ },
+ {
+  "id": 144,
+  "name": "Regeneración",
+  "description": "Cura 33% de los PS al salir.",
+  "aiRating": 8
+ },
+ {
+  "id": 145,
+  "name": "Sacapecho",
+  "description": "Impide bajadas de defensa.",
+  "aiRating": 1
+ },
+ {
+  "id": 146,
+  "name": "Ímpetu Arena",
+  "description": "Duplica velocidad con Tor. Arena.",
+  "aiRating": 6
+ },
+ {
+  "id": 147,
+  "name": "Piel Milagro",
+  "description": "Puede evitar problemas de estado.",
+  "aiRating": 4
+ },
+ {
+  "id": 148,
+  "name": "Cálculofinal",
+  "description": "+30% potencia si ataca el último.",
+  "aiRating": 5
+ },
+ {
+  "id": 149,
+  "name": "Ilusión",
+  "description": "Adopta aspecto compañero.",
+  "aiRating": 8
+ },
+ {
+  "id": 150,
+  "name": "Impostor",
+  "description": "Se transforma en el rival.",
+  "aiRating": 9
+ },
+ {
+  "id": 151,
+  "name": "Allanamiento",
+  "description": "Atraviesa barreras del rival.",
+  "aiRating": 6
+ },
+ {
+  "id": 152,
+  "name": "Momia",
+  "description": "Se propaga con contacto.",
+  "aiRating": 5
+ },
+ {
+  "id": 153,
+  "name": "Autoestima",
+  "description": "Debilitar a un rival sube el Ataque.",
+  "aiRating": 7
+ },
+ {
+  "id": 154,
+  "name": "Justiciero",
+  "description": "+1 Ataque si recibe un movimiento siniestro.",
+  "aiRating": 4
+ },
+ {
+  "id": 155,
+  "name": "Cobardía",
+  "description": "Sube Velocidad con susto.",
+  "aiRating": 3
+ },
+ {
+  "id": 156,
+  "name": "Espejomágico",
+  "description": "Refleja movimientos de estado.",
+  "aiRating": 9
+ },
+ {
+  "id": 157,
+  "name": "Herbívoro",
+  "description": "Inmunidad a planta. +1 Ataque si es expuesto.",
+  "aiRating": 7
+ },
+ {
+  "id": 158,
+  "name": "Bromista",
+  "description": "Movimientos de estado prioridad +1.",
+  "aiRating": 8
+ },
+ {
+  "id": 159,
+  "name": "Poder Arena",
+  "description": "Sube ataque en Tor. Arena.",
+  "aiRating": 4
+ },
+ {
+  "id": 160,
+  "name": "Punta Acero",
+  "description": "-12,5% PS si se le toca.",
+  "aiRating": 6
+ },
+ {
+  "id": 161,
+  "name": "Modo Daruma",
+  "description": "Transforma a mitad de PS.",
+  "aiRating": -1
+ },
+ {
+  "id": 162,
+  "name": "Tinovictoria",
+  "description": "Sube 10% precisión del bando y la propia.",
+  "aiRating": 6
+ },
+ {
+  "id": 163,
+  "name": "Turbollama",
+  "description": "Suprime habilidad rival.",
+  "aiRating": 7
+ },
+ {
+  "id": 164,
+  "name": "Terravoltaje",
+  "description": "Suprime habilidad rival.",
+  "aiRating": 7
+ },
+ {
+  "id": 165,
+  "name": "Velo Aroma",
+  "description": "Previene límite de mov.",
+  "aiRating": 3
+ },
+ {
+  "id": 166,
+  "name": "Velo Flor",
+  "description": "Protege al tipo Planta.",
+  "aiRating": 0
+ },
+ {
+  "id": 167,
+  "name": "Carrillo",
+  "description": "Restaura PS si come bayas.",
+  "aiRating": 4
+ },
+ {
+  "id": 168,
+  "name": "Mutatipo",
+  "description": "Cambia tipo al mov. usado.",
+  "aiRating": 8
+ },
+ {
+  "id": 169,
+  "name": "Pelaje Recio",
+  "description": "Reduce a la mitad el daño físico.",
+  "aiRating": 7
+ },
+ {
+  "id": 170,
+  "name": "Prestidigita",
+  "description": "Roba el objeto al rival.",
+  "aiRating": 3
+ },
+ {
+  "id": 171,
+  "name": "Antibalas",
+  "description": "Evita algunos proyectiles.",
+  "aiRating": 7
+ },
+ {
+  "id": 172,
+  "name": "Tenacidad",
+  "description": "+2 niveles At.Esp si le modifican stats.",
+  "aiRating": 5
+ },
+ {
+  "id": 173,
+  "name": "Mandíbula Fuerte",
+  "description": "+50% daño en movimientos que muerden.",
+  "aiRating": 6
+ },
+ {
+  "id": 174,
+  "name": "Piel Helada",
+  "description": "Movimientos normales son hielo y x1.2.",
+  "aiRating": 8
+ },
+ {
+  "id": 175,
+  "name": "Velo Dulce",
+  "description": "Previene sueño al bando.",
+  "aiRating": 4
+ },
+ {
+  "id": 176,
+  "name": "Cambio Táctico",
+  "description": "Transforma según combate.",
+  "aiRating": 10
+ },
+ {
+  "id": 177,
+  "name": "Alas Vendaval",
+  "description": "Prioridad +1 al usar movimientos volador.",
+  "aiRating": 6
+ },
+ {
+  "id": 178,
+  "name": "Megadisparador",
+  "description": "+50% movimientos de pulsos.",
+  "aiRating": 7
+ },
+ {
+  "id": 179,
+  "name": "Manto Frondoso",
+  "description": "Sube defensa en hierba.",
+  "aiRating": 2
+ },
+ {
+  "id": 180,
+  "name": "Simbiosis",
+  "description": "Pasa objeto a aliado.",
+  "aiRating": 0
+ },
+ {
+  "id": 181,
+  "name": "Garra Dura",
+  "description": "Potencia un 30% movimientos de contacto.",
+  "aiRating": 7
+ },
+ {
+  "id": 182,
+  "name": "Piel Feérica",
+  "description": "Movimientos normales son hada y x1.2.",
+  "aiRating": 8
+ },
+ {
+  "id": 183,
+  "name": "Baba",
+  "description": "Baja Veloc. al contacto.",
+  "aiRating": 5
+ },
+ {
+  "id": 184,
+  "name": "Piel Celeste",
+  "description": "Movimientos normales son volador y x1.2.",
+  "aiRating": 8
+ },
+ {
+  "id": 185,
+  "name": "Amor Filial",
+  "description": "Golpea 2 veces. 1/4 de daño la 2da vez.",
+  "aiRating": 10
+ },
+ {
+  "id": 186,
+  "name": "Aura Oscura",
+  "description": "+33% poder en movimientos Siniestro.",
+  "aiRating": 6
+ },
+ {
+  "id": 187,
+  "name": "Aura Feérica",
+  "description": "+33% poder en movimientos Hada.",
+  "aiRating": 6
+ },
+ {
+  "id": 188,
+  "name": "Rompeaura",
+  "description": "Invierte habilidades de aura.",
+  "aiRating": 3
+ },
+ {
+  "id": 189,
+  "name": "Mar Albor",
+  "description": "Invoca un diluvio. Anula fuego.",
+  "aiRating": 10
+ },
+ {
+  "id": 190,
+  "name": "Tierra Ocaso",
+  "description": "Invoca rayos abrasadores. Anula agua.",
+  "aiRating": 10
+ },
+ {
+  "id": 191,
+  "name": "Ráfaga Delta",
+  "description": "Protege debilidades del tipo volador.",
+  "aiRating": 10
+ },
+ {
+  "id": 192,
+  "name": "Firmeza",
+  "description": "Si es golpeado, sube la Defensa.",
+  "aiRating": 6
+ },
+ {
+  "id": 193,
+  "name": "Huida",
+  "description": "Huye con mitad de PS.",
+  "aiRating": 3
+ },
+ {
+  "id": 194,
+  "name": "Retirada",
+  "description": "Se retira a -50% PS.",
+  "aiRating": 3
+ },
+ {
+  "id": 195,
+  "name": "Hidrorefuerzo",
+  "description": "Agua potencia Defensa.",
+  "aiRating": 4
+ },
+ {
+  "id": 196,
+  "name": "Ensañamiento",
+  "description": "Golpe crít. a envenenado.",
+  "aiRating": 4
+ },
+ {
+  "id": 197,
+  "name": "Escudo Limitado",
+  "description": "Se rompe con mitad de PS.",
+  "aiRating": 6
+ },
+ {
+  "id": 198,
+  "name": "Vigilante",
+  "description": "Fuerte si rivales cambian.",
+  "aiRating": 6
+ },
+ {
+  "id": 199,
+  "name": "Pompa",
+  "description": "x0,5 daño de fuego. x2 movimientos agua.",
+  "aiRating": 8
+ },
+ {
+  "id": 200,
+  "name": "Acero Templado",
+  "description": "Potencia un 50% movimientos acero.",
+  "aiRating": 6
+ },
+ {
+  "id": 201,
+  "name": "Cólera",
+  "description": "+1 At. Esp cuando baja de 50% en PS.",
+  "aiRating": 5
+ },
+ {
+  "id": 202,
+  "name": "Quitanieves",
+  "description": "Duplica la velocidad en Granizo.",
+  "aiRating": 5
+ },
+ {
+  "id": 203,
+  "name": "Remoto",
+  "description": "Nunca hace contacto.",
+  "aiRating": 3
+ },
+ {
+  "id": 204,
+  "name": "Voz Fluida",
+  "description": "Movimientos de sonido son de Agua.",
+  "aiRating": 5
+ },
+ {
+  "id": 205,
+  "name": "Primer Auxilio",
+  "description": "Movimientos de curación tienen prioridad.",
+  "aiRating": 7
+ },
+ {
+  "id": 206,
+  "name": "Piel Eléctrica",
+  "description": "Movimientos normales son eléctrico y x1.2.",
+  "aiRating": 8
+ },
+ {
+  "id": 207,
+  "name": "Cola Surf",
+  "description": "Duplica Velocidad en C.Eléctrico.",
+  "aiRating": 4
+ },
+ {
+  "id": 208,
+  "name": "Banco",
+  "description": "Forma banco con muchos PS.",
+  "aiRating": 6
+ },
+ {
+  "id": 209,
+  "name": "Disfraz",
+  "description": "Protege de un golpe.",
+  "aiRating": 8
+ },
+ {
+  "id": 210,
+  "name": "Fuerteafecto",
+  "description": "Cambia forma después de hacer KO.",
+  "aiRating": 6
+ },
+ {
+  "id": 211,
+  "name": "Agrupamiento",
+  "description": "Células ayudan si está débil.",
+  "aiRating": 10
+ },
+ {
+  "id": 212,
+  "name": "Corrosión",
+  "description": "Envenena todos los tipos.",
+  "aiRating": 5
+ },
+ {
+  "id": 213,
+  "name": "Letargo Perenne",
+  "description": "Actúa como dormido. Protege de otros estados.",
+  "aiRating": 6
+ },
+ {
+  "id": 214,
+  "name": "Regia Presencia",
+  "description": "Protege de movimientos de prioridad.",
+  "aiRating": 6
+ },
+ {
+  "id": 215,
+  "name": "Revés",
+  "description": "Resta los mismos PS que lo debilitaron.",
+  "aiRating": 5
+ },
+ {
+  "id": 216,
+  "name": "Pareja Baile",
+  "description": "Copia movimientos de danza.",
+  "aiRating": 5
+ },
+ {
+  "id": 217,
+  "name": "Batería",
+  "description": "Sube at. esp. del aliado.",
+  "aiRating": 0
+ },
+ {
+  "id": 218,
+  "name": "Peluche",
+  "description": "x0,5 mov.cont, x2 fuego.",
+  "aiRating": 5
+ },
+ {
+  "id": 219,
+  "name": "Cuerpo Vívido",
+  "description": "Protege de prioridad.",
+  "aiRating": 5
+ },
+ {
+  "id": 220,
+  "name": "Coránima",
+  "description": "KOs suben At. Esp.",
+  "aiRating": 7
+ },
+ {
+  "id": 221,
+  "name": "Rizo Rebelde",
+  "description": "Baja Velocidad al contacto.",
+  "aiRating": 5
+ },
+ {
+  "id": 222,
+  "name": "Receptor",
+  "description": "Copia habilidad de aliado.",
+  "aiRating": 0
+ },
+ {
+  "id": 223,
+  "name": "Reacción Química",
+  "description": "Copia habilidad de aliado.",
+  "aiRating": 0
+ },
+ {
+  "id": 224,
+  "name": "Ultraimpulso",
+  "description": "KO mejora la estadística más alta.",
+  "aiRating": 7
+ },
+ {
+  "id": 225,
+  "name": "Sistema Alfa",
+  "description": "Disco cambia su tipo.",
+  "aiRating": 8
+ },
+ {
+  "id": 226,
+  "name": "Electrogénesis",
+  "description": "Activa Campo Eléctrico.",
+  "aiRating": 8
+ },
+ {
+  "id": 227,
+  "name": "Psicogénesis",
+  "description": "Activa Campo Psíquico.",
+  "aiRating": 8
+ },
+ {
+  "id": 228,
+  "name": "Nebulogénes",
+  "description": "Activa Campo de Niebla.",
+  "aiRating": 8
+ },
+ {
+  "id": 229,
+  "name": "Herbogénesis",
+  "description": "Activa Campo de Hierba.",
+  "aiRating": 8
+ },
+ {
+  "id": 230,
+  "name": "Guardiametál",
+  "description": "Previene reducción de estadísticas",
+  "aiRating": 4
+ },
+ {
+  "id": 231,
+  "name": "Guardia Espectro",
+  "description": "Con 100% PS, daño x0,5.",
+  "aiRating": 8
+ },
+ {
+  "id": 232,
+  "name": "Armadura Prisma",
+  "description": "Reduce 1/4 movimientos supereficaces.",
+  "aiRating": 6
+ },
+ {
+  "id": 233,
+  "name": "Fuerza Cerebral",
+  "description": "Potencia un 20% movimientos supereficaces.",
+  "aiRating": 6
+ },
+ {
+  "id": 234,
+  "name": "Espada Indómita",
+  "description": "Sube Ataque al entrar.",
+  "aiRating": 3
+ },
+ {
+  "id": 235,
+  "name": "Escudo Recio",
+  "description": "Sube Defensa al entrar.",
+  "aiRating": 3
+ },
+ {
+  "id": 236,
+  "name": "Líbero",
+  "description": "Cambia tipo al último movimiento usado.",
+  "aiRating": 0
+ },
+ {
+  "id": 237,
+  "name": "Recogebolas",
+  "description": "Recupera Poké Balls.",
+  "aiRating": 0
+ },
+ {
+  "id": 238,
+  "name": "Pelusa",
+  "description": "Baja Vel. todos al cont.",
+  "aiRating": 3
+ },
+ {
+  "id": 239,
+  "name": "Hélice Caudal",
+  "description": "Ignora cambio de pos.",
+  "aiRating": 2
+ },
+ {
+  "id": 240,
+  "name": "Coraza Reflejo",
+  "description": "Devuelve disminución est.",
+  "aiRating": 6
+ },
+ {
+  "id": 241,
+  "name": "Tragamisil",
+  "description": "Escupe presa si golpeado.",
+  "aiRating": 3
+ },
+ {
+  "id": 242,
+  "name": "Acérrimo",
+  "description": "Ignora cambio de pos.",
+  "aiRating": 2
+ },
+ {
+  "id": 243,
+  "name": "Combustible",
+  "description": "Sube Velocidad con Fuego y Agua.",
+  "aiRating": 3
+ },
+ {
+  "id": 244,
+  "name": "Punk Rock",
+  "description": "x1.3 mov.sonido. Reduce 1/2 daño a ellos.",
+  "aiRating": 2
+ },
+ {
+  "id": 245,
+  "name": "Expulsarena",
+  "description": "Activa Tormenta Arena si lo golpean.",
+  "aiRating": 5
+ },
+ {
+  "id": 246,
+  "name": "Escama Hielo",
+  "description": "Reduce daño especial 1/2.",
+  "aiRating": 7
+ },
+ {
+  "id": 247,
+  "name": "Maduración",
+  "description": "Duplica efecto de bayas.",
+  "aiRating": 4
+ },
+ {
+  "id": 248,
+  "name": "Cara Hielo",
+  "description": "Cara regenera con Granizo.",
+  "aiRating": 4
+ },
+ {
+  "id": 249,
+  "name": "Fuente Energía",
+  "description": "Potencia mov. aliados.",
+  "aiRating": 2
+ },
+ {
+  "id": 250,
+  "name": "Mimetismo",
+  "description": "Cambia tipo al campo.",
+  "aiRating": 2
+ },
+ {
+  "id": 251,
+  "name": "Antibarrera",
+  "description": "Elimina las barreras.",
+  "aiRating": 3
+ },
+ {
+  "id": 252,
+  "name": "Alma Acerada",
+  "description": "Potencia un 50% movimientos Acero.",
+  "aiRating": 2
+ },
+ {
+  "id": 253,
+  "name": "Cuerpo mortal",
+  "description": "Debilita al rival en 3 turnos.",
+  "aiRating": -1
+ },
+ {
+  "id": 254,
+  "name": "Alma Errante",
+  "description": "Cambia habilidad al contacto.",
+  "aiRating": 2
+ },
+ {
+  "id": 255,
+  "name": "Monotema",
+  "description": "+50% Ataque. Se bloquea en un solo mov.",
+  "aiRating": 4
+ },
+ {
+  "id": 256,
+  "name": "Gas Reactivo",
+  "description": "Desactiva todas las habilidades.",
+  "aiRating": 5
+ },
+ {
+  "id": 257,
+  "name": "Velo Pastel",
+  "description": "Protege bando del veneno.",
+  "aiRating": 4
+ },
+ {
+  "id": 258,
+  "name": "Mutapetito",
+  "description": "Cambia forma cada turno.",
+  "aiRating": 2
+ },
+ {
+  "id": 259,
+  "name": "Mano Rápida",
+  "description": "A veces se mueve primero.",
+  "aiRating": 4
+ },
+ {
+  "id": 260,
+  "name": "Puño Invisible",
+  "description": "Ignora protecciones, causa 1/4 del daño.",
+  "aiRating": 6
+ },
+ {
+  "id": 261,
+  "name": "Medicina Extraña",
+  "description": "Anula camb. estad. aliado.",
+  "aiRating": 3
+ },
+ {
+  "id": 262,
+  "name": "Transistor",
+  "description": "Potencia un 30% movimientos eléctricos.",
+  "aiRating": 6
+ },
+ {
+  "id": 263,
+  "name": "Mandíbula Dragón",
+  "description": "Potencia un 30% movimientos dragón.",
+  "aiRating": 6
+ },
+ {
+  "id": 264,
+  "name": "Relincho Blanco",
+  "description": "KOs suben Ataque.",
+  "aiRating": 7
+ },
+ {
+  "id": 265,
+  "name": "Relincho Negro",
+  "description": "KOs suben At.Esp.",
+  "aiRating": 7
+ },
+ {
+  "id": 266,
+  "name": "Unid.Ecuestre",
+  "description": "Nerviosismo + Relinco Blance.",
+  "aiRating": 10
+ },
+ {
+  "id": 267,
+  "name": "Unid.Ecuestre",
+  "description": "Nerviosismo + Relincho Negro.",
+  "aiRating": 10
+ },
+ {
+  "id": 268,
+  "name": "Olor Persistente",
+  "description": "Contagia Habilidad al contacto.",
+  "aiRating": 5
+ },
+ {
+  "id": 269,
+  "name": "Disemillar",
+  "description": "Activa Campo de Hierba al contacto.",
+  "aiRating": 5
+ },
+ {
+  "id": 270,
+  "name": "Termoconversión",
+  "description": "Evita quemaduras y eleva Ataque.",
+  "aiRating": 4
+ },
+ {
+  "id": 271,
+  "name": "Coraza Ira",
+  "description": "-50% PS: -1 Defensas, +1 Ataques/Vel.",
+  "aiRating": 3
+ },
+ {
+  "id": 272,
+  "name": "Sal Purificadora",
+  "description": "Protege estados. x0,5 Fant.",
+  "aiRating": 6
+ },
+ {
+  "id": 273,
+  "name": "Cuerpo Horneado",
+  "description": "+2 Defensa tras ataque de Fuego.",
+  "aiRating": 5
+ },
+ {
+  "id": 274,
+  "name": "Surcavientos",
+  "description": "+1 Ataque en V.Afín/m.viento.",
+  "aiRating": 4
+ },
+ {
+  "id": 275,
+  "name": "Perro Guardián",
+  "description": "+1 Ataque tras ser intimidado.",
+  "aiRating": 5
+ },
+ {
+  "id": 276,
+  "name": "Transportarrocas",
+  "description": "+50% movimientos Roca.",
+  "aiRating": 6
+ },
+ {
+  "id": 277,
+  "name": "Energía Eólica",
+  "description": "Se carga con el viento.",
+  "aiRating": 4
+ },
+ {
+  "id": 278,
+  "name": "Cambio Heroico",
+  "description": "Cambia de forma al retirarse.",
+  "aiRating": 10
+ },
+ {
+  "id": 279,
+  "name": "Comandar",
+  "description": "Comanda a Dondozo.",
+  "aiRating": 10
+ },
+ {
+  "id": 280,
+  "name": "Dinamo",
+  "description": "Se carga al recibir daño.",
+  "aiRating": 5
+ },
+ {
+  "id": 281,
+  "name": "Paleosíntesis",
+  "description": "En sol eleva stat más alto.",
+  "aiRating": 7
+ },
+ {
+  "id": 282,
+  "name": "Carga cuark",
+  "description": "En Campo Eléctrico eleva stat más alto.",
+  "aiRating": 7
+ },
+ {
+  "id": 283,
+  "name": "Cuerpo Áureo",
+  "description": "Inmunidad a cambios de estado.",
+  "aiRating": 8
+ },
+ {
+  "id": 284,
+  "name": "Caldero Debacle",
+  "description": "-25% At.Esp enemigo.",
+  "aiRating": 5
+ },
+ {
+  "id": 285,
+  "name": "Espada Debacle",
+  "description": "-25% Defensa enemiga.",
+  "aiRating": 5
+ },
+ {
+  "id": 286,
+  "name": "Tablilla Debacle",
+  "description": "-25% Ataque enemigo.",
+  "aiRating": 5
+ },
+ {
+  "id": 287,
+  "name": "Abalorio Debacle",
+  "description": "-25% Def.Esp enemiga.",
+  "aiRating": 5
+ },
+ {
+  "id": 288,
+  "name": "Latido Oricalco",
+  "description": "Activa sol. +33% Ataque en sol.",
+  "aiRating": 8
+ },
+ {
+  "id": 289,
+  "name": "Motor Hadrónico",
+  "description": "Activa C.Éléctrico. +33% At.Esp bajo él.",
+  "aiRating": 8
+ },
+ {
+  "id": 290,
+  "name": "Oportunista",
+  "description": "Copia cambios de stats rivales.",
+  "aiRating": 5
+ },
+ {
+  "id": 291,
+  "name": "Rumia",
+  "description": "Ingiere baya usada por 2da vez.",
+  "aiRating": 4
+ },
+ {
+  "id": 292,
+  "name": "Cortante",
+  "description": "Aumenta un 50% daño de mov. que cortan.",
+  "aiRating": 7
+ },
+ {
+  "id": 293,
+  "name": "General Supremo",
+  "description": "+10% At/At.Esp por aliado debilitado.",
+  "aiRating": 6
+ },
+ {
+  "id": 294,
+  "name": "Unísono",
+  "description": "Copia cambios de stats.",
+  "aiRating": 5
+ },
+ {
+  "id": 295,
+  "name": "Capa Tóxica",
+  "description": "Lanza Púas Tóxicas al cont.",
+  "aiRating": 4
+ },
+ {
+  "id": 296,
+  "name": "Cola Armadura",
+  "description": "Protege de movimientos de prioridad.",
+  "aiRating": 5
+ },
+ {
+  "id": 297,
+  "name": "Geofagia",
+  "description": "Absorbe movimientos Tierra.",
+  "aiRating": 7
+ },
+ {
+  "id": 298,
+  "name": "Poder Fúngico",
+  "description": "Ignora habilidades para causar estados.",
+  "aiRating": 2
+ },
+ {
+  "id": 299,
+  "name": "Hospitalidad",
+  "description": "+ 25% de salud al aliado.",
+  "aiRating": 5
+ },
+ {
+  "id": 300,
+  "name": "Ojo Mental",
+  "description": "Intrépido + Vista Lince.",
+  "aiRating": 8
+ },
+ {
+  "id": 301,
+  "name": "Evocarrecuerdos",
+  "description": "Eleva un nivel la Veloc.",
+  "aiRating": 6
+ },
+ {
+  "id": 302,
+  "name": "Evocarrecuerdos",
+  "description": "Eleva un nivel el Ataque.",
+  "aiRating": 6
+ },
+ {
+  "id": 303,
+  "name": "Evocarrecuerdos",
+  "description": "Eleva un nivel la Def.Esp.",
+  "aiRating": 6
+ },
+ {
+  "id": 304,
+  "name": "Evocarrecuerdos",
+  "description": "Eleva un nivel la Defensa.",
+  "aiRating": 6
+ },
+ {
+  "id": 305,
+  "name": "Cadena Tóxica",
+  "description": "Cada golpe tiene 30% de envenenar.",
+  "aiRating": 8
+ },
+ {
+  "id": 306,
+  "name": "Néctar Dulce",
+  "description": "Reduce la evasión del rival.",
+  "aiRating": 5
+ },
+ {
+  "id": 307,
+  "name": "Teracambio",
+  "description": "Teracristaliza al entrar.",
+  "aiRating": 10
+ },
+ {
+  "id": 308,
+  "name": "Teracaparazón",
+  "description": "Reduce daño PS completo.",
+  "aiRating": 10
+ },
+ {
+  "id": 309,
+  "name": "Teraformación 0",
+  "description": "Anula climas y campos.",
+  "aiRating": 10
+ },
+ {
+  "id": 310,
+  "name": "Títere Tóxico",
+  "description": "Si env., confunde.",
+  "aiRating": 8
+ },
+ {
+  "id": 311,
+  "name": "Ultimate Armor",
+  "description": "¿¿¿???",
+  "aiRating": 1
+ },
+ {
+  "id": 312,
+  "name": "Armadura Z",
+  "description": "Mitiga 1/3 movimientos supereficaces.",
+  "aiRating": 1
+ },
+ {
+  "id": 313,
+  "name": "Aura protectora",
+  "description": "Ataques de contacto le dañan la mitad.",
+  "aiRating": 1
+ },
+ {
+  "id": 314,
+  "name": "Turbotaladro",
+  "description": "Ignora protecciones, causa 1/4 del daño.",
+  "aiRating": 1
+ },
+ {
+  "id": 315,
+  "name": "Piel Dragontina",
+  "description": "Movimientos normales son dragón y x1.2.",
+  "aiRating": 1
+ },
+ {
+  "id": 316,
+  "name": "Impulso Anguila",
+  "description": "Inmune a tierra. KO sube stat más alto.",
+  "aiRating": 1
+ },
+ {
+  "id": 317,
+  "name": "Megasolar",
+  "description": "Aprovecha las ventajas de DÍA SOLEADO.",
+  "aiRating": 1
+ },
+ {
+  "id": 318,
+  "name": "Crin de Fuego",
+  "description": "Potencia un 50% movimientos fuego.",
+  "aiRating": 1
+ },
+ {
+  "id": 319,
+  "name": "Salpicante",
+  "description": "Quema al mínimo contacto.",
+  "aiRating": 1
+ }
+]

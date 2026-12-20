@@ -66,6 +66,10 @@ try:
     instalar(tmp / "porydroid")
     ok("instalación: plugins copiados en porydroid/plugins", (tmp / "porydroid" / "plugins" / "porybattle" / "plugin.json").exists()
        and (tmp / "porydroid" / "plugins" / "maestro" / "plugin.json").exists())
+    ok("instalación: PoryBattle ROM y vendor copiados",
+       (tmp / "porydroid" / "plugins" / "porybattle" / "rom" / "server.js").exists()
+       and (tmp / "porydroid" / "plugins" / "porybattle" / "node_extensions" / "snapshot.js").exists()
+       and (tmp / "porydroid" / "vendor" / "porybattle_rom" / "driver.js").exists())
     script = r'''
 import json, sys
 from pathlib import Path
@@ -74,6 +78,7 @@ from core.plugins.host import PluginHost
 h = PluginHost(plugins_dir=root / "plugins").discover_and_load()
 assert {"porybattle", "maestro"} <= set(h.manifests), h.manifests.keys()  # requeridos; otros plugins pueden estar
 pb = h.module("porybattle"); mz = h.module("maestro")
+assert "porybattle_rom" in h.engines, h.engines.keys()
 U = {"species":"Garchomp","level":100,"ability":"Piel Tosca","nature":"Firme",
      "moves":["Terremoto","Garra dragón","Guillotina","Roca afilada"],"evs":{"atk":252,"spe":252},"ivs":{}}
 E = {"species":"Blastoise","level":100,"ability":"Torrente","nature":"Osada",

@@ -1,12 +1,17 @@
-"""Localiza Porydroid (núcleo) sin rutas fijas: variable PORYDROID_HOME, subcarpeta
-'porydroid' de la raíz del workspace, o el propio Porydroid si este paquete está instalado
-en porydroid/plugins/porybattle."""
+"""Localiza Porydroid (núcleo) sin rutas fijas.
+
+Orden: PORYDROID_HOME → subcarpeta porydroid del workspace →
+plugins/porybattle dentro de un árbol Porydroid.
+
+Si no hay núcleo (paquete de integración suelto), no aborta el import:
+el motor Python/ROM pueden cargarse; tre_store solo cuando exista.
+"""
 import os
 import sys
 from pathlib import Path
 
 
-def porydroid_root() -> Path:
+def porydroid_root() -> Path | None:
     env = os.environ.get("PORYDROID_HOME")
     if env and (Path(env) / "core" / "tre_store.py").exists():
         return Path(env)
@@ -16,9 +21,9 @@ def porydroid_root() -> Path:
             return p
         if (p / "porydroid" / "core" / "tre_store.py").exists():
             return p / "porydroid"
-    raise RuntimeError("No encuentro Porydroid. Define PORYDROID_HOME o instala el paquete en porydroid/plugins/.")
+    return None
 
 
 PORYDROID = porydroid_root()
-if str(PORYDROID) not in sys.path:
+if PORYDROID is not None and str(PORYDROID) not in sys.path:
     sys.path.insert(0, str(PORYDROID))
