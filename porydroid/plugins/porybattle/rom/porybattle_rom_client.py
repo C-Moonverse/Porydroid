@@ -215,6 +215,9 @@ class RomBattleClient:
     def state(self):
         return self.call("state")
 
+    def framebuffer(self):
+        return self.call("framebuffer")
+
     def phase(self):
         return self.state()["phase"]
 

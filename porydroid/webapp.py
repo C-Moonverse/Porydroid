@@ -186,6 +186,124 @@ def _write_upload_atomic(path: Path, data: bytes):
         raise
 
 
+def _move_upload_atomic(path: Path, source: Path):
+    try:
+        os.replace(source, path)
+    except OSError:
+        try:
+            source.unlink()
+        except OSError:
+            pass
+        raise
+
+
+class _LimitedReader:
+    def __init__(self, raw, remaining: int):
+        self.raw = raw
+        self.remaining = remaining
+        self._pushback = b""
+
+    def prepend(self, data: bytes):
+        self._pushback = data + self._pushback
+
+    def read(self, size: int = -1) -> bytes:
+        chunks = []
+        if self._pushback:
+            if size < 0:
+                chunks.append(self._pushback)
+                self._pushback = b""
+            else:
+                take = min(size, len(self._pushback))
+                chunks.append(self._pushback[:take])
+                self._pushback = self._pushback[take:]
+                size -= take
+        if size != 0 and self.remaining:
+            take = self.remaining if size < 0 else min(size, self.remaining)
+            data = self.raw.read(take)
+            if data:
+                chunks.append(data)
+                self.remaining -= len(data)
+        return b"".join(chunks)
+
+    def readline(self, limit: int) -> bytes:
+        chunks = bytearray()
+        while len(chunks) < limit:
+            if self._pushback:
+                pos = self._pushback.find(b"\n")
+                take = min(limit - len(chunks), len(self._pushback))
+                if pos >= 0 and pos < take:
+                    take = pos + 1
+                chunks.extend(self._pushback[:take])
+                self._pushback = self._pushback[take:]
+            elif self.remaining:
+                take = min(limit - len(chunks), self.remaining)
+                data = self.raw.readline(take)
+                if not data:
+                    break
+                chunks.extend(data)
+                self.remaining -= len(data)
+            else:
+                break
+            if chunks.endswith(b"\n"):
+                break
+        return bytes(chunks)
+
+
+def _multipart_headers(reader: _LimitedReader):
+    raw = bytearray()
+    while True:
+        line = reader.readline(65537)
+        if not line:
+            raise UploadError("multipart incompleto")
+        raw.extend(line)
+        if len(raw) > 65536:
+            raise UploadError("cabecera multipart demasiado grande")
+        if line in (b"\r\n", b"\n"):
+            break
+        if not line.endswith(b"\n"):
+            raise UploadError("cabecera multipart inválida")
+    return BytesParser(policy=policy.default).parsebytes(bytes(raw))
+
+
+def _multipart_payload(reader: _LimitedReader, delimiter: bytes, sink, max_size=None):
+    buffer = b""
+    size = 0
+    while True:
+        chunk = reader.read(65536)
+        if not chunk:
+            raise UploadError("contenido multipart incompleto")
+        buffer += chunk
+        pos = buffer.find(delimiter)
+        if pos >= 0:
+            payload = buffer[:pos]
+            size += len(payload)
+            if max_size is not None and size > max_size:
+                raise UploadError("campo multipart demasiado grande")
+            sink(payload)
+            after = buffer[pos + len(delimiter):]
+            while len(after) < 2:
+                more = reader.read(2 - len(after))
+                if not more:
+                    raise UploadError("límite multipart incompleto")
+                after += more
+            if after.startswith(b"\r\n"):
+                reader.prepend(after[2:])
+                return False
+            if after.startswith(b"--"):
+                reader.prepend(after[2:])
+                return True
+            raise UploadError("límite multipart inválido")
+
+        keep = len(delimiter) + 4
+        if len(buffer) > keep:
+            payload = buffer[:-keep]
+            size += len(payload)
+            if max_size is not None and size > max_size:
+                raise UploadError("campo multipart demasiado grande")
+            sink(payload)
+            buffer = buffer[-keep:]
+
+
 def _rehydrate_porybattle_files():
     try:
         config = _load_upload_config()
@@ -212,27 +330,61 @@ def _read_multipart(handler):
         raise UploadError("archivo vacío")
     if length > MAX_UPLOAD_BODY:
         raise UploadError("archivo demasiado grande")
-    raw = handler.rfile.read(length)
-    if len(raw) != length:
-        raise UploadError("carga incompleta")
-    mime = (
-        b"Content-Type: " + content_type.encode("ascii") +
-        b"\r\nMIME-Version: 1.0\r\n\r\n" + raw
-    )
-    msg = BytesParser(policy=policy.default).parsebytes(mime)
-    if not msg.is_multipart():
+    from email.message import Message
+
+    mime = Message()
+    mime["content-type"] = content_type
+    boundary = mime.get_boundary()
+    if not boundary:
         raise UploadError("multipart inválido")
+    try:
+        boundary_bytes = boundary.encode("ascii")
+    except UnicodeEncodeError as exc:
+        raise UploadError("multipart inválido") from exc
+    if b"\r" in boundary_bytes or b"\n" in boundary_bytes:
+        raise UploadError("multipart inválido")
+
+    reader = _LimitedReader(handler.rfile, length)
+    first = reader.readline(8192)
+    if first != b"--" + boundary_bytes + b"\r\n":
+        raise UploadError("multipart inválido")
+
     fields = {}
     uploaded = None
     filename = ""
-    for part in msg.iter_parts():
-        name = part.get_param("name", header="content-disposition")
-        payload = part.get_payload(decode=True)
+    delimiter = b"\r\n--" + boundary_bytes
+    final = False
+    while not final:
+        headers = _multipart_headers(reader)
+        name = headers.get_param("name", header="content-disposition")
         if name == "kind":
-            fields[name] = (payload or b"").decode("utf-8", errors="strict")
+            payload = bytearray()
+            final = _multipart_payload(
+                reader, delimiter, payload.extend, max_size=1024 * 1024
+            )
+            fields[name] = bytes(payload).decode("utf-8", errors="strict")
         elif name == "file":
-            filename = part.get_filename() or ""
-            uploaded = payload
+            filename = headers.get_filename() or ""
+            UPLOAD_DIR.mkdir(parents=True, exist_ok=True)
+            fd, tmp = tempfile.mkstemp(prefix=".upload-", dir=UPLOAD_DIR)
+            uploaded = Path(tmp)
+            try:
+                with os.fdopen(fd, "wb") as out:
+                    final = _multipart_payload(reader, delimiter, out.write)
+                    out.flush()
+                    os.fsync(out.fileno())
+            except Exception:
+                try:
+                    uploaded.unlink()
+                except OSError:
+                    pass
+                raise
+        else:
+            final = _multipart_payload(reader, delimiter, lambda _: None)
+
+    epilogue = reader.read()
+    if epilogue.strip():
+        raise UploadError("multipart inválido")
     if uploaded is None:
         raise UploadError("falta el archivo")
     return fields, filename, uploaded
@@ -291,32 +443,114 @@ def _porybattle_status():
     }
 
 
+def _porybattle_save_specs():
+    config = _load_upload_config()
+    save = config.get("save") or {}
+    if not save.get("path") or not Path(save["path"]).is_file():
+        raise UploadError("no hay un save configurado")
+    specs_path = UPLOAD_DIR / "save_specs.json"
+    if not specs_path.is_file():
+        raise UploadError("no hay Pokémon disponibles para este save")
+    specs = json.loads(specs_path.read_text(encoding="utf-8")).get("specs") or []
+    catalog_path = ROOT / "vendor" / "simulador-tre" / "out" / "catalogos" / "species.json"
+    catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+    names = {entry["id"]: entry["name"] for entry in catalog}
+    pokemon = []
+    for index, spec in enumerate(specs):
+        pokemon.append({
+            "index": index,
+            "name": names.get(spec.get("species")) or str(spec.get("species")),
+            "level": spec.get("level", 1),
+            "spec": spec,
+        })
+    return {"pokemon": pokemon, "total": len(pokemon)}
+
+
+def _showdown_key(value):
+    return re.sub(r"[^a-z0-9]", "", str(value or "").lower())
+
+
+def _porybattle_catalogs():
+    catalog_dir = ROOT / "vendor" / "simulador-tre" / "out" / "catalogos"
+    names = {}
+    for kind in ("species", "moves", "abilities", "items"):
+        path = catalog_dir / f"{kind}.json"
+        rows = json.loads(path.read_text(encoding="utf-8"))
+        if kind == "species":
+            names[kind] = [
+                {
+                    "id": row["id"],
+                    "name": row["name"],
+                    "abilities": row.get("abilities") or [],
+                    "levelUpMoves": row.get("levelUpMoves") or [],
+                    "teachableMoves": row.get("teachableMoves") or [],
+                    "eggMoves": row.get("eggMoves") or [],
+                }
+                for row in rows
+            ]
+        else:
+            names[kind] = [{"id": row["id"], "name": row["name"]} for row in rows]
+
+    nature_path = ROOT / "data" / "tre" / "oleada1" / "natures_tre.json"
+    nature_rows = json.loads(nature_path.read_text(encoding="utf-8"))
+    names["natures"] = [{"id": row["id"], "name": row["name"]} for row in nature_rows]
+
+    abilities = json.loads((ROOT / "data" / "abilities_es.json").read_text(encoding="utf-8"))
+    moves = json.loads((ROOT / "data" / "moves_es.json").read_text(encoding="utf-8"))
+    names["abilityAliases"] = {
+        _showdown_key(code): row["name"]
+        for code, row in abilities.items()
+        if row.get("name")
+    }
+    names["moveAliases"] = {
+        _showdown_key(code): row["name"]
+        for code, row in moves.items()
+        if row.get("name")
+    }
+
+    showdown = json.loads(
+        (ROOT / "data" / "tre" / "showdown" / "showdown_tables.json").read_text(encoding="utf-8")
+    )
+    names["itemAliases"] = {
+        _showdown_key(row["en"]): spanish
+        for spanish, row in (showdown.get("items") or {}).items()
+        if row.get("en")
+    }
+    return names
+
+
 def _handle_porybattle_upload(handler):
+    uploaded = None
     try:
         fields, filename, data = _read_multipart(handler)
+        uploaded = data
         kind = fields.get("kind", "")
         safe_name = _safe_upload_name(filename)
         if kind == "rom":
             if Path(safe_name).suffix.lower() != ".gba":
                 raise UploadError("la ROM debe tener extensión .gba")
-            if not 8 * 1024 * 1024 <= len(data) <= 32 * 1024 * 1024:
+            size = uploaded.stat().st_size
+            if not 8 * 1024 * 1024 <= size <= 32 * 1024 * 1024:
                 raise UploadError("la ROM debe medir entre 8 MiB y 32 MiB")
             target = UPLOAD_DIR / "rom.gba"
-            _write_upload_atomic(target, data)
+            _move_upload_atomic(target, uploaded)
+            uploaded = None
             os.environ["TRE_ROM"] = str(target)
             config = _load_upload_config()
-            config["rom"] = {"path": str(target), "name": safe_name, "size": len(data)}
+            config["rom"] = {"path": str(target), "name": safe_name, "size": size}
             _write_json_atomic(UPLOAD_CONFIG, config)
             return _json(handler, 200, {
                 "ok": True, "kind": "rom", "name": safe_name,
-                "size": len(data), "configured": True,
+                "size": size, "configured": True,
             })
         if kind == "save":
             if Path(safe_name).suffix.lower() != ".sav":
                 raise UploadError("el save debe tener extensión .sav")
-            if len(data) not in (0x20000, 0x20010):
+            size = uploaded.stat().st_size
+            if size not in (0x20000, 0x20010):
                 raise UploadError("el save debe medir 131072 o 131088 bytes")
             target = UPLOAD_DIR / "save.sav"
+            data = uploaded.read_bytes()
             _write_upload_atomic(target, data)
             result, specs, names = _parse_tre_save(target)
             _write_json_atomic(UPLOAD_DIR / "save_full.json", result)
@@ -337,6 +571,12 @@ def _handle_porybattle_upload(handler):
         return _json(handler, 400, {"error": str(exc)})
     except (OSError, UnicodeDecodeError, KeyError, ValueError) as exc:
         return _json(handler, 422, {"error": "no se pudo procesar el archivo", "detalle": str(exc)})
+    finally:
+        if uploaded is not None:
+            try:
+                uploaded.unlink()
+            except OSError:
+                pass
 
 
 def _analisis_mod():
@@ -386,6 +626,31 @@ def _salud_dex():
 
 
 _BATTLES = {}
+_ROM_BATTLES = {}
+
+
+def _porybattle_demo_teams():
+    path = ROOT / "data" / "porybattle_demo.json"
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if not isinstance(data.get("player"), list) or not isinstance(data.get("enemy"), list):
+        raise UploadError("equipos de demostración inválidos")
+    return data
+
+
+def _rom_battle_payload(client):
+    state = client.state()
+    legal_actions = client.legal_actions() if state.get("phase") in ("action", "party") else []
+    frame = client.framebuffer()
+    return {"state": state, "legal_actions": legal_actions, "frame": frame}
+
+
+def _close_rom_battles():
+    for client in list(_ROM_BATTLES.values()):
+        try:
+            client.close()
+        except Exception:
+            pass
+    _ROM_BATTLES.clear()
 
 
 class Handler(SimpleHTTPRequestHandler):
@@ -415,6 +680,16 @@ class Handler(SimpleHTTPRequestHandler):
                 return _json(self, 200, _porybattle_status())
             except (OSError, UploadError) as exc:
                 return _json(self, 500, {"error": "estado_porybattle", "detalle": str(exc)})
+        if path == "/api/porybattle/save/specs":
+            try:
+                return _json(self, 200, _porybattle_save_specs())
+            except (OSError, UploadError, json.JSONDecodeError) as exc:
+                return _json(self, 404, {"error": str(exc)})
+        if path == "/api/porybattle/catalogs":
+            try:
+                return _json(self, 200, _porybattle_catalogs())
+            except (OSError, json.JSONDecodeError) as exc:
+                return _json(self, 500, {"error": "catálogos_porybattle", "detalle": str(exc)})
         if path == "/api/salud":
             return _json(self, 200, _salud_dex())
         if _dispatch_plugin_route(self, "GET", path, {}):
@@ -1238,6 +1513,59 @@ class Handler(SimpleHTTPRequestHandler):
         if path == "/api/porybattle/upload":
             return _handle_porybattle_upload(self)
         data = _read_json(self)
+        if path == "/api/porybattle/rom/start":
+            try:
+                from plugins.porybattle.rom.porybattle_rom_client import RomBattleClient, RomError
+
+                rom = os.environ.get("TRE_ROM")
+                sim = os.environ.get("TRE_SIM")
+                driver = os.environ.get("PORYBATTLE_DRIVER")
+                if not rom or not Path(rom).is_file():
+                    return _json(self, 409, {"error": "la ROM no está configurada"})
+                if not sim or not driver:
+                    return _json(self, 409, {"error": "el motor ROM no está configurado"})
+                _close_rom_battles()
+                teams = _porybattle_demo_teams()
+                player = (data or {}).get("player")
+                if isinstance(player, list) and player:
+                    teams["player"] = player
+                enemy = (data or {}).get("enemy")
+                if isinstance(enemy, list) and enemy:
+                    teams["enemy"] = enemy
+                client = RomBattleClient(rom=rom, sim=sim, driver=driver)
+                client.start(teams["player"], teams["enemy"], "normal", 0)
+                battle_id = f"rom-{len(_ROM_BATTLES) + 1}"
+                _ROM_BATTLES[battle_id] = client
+                return _json(self, 200, {
+                    "battle_id": battle_id,
+                    **_rom_battle_payload(client),
+                })
+            except (OSError, UploadError, ValueError, RomError) as exc:
+                return _json(self, 422, {"error": str(exc)})
+        if path == "/api/porybattle/rom/action":
+            battle_id = (data or {}).get("battle_id")
+            client = _ROM_BATTLES.get(battle_id)
+            if client is None:
+                return _json(self, 404, {"error": "combate ROM no encontrado"})
+            action = (data or {}).get("action")
+            if not isinstance(action, dict):
+                return _json(self, 400, {"error": "acción inválida"})
+            try:
+                result = client.apply(action)
+                payload = _rom_battle_payload(client)
+                if payload["state"].get("phase") == "ended":
+                    client.close()
+                    _ROM_BATTLES.pop(battle_id, None)
+                return _json(self, 200, {
+                    "battle_id": battle_id,
+                    "result": result,
+                    **payload,
+                })
+            except (OSError, ValueError, RomError) as exc:
+                return _json(self, 422, {"error": str(exc)})
+        if path == "/api/porybattle/rom/reset":
+            _close_rom_battles()
+            return _json(self, 200, {"ok": True})
         if _dispatch_plugin_route(self, "POST", path, data):
             return
 

@@ -7,7 +7,7 @@
 // método desconocido, llamada antes de init) que nunca vienen del emulador.
 const path = require("path");
 
-const METHODS = ["init", "start", "state", "legal_actions", "unsupported_actions", "apply", "apply_turn", "log", "replay", "close", "ping"];
+const METHODS = ["init", "start", "state", "framebuffer", "legal_actions", "unsupported_actions", "apply", "apply_turn", "log", "replay", "close", "ping"];
 
 function errorOf(e) {
   const type = e && e.name === "UnsupportedAction" ? "UnsupportedAction" : (e && e.name === "ProtocolError" ? "ProtocolError" : "Error");
@@ -57,6 +57,13 @@ function createHandler(opts = {}) {
         return { phase };
       }
       case "state": return battle.state();
+      case "framebuffer": {
+        if (!battle.e || typeof battle.e.run !== "function" || typeof battle.e.framebuffer !== "function") {
+          throw new Error("framebuffer: el conductor no expone pantalla");
+        }
+        battle.e.run(1, true);
+        return { width: 240, height: 160, rgba: Buffer.from(battle.e.framebuffer()).toString("base64") };
+      }
       case "legal_actions": return battle.legalActions();
       case "unsupported_actions": return battle.unsupportedActions();
       case "apply": if (!p || !p.action) throw new Error("apply: falta action"); return battle.apply(p.action);

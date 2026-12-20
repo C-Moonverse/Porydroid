@@ -1,0 +1,70 @@
+{
+  "player": [
+    {
+      "species": 1584, "level": 150, "item": 492,
+      "moves": [483, 355, 586, 473], "abilitySlot": 1, "nature": 15,
+      "shiny": false, "gender": "", "nickname": "", "friendship": null,
+      "ppBonuses": 0, "seed": 0,
+      "ivs": {"hp": 0, "atk": 0, "def": 0, "spe": 0, "spa": 0, "spd": 0},
+      "evs": {"hp": 252, "atk": 0, "def": 0, "spe": 0, "spa": 0, "spd": 252}
+    },
+    {
+      "species": 151, "level": 150, "item": 463,
+      "moves": [133, 460, 791, 417], "abilitySlot": 2, "nature": 0,
+      "shiny": false, "gender": "", "nickname": "", "friendship": null,
+      "ppBonuses": 0, "seed": 1,
+      "ivs": {"hp": 31, "atk": 31, "def": 31, "spe": 31, "spa": 31, "spd": 31},
+      "evs": {"hp": 252, "atk": 0, "def": 252, "spe": 6, "spa": 0, "spd": 0}
+    },
+    {
+      "species": 1555, "level": 150, "item": 497,
+      "moves": [463, 592, 192, 411], "abilitySlot": 1, "nature": 15,
+      "shiny": false, "gender": "", "nickname": "", "friendship": null,
+      "ppBonuses": 0, "seed": 2,
+      "ivs": {"hp": 31, "atk": 31, "def": 31, "spe": 31, "spa": 31, "spd": 31},
+      "evs": {"hp": 6, "atk": 0, "def": 0, "spe": 252, "spa": 252, "spd": 0}
+    },
+    {
+      "species": 791, "level": 150, "item": 493,
+      "moves": [667, 234, 394, 756], "abilitySlot": 1, "nature": 3,
+      "shiny": false, "gender": "", "nickname": "", "friendship": null,
+      "ppBonuses": 0, "seed": 3,
+      "ivs": {"hp": 31, "atk": 31, "def": 31, "spe": 31, "spa": 31, "spd": 31},
+      "evs": {"hp": 252, "atk": 252, "def": 0, "spe": 6, "spa": 0, "spd": 0}
+    },
+    {
+      "species": 1659, "level": 150, "item": 507,
+      "moves": [403, 483, 188, 95], "abilitySlot": 0, "nature": 15,
+      "shiny": false, "gender": "", "nickname": "", "friendship": null,
+      "ppBonuses": 0, "seed": 4,
+      "ivs": {"hp": 31, "atk": 31, "def": 31, "spe": 31, "spa": 31, "spd": 31},
+      "evs": {"hp": 6, "atk": 0, "def": 0, "spe": 252, "spa": 252, "spd": 0}
+    },
+    {
+      "species": 250, "level": 150, "item": 492,
+      "moves": [836, 105, 653, 791], "abilitySlot": 2, "nature": 22,
+      "shiny": false, "gender": "", "nickname": "", "friendship": null,
+      "ppBonuses": 0, "seed": 5,
+      "ivs": {"hp": 31, "atk": 31, "def": 31, "spe": 31, "spa": 31, "spd": 31},
+      "evs": {"hp": 252, "atk": 0, "def": 0, "spe": 0, "spa": 0, "spd": 252}
+    }
+  ],
+  "enemy": [
+    {
+      "species": 248, "level": 150, "item": 0,
+      "moves": [242, 0, 0, 0], "abilitySlot": 0, "nature": 0,
+      "shiny": false, "gender": "", "nickname": "", "friendship": null,
+      "ppBonuses": 0, "seed": 100,
+      "ivs": {"hp": 31, "atk": 31, "def": 31, "spe": 31, "spa": 31, "spd": 31},
+      "evs": {"hp": 0, "atk": 0, "def": 0, "spe": 0, "spa": 0, "spd": 0}
+    },
+    {
+      "species": 376, "level": 150, "item": 0,
+      "moves": [418, 0, 0, 0], "abilitySlot": 0, "nature": 0,
+      "shiny": false, "gender": "", "nickname": "", "friendship": null,
+      "ppBonuses": 0, "seed": 101,
+      "ivs": {"hp": 31, "atk": 31, "def": 31, "spe": 31, "spa": 31, "spd": 31},
+      "evs": {"hp": 0, "atk": 0, "def": 0, "spe": 0, "spa": 0, "spd": 0}
+    }
+  ]
+}

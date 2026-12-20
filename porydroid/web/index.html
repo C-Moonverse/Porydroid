@@ -288,6 +288,17 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gba)}
 .item-row:active,.item-row:hover{background:var(--bg3)}
 .item-row.exclusive{border-left:3px solid var(--orange);background:#1a1508}
 .item-row.locked{opacity:.55;cursor:not-allowed}
+.item-row.selected{border-left:3px solid var(--cyan);background:#122028}
+.pb-picker-button{
+  width:100%;min-height:42px;padding:8px 10px;text-align:left;
+  border:1px solid #2a3344;border-radius:10px;background:#121820;color:var(--text);
+  cursor:pointer;
+}
+.pb-picker-button:hover,.pb-picker-button:focus{border-color:var(--cyan);outline:none}
+#pb-picker-search{
+  width:100%;margin:8px 0 10px;padding:10px 12px;
+  border:1px solid #2a3344;border-radius:10px;background:#121820;color:var(--text);
+}
 #main-dim{
   position:fixed;inset:0;background:#0000;z-index:80;
   pointer-events:none;transition:background .25s ease;
@@ -858,6 +869,7 @@ nav.bottom .ic{font-size:18px;line-height:1;display:block}
     <button type="button" class="nav-item" data-v="ranker" onclick="navGo('ranker')"><span class="ic">🏅</span><span>Ranker</span></button>
     <button type="button" class="nav-item" data-v="dex" onclick="navGo('dex')"><span class="ic">📖</span><span>Dex</span></button>
     <button type="button" class="nav-item" data-v="calc" onclick="navGo('calc')"><span class="ic">🧮</span><span>Daño</span></button>
+    <button type="button" class="nav-item" data-v="porybattle" onclick="navGo('porybattle')"><span class="ic">⚔️</span><span>PoryBattle</span></button>
     <button type="button" class="nav-item" data-v="saves" onclick="navGo('saves')"><span class="ic">💾</span><span>Saves</span></button>
   </div>
 </div>
@@ -902,19 +914,6 @@ nav.bottom .ic{font-size:18px;line-height:1;display:block}
     <div class="set-row">
       <label>Datos</label>
       <button type="button" class="btn btn-secondary" style="width:100%" onclick="openShowdownImportFlow()">Importar (Showdown)</button>
-    </div>
-    <div class="set-row">
-      <label>PoryBattle: ROM o save TRE</label>
-      <p class="muted" style="font-size:13px;margin:4px 0 8px">
-        Sube una ROM .gba para usar el motor real, o un save .sav para cargar sus Pokémon.
-      </p>
-      <label for="pb-rom-file">ROM .gba</label>
-      <input type="file" id="pb-rom-file" accept=".gba,application/octet-stream"/>
-      <button type="button" class="btn btn-secondary" style="width:100%;margin-top:6px" onclick="uploadPoryBattleFile('rom')">Subir ROM</button>
-      <label for="pb-save-file">Save .sav</label>
-      <input type="file" id="pb-save-file" accept=".sav,application/octet-stream"/>
-      <button type="button" class="btn btn-secondary" style="width:100%;margin-top:6px" onclick="uploadPoryBattleFile('save')">Subir save</button>
-      <div id="pb-upload-status" class="muted" style="font-size:13px;margin-top:8px">Sin archivos cargados.</div>
     </div>
     <button type="button" class="btn" style="width:100%;margin-top:8px" onclick="closeSettings()">Cerrar</button>
   </div>
@@ -967,7 +966,7 @@ nav.bottom .ic{font-size:18px;line-height:1;display:block}
 <div class="toast" id="toast"></div>
 
 
-<div id="main-dim" onclick="closeItemPanel();closeAbilityPanel();closeCondPanel()"></div>
+<div id="main-dim" onclick="closeItemPanel();closeAbilityPanel();closeCondPanel();closePoryBattlePicker()"></div>
 <aside class="item-panel" id="item-panel">
   <h3>OBJETOS</h3>
   <div id="item-panel-body"></div>
@@ -1430,6 +1429,45 @@ nav.bottom .ic{font-size:18px;line-height:1;display:block}
       <button class="btn btn-primary" style="width:100%;margin-top:8px" onclick="runDamageCalc()">Calcular daño</button>
     </div>
     <div class="card" id="c-out"><div class="muted">El resultado aparecerá aquí.</div></div>
+  </section>
+
+  <!-- PORYBATTLE -->
+  <section class="view" id="v-porybattle">
+    <div class="card">
+      <h2>PoryBattle</h2>
+      <p class="muted">Motor TRE real para combatir con la ROM y cargar el equipo desde un save.</p>
+      <div id="pb-rom-status" class="muted">Consultando ROM…</div>
+      <div id="pb-save-status" class="muted">Consultando save…</div>
+      <div id="pb-engine-status" class="muted">Consultando motor…</div>
+      <button type="button" class="btn btn-secondary" style="width:100%;margin-top:10px" onclick="loadPoryBattleStatus()">Actualizar estado</button>
+    </div>
+    <div class="card">
+      <h2>Cargar save</h2>
+      <p class="muted">Selecciona el archivo `.sav` para leer sus Pokémon.</p>
+      <label for="pb-save-file">Save .sav</label>
+      <input type="file" id="pb-save-file" accept=".sav,application/octet-stream"/>
+      <button type="button" class="btn btn-primary" style="width:100%;margin-top:8px" onclick="uploadPoryBattleFile('save')">Subir save</button>
+      <div id="pb-upload-status" class="muted" style="margin-top:10px">Sin archivos cargados.</div>
+    </div>
+    <div class="card">
+      <h2>Simulador de combate real</h2>
+      <p class="muted">Inicia un combate 1v1 usando la ROM instalada. Cada acción se ejecuta en el emulador real.</p>
+      <h3>Equipo del jugador</h3>
+      <p class="muted">Configura hasta seis Pokémon desde cero o carga uno directamente del save.</p>
+      <div id="pb-team-slots" style="display:grid;gap:8px"></div>
+      <button type="button" class="btn btn-secondary" style="width:100%;margin-top:8px" onclick="openShowdownImportFlow('porybattle')">Importar equipo Showdown al jugador</button>
+      <h3>Equipo del rival</h3>
+      <p class="muted">Configura hasta seis Pokémon desde cero o carga uno directamente del save.</p>
+      <div id="pb-enemy-team-slots" style="display:grid;gap:8px"></div>
+      <button type="button" class="btn btn-secondary" style="width:100%;margin-top:8px" onclick="loadPoryBattleTeam()">Actualizar catálogos y save</button>
+      <div id="pb-rom-battle-status" class="muted">Combate no iniciado.</div>
+      <canvas id="pb-rom-screen" width="480" height="320" style="display:block;width:100%;max-width:480px;aspect-ratio:3/2;margin:10px auto;background:#000;border:2px solid var(--border);border-radius:8px"></canvas>
+      <div id="pb-rom-state" style="margin-top:10px"></div>
+      <div id="pb-rom-actions" style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px"></div>
+      <div id="pb-rom-log" class="muted" style="margin-top:10px;max-height:180px;overflow:auto"></div>
+      <button type="button" id="pb-rom-start" class="btn btn-primary" style="width:100%;margin-top:10px" onclick="startPoryBattleRom()">Iniciar combate real</button>
+      <button type="button" class="btn btn-secondary" style="width:100%;margin-top:8px" onclick="resetPoryBattleRom()">Reiniciar combate</button>
+    </div>
   </section>
 
   <!-- SAVES -->
@@ -2200,6 +2238,7 @@ function show(name){
       if(name==='team'){ try{ if(window.teamMode==null) chooseTeamMode(null); ensureTeam(); renderTeamSlots(); }catch(e){ console.error(e); try{toast('Error team: '+e.message);}catch(_e){} var ed=document.getElementById('t-editor'); if(ed) ed.innerHTML='<div class="muted">'+e.message+'</div>'; } }
       if(name==='dex') { try{ setDexTab(dexTab||'poke'); }catch(e){} }
       if(name==='ranker'){ try{ rankerInit(); }catch(e){ console.error(e); } }
+      if(name==='porybattle'){ try{ loadPoryBattleStatus(); loadPoryBattleTeam(); }catch(e){ console.error(e); } }
     if(name==='team'){ try{ const w=$('team-workspace'); if(w) w.classList.remove('hidden'); const p=$('team-mode-pick'); if(p) p.classList.add('hidden'); if(typeof chooseTeamMode==='function'){ try{ chooseTeamMode('sim'); }catch(_c){} } }catch(e){} }
       try{ window.scrollTo(0,0); }catch(e){}
     }catch(e){ console.error('activate', e); }
@@ -2710,16 +2749,32 @@ function applyAccent(c){
 }
 
 async function loadPoryBattleStatus(){
-  const out=$('pb-upload-status');
-  if(!out) return;
+  const romOut=$('pb-rom-status');
+  const saveOut=$('pb-save-status');
+  const engineOut=$('pb-engine-status');
+  const uploadOut=$('pb-upload-status');
   try{
     const s=await api('/api/porybattle/status');
-    const parts=[];
-    if(s.rom && s.rom.configured) parts.push(`ROM: ${s.rom.name}`);
-    if(s.save && s.save.configured) parts.push(`Save: ${s.save.name} (${s.save.specs} Pokémon)`);
-    out.textContent=parts.length ? parts.join(' · ') : 'Sin archivos cargados.';
+    if(romOut){
+      romOut.textContent=s.rom && s.rom.configured
+        ? `ROM: ${s.rom.name} · ${Math.round((s.rom.size||0)/1024/1024)} MiB`
+        : 'ROM: no configurada';
+    }
+    if(saveOut){
+      saveOut.textContent=s.save && s.save.configured
+        ? `Save: ${s.save.name} · ${s.save.specs||0} Pokémon`
+        : 'Save: no configurado';
+    }
+    if(engineOut){
+      const ready=Boolean(s.tre_sim && s.porybattle_driver);
+      engineOut.textContent=ready ? 'Motor real: disponible' : 'Motor real: configuración incompleta';
+    }
+    if(uploadOut && !uploadOut.textContent.includes('Error')) uploadOut.textContent='Estado actualizado.';
   }catch(e){
-    out.textContent='No se pudo consultar el estado.';
+    if(romOut) romOut.textContent='ROM: no se pudo consultar';
+    if(saveOut) saveOut.textContent='Save: no se pudo consultar';
+    if(engineOut) engineOut.textContent='Motor real: no se pudo consultar';
+    if(uploadOut) uploadOut.textContent='Error: '+e.message;
   }
 }
 
@@ -2736,7 +2791,10 @@ async function uploadPoryBattleFile(kind){
   if(out) out.textContent='Subiendo…';
   try{
     const r=await fetch('/api/porybattle/upload',{method:'POST',body:form});
-    const j=await r.json();
+    const text=await r.text();
+    let j={};
+    try{ j=text ? JSON.parse(text) : {}; }
+    catch(_e){ throw new Error('El servidor devolvió una respuesta inválida'); }
     if(!r.ok) throw new Error(j.error || 'Error al subir');
     if(kind==='rom'){
       if(out) out.textContent=`ROM cargada: ${j.name}`;
@@ -2744,8 +2802,517 @@ async function uploadPoryBattleFile(kind){
       const names=(j.names||[]).slice(0,6).join(', ');
       if(out) out.textContent=`Save cargado: ${j.specs} Pokémon${names ? ' · '+names : ''}`;
     }
+    await loadPoryBattleStatus();
+    if(kind==='save') await loadPoryBattleTeam();
   }catch(e){
     if(out) out.textContent='Error: '+e.message;
+  }
+}
+
+let pbRomBattleId = null;
+let pbSavePokemon = [];
+let pbCatalog = null;
+let pbRomBusy = false;
+
+async function loadPoryBattleTeam(){
+  const playerContainer=$('pb-team-slots');
+  const enemyContainer=$('pb-enemy-team-slots');
+  if(!playerContainer || !enemyContainer) return;
+  playerContainer.textContent='Cargando Pokémon del save…';
+  enemyContainer.textContent='Cargando Pokémon del save…';
+  try{
+    const [catalogResponse, saveResponse]=await Promise.all([
+      fetch('/api/porybattle/catalogs'),
+      fetch('/api/porybattle/save/specs'),
+    ]);
+    const catalogData=await catalogResponse.json();
+    if(!catalogResponse.ok) throw new Error(catalogData.error||'No se pudieron cargar los catálogos');
+    pbCatalog=catalogData;
+    if(saveResponse.ok){
+      const saveData=await saveResponse.json();
+      pbSavePokemon=saveData.pokemon||[];
+    }else{
+      pbSavePokemon=[];
+    }
+    playerContainer.innerHTML='';
+    enemyContainer.innerHTML='';
+    for(let i=0;i<6;i++){
+      const playerRow=poryBattleTeamRow('player',i);
+      const enemyRow=poryBattleTeamRow('enemy',i);
+      playerContainer.appendChild(playerRow);
+      enemyContainer.appendChild(enemyRow);
+    }
+  }catch(e){
+    playerContainer.textContent='Error: '+e.message;
+    enemyContainer.textContent='Error: '+e.message;
+  }
+}
+
+function pbAddOptions(select, rows, selected){
+  select.innerHTML='';
+  for(const row of rows||[]){
+    const option=document.createElement('option');
+    option.value=String(row.id);
+    option.textContent=row.name;
+    select.appendChild(option);
+  }
+  if(selected!==undefined) select.value=String(selected);
+}
+
+function pbNumberField(id,label,value,min,max){
+  const wrap=document.createElement('label');
+  wrap.textContent=label;
+  const input=document.createElement('input');
+  input.id=id;
+  input.type='number';
+  input.min=String(min);
+  input.max=String(max);
+  input.value=String(value);
+  wrap.appendChild(input);
+  return wrap;
+}
+
+function pbSelectField(id,label,rows,selected){
+  const wrap=document.createElement('label');
+  wrap.textContent=label;
+  const select=document.createElement('select');
+  select.id=id;
+  pbAddOptions(select,rows,selected);
+  wrap.appendChild(select);
+  return {wrap,select};
+}
+
+function pbPickerField(id,label,rows,selected,rowsProvider){
+  const wrap=document.createElement('label');
+  wrap.textContent=label;
+  const button=document.createElement('button');
+  button.type='button';
+  button.id=id+'-search';
+  button.className='pb-picker-button';
+  const select=document.createElement('select');
+  select.id=id;
+  select.hidden=true;
+  pbAddOptions(select,rows,selected);
+  const update=()=>{
+    const row=(rows||[]).find(x=>String(x.id)==String(select.value));
+    button.textContent=row?.name||'— seleccionar —';
+  };
+  select.addEventListener('change',update);
+  button.onclick=()=>pbOpenPoryBattlePicker(label,rowsProvider?rowsProvider():rows,select,button);
+  wrap.append(button,select);
+  update();
+  return {wrap,select,input:button};
+}
+
+function pbNormalizeShowdownName(value){
+  return String(value||'').toLowerCase().normalize('NFKD')
+    .replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g,'');
+}
+
+function pbItemRows(){
+  const rows=(pbCatalog?.items||[]).filter(x=>String(x.id)!=='0');
+  return [{id:0,name:'Sin objeto'},...rows];
+}
+
+function pbMoveRows(){
+  return [{id:0,name:'— vacío —'},...(pbCatalog?.moves||[]).filter(x=>String(x.id)!=='0')];
+}
+
+function pbOpenPoryBattlePicker(title,rows,select,button){
+  let panel=$('pb-picker-panel');
+  if(!panel){
+    panel=document.createElement('aside');
+    panel.id='pb-picker-panel';
+    panel.className='item-panel';
+    panel.innerHTML='<h3></h3><input id="pb-picker-search" placeholder="Buscar…" autocomplete="off"><div id="pb-picker-body"></div><button type="button" class="btn btn-secondary" style="width:100%;margin-top:12px" onclick="closePoryBattlePicker()">Cerrar</button>';
+    document.body.appendChild(panel);
+  }
+  panel.querySelector('h3').textContent=title;
+  const search=$('pb-picker-search');
+  const body=$('pb-picker-body');
+  const current=String(select.value||'');
+  const render=()=>{
+    const q=pbNormalizeShowdownName(search.value);
+    const filtered=(rows||[]).filter(row=>!q||pbNormalizeShowdownName(row.name).includes(q));
+    body.replaceChildren();
+    for(const row of filtered){
+      const item=document.createElement('div');
+      item.className='item-row'+(String(row.id)==current?' selected':'');
+      const copy=document.createElement('div');
+      const name=document.createElement('b');
+      name.textContent=row.name;
+      copy.appendChild(name);
+      if(row.meta){
+        const meta=document.createElement('div');
+        meta.className='muted';
+        meta.textContent=row.meta;
+        copy.appendChild(meta);
+      }
+      item.appendChild(copy);
+      item.onclick=()=>{
+        select.value=String(row.id);
+        select.dispatchEvent(new Event('change',{bubbles:true}));
+        button.textContent=row.name;
+        closePoryBattlePicker();
+      };
+      body.appendChild(item);
+    }
+    if(!filtered.length){
+      const empty=document.createElement('div');
+      empty.className='muted';
+      empty.textContent='Sin resultados';
+      body.appendChild(empty);
+    }
+  };
+  search.value='';
+  search.oninput=render;
+  render();
+  panel.classList.add('show');
+  const dim=$('main-dim'); if(dim) dim.classList.add('show');
+}
+
+function closePoryBattlePicker(){
+  const panel=$('pb-picker-panel');
+  if(panel) panel.classList.remove('show');
+  const dim=$('main-dim'); if(dim) dim.classList.remove('show');
+}
+
+function pbPoryBattleMoveRows(side,index,slot){
+  const species=$(`pb-${side}-species-${index}`);
+  const mon=(pbCatalog?.species||[]).find(x=>String(x.id)==String(species?.value));
+  const rows=new Map([[ '0', {id:0,name:'— vacío —'} ]]);
+  if(!mon) return [...rows.values(),...(pbCatalog?.moves||[]).filter(x=>String(x.id)!=='0')];
+  const add=(id,meta)=>{
+    const move=(pbCatalog?.moves||[]).find(x=>String(x.id)==String(id));
+    if(move && !rows.has(String(id))) rows.set(String(id),{...move,meta});
+  };
+  for(const entry of mon.levelUpMoves||[]) add(entry[1],`Nivel ${entry[0]}`);
+  for(const id of mon.teachableMoves||[]) add(id,'MT / MO / TR');
+  for(const id of mon.eggMoves||[]) add(id,'Huevo');
+  const current=$(`pb-${side}-move-${index}-${slot}`);
+  if(current?.value) add(+current.value,'Movimiento actual');
+  return [...rows.values()];
+}
+
+function pbSpeciesField(id,label,rows,selected){
+  const wrap=document.createElement('label');
+  wrap.textContent=label;
+  const input=document.createElement('input');
+  input.id=id+'-search';
+  input.placeholder='Buscar Pokémon…';
+  input.setAttribute('autocomplete','off');
+  input.setAttribute('list',id+'-list');
+  const datalist=document.createElement('datalist');
+  datalist.id=id+'-list';
+  for(const row of rows||[]){
+    const option=document.createElement('option');
+    option.value=row.name;
+    datalist.appendChild(option);
+  }
+  const select=document.createElement('select');
+  select.id=id;
+  select.hidden=true;
+  pbAddOptions(select,rows,selected);
+  const selectedRow=(rows||[]).find(x=>String(x.id)==String(selected));
+  input.value=selectedRow?.name||'';
+  const apply=()=>{
+    const key=pbNormalizeShowdownName(input.value);
+    const row=(rows||[]).find(x=>pbNormalizeShowdownName(x.name)==key);
+    if(!row) return;
+    select.value=String(row.id);
+    select.dispatchEvent(new Event('change',{bubbles:true}));
+  };
+  input.oninput=apply;
+  input.onchange=apply;
+  wrap.append(input,datalist,select);
+  return {wrap,select,input};
+}
+
+function pbUpdateAbilityOptions(side,index){
+  const species=$(`pb-${side}-species-${index}`);
+  const ability=$(`pb-${side}-ability-${index}`);
+  if(!species || !ability || !pbCatalog) return;
+  const mon=(pbCatalog.species||[]).find(x=>String(x.id)==species.value);
+  const ids=(mon&&mon.abilities)||[];
+  pbAddOptions(ability,ids.map((id,n)=>({
+    id:n,
+    name:`Habilidad ${n+1}: ${(pbCatalog.abilities||[]).find(x=>x.id==id)?.name||id}`,
+  })),0);
+}
+
+function pbUpdateCustomMoves(side,index){
+  const species=$(`pb-${side}-species-${index}`);
+  const move0=$(`pb-${side}-move-${index}-0`);
+  if(!species || !move0 || !pbCatalog) return;
+  const mon=(pbCatalog.species||[]).find(x=>String(x.id)==species.value);
+  const first=(mon&&mon.levelUpMoves&&mon.levelUpMoves[0])||[];
+  move0.value=String(first[1]||0);
+  move0.dispatchEvent(new Event('change',{bubbles:true}));
+}
+
+function poryBattleTeamRow(side,index){
+  const row=document.createElement('div');
+  row.style.cssText='display:grid;gap:8px;padding:10px;border:1px solid var(--border);border-radius:8px';
+  const title=document.createElement('b');
+  title.textContent=`Pokémon ${index+1}`;
+  const source=document.createElement('select');
+  source.id=`pb-${side}-source-${index}`;
+  source.setAttribute('aria-label',`${side==='enemy'?'Rival':'Jugador'} · Fuente Pokémon ${index+1}`);
+  const customOption=document.createElement('option');
+  customOption.value='custom';
+  customOption.textContent='Configurar desde cero';
+  const saveOption=document.createElement('option');
+  saveOption.value='save';
+  saveOption.textContent='Cargar directamente del save';
+  saveOption.disabled=!pbSavePokemon.length;
+  source.append(customOption,saveOption);
+
+  const saveWrap=document.createElement('div');
+  saveWrap.style.cssText='display:grid;grid-template-columns:1fr 1fr;gap:8px';
+  const saveSelect=document.createElement('select');
+  saveSelect.id=`pb-${side}-team-${index}`;
+  saveSelect.setAttribute('aria-label',`${side==='enemy'?'Rival':'Jugador'} · Save Pokémon ${index+1}`);
+  for(const mon of pbSavePokemon){
+    const option=document.createElement('option');
+    option.value=String(mon.index);
+    option.textContent=`${mon.name} · Nv. ${mon.level}`;
+    saveSelect.appendChild(option);
+  }
+  const pokemonIndex=side==='enemy'?index+6:index;
+  if(pbSavePokemon.some(x=>x.index==pokemonIndex)) saveSelect.value=String(pokemonIndex);
+  const selectedSave=pbSavePokemon.find(x=>String(x.index)==saveSelect.value);
+  const saveItemField=pbSelectField(
+    `pb-${side}-save-item-${index}`,'Objeto',pbItemRows(),selectedSave?.spec?.item||0
+  );
+  saveSelect.onchange=()=>{
+    const mon=pbSavePokemon.find(x=>String(x.index)==saveSelect.value);
+    saveItemField.select.value=String(mon?.spec?.item||0);
+  };
+  saveWrap.append(saveSelect,saveItemField.wrap);
+
+  const customWrap=document.createElement('div');
+  customWrap.style.cssText='display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px';
+  const speciesField=pbPickerField(`pb-${side}-species-${index}`,'Pokémon',pbCatalog?.species||[],1);
+  const species=speciesField.select;
+  species.onchange=()=>{pbUpdateAbilityOptions(side,index);pbUpdateCustomMoves(side,index);};
+  const customLevel=pbNumberField(`pb-${side}-custom-level-${index}`,'Nivel',50,1,150);
+  const natureField=pbSelectField(`pb-${side}-nature-${index}`,'Naturaleza',pbCatalog?.natures||[],0);
+  const nature=natureField.select;
+  const abilityField=pbSelectField(`pb-${side}-ability-${index}`,'Habilidad',[],0);
+  const ability=abilityField.select;
+  const itemField=pbPickerField(`pb-${side}-item-${index}`,'Objeto',pbItemRows(),0);
+  const item=itemField.select;
+  customWrap.append(speciesField.wrap,customLevel,natureField.wrap,abilityField.wrap,itemField.wrap);
+  for(let m=0;m<4;m++){
+    const moveField=pbPickerField(
+      `pb-${side}-move-${index}-${m}`,`Movimiento ${m+1}`,pbMoveRows(),0,
+      ()=>pbPoryBattleMoveRows(side,index,m)
+    );
+    customWrap.appendChild(moveField.wrap);
+  }
+  const advanced=document.createElement('details');
+  advanced.style.gridColumn='1/-1';
+  const summary=document.createElement('summary');
+  summary.textContent='EVs y IVs';
+  advanced.appendChild(summary);
+  const statGrid=document.createElement('div');
+  statGrid.style.cssText='display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px';
+  for(const stat of ['hp','atk','def','spa','spd','spe']){
+    statGrid.appendChild(pbNumberField(`pb-${side}-ev-${index}-${stat}`,'EV '+stat.toUpperCase(),0,0,252));
+    statGrid.appendChild(pbNumberField(`pb-${side}-iv-${index}-${stat}`,'IV '+stat.toUpperCase(),31,0,31));
+  }
+  advanced.appendChild(statGrid);
+  customWrap.appendChild(advanced);
+  pbUpdateAbilityOptions(side,index);
+  pbUpdateCustomMoves(side,index);
+
+  const hasSave=pbSavePokemon.some(x=>x.index==pokemonIndex);
+  source.value=hasSave?'save':'custom';
+  source.onchange=()=>{
+    const custom=source.value==='custom';
+    customWrap.hidden=!custom;
+    saveWrap.hidden=custom;
+  };
+  source.onchange();
+  row.append(title,source,saveWrap,customWrap);
+  return row;
+}
+
+function selectedPoryBattleTeam(side){
+  const team=[];
+  for(let i=0;i<6;i++){
+    const source=$(`pb-${side}-source-${i}`);
+    if(!source) continue;
+    if(source.value==='save'){
+      const select=$(`pb-${side}-team-${i}`);
+      const item=$(`pb-${side}-save-item-${i}`);
+      if(!select || !item) continue;
+      const mon=pbSavePokemon.find(x=>String(x.index)==select.value);
+      if(!mon) continue;
+      const spec={...mon.spec,item:+item.value||0,seed:i};
+      team.push(spec);
+      continue;
+    }
+    const species=$(`pb-${side}-species-${i}`);
+    const customLevel=$(`pb-${side}-custom-level-${i}`);
+    const nature=$(`pb-${side}-nature-${i}`);
+    const ability=$(`pb-${side}-ability-${i}`);
+    const item=$(`pb-${side}-item-${i}`);
+    if(!species || !customLevel || !nature || !ability || !item) continue;
+    const moves=[];
+    for(let m=0;m<4;m++){
+      const move=$(`pb-${side}-move-${i}-${m}`);
+      if(move && +move.value) moves.push(+move.value);
+    }
+    if(!moves.length) throw new Error(`Pokémon ${i+1} del ${side==='enemy'?'rival':'jugador'} necesita al menos un movimiento`);
+    const evs={},ivs={};
+    for(const stat of ['hp','atk','def','spa','spd','spe']){
+      const ev=$(`pb-${side}-ev-${i}-${stat}`);
+      const iv=$(`pb-${side}-iv-${i}-${stat}`);
+      evs[stat]=Math.max(0,Math.min(252,+ev?.value||0));
+      ivs[stat]=Math.max(0,Math.min(31,+iv?.value||31));
+    }
+    team.push({
+      species:+species.value,
+      level:Math.max(1,Math.min(150,+customLevel.value||50)),
+      item:+item.value,
+      moves:moves.concat(Array(4-moves.length).fill(0)),
+      abilitySlot:+ability.value,
+      nature:+nature.value,
+      shiny:false,
+      gender:'',
+      nickname:'',
+      friendship:null,
+      ppBonuses:0,
+      seed:side==='enemy'?100+i:i,
+      ivs,
+      evs,
+    });
+  }
+  return team;
+}
+
+async function postPoryBattleRom(path, body){
+  const r=await fetch(path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body||{})});
+  const text=await r.text();
+  let j={};
+  try{ j=text ? JSON.parse(text) : {}; }
+  catch(_e){ throw new Error('El servidor devolvió una respuesta inválida'); }
+  if(!r.ok) throw new Error(j.error || 'Error del simulador');
+  return j;
+}
+
+function renderPoryBattleRom(data){
+  const state=data.state||{};
+  const player=(state.player&&state.player.active)||{};
+  const enemy=(state.enemy&&state.enemy.active)||{};
+  const stateOut=$('pb-rom-state');
+  const actionsOut=$('pb-rom-actions');
+  const statusOut=$('pb-rom-battle-status');
+  const canvas=$('pb-rom-screen');
+  if(canvas && data.frame && data.frame.rgba){
+    const bytes=Uint8Array.from(atob(data.frame.rgba), c=>c.charCodeAt(0));
+    const source=document.createElement('canvas');
+    const width=data.frame.width||240;
+    const height=data.frame.height||160;
+    source.width=width;
+    source.height=height;
+    const sourceCtx=source.getContext('2d');
+    const image=sourceCtx.createImageData(width,height);
+    image.data.set(bytes);
+    sourceCtx.putImageData(image,0,0);
+    const scale=Math.max(1,Math.min(2,Math.floor(480/width)));
+    canvas.width=width*scale;
+    canvas.height=height*scale;
+    const ctx=canvas.getContext('2d');
+    ctx.imageSmoothingEnabled=true;
+    ctx.imageSmoothingQuality='high';
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    ctx.drawImage(source,0,0,canvas.width,canvas.height);
+  }
+  if(stateOut){
+    const hp=p=>p.maxhp ? `${p.hp||0}/${p.maxhp}` : '—';
+    const moves=p=>p.moves&&p.moves.length ? p.moves.map(m=>m.name).join(' · ') : 'Sin movimientos visibles';
+    stateOut.innerHTML=`<div><b>${player.species||'Jugador'}</b> · ${hp(player)} PS</div>`+
+      `<div class="muted">Movimientos: ${moves(player)}</div>`+
+      `<div><b>${enemy.species||'Rival'}</b> · ${hp(enemy)} PS</div>`+
+      `<div class="muted">Movimientos del rival: ${moves(enemy)}</div>`;
+  }
+  if(statusOut){
+    if(state.phase==='ended') statusOut.textContent='Combate terminado.';
+    else statusOut.textContent=`Combate activo · fase ${state.phase||'—'}`;
+  }
+  if(actionsOut){
+    actionsOut.innerHTML='';
+    (data.legal_actions||[]).forEach(action=>{
+      const button=document.createElement('button');
+      button.type='button';
+      button.className='btn btn-secondary';
+      button.textContent=action.kind==='move' ? action.name : `Cambiar: ${action.species||action.id}`;
+      button.onclick=()=>applyPoryBattleRom(action);
+      actionsOut.appendChild(button);
+    });
+  }
+  const log=$('pb-rom-log');
+  if(log && data.result && Array.isArray(data.result.events)){
+    const lines=data.result.events.map(e=>{
+      if(e.type==='damage') return `${e.side}: ${e.amount} daño`;
+      if(e.type==='heal') return `${e.side}: cura ${e.amount}`;
+      if(e.type==='switch') return `${e.side}: cambia a ${e.to}`;
+      return e.type;
+    });
+    log.textContent=lines.join('\n') || 'Acción ejecutada.';
+  }
+}
+
+async function startPoryBattleRom(){
+  const statusOut=$('pb-rom-battle-status');
+  const start=$('pb-rom-start');
+  if(start) start.disabled=true;
+  if(statusOut) statusOut.textContent='Iniciando ROM…';
+  try{
+    const player=selectedPoryBattleTeam('player');
+    const enemy=selectedPoryBattleTeam('enemy');
+    const data=await postPoryBattleRom('/api/porybattle/rom/start',{player,enemy});
+    pbRomBattleId=data.battle_id;
+    renderPoryBattleRom(data);
+  }catch(e){
+    if(statusOut) statusOut.textContent='Error: '+e.message;
+  }finally{
+    if(start) start.disabled=false;
+  }
+}
+
+async function applyPoryBattleRom(action){
+  const statusOut=$('pb-rom-battle-status');
+  if(!pbRomBattleId || pbRomBusy) return;
+  pbRomBusy=true;
+  document.querySelectorAll('#pb-rom-actions button').forEach(b=>b.disabled=true);
+  if(statusOut) statusOut.textContent='Ejecutando acción…';
+  try{
+    const data=await postPoryBattleRom('/api/porybattle/rom/action',{
+      battle_id:pbRomBattleId,
+      action,
+    });
+    renderPoryBattleRom(data);
+  }catch(e){
+    if(statusOut) statusOut.textContent='Error: '+e.message;
+  }finally{
+    pbRomBusy=false;
+    document.querySelectorAll('#pb-rom-actions button').forEach(b=>b.disabled=false);
+  }
+}
+
+async function resetPoryBattleRom(){
+  try{
+    await postPoryBattleRom('/api/porybattle/rom/reset');
+    pbRomBattleId=null;
+    if($('pb-rom-state')) $('pb-rom-state').textContent='';
+    if($('pb-rom-actions')) $('pb-rom-actions').innerHTML='';
+    if($('pb-rom-log')) $('pb-rom-log').textContent='';
+    if($('pb-rom-battle-status')) $('pb-rom-battle-status').textContent='Combate reiniciado.';
+  }catch(e){
+    if($('pb-rom-battle-status')) $('pb-rom-battle-status').textContent='Error: '+e.message;
   }
 }
 
@@ -2969,7 +3536,7 @@ function teamToShowdown(arr){
 
 /* Al chile solo copié el parser de Showdown y si te sirve luego me besas el culo */
 let _sdMode = 'full'; // full | single | analyze
-let _sdContext = 'team'; // team | analyze | settings
+let _sdContext = 'team'; // team | analyze | porybattle
 
 function openShowdownImportFlow(ctx){
   _sdContext = ctx || 'team';
@@ -2992,6 +3559,14 @@ function openShowdownImportFlow(ctx){
     if(stepPaste) stepPaste.classList.remove('hidden');
     const help = document.getElementById('sd-help');
     if(help) help.textContent = 'Pega UN Pokémon en formato Showdown para el análisis individual.';
+    if(slotRow) slotRow.classList.add('hidden');
+  }
+  if(_sdContext === 'porybattle'){
+    _sdMode = 'full';
+    if(stepMode) stepMode.classList.add('hidden');
+    if(stepPaste) stepPaste.classList.remove('hidden');
+    const help = document.getElementById('sd-help');
+    if(help) help.textContent = 'Pega el equipo completo (hasta 6) en formato Showdown. Se cargará en el equipo del jugador.';
     if(slotRow) slotRow.classList.add('hidden');
   }
   if(modal) modal.style.display = 'flex';
@@ -3024,6 +3599,16 @@ async function confirmShowdownImport(){
   // Resolver nombres Showdown → TRE (Ogerpon masks, Giratina-Origin, etc.)
   for(let i=0;i<mons.length;i++){
     mons[i].name = await resolveSpeciesAgainstDex(mons[i].name);
+  }
+
+  if(_sdContext === 'porybattle'){
+    try{
+      await importPoryBattleShowdownTeam(mons);
+      closeShowdownImport();
+    }catch(e){
+      toast(e.message||String(e));
+    }
+    return;
   }
 
   if(_sdMode === 'analyze' || _sdContext === 'analyze'){
@@ -3072,6 +3657,87 @@ async function confirmShowdownImport(){
   try{ show('team'); }catch(_e){ renderTeamSlots(); }
   toast('Equipo importado ('+Math.min(6,mons.length)+' Pokémon)');
   closeShowdownImport();
+}
+
+function pbFindCatalogRow(rows,name,aliases){
+  const key=pbNormalizeShowdownName(name);
+  const direct=(rows||[]).find(row=>pbNormalizeShowdownName(row.name)==key);
+  if(direct) return direct;
+  const alias=aliases&&aliases[key];
+  const target=pbNormalizeShowdownName(alias||name);
+  return (rows||[]).find(row=>pbNormalizeShowdownName(row.name)==target);
+}
+
+function pbFindPoryBattleSpecies(name){
+  let row=pbFindCatalogRow(pbCatalog?.species||[],name);
+  if(row) return row;
+  const base=String(name||'').replace(/^Mega\s+/i,'').replace(/\s+(Mega|Primal)$/i,'').trim();
+  return pbFindCatalogRow(pbCatalog?.species||[],base);
+}
+
+async function importPoryBattleShowdownTeam(mons){
+  if(!pbCatalog) await loadPoryBattleTeam();
+  if(!pbCatalog) throw new Error('No se pudieron cargar los catálogos de PoryBattle');
+  const missing=[];
+  for(let i=0;i<6;i++){
+    const mon=mons[i];
+    const source=$(`pb-player-source-${i}`);
+    if(!source) continue;
+    source.value='custom';
+    source.onchange();
+    if(!mon) continue;
+    const species=pbFindPoryBattleSpecies(mon.name);
+    if(!species){
+      missing.push(mon.name);
+      continue;
+    }
+    const speciesSelect=$(`pb-player-species-${i}`);
+    const speciesSearch=$(`pb-player-species-${i}-search`);
+    speciesSelect.value=String(species.id);
+    if(speciesSearch) speciesSearch.value=species.name;
+    speciesSelect.dispatchEvent(new Event('change',{bubbles:true}));
+    const level=$(`pb-player-custom-level-${i}`);
+    if(level){
+      level.value=String(mon.level||50);
+      level.dispatchEvent(new Event('change',{bubbles:true}));
+    }
+    const nature=pbFindCatalogRow(pbCatalog.natures||[],mon.nature);
+    const natureSelect=$(`pb-player-nature-${i}`);
+    if(nature && natureSelect){
+      natureSelect.value=String(nature.id);
+      natureSelect.dispatchEvent(new Event('change',{bubbles:true}));
+    }
+    const ability=pbFindCatalogRow(pbCatalog.abilities||[],mon.ability,pbCatalog.abilityAliases);
+    const abilitySelect=$(`pb-player-ability-${i}`);
+    if(ability && abilitySelect){
+      const slot=(species.abilities||[]).indexOf(ability.id);
+      if(slot>=0){
+        abilitySelect.value=String(slot);
+        abilitySelect.dispatchEvent(new Event('change',{bubbles:true}));
+      }
+    }
+    const item=pbFindCatalogRow(pbCatalog.items||[],mon.item,pbCatalog.itemAliases);
+    const itemSelect=$(`pb-player-item-${i}`);
+    if(itemSelect){
+      itemSelect.value=String(item?.id||0);
+      itemSelect.dispatchEvent(new Event('change',{bubbles:true}));
+    }
+    for(let m=0;m<4;m++){
+      const move=pbFindCatalogRow(pbCatalog.moves||[],mon.moves[m],pbCatalog.moveAliases);
+      const moveSelect=$(`pb-player-move-${i}-${m}`);
+      if(moveSelect){
+        moveSelect.value=String(move?.id||0);
+        moveSelect.dispatchEvent(new Event('change',{bubbles:true}));
+      }
+    }
+    const evMap={h:'hp',a:'atk',d:'def',sa:'spa',sd:'spd',s:'spe'};
+    for(const [showdownKey,stat] of Object.entries(evMap)){
+      const ev=$(`pb-player-ev-${i}-${stat}`);
+      if(ev) ev.value=String(mon.evs?.[showdownKey]||0);
+    }
+  }
+  if(missing.length) toast('Importado. Sin catálogo: '+missing.join(', '));
+  else toast(`Equipo Showdown importado (${Math.min(6,mons.length)} Pokémon)`);
 }
 
 function exportTeamShowdownTxt(extraReport){
