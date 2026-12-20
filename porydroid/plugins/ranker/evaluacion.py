@@ -13,6 +13,7 @@ from typing import Any, Dict, List, Optional
 
 import spreads as _sp
 from core.type_chart import TYPES, effectiveness, normalize_type
+from motor.motor_e2 import calcular_stats_finales
 
 ESQUEMA = "ranker.evaluacion/1"
 VERSION_REGLAS = "ranker-reglas/0.6.0"
@@ -240,6 +241,71 @@ def _norm_item(nombre: str) -> str:
         s = s.replace(a, b)
     return " ".join(s.split())
 
+
+def _mega_form_parts(nombre: str) -> Optional[tuple[str, str]]:
+    """Devuelve (especie base, variante X/Y/Z) para una forma Mega."""
+    k = _norm_item(nombre)
+    if not k.startswith("mega "):
+        return None
+    rest = k[5:].strip()
+    variant = ""
+    for suffix in (" x", " y", " z"):
+        if rest.endswith(suffix):
+            variant = suffix[-1]
+            rest = rest[:-2].strip()
+            break
+    return (rest, variant)
+
+
+def _mega_stone_parts(nombre: str) -> Optional[tuple[str, str]]:
+    """Devuelve (especie base, variante X/Y/Z) de una Megapiedra española/inglesa."""
+    k = _norm_item(nombre)
+    variant = ""
+    for suffix in (" x", " y", " z"):
+        if k.endswith(suffix):
+            variant = suffix[-1]
+            k = k[:-2].strip()
+            break
+    for suffix in ("ita", "ite"):
+        if k.endswith(suffix):
+            base = k[:-len(suffix)].strip()
+            return (base, variant) if base else None
+    return None
+
+
+def _mega_stone_for_form(nombre: str, form_name: str) -> bool:
+    return _mega_form_parts(form_name) == _mega_stone_parts(nombre)
+
+
+def _comparar_forma_base(dex: dict, set_: Optional[dict] = None) -> Optional[dict]:
+    """Compara stats de Spe de una Mega con su especie base, usando solo datos TRE."""
+    form_name = str((dex or {}).get("n") or "")
+    parts = _mega_form_parts(form_name)
+    if not parts:
+        return None
+    import datos_tre
+    card = datos_tre.resolver_ficha(form_name)
+    base_card = datos_tre.resolver_ficha(card["species"]) if card else None
+    if not card or not base_card:
+        return None
+    base_spe = int((base_card.get("base_stats") or {}).get("spe") or 0)
+    mega_spe = int((dex or {}).get("s") or 0)
+    if set_:
+        final = _stats_finales(set_, dex)
+        base_dex = datos_tre.dex_de_especie(base_card["species"])
+        base_final = _stats_finales(set_, base_dex) if base_dex else None
+        if final and base_final:
+            mega_spe, base_spe = final["spe"], base_final["spe"]
+    if not base_spe or not mega_spe:
+        return None
+    return {
+        "forma": card.get("form_name") or form_name,
+        "forma_base": base_card.get("form_name") or base_card.get("species"),
+        "spe": mega_spe,
+        "spe_base": base_spe,
+        "delta_spe": mega_spe - base_spe,
+    }
+
 # Habilidades que modifican la tabla de tipos (mecánica canónica).
 # Claves normalizadas en minúsculas sin acentos para matching flexible.
 # efecto: "immune" → mult = 0; "resist" → mult *= 0.5; "weak" → mult *= 2
@@ -396,13 +462,50 @@ def _stats(dex: Optional[dict]) -> Optional[Dict[str, float]]:
     return {k: float(dex[k]) for k in ("h", "a", "d", "sa", "sd", "s")}
 
 
+def _stats_finales(set_: dict, dex: dict) -> Optional[Dict[str, int]]:
+    """Stats finales estándar: nivel 1–150, EVs, IVs y naturaleza."""
+    st = _stats(dex)
+    if not st:
+        return None
+    bases = {"hp": st["h"], "atk": st["a"], "def": st["d"],
+             "spa": st["sa"], "spd": st["sd"], "spe": st["s"]}
+    return calcular_stats_finales(
+        bases,
+        level=(set_ or {}).get("level") or 100,
+        evs=(set_ or {}).get("evs") or {},
+        ivs=(set_ or {}).get("ivs") or {},
+        nature=(set_ or {}).get("nature") or None,
+    )
+
+
 def _c_rol(dex) -> Dict[str, Any]:
     if not _stats(dex):
         return _sin_datos("rol", "Rol", "stats base (h,a,d,sa,sd,s)")
     r = _sp.best_role_for_mon(dex)
-    return _criterio("rol", "Rol", "ok", None, [
-        _af(f"Rol de identidad: {r['name']}. {r['reason']}", _regla("R-ROL-1")),
-    ], {"rol_id": r["id"], "rol_nombre": r["name"]})
+    af = [_af(f"Rol de identidad: {r['name']}. {r['reason']}", _regla("R-ROL-1"))]
+    datos = {"rol_id": r["id"], "rol_nombre": r["name"]}
+    comp = _comparar_forma_base(dex)
+    if comp:
+        import datos_tre
+        base_dex = datos_tre.dex_de_especie(comp["forma_base"])
+        base_role = _sp.best_role_for_mon(base_dex) if base_dex else None
+        if base_role:
+            if base_role["id"] == r["id"]:
+                af.append(_af(
+                    f"{comp['forma']} conserva el rol de identidad de {comp['forma_base']}: {r['name']}.",
+                    _regla("R-ROL-1")))
+            else:
+                af.append(_af(
+                    f"{comp['forma']} cambia el rol respecto a {comp['forma_base']}: "
+                    f"{r['name']} vs {base_role['name']}.",
+                    _regla("R-ROL-1")))
+            datos["forma_base"] = {
+                "nombre": comp["forma_base"],
+                "rol_id": base_role["id"],
+                "rol_nombre": base_role["name"],
+                "mismo_rol": base_role["id"] == r["id"],
+            }
+    return _criterio("rol", "Rol", "ok", None, af, datos)
 
 
 def defensa_tipos(t1, t2=None) -> Dict[str, float]:
@@ -572,9 +675,9 @@ def _c_cobertura(movs, falta) -> Dict[str, Any]:
 
 
 def _c_evs(set_, dex) -> Dict[str, Any]:
-    evs = set_.get("evs")
+    evs = set_.get("evs") or {}
     st = _stats(dex)
-    if not evs or not st:
+    if not st:
         return _sin_datos("evs", "EVs", "EVs del set y stats base")
     k = {"h": "hp", "a": "atk", "d": "def", "sa": "spa", "sd": "spd", "s": "spe"}
     v = {c: int(evs.get(l, 0) or 0) for c, l in k.items()}
@@ -606,8 +709,11 @@ def _c_evs(set_, dex) -> Dict[str, Any]:
             af.append(_af(f"Rol {rol_n}: inversión defensiva suficiente.", _regla("R-EVS-2")))
     else:
         af.append(_af(f"Rol {rol_n}: la regla R-EVS-2 no define umbral para este rol.", _regla("R-EVS-2")))
+    final = _stats_finales(set_, dex)
     return _criterio("evs", "EVs", estado, 10 if estado == "ok" else 5, af,
-                     {"invalidos": False, "total": total, "faltante": faltante})
+                     {"invalidos": False, "total": total, "faltante": faltante,
+                      "nivel": (set_ or {}).get("level") or 100,
+                      "stats_finales": final})
 
 
 def _c_objeto(set_, dex, movs: List[dict]) -> Dict[str, Any]:
@@ -630,6 +736,14 @@ def _c_objeto(set_, dex, movs: List[dict]) -> Dict[str, Any]:
     n_off = len(_movs_ofensivos(movs))
 
     af = []
+    if _mega_stone_for_form(raw, dex.get("n") or ""):
+        af.append(_af(
+            f"Megapiedra propia de {dex.get('n')}: {raw}. "
+            "La forma Mega reconoce su objeto asociado.",
+            _dato(f"objeto:{raw}", FUENTE_ENTRADA)))
+        return _criterio("objeto", "Objeto", "ok", 9, af,
+                         {"item": raw, "familia": "mega_stone", "catalogado": True,
+                          "forma": dex.get("n")})
     if not entry:
         af.append(_af(
             f"Objeto «{raw}» indicado; no está en el catálogo de coherencia de Ranker-X "
@@ -847,37 +961,9 @@ def _c_utilidad(set_, movs: List[dict], falta: List[str]) -> Dict[str, Any]:
 
 
 def _spe_efectiva(dex, set_) -> Optional[int]:
-    """Velocidad base + aproximación por EVs/naturaleza (sin IVs ni nivel exacto).
-
-    Usa stats base. Si hay EVs en Spe, suma un bonus proporcional (252 → +32 aprox a niv 100).
-    Naturaleza +Spe → ×1.1; −Spe → ×0.9.
-    """
-    st = _stats(dex)
-    if not st:
-        return None
-    spe = float(st["s"])
-    evs = (set_ or {}).get("evs") or {}
-    try:
-        ev_spe = int(evs.get("spe") or evs.get("s") or 0)
-    except (TypeError, ValueError):
-        ev_spe = 0
-    # Aprox. a nivel 100: floor(EV/4) se suma al total antes del nature; aquí lo
-    # aplicamos sobre la base como bonus de referencia (no es el stat final).
-    spe += max(0, min(252, ev_spe)) / 8.0  # 252 → +31.5 ≈ +32
-    nat = (set_ or {}).get("nature") or ""
-    # Naturalezas comunes +Spe / −Spe (EN/ES)
-    plus = {"jolly", "timid", "hasty", "naive", "alegre", "timida", "timida", "activa", "ingenua",
-            "timida", "alegre", "activa", "ingenua"}
-    minus = {"brave", "relaxed", "quiet", "sassy", "brava", "relajada", "mild", "modest",
-             "afsable", "floja", "moderada", "afable", "mansas", "mansa"}
-    # Mejor: consultar datos.nature si existe; fallback por nombre
-    nk = _nkey(nat)
-    if nk in ("jolly", "alegre", "timid", "timida", "hasty", "activa", "naive", "ingenua"):
-        spe *= 1.1
-    elif nk in ("brave", "brava", "relaxed", "relajada", "quiet", "mild", "sassy", "afable",
-                "quieto", "mansa", "floja"):
-        spe *= 0.9
-    return int(round(spe))
+    """Velocidad final estándar con nivel, EVs, IVs y naturaleza."""
+    final = _stats_finales(set_, dex)
+    return final["spe"] if final else None
 
 
 def _c_velocidad(set_, dex, datos=None, rivales=None) -> Dict[str, Any]:
@@ -889,8 +975,15 @@ def _c_velocidad(set_, dex, datos=None, rivales=None) -> Dict[str, Any]:
     mi_spe = _spe_efectiva(dex, set_)
     if mi_spe is None:
         return _sin_datos("velocidad", "Velocidad", "stats base (Spe)")
-    af = [_af(f"Spe de referencia del set ≈ {mi_spe} (base + EVs/naturaleza aproximados; sin IVs ni nivel).",
+    nivel = max(1, min(int((set_ or {}).get("level") or 100), 150))
+    af = [_af(f"Spe final del set = {mi_spe} (nivel {nivel}, EVs/IVs/naturaleza aplicados).",
               _dato("spe_set", FUENTE_ENTRADA))]
+    comp = _comparar_forma_base(dex, set_)
+    if comp:
+        af.append(_af(
+            f"{comp['forma']} tiene Spe {comp['spe']} frente a {comp['spe_base']} de "
+            f"{comp['forma_base']} ({comp['delta_spe']:+d} Spe).",
+            _dato("spe_forma_base", FUENTE_ENTRADA)))
     filas = []
     if rivales:
         import datos_tre
@@ -903,7 +996,10 @@ def _c_velocidad(set_, dex, datos=None, rivales=None) -> Dict[str, Any]:
             filas.append({"especie": rd.get("n"), "spe_rival": rs, "resultado": res})
     if not filas:
         c = _sin_datos("velocidad", "Velocidad", "rivales concretos con los que comparar (no se usan amenazas de aventura)")
-        c["datos"] = {"spe": mi_spe}
+        c["datos"] = {"spe": mi_spe, "nivel": nivel,
+                      "stats_finales": _stats_finales(set_, dex)}
+        if comp:
+            c["datos"]["forma_base"] = comp
         c["afirmaciones"] = af + c["afirmaciones"]
         c["justificacion"] = " ".join(a["texto"] for a in c["afirmaciones"])
         return c

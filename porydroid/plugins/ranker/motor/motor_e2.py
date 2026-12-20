@@ -72,26 +72,50 @@ def _stat(base: int, iv: int, ev: int, level: int, nat: float, hp: bool) -> int:
     return int((((2 * base + iv + ev // 4) * level // 100) + 5) * nat)
 
 
+def calcular_stats_finales(
+    bases: dict[str, int],
+    *,
+    level: int = 100,
+    evs: Optional[dict[str, int]] = None,
+    ivs: Optional[dict[str, int]] = None,
+    nature: Optional[str] = None,
+) -> dict[str, int]:
+    """Calcula stats finales estándar con nivel 1–150, EVs, IVs y naturaleza."""
+    evs = evs or {}
+    ivs = ivs or {}
+    level = max(1, min(int(level or 100), 150))
+    nat = _nature_mods(nature)
+
+    def g(k: str, default: int = 31) -> int:
+        return int(ivs.get(k, default))
+
+    def e(k: str) -> int:
+        return int(evs.get(k, 0))
+
+    return {
+        "hp": _stat(int(bases.get("hp", 0)), g("hp"), e("hp"), level, 1.0, True),
+        "atk": _stat(int(bases.get("atk", 0)), g("atk"), e("atk"), level, nat["atk"], False),
+        "def": _stat(int(bases.get("def", 0)), g("def"), e("def"), level, nat["def"], False),
+        "spa": _stat(int(bases.get("spa", 0)), g("spa"), e("spa"), level, nat["spa"], False),
+        "spd": _stat(int(bases.get("spd", 0)), g("spd"), e("spd"), level, nat["spd"], False),
+        "spe": _stat(int(bases.get("spe", 0)), g("spe"), e("spe"), level, nat["spe"], False),
+    }
+
+
 def calc_stats(mon: MonSpec) -> StatsResult:
     bases = _base_stats(mon.species)
     if not bases:
         return StatsResult(disponible=False, motivo=f"especie «{mon.species}» sin ficha TRE")
-    ivs = mon.ivs or {}
-    evs = mon.evs or {}
-    nat = _nature_mods(mon.nature)
-    level = max(1, min(int(mon.level or 100), 150))
-    def g(k, default=31):
-        return int(ivs.get(k, default))
-    def e(k):
-        return int(evs.get(k, 0))
+    final = calcular_stats_finales(
+        bases, level=mon.level, evs=mon.evs, ivs=mon.ivs, nature=mon.nature)
     return StatsResult(
         disponible=True,
-        hp=_stat(int(bases.get("hp", 0)), g("hp"), e("hp"), level, 1.0, True),
-        atk=_stat(int(bases.get("atk", 0)), g("atk"), e("atk"), level, nat["atk"], False),
-        defense=_stat(int(bases.get("def", 0)), g("def"), e("def"), level, nat["def"], False),
-        spa=_stat(int(bases.get("spa", 0)), g("spa"), e("spa"), level, nat["spa"], False),
-        spd=_stat(int(bases.get("spd", 0)), g("spd"), e("spd"), level, nat["spd"], False),
-        spe=_stat(int(bases.get("spe", 0)), g("spe"), e("spe"), level, nat["spe"], False),
+        hp=final["hp"],
+        atk=final["atk"],
+        defense=final["def"],
+        spa=final["spa"],
+        spd=final["spd"],
+        spe=final["spe"],
         motivo=None,
     )
 

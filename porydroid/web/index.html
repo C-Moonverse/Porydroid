@@ -1287,6 +1287,17 @@ nav.bottom .ic{font-size:18px;line-height:1;display:block}
           <label>Spe <input id="rk-ev-spe" type="number" min="0" max="252" value="0" style="width:100%" oninput="rankerEvTotal()"/></label>
         </div>
       </div>
+      <div style="margin-top:10px">
+        <div class="muted" style="font-size:11px;margin-bottom:4px">IVs (0–31; 31 por defecto)</div>
+        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px">
+          <label>PS <input id="rk-iv-hp" type="number" min="0" max="31" value="31" style="width:100%"/></label>
+          <label>Atk <input id="rk-iv-atk" type="number" min="0" max="31" value="31" style="width:100%"/></label>
+          <label>Def <input id="rk-iv-def" type="number" min="0" max="31" value="31" style="width:100%"/></label>
+          <label>SpA <input id="rk-iv-spa" type="number" min="0" max="31" value="31" style="width:100%"/></label>
+          <label>SpD <input id="rk-iv-spd" type="number" min="0" max="31" value="31" style="width:100%"/></label>
+          <label>Spe <input id="rk-iv-spe" type="number" min="0" max="31" value="31" style="width:100%"/></label>
+        </div>
+      </div>
       <div id="rk-moves" style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px"></div>
       <button type="button" class="btn" style="margin-top:10px" onclick="rankerValidate()">Validar y analizar</button>
     </div>
@@ -3247,9 +3258,9 @@ function isMegaName(n){
 function megaStoneFor(name){
   let raw = String(name||'').trim();
   let xy = '';
-  let mxy = raw.match(/\s+([xy])$/i) || raw.match(/-mega-([xy])/i);
+  let mxy = raw.match(/\s+([xyz])$/i) || raw.match(/-mega-([xyz])/i);
   if(mxy) xy = mxy[1].toUpperCase();
-  let base = raw.replace(/^mega\s+/i,'').replace(/\s+mega$/i,'').replace(/\s+[xy]$/i,'').trim();
+  let base = raw.replace(/^mega\s+/i,'').replace(/\s+mega$/i,'').replace(/\s+[xyz]$/i,'').trim();
   let key = slugify(base).replace(/-mega(-[xy])?$/,'');
   const map = {
     'scizor':'Scizorita', 'blastoise':'Blastoisita', 'venusaur':'Venusaurita',
@@ -3258,7 +3269,7 @@ function megaStoneFor(name){
     'gallade':'Galladita', 'mawile':'Mawilita', 'aggron':'Aggronita',
     'lucario':'Lucarionita', 'pinsir':'Pinsirita', 'aerodactyl':'Aerodactylita',
     'ampharos':'Ampharosita', 'houndoom':'Houndoomita', 'manectric':'Manectricita',
-    'absol':'Absolita', 'garchomp':'Garchomprita', 'latias':'Latiasita',
+    'absol':'Absolita',     'garchomp':'Garchompita', 'latias':'Latiasita',
     'latios':'Latiosita', 'steelix':'Steelixita', 'heracross':'Heracrossita',
     'banette':'Banettita', 'diancie':'Diancita', 'metagross':'Metagrossita',
     'salamence':'Salamencita', 'kangaskhan':'Kangaskhanita', 'gyarados':'Gyaradosita',
@@ -3270,6 +3281,7 @@ function megaStoneFor(name){
   };
   if(key === 'charizard') return xy === 'Y' ? 'Charizardita Y' : 'Charizardita X';
   if(key === 'mewtwo') return xy === 'Y' ? 'Mewtwoita Y' : 'Mewtwoita X';
+  if(key === 'garchomp') return xy === 'Z' ? 'Garchompita Z' : 'Garchompita';
   if(map[key]) return map[key];
   const nice = base.replace(/\s+/g,'');
   return nice + 'ita' + (xy ? ' ' + xy : '');
@@ -5099,10 +5111,23 @@ function rkFormBarHtml(forms, baseName, selected, target){
       const safe=String(f.name).replace(/\\/g,'\\\\').replace(/'/g,"\\'");
       const formArg=group==='base'?'':safe;
       return '<button type="button" class="'+(active?'on':'')+'" onclick="'+handler+'(\''+formArg+'\')">'+
-        (group==='base'?'Base · ':'')+rkEsc(f.name)+'</button>';
+        rkEsc(rkFormButtonLabel(f.name, baseName, group))+'</button>';
     }).join('');
   };
   return render('base')+render('mega')+render('alt')+render('other');
+}
+
+function rkFormButtonLabel(name, baseName, group){
+  let label=String(name||'').trim();
+  if(group==='base') return label;
+  label=label.replace(/^mega\s+/i,'').replace(/\s+mega$/i,'').trim();
+  if(group==='mega') return label || name;
+  const base=String(baseName||'').trim();
+  if(base){
+    const escaped=base.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');
+    label=label.replace(new RegExp('^'+escaped+'(?:\\s+|$)','i'),'').trim();
+  }
+  return label || name;
 }
 
 function rkMegaFormForItem(item, forms){
@@ -5135,29 +5160,30 @@ function rankerApplyMegaItemLock(form, forms){
   rankerItemInfo();
 }
 
-function rankerSelectForm(form){
+async function rankerSelectForm(form){
   if(!rankerCur) return;
   const item=document.getElementById('rk-item');
   if(!form && item && rkMegaFormForItem(item.value||'', rankerCur.forms||[])){
     item.value='';
   }
-  rankerCur.form=form||'';
-  const hidden=document.getElementById('rk-form');
-  if(hidden) hidden.value=rankerCur.form;
-  rankerRenderFormBar();
-  rankerApplyMegaItemLock(rankerCur.form, rankerCur.forms||[]);
+  try{
+    const name=form||rankerCur.base.name;
+    const d=await api('/api/tre/mon?name='+encodeURIComponent(name));
+    rankerApplyDetails(d);
+  }catch(e){ toast(e.message||String(e)); }
 }
 
-function rankerItemChanged(){
+async function rankerItemChanged(){
   if(!rankerCur) return;
   const item=document.getElementById('rk-item');
   const selected=item?(item.value||''):'';
   const megaForm=rkMegaFormForItem(selected, rankerCur.forms||[]);
   if(megaForm){
-    rankerCur.form=megaForm;
-    const hidden=document.getElementById('rk-form');
-    if(hidden) hidden.value=megaForm;
-    rankerRenderFormBar();
+    try{
+      const d=await api('/api/tre/mon?name='+encodeURIComponent(megaForm));
+      rankerApplyDetails(d);
+      return;
+    }catch(e){ toast(e.message||String(e)); }
   }
   rankerApplyMegaItemLock(rankerCur.form, rankerCur.forms||[]);
 }
@@ -5351,7 +5377,9 @@ function rankerTeamEnsure(){
   if(!Number.isInteger(rankerTeamIdx)||rankerTeamIdx<0||rankerTeamIdx>5) rankerTeamIdx=0;
 }
 function rankerTeamEmpty(){
-  return {species:'', form:'', level:100, nature:'', ability:'', item:'', moves:['','','',''], evs:{hp:0,atk:0,def:0,spa:0,spd:0,spe:0}, details:null};
+  return {species:'', form:'', level:100, nature:'', ability:'', item:'', moves:['','','',''],
+    evs:{hp:0,atk:0,def:0,spa:0,spd:0,spe:0},
+    ivs:{hp:31,atk:31,def:31,spa:31,spd:31,spe:31}, details:null};
 }
 function rankerTeamRenderSlots(){
   rankerTeamEnsure();
@@ -5430,6 +5458,11 @@ function rankerTeamRenderEditor(){
       ['hp','atk','def','spa','spd','spe'].map(k=>'<div><label>'+({hp:'PS',atk:'Atk',def:'Def',spa:'SpA',spd:'SpD',spe:'Spe'}[k])+'</label>'+
         '<input id="rk-team-ev-'+k+'" type="number" min="0" max="252" value="'+(m.evs[k]||0)+'" onchange="rankerTeamSync()"/></div>').join('')+
     '</div>'+
+    '<div class="muted" style="font-size:11px;margin-top:8px">IVs · 0–31 (31 por defecto)</div>'+
+    '<div class="row3" style="margin-top:6px">'+
+      ['hp','atk','def','spa','spd','spe'].map(k=>'<div><label>'+({hp:'PS',atk:'Atk',def:'Def',spa:'SpA',spd:'SpD',spe:'Spe'}[k])+'</label>'+
+        '<input id="rk-team-iv-'+k+'" type="number" min="0" max="31" value="'+((m.ivs||{})[k]??31)+'" onchange="rankerTeamSync()"/></div>').join('')+
+    '</div>'+
     '<button type="button" class="btn btn-secondary" style="margin-top:8px" onclick="rankerTeamClear()">Vaciar slot</button>';
 }
 function rankerTeamSync(){
@@ -5454,6 +5487,12 @@ function rankerTeamSync(){
   ['hp','atk','def','spa','spd','spe'].forEach(k=>{
     const el=document.getElementById('rk-team-ev-'+k);
     m.evs[k]=Math.max(0,Math.min(252,parseInt(el&&el.value,10)||0));
+  });
+  m.ivs={};
+  ['hp','atk','def','spa','spd','spe'].forEach(k=>{
+    const el=document.getElementById('rk-team-iv-'+k);
+    const raw=parseInt(el&&el.value,10);
+    m.ivs[k]=Math.max(0,Math.min(31,Number.isFinite(raw)?raw:31));
   });
   rankerTeam[rankerTeamIdx]=m;
   const bar=document.getElementById('rk-team-slots');
@@ -5512,7 +5551,8 @@ function rankerTeamSet(m){
     ability:m.ability||null,
     nature:m.nature||null,
     moves:(m.moves||[]).slice(0,4),
-    evs:m.evs
+    evs:m.evs,
+    ivs:m.ivs
   };
 }
 
@@ -5560,7 +5600,22 @@ async function rankerLoad(){
   try{
     await rankerInit();
     const d=await api('/api/tre/mon?name='+encodeURIComponent(name));
-    rankerCur=d; rankerCur.form=''; rankerCur.forms=d.forms||[]; const b=d.base, st=b.base_stats;
+    rankerApplyDetails(d);
+  }catch(e){ toast(e.message); }
+}
+function rankerApplyDetails(d){
+    rankerCur=d; rankerCur.form=d.selected_form||''; rankerCur.forms=d.forms||[];
+    const hidden=document.getElementById('rk-form');
+    if(hidden) hidden.value=rankerCur.form;
+    const selected=d.selected||null;
+    const b=selected?{
+      name:selected.form_name||d.base.name,
+      types:selected.types||d.base.types,
+      base_stats:selected.base_stats||d.base.base_stats,
+      abilities:(selected.abilities||[]).map(a=>typeof a==='string'?a:(a&&a.name)||'').filter(Boolean),
+      stats_source:selected.stats_source||d.base.stats_source
+    }:d.base;
+    const st=b.base_stats;
     document.getElementById('rk-info').innerHTML='<div class="card"><b>'+rkEsc(b.name)+'</b> '+
       b.types.map(t=>'<span class="tag">'+rkEsc(t)+'</span>').join(' ')+
       '<div class="muted" style="font-size:12px;margin-top:6px">PS '+st.hp+' · At '+st.atk+' · Df '+st.def+' · AtE '+st.spa+' · DfE '+st.spd+' · Vel '+st.spe+
@@ -5581,11 +5636,10 @@ async function rankerLoad(){
         '<option value="'+rkEsc(a)+'"'+(i===0?' selected':'')+'>'+rkEsc(a||'—')+'</option>').join('');
     }
     rankerRenderFormBar();
-    rankerApplyMegaItemLock('', rankerCur.forms);
+    rankerApplyMegaItemLock(rankerCur.form, rankerCur.forms);
     rankerEvTotal();
     document.getElementById('rk-setup').style.display='block';
     document.getElementById('rk-result').innerHTML='';
-  }catch(e){ toast(e.message); }
 }
 function rankerEvTotal(){
   const ids=['rk-ev-hp','rk-ev-atk','rk-ev-def','rk-ev-spa','rk-ev-spd','rk-ev-spe'];
@@ -5598,6 +5652,10 @@ function rankerReadEvs(){
   const g=id=>{ const el=document.getElementById(id); return Math.max(0,Math.min(252,parseInt(el&&el.value,10)||0)); };
   return {hp:g('rk-ev-hp'), atk:g('rk-ev-atk'), def:g('rk-ev-def'), spa:g('rk-ev-spa'), spd:g('rk-ev-spd'), spe:g('rk-ev-spe')};
 }
+function rankerReadIvs(){
+  const g=id=>{ const el=document.getElementById(id); const raw=parseInt(el&&el.value,10); return Math.max(0,Math.min(31,Number.isFinite(raw)?raw:31)); };
+  return {hp:g('rk-iv-hp'), atk:g('rk-iv-atk'), def:g('rk-iv-def'), spa:g('rk-iv-spa'), spd:g('rk-iv-spd'), spe:g('rk-iv-spe')};
+}
 async function rankerValidate(){
   if(!rankerCur) return;
   const moves=[...document.querySelectorAll('.rk-move')].map(s=>s.value).filter(Boolean);
@@ -5607,6 +5665,7 @@ async function rankerValidate(){
   const ability=((document.getElementById('rk-ability')||{}).value||'').trim();
   const form=(rankerCur.form||'').trim();
   const evs=rankerReadEvs();
+  const ivs=rankerReadIvs();
   let name=form||rankerCur.base.name;
   // Si lleva megapiedra, analizar la forma Mega cuando exista
   if(!form && item && /ita$/i.test(item)){
@@ -5643,7 +5702,8 @@ async function rankerValidate(){
           moves: r.legal.slice(0,4),
           ability: ability||((rankerCur.base.abilities||[])[0]||null),
           nature: nature||null,
-          evs: evs
+          evs: evs,
+          ivs: ivs
         };
         const payload = {set};
         const ev=await api('/api/ranker/pokemon',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});

@@ -27,6 +27,8 @@ def _a_ranker(c):
         "level": c.get("level") or 100, "item": c.get("item") or "",
         "ability": c.get("ability") or "", "nature": c.get("nature") or "",
         "moves": list(c.get("moves") or []), "evs": evs,
+        "ivs": {k: int(v if v is not None else 31) for k, v in (c.get("ivs") or {}).items()
+                if k in _STATS_EV},
     }
 
 

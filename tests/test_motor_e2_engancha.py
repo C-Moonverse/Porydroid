@@ -6,7 +6,7 @@ sys.path.insert(0, str(ROOT / "porydroid" / "plugins" / "ranker"))
 sys.path.insert(0, str(ROOT / "porydroid"))
 
 from motor import get_motor, MonSpec, DamageQuery, SpeedQuery, MotorSinDatos  # noqa
-from motor.motor_e2 import enganchar, MotorE2  # noqa
+from motor.motor_e2 import enganchar, MotorE2, calcular_stats_finales  # noqa
 from pipeline import analizar_set  # noqa
 
 FALLOS = []
@@ -26,6 +26,16 @@ st = m.stats(zap)
 check("stats disponibles", st.disponible is True, str(st))
 check("spe > 0", (st.spe or 0) > 0, str(st.spe))
 check("hp > 0", (st.hp or 0) > 100, str(st.hp))
+
+garchomp_bases = {"hp": 108, "atk": 130, "def": 95, "spa": 80, "spd": 85, "spe": 102}
+garchomp_50 = calcular_stats_finales(
+    garchomp_bases, level=50, evs={"hp": 252, "spe": 252}, nature="Alegre")
+garchomp_150 = calcular_stats_finales(
+    garchomp_bases, level=150, evs={"hp": 252, "spe": 252}, nature="Alegre")
+check("fórmula stats nivel 50", garchomp_50["spe"] == 169 and garchomp_50["hp"] == 215,
+      str(garchomp_50))
+check("fórmula stats nivel 150", garchomp_150["spe"] == 497 and garchomp_150["hp"] == 625,
+      str(garchomp_150))
 
 # Miedosa: +spe -atk → spe boosted
 zap_neutral = MonSpec.from_entrada({"species": "Zapdos", "level": 150, "nature": "Seria",

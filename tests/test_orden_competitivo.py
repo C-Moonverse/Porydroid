@@ -41,6 +41,47 @@ card = D.resolver_ficha("Mega Golisopod")
 check("Mega Golisopod se resuelve como forma Mega (Bicho/Acero) desde form_card", card and card["form_name"] == "Mega Golisopod" and card["types"] == ["Bicho", "Acero"], card and card["form_name"])
 check("Mega Golisopod conserva species_id y usa form_id", card and card["species_id"] == 768 and card["form_id"] == 1687,
       card and (card["species_id"], card["form_id"]))
+garchomp_mega = S.form_card("Mega Garchomp")
+check("Mega Garchomp con una habilidad no repite la habilidad tres veces",
+      garchomp_mega and [a["name"] for a in garchomp_mega["abilities"]] == ["Cortante"],
+      garchomp_mega and [a["name"] for a in garchomp_mega["abilities"]])
+mega_garchomp = P._ranker_pokemon({"set": {
+    "species": "Mega Garchomp", "item": "Garchompita",
+    "moves": ["Terremoto"], "evs": {},
+}})
+mega_criterios = {c["id"]: c for c in mega_garchomp["evaluacion"]["criterios"]}
+check("Mega Garchomp reconoce su Megapiedra propia",
+      mega_criterios["objeto"]["datos"]["familia"] == "mega_stone",
+      mega_criterios["objeto"])
+check("Mega Garchomp conserva el rol de la forma base",
+      mega_criterios["rol"]["datos"]["forma_base"]["mismo_rol"],
+      mega_criterios["rol"]["datos"])
+check("Velocidad de Mega compara Spe con la forma base",
+      mega_criterios["velocidad"]["datos"]["forma_base"]["delta_spe"] == -20,
+      mega_criterios["velocidad"]["datos"])
+mega_z = P._ranker_pokemon({"set": {
+    "species": "Mega Garchomp Z", "item": "Garchompita Z",
+    "moves": ["Terremoto"], "evs": {},
+}})
+mega_z_criterios = {c["id"]: c for c in mega_z["evaluacion"]["criterios"]}
+check("Mega Garchomp Z reconoce su Megapiedra propia",
+      mega_z_criterios["objeto"]["datos"]["familia"] == "mega_stone",
+      mega_z_criterios["objeto"])
+check("Mega Garchomp Z compara su Spe con la forma base",
+      mega_z_criterios["velocidad"]["datos"]["forma_base"]["delta_spe"] == 98,
+      mega_z_criterios["velocidad"]["datos"])
+garchomp_final = P._ranker_pokemon({"set": {
+    "species": "Garchomp", "level": 150, "nature": "Alegre",
+    "evs": {"hp": 252, "spe": 252}, "ivs": {"spe": 31},
+    "moves": ["Terremoto"],
+}})
+garchomp_final_criterios = {c["id"]: c for c in garchomp_final["evaluacion"]["criterios"]}
+check("Ranker calcula stats finales completos a nivel 150",
+      garchomp_final_criterios["evs"]["datos"]["stats_finales"]["spe"] == 497 and
+      garchomp_final_criterios["evs"]["datos"]["stats_finales"]["hp"] == 625,
+      garchomp_final_criterios["evs"]["datos"])
+check("Ranker conserva IVs del contrato",
+      P._a_ranker({"species": "Garchomp", "ivs": {"spe": 0}})["ivs"]["spe"] == 0)
 check("Dex Ranker expone form_id sin perder species_id", card and card["species_id"] == 768 and
       D.dex_de_especie("Mega Golisopod").get("form_id") == 1687)
 check("Contrato {species: Golisopod, form: Mega} resuelve igual", D.dex_de_especie("Golisopod", "Mega") == D.dex_de_especie("Mega Golisopod") and D.dex_de_especie("Golisopod", "Mega"))

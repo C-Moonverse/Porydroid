@@ -445,13 +445,20 @@ class Handler(SimpleHTTPRequestHandler):
                 # Datos TRE (TREGuia): forma base, stats reconciliados y aprendibles reales
                 from core import tre_store as _ts
                 name = (qs.get("name") or [""])[0].strip()
-                base = _ts.base_form(name)
+                resolved = _ts.resolve_form(name)
+                if not resolved:
+                    return _json(self, 404, {"error": "especie TRE no encontrada", "name": name})
+                species_name = resolved["species"].get("name") or name
+                base = _ts.base_form(species_name)
                 if not base:
                     return _json(self, 404, {"error": "especie TRE no encontrada", "name": name})
+                selected = _ts.form_card(name) if resolved["form_index"] else None
                 return _json(self, 200, {
                     "base": base,
-                    "forms": _ts.form_options(name),
-                    **_ts.learnset_display(name),
+                    "forms": _ts.form_options(species_name),
+                    "selected": selected,
+                    "selected_form": (selected or {}).get("form_name") or "",
+                    **_ts.learnset_display(species_name),
                 })
 
             if path == "/api/tre/species":

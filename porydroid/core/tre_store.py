@@ -445,8 +445,13 @@ def form_card(name: str) -> Optional[Dict[str, Any]]:
         abilities_src = cap["abilities_captura"]
     effects = (cap or {}).get("effects_captura", {})
     abilities = []
+    seen_abilities = set()
     for a in abilities_src:
         a = TRE_TEXT_FIXES.get(a, a)
+        ability_key = norm(a)
+        if ability_key in seen_abilities:
+            continue
+        seen_abilities.add(ability_key)
         d = effects.get(a, "")
         fuente = "captura_juego" if d else ""
         if not d:
@@ -473,7 +478,14 @@ def form_card(name: str) -> Optional[Dict[str, Any]]:
         stats = {"hp": st["ps"], "atk": st["ataque"], "def": st["defensa"],
                  "spa": st["ataque_especial"], "spd": st["defensa_especial"], "spe": st["velocidad"]}
         abilities_src = []
-        abilities = [{"name": h["nombre"], "description": h["efecto"], "hidden": False} for h in usr.get("habilidades", [])]
+        seen_abilities = set()
+        abilities = []
+        for h in usr.get("habilidades", []):
+            ability_key = norm(h["nombre"])
+            if ability_key in seen_abilities:
+                continue
+            seen_abilities.add(ability_key)
+            abilities.append({"name": h["nombre"], "description": h["efecto"], "hidden": False})
     form_name = f.get("name")
     if r.get("display"):
         form_name = r["display"]
