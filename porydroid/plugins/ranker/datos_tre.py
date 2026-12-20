@@ -73,6 +73,7 @@ def dex_de_especie(nombre: str, forma: str = "") -> Optional[Dict[str, Any]]:
     if not card:
         return None
     b, t = card["base_stats"], card["types"]
-    return {"n": card["form_name"] or card["species"], "t1": t[0] if t else None,
+    return {"n": card["form_name"] or card["species"], "form_id": card.get("form_id"),
+            "t1": t[0] if t else None,
             "t2": t[1] if len(t) > 1 else None,
             "h": b["hp"], "a": b["atk"], "d": b["def"], "sa": b["spa"], "sd": b["spd"], "s": b["spe"]}

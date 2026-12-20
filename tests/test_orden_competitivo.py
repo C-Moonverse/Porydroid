@@ -39,6 +39,10 @@ _, av, _ = roles("Mega Golisopod\n- Swords Dance\n- Shell Smash")
 check("Mega Golisopod: sin aviso falso de especie ni de movimientos", av == [], av)
 card = D.resolver_ficha("Mega Golisopod")
 check("Mega Golisopod se resuelve como forma Mega (Bicho/Acero) desde form_card", card and card["form_name"] == "Mega Golisopod" and card["types"] == ["Bicho", "Acero"], card and card["form_name"])
+check("Mega Golisopod conserva species_id y usa form_id", card and card["species_id"] == 768 and card["form_id"] == 1687,
+      card and (card["species_id"], card["form_id"]))
+check("Dex Ranker expone form_id sin perder species_id", card and card["species_id"] == 768 and
+      D.dex_de_especie("Mega Golisopod").get("form_id") == 1687)
 check("Contrato {species: Golisopod, form: Mega} resuelve igual", D.dex_de_especie("Golisopod", "Mega") == D.dex_de_especie("Mega Golisopod") and D.dex_de_especie("Golisopod", "Mega"))
 check("Mega Charizard X por contrato {Charizard, Mega X}", (D.resolver_ficha("Charizard", "Mega X") or {}).get("form_name") == "Mega Charizard X")
 check("Forma inexistente no se sustituye por la especie base", D.resolver_ficha("Golisopod", "Inventada") is None)

@@ -165,6 +165,7 @@ def base_form(name: str) -> Optional[Dict[str, Any]]:
     bs = base.get("base_stats") or {}
     return {
         "species_id": sp.get("id"),
+        "form_id": base.get("form_id"),
         "name": sp.get("name"),
         "form_key": base.get("form_key"),
         "types": base.get("types") or [],
@@ -381,17 +382,23 @@ def resolve_form(name: str) -> Optional[Dict[str, Any]]:
     if usr:
         sp = species(usr["nombre"])
         if sp:
-            return {"species": sp, "form_index": usr["tre_form_index"], "source": "usuario"}
+            return {"species": sp, "form_index": usr["tre_form_index"],
+                    "form_id": (sp.get("forms") or [])[usr["tre_form_index"]].get("form_id"),
+                    "source": "usuario"}
     cap = _captures_by_alias().get(k)
     if cap and cap.get("form_index") is not None:
         sp = species(cap["species"])
         if sp:
-            return {"species": sp, "form_index": cap["form_index"], "source": "captura_juego"}
+            return {"species": sp, "form_index": cap["form_index"],
+                    "form_id": (sp.get("forms") or [])[cap["form_index"]].get("form_id"),
+                    "source": "captura_juego"}
     # tabla de alias verificada (formas sin nombre propio o con nombre distinto en el índice)
     for a in _aliases_by_key().get(k, []):
         sp = species(a["especie"])
         if sp:
-            return {"species": sp, "form_index": a["form_index"], "source": "alias_verificado",
+            return {"species": sp, "form_index": a["form_index"],
+                    "form_id": (sp.get("forms") or [])[a["form_index"]].get("form_id"),
+                    "source": "alias_verificado",
                     "display": a["nombre_usuario"]}
     # nombre exacto de forma TRE (ej. "Weezing de Galar", "Mega Absol")
     for sp in _load("oleada1/species_tre.json"):
@@ -402,10 +409,13 @@ def resolve_form(name: str) -> Optional[Dict[str, Any]]:
             # norm() borra '&' y '-': "Salamence-&" colisionaría con la base "Salamence".
             # Si la forma se normaliza igual que su especie, solo vale la coincidencia exacta del texto.
             if norm(fname) == k and (norm(fname) != norm(sp.get("name")) or fname.strip().lower() == text.lower()):
-                return {"species": sp, "form_index": i, "source": "nombre_forma_tre"}
+                return {"species": sp, "form_index": i, "form_id": f.get("form_id"),
+                        "source": "nombre_forma_tre"}
     sp = species(text)
     if sp:
-        return {"species": sp, "form_index": 0, "source": "base"}
+        return {"species": sp, "form_index": 0,
+                "form_id": (sp.get("forms") or [])[0].get("form_id"),
+                "source": "base"}
     return None
 
 
@@ -444,8 +454,13 @@ def form_card(name: str) -> Optional[Dict[str, Any]]:
             d, fuente = info["descripcion"], info["fuente"]
         abilities.append({"name": a, "description": d, "description_source": fuente, "hidden": False})
     dex_text = ""
+    form_id = f.get("form_id")
     for d in _dex_entries():
-        if d.get("species_id") == sp.get("id") and d.get("form_key") == f.get("form_key") and d.get("name") == f.get("name") :
+        if (form_id is not None and d.get("form_id") == form_id) or (
+            d.get("species_id") == sp.get("id")
+            and d.get("form_key") == f.get("form_key")
+            and d.get("name") == f.get("name")
+        ):
             dex_text = d.get("flavor_text") or ""
             break
     if not dex_text:
@@ -475,6 +490,7 @@ def form_card(name: str) -> Optional[Dict[str, Any]]:
     return {
         "species": sp.get("name"),
         "species_id": sp.get("id"),
+        "form_id": form_id,
         "form_name": display_form_name(form_name),
         "form_key": f.get("form_key"),
         "form_index": r["form_index"],
