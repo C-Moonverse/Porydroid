@@ -60,9 +60,15 @@ check("contiene sus tipos (Bicho, Acero)", "BICHO" in t.upper() and "ACERO" in t
 check("contiene stats base exactas de TRE (Ataque 130, PS 80, Total 530)", all(s in t for s in ("130", "80", "530")))
 check("contiene el veredicto de la evaluación", "VEREDICTO" in t.upper())
 check("contiene EVs, naturaleza con efecto y objeto en español", "252 PS / 6 Ataque / 252 Defensa" in t.replace("\n", " ") and "Agitada" in t and "+Defensa" in t and "Restos" in t)
+check("contiene sección de stats finales con nivel, EVs, IVs y naturaleza",
+      "STATS FINALES" in t.upper() and "Nivel 100" in t and "IVs" in t and "364" in t)
+check("pie de página usa el formato nuevo",
+      "Generado en " in t and "Ranker-X 0.6.0 de Porydroid 3.1" in t)
+check("no muestra mini referencias internas en el PDF",
+      "[regla R-" not in t.lower() and "ranker-reglas/0.6.0" not in t.lower())
 check("contiene los 4 movimientos con nombre TRE", all(m in t for m in ("Ida y Vuelta", "Respiro", "Despejar", "Puño Bala")))
 check("tildes y ñ sobreviven (Puño Bala, DAÑO RECIBIDO)", "Puño" in t and "DAÑO RECIBIDO" in t.upper())
-check("contiene criterios y fuentes con fecha", "Defensa por tipos" in t and "R-DEF-2" in t and ("2026-12-10" in t or "2026-12-15" in t))
+check("contiene criterios evaluados", "Defensa por tipos" in t and "CORRECTO" in t)
 _ev1 = P._ranker_pokemon({"text": SCIZOR})["evaluacion"]
 check("solo «Velocidad» queda sin datos (sin rivales concretos, ORDEN §1); el resto se evalúa",
       [c["id"] for c in _ev1["criterios"] if c["estado"] == "sin_datos"] == ["velocidad"], [(c["id"], c["estado"]) for c in _ev1["criterios"]])
@@ -89,6 +95,15 @@ rc = P.ROUTES["/api/ranker/pdf/pokemon"][1]({"set": {"species": "Garchomp", "evs
 tc = texto_pdf(pdf_de(rc))[1]
 check("set por contrato: Garchomp, EVs 252/252/4 y Firme (+Ataque/−At. Esp.)", "Garchomp" in tc and "252 PS" not in tc and "252 Ataque" in tc and "Firme" in tc and "+Ataque" in tc, tc[:200])
 
+r150 = P.ROUTES["/api/ranker/pdf/pokemon"][1]({"set": {
+    "species": "Garchomp", "level": 150, "nature": "Alegre",
+    "evs": {"hp": 252, "spe": 252}, "ivs": {"spe": 31},
+    "moves": ["Terremoto"],
+}})
+t150 = texto_pdf(pdf_de(r150))[1]
+check("stats finales de PDF a nivel 150 (PS 625, Velocidad 497)",
+      "Nivel 150" in t150 and "625" in t150 and "497" in t150)
+
 # --- errores y especie desconocida
 e1 = P.ROUTES["/api/ranker/pdf/pokemon"][1]({"set": {"species": ""}})
 check("sin especie → error del contrato, sin PDF", e1.get("error") == "sin_especie" and "pdf_base64" not in e1)
@@ -111,6 +126,7 @@ check("equipo: veredicto exacto de la evaluación", _evq in te.replace("\n", " "
 ref = P._ranker_equipo(body)["evaluacion"]
 check("equipo: aparecen todos los criterios del motor", all(c["nombre"] in te for c in ref["criterios"]), [c["nombre"] for c in ref["criterios"] if c["nombre"] not in te])
 check("equipo: stats base promedio (PS 89 = (80+108+78)/3 redondeado)", "89" in te and "Promedio de 3 miembros" in te)
+check("equipo: incluye stats finales por miembro", "STATS FINALES POR MIEMBRO" in te.upper())
 check("equipo: matriz de debilidades con filas Débiles/Resisten", "Débiles" in te and "Resisten" in te and "MATRIZ DE DEBILIDADES" in te.upper())
 check("equipo: sección de amenazas por capacidad y metajuego sin datos", "Amenazas por capacidad" in te.replace("\n", " ") and "sin datos" in te.lower())
 check("equipo: el PDF no cita aventura (combates hard / corpus)", not any(w in te.lower() for w in ("combates hard", "amenaza_hard", "tre-corpus-hard", "apariciones")))

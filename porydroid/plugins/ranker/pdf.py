@@ -189,7 +189,7 @@ class Doc:
         c = self.c
         c.setStrokeColor(GRIS_CLARO); c.setLineWidth(0.6); c.line(M, 30, PW - M, 30)
         c.setFillColor(GRIS); c.setFont("DV", 6.8)
-        c.drawString(M, 20, f"Ranker-X · {self.regla_ver} · datos TRE ES 3.1 (Porydroid) · generado {self.hoy}")
+        c.drawString(M, 20, f"Generado en {self.hoy}, Ranker-X 0.6.0 de Porydroid 3.1")
         c.drawRightString(PW - M, 20, f"Pág. {self.pag}")
 
     def espacio(self, h: float):
@@ -258,7 +258,8 @@ class Doc:
 
 
 # ---- bloques reutilizables --------------------------------------------------------------------------------------
-def _barras_stats(d: Doc, x, y_top, ancho, base: Dict[str, Any], nat: Optional[Dict[str, Any]] = None, titulo="Stats base (TRE)"):
+def _barras_stats(d: Doc, x, y_top, ancho, base: Dict[str, Any], nat: Optional[Dict[str, Any]] = None,
+                  titulo="Stats base (TRE)", maximo=200):
     """Seis barras de stats base. Devuelve el alto usado. `nat` = {'plus','minus'} marca la naturaleza."""
     d.texto(x, y_top - 8, titulo, "DV-B", 8, GRIS)
     y, tot = y_top - 12, 0
@@ -268,7 +269,7 @@ def _barras_stats(d: Doc, x, y_top, ancho, base: Dict[str, Any], nat: Optional[D
         col = ROJO if v >= 100 else AMARILLO if v >= 70 else GRIS
         marca = "+" if nat and nat.get("plus") == k else "−" if nat and nat.get("minus") == k else ""
         d.texto(x, y - 9, nom + (f" {marca}" if marca else ""), "DV-B" if marca else "DV", 7.5, OSCURO)
-        d.barra(x + 52, y - 9.5, ancho - 52 - 30, 9, v, 200, col)
+        d.barra(x + 52, y - 9.5, ancho - 52 - 30, 9, v, maximo, col)
         d.texto(x + ancho, y - 8.2, str(v), "DV-B", 7.5, OSCURO, derecha=True)
         y -= 13
     d.texto(x, y - 9, "Total", "DV-B", 7.5, GRIS)
@@ -409,10 +410,7 @@ def _fuentes_detalle(d: Doc, criterios: List[Dict[str, Any]], explicacion: Dict[
         d.texto(M, d.y - 9, cr.get("nombre") or cr.get("id"), "DV-B", 8, ROJO)
         d.y -= 12
         for a in filas:
-            r = a.get("ref") or {}
             d.parrafo(M + 8, "• " + a["texto"], CW - 12, "DV", 7.6, OSCURO)
-            d.parrafo(M + 16, f"[{r.get('tipo', '?')} {r.get('id', '?')} · {r.get('fuente', '?')} · {r.get('fecha', '?')}]",
-                      CW - 20, "DV", 6.3, GRIS)
         d.y -= 3
     d.y -= 2
 
@@ -424,8 +422,6 @@ def _recomendaciones(d: Doc, explicacion: Dict[str, Any]):
     d.titulo_seccion("Qué mejorar")
     for ln in recs:
         d.parrafo(M + 8, ln.get("texto", ""), CW - 12, "DV", 8.2, OSCURO)
-        r = ln.get("ref") or {}
-        d.parrafo(M + 16, f"[{r.get('id', '?')} · {r.get('fuente', '?')}]", CW - 20, "DV", 6.3, GRIS)
         d.y -= 2
 
 
@@ -471,6 +467,44 @@ def _texto_evs(evs: Dict[str, Any]) -> str:
     partes = [f"{int(v)} {STAT_NOMBRE[k]}" for k, _ in STAT_ES for v in [evs.get(k) or 0] if int(v)]
     tot = sum(int(v or 0) for v in evs.values())
     return (" / ".join(partes) if partes else "sin EVs indicados") + (f"   (total {tot}/510)" if partes else "")
+
+
+def _texto_ivs(ivs: Dict[str, Any]) -> str:
+    return " / ".join(f"{int(ivs.get(k, 31))} {nom}" for k, nom in STAT_ES)
+
+
+def _stats_finales(set_: Dict[str, Any], ficha: Optional[Dict[str, Any]]) -> Optional[Dict[str, int]]:
+    if not ficha:
+        return None
+    from motor.motor_e2 import calcular_stats_finales
+    return calcular_stats_finales(
+        ficha.get("base") or {},
+        level=set_.get("level") or 100,
+        evs=set_.get("evs") or {},
+        ivs=set_.get("ivs") or {},
+        nature=set_.get("nature") or None,
+    )
+
+
+def _seccion_stats_finales(d: Doc, set_: Dict[str, Any], ficha: Optional[Dict[str, Any]]) -> None:
+    final = _stats_finales(set_, ficha)
+    if not final:
+        return
+    d.titulo_seccion("Stats finales")
+    nivel = max(1, min(int(set_.get("level") or 100), 150))
+    nat = _naturaleza(set_.get("nature", ""))
+    detalle = (
+        f"Nivel {nivel} · Naturaleza: {_texto_naturaleza(set_.get('nature', ''), nat)} · "
+        f"EVs: {_texto_evs(set_.get('evs') or {})} · "
+        f"IVs: {_texto_ivs(set_.get('ivs') or {})}"
+    )
+    d.parrafo(M + 8, detalle, CW - 12, "DV", 7.2, GRIS)
+    d.espacio(104)
+    top = d.y
+    d.caja(M, top - 96, CW, 96, BLANCO, GRIS_CLARO, 5)
+    h = _barras_stats(d, M + 8, top - 4, CW - 16, final, nat,
+                      f"Stats finales · nivel {nivel}", maximo=600)
+    d.y = top - max(96, h + 8) - 8
 
 
 # ====================================================================================================================
@@ -538,6 +572,8 @@ def construir_pokemon(set_: Dict[str, Any], evaluacion: Dict[str, Any], explicac
     if ficha:
         _barras_stats(d, x2 + 8, top - 4, ancho_col - 16, ficha["base"], nat)
     d.y = top - 128 - 10
+
+    _seccion_stats_finales(d, set_, ficha)
 
     # -- movimientos
     d.titulo_seccion("Movimientos")
@@ -657,6 +693,21 @@ def construir_equipo(sets: Sequence[Dict[str, Any]], evaluacion: Dict[str, Any],
         top = d.y
         _barras_stats(d, M + 4, top, 300, {k: round(v) for k, v in prom.items()}, None, f"Promedio de {len(con)} miembros con ficha TRE (suma de bases)")
         d.y = top - 108
+
+    # -- stats finales por miembro
+    finales = [(s, f, _stats_finales(s, f)) for s, f in zip(sets, fichas)]
+    if any(v for _, _, v in finales):
+        d.titulo_seccion("Stats finales por miembro")
+        for s, f, final in finales:
+            if not final:
+                continue
+            d.espacio(38)
+            top = d.y
+            d.caja(M, top - 34, CW, 34, BLANCO, GRIS_CLARO, 5)
+            d.texto(M + 8, top - 15, _nombre_set(s, f), "DV-B", 8, OSCURO)
+            vals = " · ".join(f"{nom} {final[k]}" for k, nom in STAT_ES)
+            d.texto(M + 8, top - 27, vals, "DV", 6.8, GRIS)
+            d.y = top - 40
 
     # -- matriz de debilidades
     tip_miembros = [(_nombre_set(s, f), f["tipos"]) for s, f in zip(sets, fichas) if f and f["tipos"]]

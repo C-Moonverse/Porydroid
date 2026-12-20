@@ -28,10 +28,14 @@ check("spe > 0", (st.spe or 0) > 0, str(st.spe))
 check("hp > 0", (st.hp or 0) > 100, str(st.hp))
 
 garchomp_bases = {"hp": 108, "atk": 130, "def": 95, "spa": 80, "spd": 85, "spe": 102}
+garchomp_1 = calcular_stats_finales(
+    garchomp_bases, level=1, evs={"hp": 252, "spe": 252}, nature="Alegre")
 garchomp_50 = calcular_stats_finales(
     garchomp_bases, level=50, evs={"hp": 252, "spe": 252}, nature="Alegre")
 garchomp_150 = calcular_stats_finales(
     garchomp_bases, level=150, evs={"hp": 252, "spe": 252}, nature="Alegre")
+check("fórmula stats nivel 1", garchomp_1["spe"] == 7 and garchomp_1["hp"] == 14,
+      str(garchomp_1))
 check("fórmula stats nivel 50", garchomp_50["spe"] == 169 and garchomp_50["hp"] == 215,
       str(garchomp_50))
 check("fórmula stats nivel 150", garchomp_150["spe"] == 497 and garchomp_150["hp"] == 625,
